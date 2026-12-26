@@ -4,7 +4,8 @@ import { Geist, Geist_Mono } from "next/font/google";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/layout/site-header";
 import { StructuredData } from "@/components/seo/structured-data";
-import { absoluteUrl, siteConfig } from "@/lib/site";
+import { WebMcpTools } from "@/features/agents/web-mcp-tools";
+import { siteConfig } from "@/lib/site";
 
 import { Providers } from "./providers";
 import "./globals.css";
@@ -16,10 +17,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: { default: siteConfig.name, template: `%s | ${siteConfig.name}` },
   description: siteConfig.description,
-  alternates: {
-    canonical: "/",
-    types: { "text/markdown": absoluteUrl("/llms.txt") },
-  },
+  alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     url: siteConfig.url,
@@ -50,6 +48,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           Skip to content
         </a>
         <StructuredData />
+        <WebMcpTools />
         <Providers>
           <SiteHeader />
           <main id="main" tabIndex={-1} className="outline-none">

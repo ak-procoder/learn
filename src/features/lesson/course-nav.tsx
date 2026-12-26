@@ -64,6 +64,7 @@ export function CourseNav({ courses, activeCourse, activeLesson, onNavigate }: C
                 return (
                   <li key={lesson.slug}>
                     <Link
+                      prefetch={false}
                       ref={active ? activeLink : undefined}
                       href={routes.lesson(course.slug, lesson.slug)}
                       onClick={onNavigate}

@@ -22,6 +22,7 @@ export function ViewSwitch({ courseSlug, lessonSlug }: ViewSwitchProps) {
   return (
     <nav aria-label="Lesson view" className="inline-flex rounded-lg border bg-muted p-0.5">
       <Link
+        prefetch={false}
         href={routes.lesson(courseSlug, lessonSlug)}
         aria-current={inSlides ? undefined : "page"}
         className={cn(itemClass, !inSlides && "bg-surface text-foreground shadow-sm")}
@@ -30,6 +31,7 @@ export function ViewSwitch({ courseSlug, lessonSlug }: ViewSwitchProps) {
         Read
       </Link>
       <Link
+        prefetch={false}
         href={routes.slides(courseSlug, lessonSlug)}
         aria-current={inSlides ? "page" : undefined}
         className={cn(itemClass, inSlides && "bg-surface text-foreground shadow-sm")}

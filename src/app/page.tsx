@@ -1,7 +1,9 @@
 import { ArrowRight } from "lucide-react";
+import type { Metadata } from "next";
 
 import { Badge } from "@/components/ui/badge";
 import { ButtonLink, buttonVariants } from "@/components/ui/button";
+import { HomeStructuredData } from "@/components/seo/home-structured-data";
 import { Container } from "@/components/ui/container";
 import { CourseCard } from "@/features/catalog/course-card";
 import { HowItWorks } from "@/features/catalog/how-it-works";
@@ -10,6 +12,10 @@ import { courseRepository } from "@/lib/courses";
 import { getTotalMinutes } from "@/lib/courses/selectors";
 import { routes } from "@/lib/routes";
 import { siteConfig } from "@/lib/site";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/", types: { "text/markdown": "/index.md" } },
+};
 
 export default async function HomePage() {
   const courses = await courseRepository.getCourses();
@@ -24,6 +30,7 @@ export default async function HomePage() {
 
   return (
     <>
+      <HomeStructuredData courses={courses} />
       <section className="border-b">
         <Container size="wide" className="py-16 sm:py-24">
           <div className="max-w-3xl">

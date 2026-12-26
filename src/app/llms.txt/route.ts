@@ -14,6 +14,8 @@ export async function GET() {
     "",
     `- Home: ${siteConfig.url}/`,
     `- Course catalog: ${siteConfig.url}/courses/`,
+    `- Home as Markdown: ${siteConfig.url}/index.md`,
+    `- Course data (JSON): ${siteConfig.url}/catalog.json`,
     `- Full Markdown index: ${siteConfig.url}/llms-full.txt`,
     `- Sitemap: ${siteConfig.url}/sitemap.xml`,
     "",

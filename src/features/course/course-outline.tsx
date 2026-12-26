@@ -11,6 +11,7 @@ export function CourseOutline({ course }: { course: Course }) {
       {course.lessons.map((lesson) => (
         <li key={lesson.slug}>
           <Link
+            prefetch={false}
             href={routes.lesson(course.slug, lesson.slug)}
             className="group flex items-center gap-4 rounded-xl border bg-surface p-4 transition-colors hover:border-accent/60"
           >
