@@ -1,0 +1,5650 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/30-bamu4stf9q.js"
+3:"/_next/static/chunks/1ssbycq58uyzm.js"
+4:I[582102,["$2","$3"],"ThemeProvider"]
+5:I[91976,["$2","$3"],"Navbar"]
+6:I[339756,["$2","$3"],"default"]
+7:I[837457,["$2","$3"],"default"]
+8:I[522016,["$2","$3"],""]
+16:"ViewportBoundary"
+17:I[897367,["$2","$3"],"$16"]
+18:"MetadataBoundary"
+19:I[897367,["$2","$3"],"$18"]
+1a:"$Sreact.suspense"
+:HL["/_next/static/chunks/3sqot0dzufsyk.css","style"]
+a:X
+d:X
+d:C
+13:[["children",{"s":"__PAGE__","h":160,"d":{"r":"$L14","p":"$@15","v":null,"s":"$a"}}]]
+10:[["children",{"s":{"n":"lesson","t":"d","k":"01-introduction","s":[]},"h":96,"d":{"r":"$L11","p":"$@12","v":"$d","s":"$a"},"c":"$Q13"}]]
+e:[["children",{"s":{"n":"course","t":"d","k":"linux-fundamentals","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@f","v":"$d","s":"$a"},"c":"$Q10"}]]
+b:[["children",{"s":"courses","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@c","v":"$d","s":"$a"},"c":"$Qe"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3sqot0dzufsyk.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/30-bamu4stf9q.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/1ssbycq58uyzm.js","async":true}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"className":"T19VSG_variable _8Li5zG_variable antialiased","children":["$","$L4",null,{"attribute":"class","defaultTheme":"system","enableSystem":true,"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://learn.procoder.work/#organization\",\"name\":\"ProCoder Learning\",\"url\":\"https://learn.procoder.work\",\"email\":\"info@procoder.work\",\"sameAs\":[\"https://github.com/ak-procoder\",\"https://github.com/ak-procoder/learn\",\"https://twitter.com/akprocoder\"],\"logo\":\"https://learn.procoder.work/favicon.ico\"},{\"@type\":\"WebSite\",\"@id\":\"https://learn.procoder.work/#website\",\"url\":\"https://learn.procoder.work\",\"name\":\"ProCoder Learning\",\"description\":\"Open technical courses with accessible reading mode, animated slide decks, code examples, and Mermaid diagrams.\",\"publisher\":{\"@id\":\"https://learn.procoder.work/#organization\"},\"inLanguage\":\"en\"}]}"}}],["$","$L5",null,{}],["$","main",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}],["$","footer",null,{"className":"site-footer","children":[["$","div",null,{"children":[["$","strong",null,{"children":"ProCoder Learning"}],["$","p",null,{"children":"Open technical learning, designed for focus."}]]}],["$","nav",null,{"aria-label":"Footer navigation","children":[["$","$L8",null,{"href":"/courses","children":"Courses"}],["$","$L8",null,{"href":"/about","children":"About"}],["$","$L8",null,{"href":"/contact","children":"Contact"}],["$","$L8",null,{"href":"/terms","children":"Terms"}],["$","a",null,{"href":"https://github.com/ak-procoder/learn","target":"_blank","rel":"noopener noreferrer","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":15,"height":15,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-github","aria-hidden":"true","children":[["$","path","tonef",{"d":"M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"}],["$","path","9comsn",{"d":"M9 18c-4.51 2-5-2-7-2"}],"$undefined"]}],"GitHub"]}]]}],["$","small",null,{"children":["© ",2026," ProCoder"]}]]}]]}]}]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Introduction to Linux | ProCoder Learning"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27"]}]}],"$L28"]}],"$L29"]}],"p":"$@2a","v":null,"s":"$a"}},"u":"$@2b","b":"t5Mzx1IRRb6kkHghMJgrM"}
+2c:"/_next/static/chunks/3-y0-gxjgupsp.js"
+2d:"/_next/static/chunks/1eer-mvfokpjj.js"
+2e:"/_next/static/chunks/3nxwyvuegl92d.js"
+2f:"LessonExperience"
+30:I[625064,["$2","$3","$2c","$2d","$2e"],"$2f"]
+69:I[27201,["$2","$3"],"IconMark"]
+11:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}]
+31:T80e3,# Introduction to Linux
+
+## What is Linux?
+
+### Definition
+
+Linux is a free and open-source Unix-like operating system kernel created by Linus Torvalds in 1991. Combined with GNU utilities, it forms a complete operating system.
+
+### Core Characteristics
+
+- **Open Source**: Source code is freely available and modifiable
+- **Multi-user**: Multiple users can work simultaneously
+- **Multitasking**: Runs multiple processes concurrently
+- **Portable**: Runs on various hardware platforms
+- **Secure**: Built-in security features and permissions
+
+### Key Components
+
+- **Kernel**: Core of the operating system
+- **Shell**: Command-line interface for user interaction
+- **File System**: Hierarchical structure for data organization
+- **System Libraries**: Shared code for applications
+- **System Utilities**: Tools for system management
+
+### Why Learn Linux?
+
+- **Industry Standard**: Powers most servers and supercomputers
+- **Career Opportunities**: High demand for Linux skills
+- **Free**: No licensing costs
+- **Community Support**: Large, active community
+
+---
+
+## History of Linux
+
+### The Beginning (1991)
+
+Linus Torvalds, a Finnish computer science student, created Linux as a hobby project to develop a free Unix-like kernel for his personal computer.
+
+### Key Milestones
+
+- **1991**: Linux 0.01 released (10,000 lines of code)
+- **1992**: Linux adopted GPL license
+- **1994**: Linux 1.0 released
+- **1996**: Tux the penguin becomes official mascot
+- **2000s**: Enterprise adoption grows rapidly
+- **Today**: Powers billions of devices worldwide
+
+### The GNU Connection
+
+Linux kernel combined with GNU Project tools created a complete free operating system:
+- **GNU**: Utilities, compilers, libraries
+- **Linux**: Kernel
+- **Result**: GNU/Linux operating system
+
+### Modern Impact
+
+- **Servers**: 90%+ of internet servers
+- **Mobile**: Android is Linux-based
+- **Cloud**: AWS, Azure, Google Cloud
+- **Embedded**: IoT devices, routers, smart TVs
+
+---
+
+## Linux Distributions
+
+### What is a Distribution?
+
+A Linux distribution (distro) is a complete operating system built on the Linux kernel, bundled with software packages, package manager, and installation system.
+
+### Major Distribution Families
+
+### Debian-based
+- **Ubuntu**: User-friendly, popular for desktops and servers
+- **Debian**: Stable, community-driven
+- **Linux Mint**: Desktop-focused, beginner-friendly
+- **Kali Linux**: Security testing and penetration testing
+
+### Red Hat-based
+- **RHEL**: Enterprise-grade commercial distribution
+- **Fedora**: Cutting-edge, community version
+- **CentOS**: Free enterprise alternative (now CentOS Stream)
+- **Rocky Linux**: Community-driven RHEL clone
+
+### Independent
+- **Arch Linux**: Minimalist, rolling release
+- **openSUSE**: Professional and community versions
+- **Slackware**: Oldest surviving distribution
+
+### Choosing a Distribution
+
+Consider: purpose, support, package management, community, stability vs. latest features
+
+---
+
+## Open Source Philosophy
+
+### Core Principles
+
+Open source software grants users the freedom to:
+- **Use**: Run the program for any purpose
+- **Study**: Access and examine source code
+- **Modify**: Change the software to suit needs
+- **Share**: Distribute copies and modifications
+
+### Licensing
+
+### GPL (GNU General Public License)
+- Most common for Linux software
+- Requires derivative works to be open source
+- "Copyleft" licensing model
+
+### Other Common Licenses
+- **MIT**: Permissive, minimal restrictions
+- **Apache**: Permissive with patent protection
+- **BSD**: Simple, permissive license
+
+### Community Benefits
+
+- **Collaboration**: Global developers contribute
+- **Transparency**: Code is auditable for security
+- **Innovation**: Rapid development and improvement
+- **No Vendor Lock-in**: Freedom to choose and switch
+
+### Business Models
+
+Organizations profit through: support services, training, certification, enterprise features, cloud hosting
+
+---
+
+## Linux vs Other Operating Systems
+
+### Linux vs Windows
+
+| Feature | Linux | Windows |
+|---------|-------|---------|
+| **Cost** | Free | Paid licensing |
+| **Source Code** | Open source | Proprietary |
+| **Security** | Generally more secure | More malware targets |
+| **Customization** | Highly customizable | Limited customization |
+| **Software** | Package managers | .exe installers |
+| **Gaming** | Improving (Proton/Steam) | Native gaming support |
+
+### Linux vs macOS
+
+| Feature | Linux | macOS |
+|---------|-------|-------|
+| **Hardware** | Runs on any hardware | Apple hardware only |
+| **Cost** | Free | Bundled with hardware |
+| **Customization** | Unlimited | Limited |
+| **Terminal** | Native strength | Unix-based, similar |
+
+### Use Cases
+
+- **Linux**: Servers, development, embedded systems, privacy-focused
+- **Windows**: Gaming, enterprise software, Office suite
+- **macOS**: Creative work, Apple ecosystem integration
+
+---
+
+## Desktop Environments
+
+### What is a Desktop Environment?
+
+A desktop environment (DE) is a graphical user interface that provides a complete user experience with windows, icons, panels, and applications.
+
+### Popular Desktop Environments
+
+### GNOME
+- Modern, clean design
+- Used by Ubuntu, Fedora
+- Resource-intensive
+- Extension support
+
+### KDE Plasma
+- Highly customizable
+- Feature-rich
+- Windows-like feel
+- Used by Kubuntu, openSUSE
+
+### XFCE
+- Lightweight
+- Traditional desktop
+- Good for older hardware
+- Used by Xubuntu
+
+### Other Options
+- **Cinnamon**: Linux Mint default, traditional layout
+- **MATE**: GNOME 2 fork, lightweight
+- **LXQt**: Ultra-lightweight Qt-based
+- **i3/Sway**: Tiling window managers for power users
+
+### Choosing a DE
+
+Consider: system resources, workflow preferences, aesthetics, customization needs
+
+---
+
+## Installation Methods
+
+### Installation Options
+
+- ### Bare Metal Installation
+  - Install Linux directly on physical hardware, replacing or dual-booting with existing OS
+    - **Pros**: Full performance, complete hardware access
+    - **Cons**: Permanent changes to disk, requires backup
+
+- ### Virtual Machine
+  - Run Linux inside virtualization software (VirtualBox, VMware, Hyper-V)
+    - **Pros**: Safe testing, isolated environment, easy removal
+    - **Cons**: Reduced performance, shared resources
+
+- ### Live USB
+  - Run Linux from USB drive without installation
+    - **Pros**: No installation needed, portable, testing
+    - **Cons**: Slower performance, no persistence (unless configured)
+
+- ### WSL (Windows Subsystem for Linux)
+  - Run Linux terminal and tools on Windows
+    - **Pros**: No dual-boot needed, integrated with Windows
+    - **Cons**: Limited GUI support, some restrictions
+
+- ### Cloud/Remote Server
+  - Access Linux on cloud providers (AWS, Azure, DigitalOcean)
+    - **Pros**: Professional environment, no local setup
+    - **Cons**: Requires internet, ongoing costs
+
+---
+
+## System Requirements
+
+### Minimum Requirements
+
+### Ultra-Lightweight Distributions
+- **CPU**: 1 GHz single-core
+- **RAM**: 512 MB
+- **Storage**: 5 GB
+- **Examples**: Puppy Linux, Tiny Core Linux
+
+### Lightweight Distributions
+- **CPU**: 1 GHz dual-core
+- **RAM**: 1-2 GB
+- **Storage**: 10 GB
+- **Examples**: Lubuntu, Xubuntu, Linux Mint XFCE
+
+### Standard Desktop Distributions
+- **CPU**: 2 GHz dual-core or better
+- **RAM**: 4 GB (8 GB recommended)
+- **Storage**: 20-25 GB
+- **Examples**: Ubuntu, Fedora, openSUSE
+
+### Recommended Specifications
+
+For comfortable modern usage:
+- **CPU**: Intel i5/AMD Ryzen 5 or better
+- **RAM**: 8-16 GB
+- **Storage**: 50+ GB SSD
+- **Graphics**: Integrated or dedicated GPU
+
+### Hardware Compatibility
+
+Linux supports vast hardware, but check:
+- WiFi chipsets (some require proprietary drivers)
+- Graphics cards (NVIDIA may need additional drivers)
+- Fingerprint readers and special laptop features
+
+---
+
+## Getting Help and Documentation
+
+### Built-in Documentation
+
+### Man Pages (Manual Pages)
+```bash
+man command_name
+man ls
+man mkdir
+```
+
+### Info Pages
+```bash
+info command_name
+```
+
+### Help Option
+```bash
+command_name --help
+ls --help
+```
+
+### Documentation Directories
+```bash
+/usr/share/doc/
+/usr/share/man/
+```
+
+### Online Resources
+
+### Official Documentation
+- Distribution-specific docs (Ubuntu, Fedora, Arch Wiki)
+- Project websites and wikis
+
+### Community Forums
+- StackOverflow
+- Unix & Linux Stack Exchange
+- Distribution forums (Ubuntu Forums, Fedora Discussion)
+
+### Learning Platforms
+- Linux Journey
+- The Linux Documentation Project
+- DigitalOcean Tutorials
+
+### Getting Community Help
+
+- Be specific about your problem
+- Include error messages
+- Mention your distribution and version
+- Show what you've tried
+- Be patient and respectful
+
+---
+
+## The Linux Philosophy
+
+### Unix Philosophy Principles
+
+Linux inherits and follows the Unix philosophy:
+
+### 1. Do One Thing Well
+Programs should have a single, well-defined purpose and excel at it.
+
+### 2. Everything is a File
+Devices, processes, and system resources are represented as files for uniform access.
+
+### 3. Small, Modular Tools
+Small programs that can be combined to accomplish complex tasks.
+
+### 4. Text-based Configuration
+Configuration files are plain text, making them easy to read, edit, and version control.
+
+### 5. Chain Programs Together
+Use pipes and redirection to connect programs:
+```bash
+cat file.txt | grep "error" | wc -l
+```
+
+### Design Principles
+
+- **Portability**: Run across different hardware
+- **Reliability**: Stable, well-tested code
+- **Simplicity**: Clear, maintainable design
+- **Modularity**: Independent, replaceable components
+
+### Cultural Values
+
+- **RTFM**: Read The Friendly Manual
+- **KISS**: Keep It Simple, Stupid
+- **Automation**: Script repetitive tasks
+- **Sharing**: Contribute back to community
+
+---
+
+## Command Line Interface Basics
+
+### What is the Command Line?
+
+A text-based interface where users type commands to interact with the operating system, also called:
+- **Terminal**: The application window
+- **Shell**: The command interpreter (bash, zsh, fish)
+- **Console**: Physical or virtual text interface
+
+### Why Use the Command Line?
+
+### Advantages
+- **Efficiency**: Faster than GUI for many tasks
+- **Automation**: Scripts for repetitive tasks
+- **Remote Access**: SSH to manage servers
+- **Power**: Access to all system capabilities
+- **Resource-light**: Works on minimal systems
+
+### Common Misconceptions
+- Not just for "hackers" or experts
+- Modern and actively developed
+- Tab completion and history help usability
+- GUIs often just wrap CLI commands
+
+### Basic Terminal Anatomy
+
+```
+username@hostname:~$ command arguments
+```
+
+- **username**: Current user
+- **hostname**: Computer name
+- **~**: Current directory (home)
+- **$**: Regular user prompt (# for root)
+- **command**: Program to run
+- **arguments**: Options and parameters
+
+---
+
+## Linux Directory Structure
+
+### Filesystem Hierarchy Standard (FHS)
+
+Linux uses a hierarchical directory structure starting from root (/)
+
+### Top-Level Directories
+
+### Essential Directories
+- **/**: Root directory, top of the hierarchy
+- **/bin**: Essential user command binaries
+- **/boot**: Boot loader files, kernel
+- **/etc**: System configuration files
+- **/home**: User home directories
+- **/root**: Root user's home directory
+
+### System Directories
+- **/dev**: Device files (hardware representations)
+- **/proc**: Process and kernel information
+- **/sys**: System and device information
+- **/tmp**: Temporary files (cleared on reboot)
+
+### Program Directories
+- **/usr**: User programs and data (largest directory)
+- **/usr/bin**: User commands
+- **/usr/lib**: Libraries for programs
+- **/usr/share**: Shared data (documentation, icons)
+- **/opt**: Optional/third-party software
+
+### Variable Data
+- **/var**: Variable data (logs, caches, databases)
+- **/var/log**: System and application logs
+
+### Key Concepts
+
+Everything starts from / (no drive letters like C: or D:)
+
+---
+
+## Root vs Regular Users
+
+### User Types
+
+### Regular User
+- Limited permissions
+- Can only modify own files
+- Cannot install system-wide software
+- Cannot change system settings
+- Prompt: `$`
+
+### Root (Superuser)
+- Complete system control
+- Can modify any file
+- Can install/remove any software
+- Can access all processes
+- Prompt: `#`
+- **Dangerous**: One wrong command can break system
+
+### Security Model
+
+Linux uses a strict permission system:
+- Every file has an owner
+- Every process runs as a user
+- Users can only affect their own resources
+- Root can override all permissions
+
+### Gaining Root Privileges
+
+### sudo (Recommended)
+```bash
+sudo command_name
+```
+- Runs single command as root
+- Requires user password
+- Logged for auditing
+- User must be in sudo/wheel group
+
+### su (Switch User)
+```bash
+su -
+```
+- Switches to root account
+- Requires root password
+- Opens root shell (dangerous)
+
+### Best Practices
+
+- Don't run as root normally
+- Use sudo for administrative tasks
+- Disable root login on servers
+- Grant sudo access carefully
+
+---
+
+## File Permissions Introduction
+
+### Permission Model
+
+Every file and directory has three types of permissions for three categories of users.
+
+### Permission Types
+
+- **r (read)**: View file contents or list directory
+- **w (write)**: Modify file or add/remove files in directory
+- **x (execute)**: Run file as program or enter directory
+
+### User Categories
+
+- **Owner (u)**: The user who owns the file
+- **Group (g)**: Users in the file's group
+- **Others (o)**: Everyone else
+
+### Reading Permissions
+
+```bash
+ls -l file.txt
+-rw-r--r-- 1 user group 1234 Jan 15 10:30 file.txt
+```
+
+Breaking down: `-rw-r--r--`
+- First `-`: File type (- = regular file, d = directory)
+- `rw-`: Owner can read and write
+- `r--`: Group can only read
+- `r--`: Others can only read
+
+### Common Permission Patterns
+
+- **644** (`rw-r--r--`): Regular files (owner writes, others read)
+- **755** (`rwxr-xr-x`): Executable files, directories
+- **700** (`rwx------`): Private files (owner only)
+- **777** (`rwxrwxrwx`): Everyone can do everything (dangerous!)
+
+---
+
+## Package Management Concept
+
+### What is a Package?
+
+A package is a compressed archive containing:
+- Program files and binaries
+- Configuration files
+- Documentation
+- Metadata (dependencies, version, description)
+- Installation/removal scripts
+
+### Package Manager Benefits
+
+### Centralized Management
+- Install, update, remove software from one tool
+- No hunting for downloads on websites
+- Verified, tested software
+
+### Dependency Resolution
+- Automatically installs required libraries
+- Prevents conflicts between versions
+- Maintains system consistency
+
+### Security
+- Packages signed by maintainers
+- Security updates distributed quickly
+- Centralized vulnerability tracking
+
+### Major Package Systems
+
+### Debian-based (apt/dpkg)
+- Used by: Ubuntu, Debian, Mint
+- Format: .deb files
+- Commands: `apt install`, `apt update`, `apt upgrade`
+
+### Red Hat-based (yum/dnf/rpm)
+- Used by: RHEL, Fedora, CentOS
+- Format: .rpm files
+- Commands: `dnf install`, `dnf update`
+
+### Other Systems
+- **Arch**: pacman
+- **openSUSE**: zypper
+- **Alpine**: apk
+
+---
+
+## Process Management Basics
+
+### What is a Process?
+
+A process is a running instance of a program with:
+- Unique Process ID (PID)
+- Allocated memory
+- System resources (CPU time, file handles)
+- Owner (user who started it)
+
+### Process States
+
+- **Running**: Currently executing on CPU
+- **Sleeping**: Waiting for event (I/O, timer)
+- **Stopped**: Suspended (Ctrl+Z)
+- **Zombie**: Finished but not cleaned up
+
+### Viewing Processes
+
+### ps (Process Status)
+```bash
+ps aux          # All processes, detailed
+ps -ef          # All processes, different format
+ps -u username  # Processes for specific user
+```
+
+### top (Interactive Monitor)
+```bash
+top
+```
+- Real-time process viewer
+- Shows CPU and memory usage
+- Interactive commands (k=kill, r=renice)
+
+### htop (Enhanced top)
+```bash
+htop
+```
+- Colored, user-friendly interface
+- Mouse support
+- Tree view of processes
+
+### Process Control
+
+- **Foreground**: Process occupies terminal
+- **Background**: Process runs independently (append `&`)
+- **Jobs**: Manage background processes in current shell
+
+---
+
+## Text Editors Overview
+
+### Why Text Editors Matter
+
+In Linux, everything is configured through text files, so mastering a text editor is essential.
+
+### Editor Categories
+
+### GUI Editors (Graphical)
+- **gedit**: GNOME default, simple
+- **Kate/KWrite**: KDE editors
+- **VS Code**: Modern, feature-rich, popular with developers
+- **Sublime Text**: Fast, polished
+- **Atom**: Hackable, now discontinued
+
+### Terminal Editors (CLI)
+
+#### nano
+- Beginner-friendly
+- Shows commands at bottom
+- Quick edits
+```bash
+nano filename
+```
+
+#### vim/vi
+- Powerful, modal editor
+- Steep learning curve
+- Ubiquitous (on every Linux system)
+- Highly efficient once learned
+```bash
+vim filename
+```
+
+#### emacs
+- Extremely powerful and extensible
+- Operating system, not just editor
+- Keyboard-driven
+- Large feature set
+
+### Choosing an Editor
+
+- **New users**: Start with nano or GUI editor
+- **System admin**: Learn vim basics (always available remotely)
+- **Developer**: VS Code or vim with plugins
+- **Power user**: vim or emacs for maximum efficiency
+
+---
+
+## Linux in the Real World
+
+### Enterprise Usage
+
+### Servers
+- **Web Servers**: Apache, Nginx power most websites
+- **Database Servers**: MySQL, PostgreSQL, MongoDB
+- **Application Servers**: Java, Python, Node.js apps
+- **Cloud Infrastructure**: AWS, Google Cloud, Azure
+
+### Supercomputers
+- 100% of top 500 supercomputers run Linux
+- Scientific computing, weather modeling, research
+
+### Embedded Systems
+- **Routers/Switches**: Network equipment
+- **Smart TVs**: Samsung, LG use Linux
+- **Automotive**: Tesla, many car infotainment systems
+- **IoT Devices**: Smart home devices, industrial sensors
+
+### Consumer Products
+
+### Mobile
+- **Android**: Most popular mobile OS (Linux kernel)
+- Over 2.5 billion active devices
+
+### Gaming
+- **Steam Deck**: Handheld gaming PC runs Linux
+- **PlayStation**: Uses FreeBSD kernel
+- **Proton**: Compatibility layer for Windows games
+
+### Development
+
+- **Docker/Kubernetes**: Container orchestration
+- **DevOps**: CI/CD pipelines, automation
+- **Web Development**: Node.js, Python, Ruby servers
+- **Version Control**: Git development platform
+
+---
+
+## Linux Security Model
+
+### Security by Design
+
+Linux inherits Unix's security-first architecture:
+
+### Multi-User Isolation
+- Each user has separate space
+- Processes run with user's permissions
+- Users can't access others' data without permission
+
+### Privilege Separation
+- Regular users have limited access
+- Administrative tasks require elevation (sudo)
+- Principle of least privilege
+
+### File Permissions
+- Granular control (owner, group, others)
+- Execute permission prevents accidental code execution
+- No concept of "file extension determines behavior"
+
+### Security Features
+
+### SELinux / AppArmor
+- Mandatory Access Control (MAC)
+- Confines programs to specific resources
+- Additional layer beyond traditional permissions
+
+### Firewall
+- **iptables/nftables**: Kernel-level packet filtering
+- **ufw**: User-friendly firewall interface
+- **firewalld**: Dynamic firewall management
+
+### SSH (Secure Shell)
+- Encrypted remote access
+- Key-based authentication
+- Industry standard for server management
+
+### Security Best Practices
+
+- Keep system updated
+- Use strong passwords
+- Disable root SSH login
+- Run only necessary services
+- Regular backups
+- Monitor logs for suspicious activity
+
+---
+
+## The Linux Kernel
+
+### What is the Kernel?
+
+The kernel is the core of the operating system that manages:
+- Hardware resources (CPU, memory, devices)
+- Process scheduling
+- Memory management
+- Device drivers
+- System calls
+
+### Kernel Architecture
+
+### Monolithic Design
+- All core services in kernel space
+- Device drivers run in kernel
+- Fast performance
+- One crash can affect whole system
+
+### Key Components
+
+#### Process Scheduler
+- Decides which processes run when
+- Manages CPU time allocation
+- Supports multi-core scheduling
+
+#### Memory Manager
+- Virtual memory management
+- Page cache for file system
+- Swap management
+
+#### Device Drivers
+- Interface between hardware and software
+- Block devices (disks)
+- Character devices (keyboards, mice)
+- Network devices
+
+#### File Systems
+- VFS (Virtual File System) layer
+- Supports: ext4, XFS, Btrfs, NFS, etc.
+
+#### Networking Stack
+- TCP/IP implementation
+- Socket interface
+- Netfilter (firewall)
+
+### Kernel Versions
+
+Format: `major.minor.patch`
+- Example: 6.5.7
+- LTS (Long Term Support) versions for stability
+- Mainline for latest features
+
+---
+
+## System Boot Process
+
+### Boot Sequence Overview
+
+Understanding how Linux starts helps troubleshoot boot issues.
+
+### Boot Stages
+
+### 1. BIOS/UEFI
+- Power-on self-test (POST)
+- Initialize hardware
+- Load boot loader from disk
+
+### 2. Boot Loader (GRUB)
+- GRUB (Grand Unified Bootloader) is most common
+- Displays boot menu
+- Loads Linux kernel into memory
+- Passes kernel parameters
+
+### 3. Kernel Initialization
+- Decompresses itself
+- Initializes hardware
+- Mounts initial RAM filesystem (initramfs)
+- Starts init system
+
+### 4. Init System (systemd)
+- First process (PID 1)
+- Starts system services
+- Mounts filesystems
+- Configures network
+- Reaches target state (multi-user, graphical)
+
+### 5. Login
+- Display manager (graphical) or getty (text)
+- User authentication
+- Start user session
+
+### Boot Targets/Runlevels
+
+- **multi-user.target**: Text mode, full system
+- **graphical.target**: GUI desktop
+- **rescue.target**: Single-user maintenance mode
+- **emergency.target**: Minimal emergency shell
+
+---
+
+## System Services and Daemons
+
+### What are Daemons?
+
+Daemons are background processes that run continuously, providing services without user interaction.
+
+### Common Characteristics
+- Start at boot
+- Run in background
+- Often end with 'd' (sshd, httpd, systemd)
+- No controlling terminal
+- Respond to events or requests
+
+### Service Management (systemd)
+
+### Managing Services
+```bash
+# Start a service
+systemctl start service_name
+
+# Stop a service
+systemctl stop service_name
+
+# Restart a service
+systemctl restart service_name
+
+# Enable at boot
+systemctl enable service_name
+
+# Disable at boot
+systemctl disable service_name
+
+# Check status
+systemctl status service_name
+```
+
+### Viewing Services
+```bash
+# List all services
+systemctl list-units --type=service
+
+# List enabled services
+systemctl list-unit-files --type=service --state=enabled
+
+# View logs
+journalctl -u service_name
+```
+
+### Common System Daemons
+
+- **sshd**: Secure Shell daemon
+- **cron**: Scheduled task daemon
+- **systemd-networkd**: Network configuration
+- **rsyslog**: System logging
+- **dbus**: Inter-process communication
+
+---
+
+## Logging and Troubleshooting
+
+### System Logging
+
+Linux maintains detailed logs for troubleshooting and monitoring.
+
+### Log Locations
+
+### Traditional Logs (/var/log/)
+- **/var/log/syslog**: Main system log (Debian/Ubuntu)
+- **/var/log/messages**: Main system log (RHEL/CentOS)
+- **/var/log/auth.log**: Authentication attempts
+- **/var/log/kern.log**: Kernel messages
+- **/var/log/dmesg**: Boot and hardware messages
+- **/var/log/apache2/**: Web server logs
+- **/var/log/nginx/**: Nginx logs
+
+### systemd Journal
+Modern systems use journalctl:
+```bash
+# View all logs
+journalctl
+
+# Follow logs in real-time
+journalctl -f
+
+# Logs since boot
+journalctl -b
+
+# Logs for specific service
+journalctl -u sshd
+
+# Logs from last hour
+journalctl --since "1 hour ago"
+
+# Priority filtering
+journalctl -p err
+```
+
+### Basic Troubleshooting Steps
+
+1. **Check logs** for error messages
+2. **Verify service status**: `systemctl status`
+3. **Check disk space**: `df -h`
+4. **Check memory**: `free -h`
+5. **Review recent changes**: What was installed/configured?
+6. **Search online**: Include distribution and error message
+
+---
+
+## Networking Basics
+
+### Network Configuration
+
+Linux provides various tools for network management.
+
+### Viewing Network Information
+
+### IP Address
+```bash
+# Modern command
+ip addr show
+ip a
+
+# Older command (still common)
+ifconfig
+```
+
+### Network Interfaces
+- **lo**: Loopback (127.0.0.1)
+- **eth0/ens33**: Ethernet
+- **wlan0/wlp3s0**: WiFi
+
+### Routing Table
+```bash
+ip route show
+route -n
+```
+
+### DNS Configuration
+```bash
+# View DNS servers
+cat /etc/resolv.conf
+
+# Test DNS resolution
+nslookup example.com
+dig example.com
+```
+
+### Network Testing
+
+### Connectivity
+```bash
+# Test reachability
+ping google.com
+ping -c 4 8.8.8.8
+
+# Trace route
+traceroute google.com
+mtr google.com  # Better traceroute
+```
+
+### Port Testing
+```bash
+# Check open ports
+netstat -tulpn
+ss -tulpn
+
+# Test specific port
+telnet example.com 80
+nc -zv example.com 80
+```
+
+### Network Managers
+
+- **NetworkManager**: Desktop and laptop default
+- **systemd-networkd**: Server and minimal systems
+- **netplan**: Ubuntu configuration abstraction
+
+---
+
+## Remote Access with SSH
+
+### SSH (Secure Shell)
+
+SSH provides encrypted remote access to Linux systems over the network.
+
+### Basic SSH Usage
+
+### Connecting to Remote System
+```bash
+# Basic connection
+ssh username@hostname
+
+# Connect to specific port
+ssh -p 2222 username@hostname
+
+# Run single command remotely
+ssh username@hostname "ls -la"
+```
+
+### SSH Keys (Recommended)
+
+#### Generate Key Pair
+```bash
+ssh-keygen -t ed25519 -C "your_email@example.com"
+```
+
+#### Copy Public Key to Server
+```bash
+ssh-copy-id username@hostname
+```
+
+#### Connect Without Password
+```bash
+ssh username@hostname
+# No password needed!
+```
+
+### SSH Configuration
+
+### Client Config (~/.ssh/config)
+```
+Host myserver
+    HostName 192.168.1.100
+    User admin
+    Port 22
+    IdentityFile ~/.ssh/id_ed25519
+```
+
+Then connect simply:
+```bash
+ssh myserver
+```
+
+### Server Config (/etc/ssh/sshd_config)
+Security settings:
+- Disable root login: `PermitRootLogin no`
+- Disable password auth: `PasswordAuthentication no`
+- Change default port: `Port 2222`
+
+### File Transfer with SCP/SFTP
+
+```bash
+# Copy file to remote
+scp file.txt username@hostname:/path/
+
+# Copy from remote
+scp username@hostname:/path/file.txt .
+
+# Interactive file transfer
+sftp username@hostname
+```
+
+---
+
+## Essential Linux Commands
+
+### File Operations
+
+### Navigation
+```bash
+pwd                 # Print working directory
+cd /path/to/dir     # Change directory
+cd ..               # Parent directory
+cd ~                # Home directory
+cd -                # Previous directory
+```
+
+### Listing Files
+```bash
+ls                  # List files
+ls -l               # Long format with details
+ls -la              # Include hidden files
+ls -lh              # Human-readable sizes
+```
+
+### File Manipulation
+```bash
+touch file.txt      # Create empty file
+cp source dest      # Copy file
+cp -r dir1 dir2     # Copy directory recursively
+mv old new          # Move/rename file
+rm file.txt         # Remove file
+rm -r directory     # Remove directory recursively
+rm -rf dir          # Force remove (dangerous!)
+```
+
+### Directory Operations
+```bash
+mkdir directory     # Create directory
+mkdir -p a/b/c      # Create nested directories
+rmdir directory     # Remove empty directory
+```
+
+### File Viewing
+
+```bash
+cat file.txt        # Display entire file
+less file.txt       # Page through file
+head file.txt       # First 10 lines
+head -n 20 file.txt # First 20 lines
+tail file.txt       # Last 10 lines
+tail -f log.txt     # Follow file (real-time)
+```
+
+### Searching
+
+```bash
+grep "pattern" file.txt         # Search in file
+grep -r "pattern" directory/    # Search recursively
+find /path -name "*.txt"        # Find files by name
+locate filename                 # Fast file search (needs database)
+```
+
+---
+
+## Working with Archives
+
+### Archive and Compression
+
+Linux uses tar for archiving and various tools for compression.
+
+### tar (Tape Archive)
+
+### Creating Archives
+```bash
+# Create tar archive
+tar -cvf archive.tar directory/
+
+# Create compressed tar.gz (gzip)
+tar -czvf archive.tar.gz directory/
+
+# Create compressed tar.bz2 (bzip2, better compression)
+tar -cjvf archive.tar.bz2 directory/
+
+# Create tar.xz (best compression)
+tar -cJvf archive.tar.xz directory/
+```
+
+### Extracting Archives
+```bash
+# Extract tar
+tar -xvf archive.tar
+
+# Extract tar.gz
+tar -xzvf archive.tar.gz
+
+# Extract to specific directory
+tar -xzvf archive.tar.gz -C /path/to/dir
+
+# List contents without extracting
+tar -tzvf archive.tar.gz
+```
+
+### tar Options Explained
+- **c**: Create archive
+- **x**: Extract archive
+- **t**: List contents
+- **v**: Verbose output
+- **f**: File (specify filename)
+- **z**: gzip compression
+- **j**: bzip2 compression
+- **J**: xz compression
+
+### Other Compression Tools
+
+```bash
+# gzip
+gzip file.txt       # Creates file.txt.gz
+gunzip file.txt.gz  # Extracts file.txt
+
+# zip/unzip
+zip archive.zip files*
+unzip archive.zip
+```
+
+---
+
+## Environment Variables
+
+### What are Environment Variables?
+
+Environment variables are dynamic values that affect running processes and programs.
+
+### Viewing Variables
+
+```bash
+# View all environment variables
+env
+printenv
+
+# View specific variable
+echo $HOME
+echo $PATH
+printenv HOME
+```
+
+### Common Environment Variables
+
+- **$HOME**: User's home directory
+- **$USER**: Current username
+- **$PATH**: Directories to search for commands
+- **$SHELL**: Current shell program
+- **$PWD**: Current working directory
+- **$LANG**: System language/locale
+- **$EDITOR**: Default text editor
+- **$TERM**: Terminal type
+
+### Setting Variables
+
+### Temporary (Current Session)
+```bash
+# Set variable
+MYVAR="Hello World"
+echo $MYVAR
+
+# Export for child processes
+export MYVAR="Hello World"
+```
+
+### Permanent (Shell Configuration)
+
+Add to `~/.bashrc` or `~/.bash_profile`:
+```bash
+export EDITOR=vim
+export PATH="$HOME/bin:$PATH"
+```
+
+Then reload:
+```bash
+source ~/.bashrc
+```
+
+### PATH Variable
+
+The most important variable - defines where to find commands:
+```bash
+# View current PATH
+echo $PATH
+
+# Add directory to PATH
+export PATH="$HOME/scripts:$PATH"
+```
+
+Directories are separated by colons (:)
+System searches left to right
+
+---
+
+## Getting System Information
+
+### Hardware Information
+
+### CPU
+```bash
+lscpu                    # CPU details
+cat /proc/cpuinfo        # Detailed CPU info
+nproc                    # Number of cores
+```
+
+### Memory
+```bash
+free -h                  # RAM usage (human-readable)
+cat /proc/meminfo        # Detailed memory info
+vmstat                   # Virtual memory statistics
+```
+
+### Disk
+```bash
+lsblk                    # List block devices
+df -h                    # Disk space by filesystem
+du -sh directory/        # Directory size
+sudo fdisk -l            # Partition information
+```
+
+### Hardware Devices
+```bash
+lspci                    # PCI devices
+lsusb                    # USB devices
+lshw                     # Detailed hardware list
+```
+
+### System Information
+
+### Distribution/Version
+```bash
+cat /etc/os-release      # Distribution info
+uname -a                 # Kernel and system info
+uname -r                 # Kernel version
+hostnamectl              # System hostname and details
+```
+
+### Uptime and Load
+```bash
+uptime                   # System uptime and load
+w                        # Who is logged in
+last                     # Login history
+```
+
+### Date and Time
+```bash
+date                     # Current date/time
+timedatectl              # Time, timezone, NTP status
+cal                      # Calendar
+```
+
+### Performance Monitoring
+
+```bash
+top                      # Real-time process monitor
+htop                     # Enhanced interactive monitor
+iotop                    # Disk I/O monitor
+nethogs                  # Network bandwidth per process
+```
+
+---
+
+## Next Steps in Your Linux Journey
+
+### What You've Learned
+
+You now understand:
+- Linux history, philosophy, and distributions
+- Basic command-line navigation
+- File system structure
+- User permissions and security
+- Package management concepts
+- Process management basics
+- System services and logging
+- Networking fundamentals
+- Remote access with SSH
+
+### Continuing Your Learning
+
+### Practice Environments
+- Run Linux as your daily driver
+- Set up virtual machines for experimentation
+- Get a VPS (DigitalOcean, Linode, AWS) for real server experience
+- Contribute to open-source projects
+
+### Upcoming Topics in This Course
+
+1. **Linux Architecture**: Deep dive into kernel and system components
+2. **File System**: Master file operations and permissions
+3. **Command Line**: Advanced bash techniques and utilities
+4. **User Management**: Comprehensive user and group administration
+5. **Package Management**: In-depth package system mastery
+6. **Shell Scripting**: Automation with bash scripts
+7. **System Administration**: Manage services, monitoring, maintenance
+
+### Resources to Explore
+
+- Linux Documentation Project (tldp.org)
+- ArchWiki (even for non-Arch users)
+- Unix & Linux Stack Exchange
+- Linux Academy / A Cloud Guru
+- Practice with CTF challenges (OverTheWire Bandit)
+
+### Remember
+
+- Don't be afraid to break things (in VMs!)
+- Read error messages carefully
+- Man pages are your friend
+- The community is helpful
+- Practice makes perfect
+
+**Ready for the deep dive? Let's continue!**32:T407,## What is Linux?
+
+### Definition
+
+Linux is a free and open-source Unix-like operating system kernel created by Linus Torvalds in 1991. Combined with GNU utilities, it forms a complete operating system.
+
+### Core Characteristics
+
+- **Open Source**: Source code is freely available and modifiable
+- **Multi-user**: Multiple users can work simultaneously
+- **Multitasking**: Runs multiple processes concurrently
+- **Portable**: Runs on various hardware platforms
+- **Secure**: Built-in security features and permissions
+
+### Key Components
+
+- **Kernel**: Core of the operating system
+- **Shell**: Command-line interface for user interaction
+- **File System**: Hierarchical structure for data organization
+- **System Libraries**: Shared code for applications
+- **System Utilities**: Tools for system management
+
+### Why Learn Linux?
+
+- **Industry Standard**: Powers most servers and supercomputers
+- **Career Opportunities**: High demand for Linux skills
+- **Free**: No licensing costs
+- **Community Support**: Large, active community33:T44b,## Installation Methods
+
+### Installation Options
+
+- ### Bare Metal Installation
+  - Install Linux directly on physical hardware, replacing or dual-booting with existing OS
+    - **Pros**: Full performance, complete hardware access
+    - **Cons**: Permanent changes to disk, requires backup
+
+- ### Virtual Machine
+  - Run Linux inside virtualization software (VirtualBox, VMware, Hyper-V)
+    - **Pros**: Safe testing, isolated environment, easy removal
+    - **Cons**: Reduced performance, shared resources
+
+- ### Live USB
+  - Run Linux from USB drive without installation
+    - **Pros**: No installation needed, portable, testing
+    - **Cons**: Slower performance, no persistence (unless configured)
+
+- ### WSL (Windows Subsystem for Linux)
+  - Run Linux terminal and tools on Windows
+    - **Pros**: No dual-boot needed, integrated with Windows
+    - **Cons**: Limited GUI support, some restrictions
+
+- ### Cloud/Remote Server
+  - Access Linux on cloud providers (AWS, Azure, DigitalOcean)
+    - **Pros**: Professional environment, no local setup
+    - **Cons**: Requires internet, ongoing costs34:T41d,## The Linux Philosophy
+
+### Unix Philosophy Principles
+
+Linux inherits and follows the Unix philosophy:
+
+### 1. Do One Thing Well
+Programs should have a single, well-defined purpose and excel at it.
+
+### 2. Everything is a File
+Devices, processes, and system resources are represented as files for uniform access.
+
+### 3. Small, Modular Tools
+Small programs that can be combined to accomplish complex tasks.
+
+### 4. Text-based Configuration
+Configuration files are plain text, making them easy to read, edit, and version control.
+
+### 5. Chain Programs Together
+Use pipes and redirection to connect programs:
+```bash
+cat file.txt | grep "error" | wc -l
+```
+
+### Design Principles
+
+- **Portability**: Run across different hardware
+- **Reliability**: Stable, well-tested code
+- **Simplicity**: Clear, maintainable design
+- **Modularity**: Independent, replaceable components
+
+### Cultural Values
+
+- **RTFM**: Read The Friendly Manual
+- **KISS**: Keep It Simple, Stupid
+- **Automation**: Script repetitive tasks
+- **Sharing**: Contribute back to community35:T416,## Command Line Interface Basics
+
+### What is the Command Line?
+
+A text-based interface where users type commands to interact with the operating system, also called:
+- **Terminal**: The application window
+- **Shell**: The command interpreter (bash, zsh, fish)
+- **Console**: Physical or virtual text interface
+
+### Why Use the Command Line?
+
+### Advantages
+- **Efficiency**: Faster than GUI for many tasks
+- **Automation**: Scripts for repetitive tasks
+- **Remote Access**: SSH to manage servers
+- **Power**: Access to all system capabilities
+- **Resource-light**: Works on minimal systems
+
+### Common Misconceptions
+- Not just for "hackers" or experts
+- Modern and actively developed
+- Tab completion and history help usability
+- GUIs often just wrap CLI commands
+
+### Basic Terminal Anatomy
+
+```
+username@hostname:~$ command arguments
+```
+
+- **username**: Current user
+- **hostname**: Computer name
+- **~**: Current directory (home)
+- **$**: Regular user prompt (# for root)
+- **command**: Program to run
+- **arguments**: Options and parameters36:T43a,## Linux Directory Structure
+
+### Filesystem Hierarchy Standard (FHS)
+
+Linux uses a hierarchical directory structure starting from root (/)
+
+### Top-Level Directories
+
+### Essential Directories
+- **/**: Root directory, top of the hierarchy
+- **/bin**: Essential user command binaries
+- **/boot**: Boot loader files, kernel
+- **/etc**: System configuration files
+- **/home**: User home directories
+- **/root**: Root user's home directory
+
+### System Directories
+- **/dev**: Device files (hardware representations)
+- **/proc**: Process and kernel information
+- **/sys**: System and device information
+- **/tmp**: Temporary files (cleared on reboot)
+
+### Program Directories
+- **/usr**: User programs and data (largest directory)
+- **/usr/bin**: User commands
+- **/usr/lib**: Libraries for programs
+- **/usr/share**: Shared data (documentation, icons)
+- **/opt**: Optional/third-party software
+
+### Variable Data
+- **/var**: Variable data (logs, caches, databases)
+- **/var/log**: System and application logs
+
+### Key Concepts
+
+Everything starts from / (no drive letters like C: or D:)37:T41b,## Root vs Regular Users
+
+### User Types
+
+### Regular User
+- Limited permissions
+- Can only modify own files
+- Cannot install system-wide software
+- Cannot change system settings
+- Prompt: `$`
+
+### Root (Superuser)
+- Complete system control
+- Can modify any file
+- Can install/remove any software
+- Can access all processes
+- Prompt: `#`
+- **Dangerous**: One wrong command can break system
+
+### Security Model
+
+Linux uses a strict permission system:
+- Every file has an owner
+- Every process runs as a user
+- Users can only affect their own resources
+- Root can override all permissions
+
+### Gaining Root Privileges
+
+### sudo (Recommended)
+```bash
+sudo command_name
+```
+- Runs single command as root
+- Requires user password
+- Logged for auditing
+- User must be in sudo/wheel group
+
+### su (Switch User)
+```bash
+su -
+```
+- Switches to root account
+- Requires root password
+- Opens root shell (dangerous)
+
+### Best Practices
+
+- Don't run as root normally
+- Use sudo for administrative tasks
+- Disable root login on servers
+- Grant sudo access carefully38:T40a,## File Permissions Introduction
+
+### Permission Model
+
+Every file and directory has three types of permissions for three categories of users.
+
+### Permission Types
+
+- **r (read)**: View file contents or list directory
+- **w (write)**: Modify file or add/remove files in directory
+- **x (execute)**: Run file as program or enter directory
+
+### User Categories
+
+- **Owner (u)**: The user who owns the file
+- **Group (g)**: Users in the file's group
+- **Others (o)**: Everyone else
+
+### Reading Permissions
+
+```bash
+ls -l file.txt
+-rw-r--r-- 1 user group 1234 Jan 15 10:30 file.txt
+```
+
+Breaking down: `-rw-r--r--`
+- First `-`: File type (- = regular file, d = directory)
+- `rw-`: Owner can read and write
+- `r--`: Group can only read
+- `r--`: Others can only read
+
+### Common Permission Patterns
+
+- **644** (`rw-r--r--`): Regular files (owner writes, others read)
+- **755** (`rwxr-xr-x`): Executable files, directories
+- **700** (`rwx------`): Private files (owner only)
+- **777** (`rwxrwxrwx`): Everyone can do everything (dangerous!)39:T41c,## Package Management Concept
+
+### What is a Package?
+
+A package is a compressed archive containing:
+- Program files and binaries
+- Configuration files
+- Documentation
+- Metadata (dependencies, version, description)
+- Installation/removal scripts
+
+### Package Manager Benefits
+
+### Centralized Management
+- Install, update, remove software from one tool
+- No hunting for downloads on websites
+- Verified, tested software
+
+### Dependency Resolution
+- Automatically installs required libraries
+- Prevents conflicts between versions
+- Maintains system consistency
+
+### Security
+- Packages signed by maintainers
+- Security updates distributed quickly
+- Centralized vulnerability tracking
+
+### Major Package Systems
+
+### Debian-based (apt/dpkg)
+- Used by: Ubuntu, Debian, Mint
+- Format: .deb files
+- Commands: `apt install`, `apt update`, `apt upgrade`
+
+### Red Hat-based (yum/dnf/rpm)
+- Used by: RHEL, Fedora, CentOS
+- Format: .rpm files
+- Commands: `dnf install`, `dnf update`
+
+### Other Systems
+- **Arch**: pacman
+- **openSUSE**: zypper
+- **Alpine**: apk3a:T41b,## Process Management Basics
+
+### What is a Process?
+
+A process is a running instance of a program with:
+- Unique Process ID (PID)
+- Allocated memory
+- System resources (CPU time, file handles)
+- Owner (user who started it)
+
+### Process States
+
+- **Running**: Currently executing on CPU
+- **Sleeping**: Waiting for event (I/O, timer)
+- **Stopped**: Suspended (Ctrl+Z)
+- **Zombie**: Finished but not cleaned up
+
+### Viewing Processes
+
+### ps (Process Status)
+```bash
+ps aux          # All processes, detailed
+ps -ef          # All processes, different format
+ps -u username  # Processes for specific user
+```
+
+### top (Interactive Monitor)
+```bash
+top
+```
+- Real-time process viewer
+- Shows CPU and memory usage
+- Interactive commands (k=kill, r=renice)
+
+### htop (Enhanced top)
+```bash
+htop
+```
+- Colored, user-friendly interface
+- Mouse support
+- Tree view of processes
+
+### Process Control
+
+- **Foreground**: Process occupies terminal
+- **Background**: Process runs independently (append `&`)
+- **Jobs**: Manage background processes in current shell3b:T412,## Text Editors Overview
+
+### Why Text Editors Matter
+
+In Linux, everything is configured through text files, so mastering a text editor is essential.
+
+### Editor Categories
+
+### GUI Editors (Graphical)
+- **gedit**: GNOME default, simple
+- **Kate/KWrite**: KDE editors
+- **VS Code**: Modern, feature-rich, popular with developers
+- **Sublime Text**: Fast, polished
+- **Atom**: Hackable, now discontinued
+
+### Terminal Editors (CLI)
+
+#### nano
+- Beginner-friendly
+- Shows commands at bottom
+- Quick edits
+```bash
+nano filename
+```
+
+#### vim/vi
+- Powerful, modal editor
+- Steep learning curve
+- Ubiquitous (on every Linux system)
+- Highly efficient once learned
+```bash
+vim filename
+```
+
+#### emacs
+- Extremely powerful and extensible
+- Operating system, not just editor
+- Keyboard-driven
+- Large feature set
+
+### Choosing an Editor
+
+- **New users**: Start with nano or GUI editor
+- **System admin**: Learn vim basics (always available remotely)
+- **Developer**: VS Code or vim with plugins
+- **Power user**: vim or emacs for maximum efficiency3c:T43d,## Linux in the Real World
+
+### Enterprise Usage
+
+### Servers
+- **Web Servers**: Apache, Nginx power most websites
+- **Database Servers**: MySQL, PostgreSQL, MongoDB
+- **Application Servers**: Java, Python, Node.js apps
+- **Cloud Infrastructure**: AWS, Google Cloud, Azure
+
+### Supercomputers
+- 100% of top 500 supercomputers run Linux
+- Scientific computing, weather modeling, research
+
+### Embedded Systems
+- **Routers/Switches**: Network equipment
+- **Smart TVs**: Samsung, LG use Linux
+- **Automotive**: Tesla, many car infotainment systems
+- **IoT Devices**: Smart home devices, industrial sensors
+
+### Consumer Products
+
+### Mobile
+- **Android**: Most popular mobile OS (Linux kernel)
+- Over 2.5 billion active devices
+
+### Gaming
+- **Steam Deck**: Handheld gaming PC runs Linux
+- **PlayStation**: Uses FreeBSD kernel
+- **Proton**: Compatibility layer for Windows games
+
+### Development
+
+- **Docker/Kubernetes**: Container orchestration
+- **DevOps**: CI/CD pipelines, automation
+- **Web Development**: Node.js, Python, Ruby servers
+- **Version Control**: Git development platform3d:T4af,## Linux Security Model
+
+### Security by Design
+
+Linux inherits Unix's security-first architecture:
+
+### Multi-User Isolation
+- Each user has separate space
+- Processes run with user's permissions
+- Users can't access others' data without permission
+
+### Privilege Separation
+- Regular users have limited access
+- Administrative tasks require elevation (sudo)
+- Principle of least privilege
+
+### File Permissions
+- Granular control (owner, group, others)
+- Execute permission prevents accidental code execution
+- No concept of "file extension determines behavior"
+
+### Security Features
+
+### SELinux / AppArmor
+- Mandatory Access Control (MAC)
+- Confines programs to specific resources
+- Additional layer beyond traditional permissions
+
+### Firewall
+- **iptables/nftables**: Kernel-level packet filtering
+- **ufw**: User-friendly firewall interface
+- **firewalld**: Dynamic firewall management
+
+### SSH (Secure Shell)
+- Encrypted remote access
+- Key-based authentication
+- Industry standard for server management
+
+### Security Best Practices
+
+- Keep system updated
+- Use strong passwords
+- Disable root SSH login
+- Run only necessary services
+- Regular backups
+- Monitor logs for suspicious activity3e:T44f,## The Linux Kernel
+
+### What is the Kernel?
+
+The kernel is the core of the operating system that manages:
+- Hardware resources (CPU, memory, devices)
+- Process scheduling
+- Memory management
+- Device drivers
+- System calls
+
+### Kernel Architecture
+
+### Monolithic Design
+- All core services in kernel space
+- Device drivers run in kernel
+- Fast performance
+- One crash can affect whole system
+
+### Key Components
+
+#### Process Scheduler
+- Decides which processes run when
+- Manages CPU time allocation
+- Supports multi-core scheduling
+
+#### Memory Manager
+- Virtual memory management
+- Page cache for file system
+- Swap management
+
+#### Device Drivers
+- Interface between hardware and software
+- Block devices (disks)
+- Character devices (keyboards, mice)
+- Network devices
+
+#### File Systems
+- VFS (Virtual File System) layer
+- Supports: ext4, XFS, Btrfs, NFS, etc.
+
+#### Networking Stack
+- TCP/IP implementation
+- Socket interface
+- Netfilter (firewall)
+
+### Kernel Versions
+
+Format: `major.minor.patch`
+- Example: 6.5.7
+- LTS (Long Term Support) versions for stability
+- Mainline for latest features3f:T44d,## System Services and Daemons
+
+### What are Daemons?
+
+Daemons are background processes that run continuously, providing services without user interaction.
+
+### Common Characteristics
+- Start at boot
+- Run in background
+- Often end with 'd' (sshd, httpd, systemd)
+- No controlling terminal
+- Respond to events or requests
+
+### Service Management (systemd)
+
+### Managing Services
+```bash
+# Start a service
+systemctl start service_name
+
+# Stop a service
+systemctl stop service_name
+
+# Restart a service
+systemctl restart service_name
+
+# Enable at boot
+systemctl enable service_name
+
+# Disable at boot
+systemctl disable service_name
+
+# Check status
+systemctl status service_name
+```
+
+### Viewing Services
+```bash
+# List all services
+systemctl list-units --type=service
+
+# List enabled services
+systemctl list-unit-files --type=service --state=enabled
+
+# View logs
+journalctl -u service_name
+```
+
+### Common System Daemons
+
+- **sshd**: Secure Shell daemon
+- **cron**: Scheduled task daemon
+- **systemd-networkd**: Network configuration
+- **rsyslog**: System logging
+- **dbus**: Inter-process communication40:T455,## Logging and Troubleshooting
+
+### System Logging
+
+Linux maintains detailed logs for troubleshooting and monitoring.
+
+### Log Locations
+
+### Traditional Logs (/var/log/)
+- **/var/log/syslog**: Main system log (Debian/Ubuntu)
+- **/var/log/messages**: Main system log (RHEL/CentOS)
+- **/var/log/auth.log**: Authentication attempts
+- **/var/log/kern.log**: Kernel messages
+- **/var/log/dmesg**: Boot and hardware messages
+- **/var/log/apache2/**: Web server logs
+- **/var/log/nginx/**: Nginx logs
+
+### systemd Journal
+Modern systems use journalctl:
+```bash
+# View all logs
+journalctl
+
+# Follow logs in real-time
+journalctl -f
+
+# Logs since boot
+journalctl -b
+
+# Logs for specific service
+journalctl -u sshd
+
+# Logs from last hour
+journalctl --since "1 hour ago"
+
+# Priority filtering
+journalctl -p err
+```
+
+### Basic Troubleshooting Steps
+
+1. **Check logs** for error messages
+2. **Verify service status**: `systemctl status`
+3. **Check disk space**: `df -h`
+4. **Check memory**: `free -h`
+5. **Review recent changes**: What was installed/configured?
+6. **Search online**: Include distribution and error message41:T4e1,## Remote Access with SSH
+
+### SSH (Secure Shell)
+
+SSH provides encrypted remote access to Linux systems over the network.
+
+### Basic SSH Usage
+
+### Connecting to Remote System
+```bash
+# Basic connection
+ssh username@hostname
+
+# Connect to specific port
+ssh -p 2222 username@hostname
+
+# Run single command remotely
+ssh username@hostname "ls -la"
+```
+
+### SSH Keys (Recommended)
+
+#### Generate Key Pair
+```bash
+ssh-keygen -t ed25519 -C "your_email@example.com"
+```
+
+#### Copy Public Key to Server
+```bash
+ssh-copy-id username@hostname
+```
+
+#### Connect Without Password
+```bash
+ssh username@hostname
+# No password needed!
+```
+
+### SSH Configuration
+
+### Client Config (~/.ssh/config)
+```
+Host myserver
+    HostName 192.168.1.100
+    User admin
+    Port 22
+    IdentityFile ~/.ssh/id_ed25519
+```
+
+Then connect simply:
+```bash
+ssh myserver
+```
+
+### Server Config (/etc/ssh/sshd_config)
+Security settings:
+- Disable root login: `PermitRootLogin no`
+- Disable password auth: `PasswordAuthentication no`
+- Change default port: `Port 2222`
+
+### File Transfer with SCP/SFTP
+
+```bash
+# Copy file to remote
+scp file.txt username@hostname:/path/
+
+# Copy from remote
+scp username@hostname:/path/file.txt .
+
+# Interactive file transfer
+sftp username@hostname
+```42:T5d5,## Essential Linux Commands
+
+### File Operations
+
+### Navigation
+```bash
+pwd                 # Print working directory
+cd /path/to/dir     # Change directory
+cd ..               # Parent directory
+cd ~                # Home directory
+cd -                # Previous directory
+```
+
+### Listing Files
+```bash
+ls                  # List files
+ls -l               # Long format with details
+ls -la              # Include hidden files
+ls -lh              # Human-readable sizes
+```
+
+### File Manipulation
+```bash
+touch file.txt      # Create empty file
+cp source dest      # Copy file
+cp -r dir1 dir2     # Copy directory recursively
+mv old new          # Move/rename file
+rm file.txt         # Remove file
+rm -r directory     # Remove directory recursively
+rm -rf dir          # Force remove (dangerous!)
+```
+
+### Directory Operations
+```bash
+mkdir directory     # Create directory
+mkdir -p a/b/c      # Create nested directories
+rmdir directory     # Remove empty directory
+```
+
+### File Viewing
+
+```bash
+cat file.txt        # Display entire file
+less file.txt       # Page through file
+head file.txt       # First 10 lines
+head -n 20 file.txt # First 20 lines
+tail file.txt       # Last 10 lines
+tail -f log.txt     # Follow file (real-time)
+```
+
+### Searching
+
+```bash
+grep "pattern" file.txt         # Search in file
+grep -r "pattern" directory/    # Search recursively
+find /path -name "*.txt"        # Find files by name
+locate filename                 # Fast file search (needs database)
+```43:T46f,## Working with Archives
+
+### Archive and Compression
+
+Linux uses tar for archiving and various tools for compression.
+
+### tar (Tape Archive)
+
+### Creating Archives
+```bash
+# Create tar archive
+tar -cvf archive.tar directory/
+
+# Create compressed tar.gz (gzip)
+tar -czvf archive.tar.gz directory/
+
+# Create compressed tar.bz2 (bzip2, better compression)
+tar -cjvf archive.tar.bz2 directory/
+
+# Create tar.xz (best compression)
+tar -cJvf archive.tar.xz directory/
+```
+
+### Extracting Archives
+```bash
+# Extract tar
+tar -xvf archive.tar
+
+# Extract tar.gz
+tar -xzvf archive.tar.gz
+
+# Extract to specific directory
+tar -xzvf archive.tar.gz -C /path/to/dir
+
+# List contents without extracting
+tar -tzvf archive.tar.gz
+```
+
+### tar Options Explained
+- **c**: Create archive
+- **x**: Extract archive
+- **t**: List contents
+- **v**: Verbose output
+- **f**: File (specify filename)
+- **z**: gzip compression
+- **j**: bzip2 compression
+- **J**: xz compression
+
+### Other Compression Tools
+
+```bash
+# gzip
+gzip file.txt       # Creates file.txt.gz
+gunzip file.txt.gz  # Extracts file.txt
+
+# zip/unzip
+zip archive.zip files*
+unzip archive.zip
+```44:T4c4,## Environment Variables
+
+### What are Environment Variables?
+
+Environment variables are dynamic values that affect running processes and programs.
+
+### Viewing Variables
+
+```bash
+# View all environment variables
+env
+printenv
+
+# View specific variable
+echo $HOME
+echo $PATH
+printenv HOME
+```
+
+### Common Environment Variables
+
+- **$HOME**: User's home directory
+- **$USER**: Current username
+- **$PATH**: Directories to search for commands
+- **$SHELL**: Current shell program
+- **$PWD**: Current working directory
+- **$LANG**: System language/locale
+- **$EDITOR**: Default text editor
+- **$TERM**: Terminal type
+
+### Setting Variables
+
+### Temporary (Current Session)
+```bash
+# Set variable
+MYVAR="Hello World"
+echo $MYVAR
+
+# Export for child processes
+export MYVAR="Hello World"
+```
+
+### Permanent (Shell Configuration)
+
+Add to `~/.bashrc` or `~/.bash_profile`:
+```bash
+export EDITOR=vim
+export PATH="$HOME/bin:$PATH"
+```
+
+Then reload:
+```bash
+source ~/.bashrc
+```
+
+### PATH Variable
+
+The most important variable - defines where to find commands:
+```bash
+# View current PATH
+echo $PATH
+
+# Add directory to PATH
+export PATH="$HOME/scripts:$PATH"
+```
+
+Directories are separated by colons (:)
+System searches left to right45:T63a,## Getting System Information
+
+### Hardware Information
+
+### CPU
+```bash
+lscpu                    # CPU details
+cat /proc/cpuinfo        # Detailed CPU info
+nproc                    # Number of cores
+```
+
+### Memory
+```bash
+free -h                  # RAM usage (human-readable)
+cat /proc/meminfo        # Detailed memory info
+vmstat                   # Virtual memory statistics
+```
+
+### Disk
+```bash
+lsblk                    # List block devices
+df -h                    # Disk space by filesystem
+du -sh directory/        # Directory size
+sudo fdisk -l            # Partition information
+```
+
+### Hardware Devices
+```bash
+lspci                    # PCI devices
+lsusb                    # USB devices
+lshw                     # Detailed hardware list
+```
+
+### System Information
+
+### Distribution/Version
+```bash
+cat /etc/os-release      # Distribution info
+uname -a                 # Kernel and system info
+uname -r                 # Kernel version
+hostnamectl              # System hostname and details
+```
+
+### Uptime and Load
+```bash
+uptime                   # System uptime and load
+w                        # Who is logged in
+last                     # Login history
+```
+
+### Date and Time
+```bash
+date                     # Current date/time
+timedatectl              # Time, timezone, NTP status
+cal                      # Calendar
+```
+
+### Performance Monitoring
+
+```bash
+top                      # Real-time process monitor
+htop                     # Enhanced interactive monitor
+iotop                    # Disk I/O monitor
+nethogs                  # Network bandwidth per process
+```46:T5e4,## Next Steps in Your Linux Journey
+
+### What You've Learned
+
+You now understand:
+- Linux history, philosophy, and distributions
+- Basic command-line navigation
+- File system structure
+- User permissions and security
+- Package management concepts
+- Process management basics
+- System services and logging
+- Networking fundamentals
+- Remote access with SSH
+
+### Continuing Your Learning
+
+### Practice Environments
+- Run Linux as your daily driver
+- Set up virtual machines for experimentation
+- Get a VPS (DigitalOcean, Linode, AWS) for real server experience
+- Contribute to open-source projects
+
+### Upcoming Topics in This Course
+
+1. **Linux Architecture**: Deep dive into kernel and system components
+2. **File System**: Master file operations and permissions
+3. **Command Line**: Advanced bash techniques and utilities
+4. **User Management**: Comprehensive user and group administration
+5. **Package Management**: In-depth package system mastery
+6. **Shell Scripting**: Automation with bash scripts
+7. **System Administration**: Manage services, monitoring, maintenance
+
+### Resources to Explore
+
+- Linux Documentation Project (tldp.org)
+- ArchWiki (even for non-Arch users)
+- Unix & Linux Stack Exchange
+- Linux Academy / A Cloud Guru
+- Practice with CTF challenges (OverTheWire Bandit)
+
+### Remember
+
+- Don't be afraid to break things (in VMs!)
+- Read error messages carefully
+- Man pages are your friend
+- The community is helpful
+- Practice makes perfect
+
+**Ready for the deep dive? Let's continue!**47:T8f62,# Linux System Architecture
+
+## Introduction to Linux Architecture
+
+### What is Linux Architecture?
+
+Linux architecture refers to the structured organization of the Linux operating system, consisting of multiple layers that work together to provide a complete computing environment.
+
+### Layered architecture
+
+- **Hardware Layer**: Physical components (CPU, RAM, storage, peripherals)
+- **Kernel Layer**: Core of the OS, manages hardware resources
+- **System Libraries**: Interfaces for applications to communicate with kernel
+- **User Space**: Applications and processes run by users
+
+### Key design principles
+
+- **Monolithic kernel**: All core services run in kernel space
+- **Modularity**: Loadable kernel modules for extended functionality
+- **Portability**: Runs on multiple hardware architectures
+- **Multi-user capability**: Multiple users can work simultaneously
+- **Multi-tasking**: Multiple processes execute concurrently
+
+### Architecture benefits
+
+- **Stability**: Clear separation between kernel and user space
+- **Security**: Protected memory and privilege levels
+- **Performance**: Direct hardware access for critical operations
+- **Flexibility**: Customizable for various use cases
+
+---
+
+## The Linux Kernel Overview
+
+### What is the kernel?
+
+The kernel is the core component of Linux that acts as a bridge between applications and hardware, managing system resources and providing essential services.
+
+### Kernel responsibilities
+
+- **Process Management**: Creating, scheduling, and terminating processes
+- **Memory Management**: Allocating and managing RAM
+- **Device Drivers**: Interfacing with hardware devices
+- **File System Management**: Organizing and accessing data on storage
+- **Network Stack**: Handling network communications
+- **Security**: Enforcing access control and permissions
+
+### Monolithic kernel design
+
+- All kernel services run in a single address space
+- Components communicate directly without message passing
+- Faster than microkernel due to direct function calls
+- Modules can be loaded dynamically to extend functionality
+
+### Kernel version numbering
+
+```bash
+# Check kernel version
+uname -r
+# Example output: 5.15.0-76-generic
+
+# Format: MAJOR.MINOR.PATCH-BUILD-VARIANT
+```
+
+### Kernel types
+
+- **Mainline**: Official kernel from kernel.org
+- **Stable**: Bug fixes for current release
+- **Long-term support (LTS)**: Extended maintenance period
+- **Distribution kernels**: Modified by distros (Ubuntu, Red Hat, etc.)
+
+---
+
+## Kernel Space vs User Space
+
+### Memory space separation
+
+Linux divides virtual memory into two distinct regions to ensure system stability and security.
+
+### Kernel space
+
+- **Privileged mode**: CPU operates with full hardware access
+- **Memory region**: Typically upper 1GB on 32-bit systems
+- **Code execution**: Kernel code, device drivers, modules
+- **Access level**: Ring 0 (highest privilege)
+- **Protected**: User processes cannot directly access
+
+### User space
+
+- **Unprivileged mode**: CPU operates with restricted access
+- **Memory region**: Typically lower 3GB on 32-bit systems
+- **Code execution**: User applications and processes
+- **Access level**: Ring 3 (lowest privilege)
+- **Isolated**: Each process has its own virtual address space
+
+### Why separation matters
+
+- **Stability**: Crashed user process doesn't affect kernel
+- **Security**: Prevents malicious code from accessing hardware
+- **Memory protection**: Processes cannot interfere with each other
+- **Resource management**: Kernel mediates all hardware access
+
+### Interaction mechanism
+
+```c
+// User space code makes system call
+int fd = open("/etc/passwd", O_RDONLY);
+
+// Transitions to kernel space
+// Kernel validates and executes
+// Returns to user space with result
+```
+
+---
+
+## Kernel Components Overview
+
+### Major kernel subsystems
+
+The Linux kernel consists of several interconnected subsystems, each responsible for specific functionality.
+
+### Process scheduler
+
+- Decides which process runs when
+- Implements various scheduling algorithms (CFS, real-time)
+- Manages CPU time allocation
+- Handles process priorities and nice values
+
+### Memory manager
+
+- Virtual memory management
+- Page allocation and deallocation
+- Swap space management
+- Memory mapping and protection
+
+### Virtual File System (VFS)
+
+- Abstraction layer for different file systems
+- Provides common interface for file operations
+- Supports ext4, XFS, Btrfs, FAT, NTFS, and more
+- Manages inodes, dentries, and file descriptors
+
+### Network subsystem
+
+- Protocol stack implementation (TCP/IP)
+- Socket interface
+- Network device drivers
+- Packet filtering and routing
+
+### Inter-Process Communication (IPC)
+
+- Signals, pipes, message queues
+- Shared memory
+- Semaphores
+- Unix domain sockets
+
+---
+
+## Loadable Kernel Modules (LKM)
+
+### What are kernel modules?
+
+Loadable Kernel Modules are pieces of code that can be loaded into or unloaded from the kernel at runtime without rebooting the system.
+
+### Module advantages
+
+- **Dynamic loading**: Add functionality without recompilation
+- **Memory efficiency**: Load only needed drivers
+- **Easy development**: Test drivers without rebooting
+- **Flexibility**: Enable/disable features on demand
+
+### Common module types
+
+- **Device drivers**: Hardware interface modules
+- **File systems**: Support for different FS types
+- **Network protocols**: Additional networking features
+- **Security modules**: SELinux, AppArmor
+- **Cryptographic modules**: Encryption algorithms
+
+### Working with modules
+
+```bash
+# List loaded modules
+lsmod
+
+# Load a module
+sudo modprobe module_name
+
+# Remove a module
+sudo modprobe -r module_name
+
+# Get module information
+modinfo module_name
+
+# Show module parameters
+systool -v -m module_name
+```
+
+### Module dependencies
+
+- Modules can depend on other modules
+- `modprobe` automatically loads dependencies
+- Configuration in `/etc/modprobe.d/`
+- Module files located in `/lib/modules/$(uname -r)/`
+
+---
+
+## Kernel Source Code Structure
+
+### Linux kernel source tree
+
+The kernel source code is organized into logical directories, each containing related functionality.
+
+### Key directories
+
+- **arch/**: Architecture-specific code (x86, ARM, etc.)
+- **drivers/**: Device drivers for hardware
+- **fs/**: File system implementations
+- **kernel/**: Core kernel code (scheduler, signals)
+- **mm/**: Memory management code
+- **net/**: Networking subsystem
+- **include/**: Header files
+- **lib/**: Library routines and helper functions
+- **init/**: Kernel initialization code
+- **ipc/**: Inter-process communication
+
+### Important subdirectories
+
+```
+drivers/
+├── block/      # Block device drivers
+├── char/       # Character device drivers
+├── net/        # Network device drivers
+├── gpu/        # Graphics drivers
+├── usb/        # USB drivers
+└── scsi/       # SCSI drivers
+```
+
+### Configuration files
+
+- **Kconfig**: Menu configuration system
+- **Makefile**: Build system rules
+- **.config**: Current kernel configuration
+
+### Exploring kernel source
+
+```bash
+# Download kernel source
+apt-get source linux-image-$(uname -r)
+
+# Or from kernel.org
+wget https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.15.tar.xz
+```
+
+---
+
+## Kernel Configuration and Compilation
+
+### Kernel configuration
+
+Before compiling, the kernel must be configured to include desired features and drivers.
+
+### Configuration methods
+
+```bash
+# Text-based menu interface
+make menuconfig
+
+# Graphical configuration (Qt)
+make xconfig
+
+# Older graphical interface (GTK)
+make gconfig
+
+# Use current system config
+cp /boot/config-$(uname -r) .config
+make oldconfig
+```
+
+### Configuration options
+
+- **Built-in (Y)**: Compiled into kernel image
+- **Module (M)**: Compiled as loadable module
+- **Excluded (N)**: Not included in build
+
+### Compilation process
+
+```bash
+# Configure kernel
+make menuconfig
+
+# Compile kernel (use all CPU cores)
+make -j$(nproc)
+
+# Compile modules
+make modules
+
+# Install modules
+sudo make modules_install
+
+# Install kernel
+sudo make install
+
+# Update bootloader
+sudo update-grub
+```
+
+### Optimization flags
+
+- **Processor type**: Optimize for specific CPU
+- **Preemption model**: Desktop, server, or real-time
+- **Timer frequency**: 100Hz, 250Hz, 1000Hz
+- **Debug options**: Enable or disable debugging
+
+---
+
+## Kernel Parameters and Tuning
+
+### Kernel parameters
+
+Runtime parameters that control kernel behavior without recompilation.
+
+### Viewing parameters
+
+```bash
+# View all kernel parameters
+sysctl -a
+
+# View specific parameter
+sysctl kernel.hostname
+
+# Kernel parameters via /proc
+cat /proc/sys/kernel/hostname
+
+# Boot parameters
+cat /proc/cmdline
+```
+
+### Setting parameters
+
+```bash
+# Temporary (until reboot)
+sudo sysctl -w net.ipv4.ip_forward=1
+
+# Persistent configuration
+sudo nano /etc/sysctl.conf
+# Add: net.ipv4.ip_forward = 1
+
+# Apply changes
+sudo sysctl -p
+```
+
+### Important parameter categories
+
+- **kernel.***: Core kernel settings (panic, threads-max)
+- **vm.***: Virtual memory tuning (swappiness, dirty_ratio)
+- **net.***: Network stack configuration
+- **fs.***: File system limits (file-max, inode-max)
+
+### Common tuning examples
+
+```bash
+# Increase file descriptors
+fs.file-max = 2097152
+
+# Reduce swap usage
+vm.swappiness = 10
+
+# Enable IP forwarding
+net.ipv4.ip_forward = 1
+
+# Increase network buffer sizes
+net.core.rmem_max = 134217728
+net.core.wmem_max = 134217728
+```
+
+---
+
+## System Calls Introduction
+
+### What are system calls?
+
+System calls are the interface between user-space applications and the kernel, providing controlled access to system resources and services.
+
+### Purpose of system calls
+
+- **Hardware abstraction**: Uniform interface regardless of hardware
+- **Security enforcement**: Validate requests and check permissions
+- **Resource management**: Coordinate access to shared resources
+- **Stability**: Prevent direct hardware manipulation by applications
+
+### System call categories
+
+- **Process control**: fork(), exec(), exit(), wait()
+- **File management**: open(), read(), write(), close()
+- **Device management**: ioctl(), read(), write()
+- **Information maintenance**: getpid(), alarm(), time()
+- **Communication**: pipe(), shmget(), mmap()
+- **Protection**: chmod(), umask(), chown()
+
+### How system calls work
+
+```c
+// User space application
+int fd = open("/etc/passwd", O_RDONLY);
+
+// 1. Invokes system call wrapper (libc)
+// 2. Places syscall number in register
+// 3. Triggers software interrupt (int 0x80 or syscall)
+// 4. CPU switches to kernel mode
+// 5. Kernel executes sys_open()
+// 6. Returns result to user space
+```
+
+### System call overhead
+
+- Context switch from user to kernel mode
+- Parameter validation and copying
+- Execution of kernel code
+- Context switch back to user mode
+
+---
+
+## System Call Mechanism
+
+### System call invocation process
+
+When an application needs kernel services, it triggers a carefully orchestrated transition between user and kernel space.
+
+### Step-by-step flow
+
+1. **Application calls wrapper function** (e.g., `read()`)
+2. **Wrapper loads syscall number** into CPU register
+3. **Parameters placed** in designated registers
+4. **Software interrupt triggered** (`int 0x80` or `syscall` instruction)
+5. **CPU switches to kernel mode** and saves context
+6. **Kernel dispatcher** routes to appropriate handler
+7. **System call handler executes** in kernel space
+8. **Result placed** in return register
+9. **CPU switches back to user mode**
+10. **Wrapper returns result** to application
+
+### Register usage (x86-64)
+
+```
+System call number: %rax
+Arguments (in order):
+  arg1: %rdi
+  arg2: %rsi
+  arg3: %rdx
+  arg4: %r10
+  arg5: %r8
+  arg6: %r9
+Return value: %rax
+```
+
+### System call table
+
+```c
+// Simplified example
+sys_call_table[__NR_read] = sys_read;
+sys_call_table[__NR_write] = sys_write;
+sys_call_table[__NR_open] = sys_open;
+```
+
+### Tracing system calls
+
+```bash
+# Trace system calls of a command
+strace ls -l
+
+# Trace specific syscalls
+strace -e open,read cat file.txt
+
+# Trace running process
+strace -p <PID>
+```
+
+---
+
+## Common System Calls
+
+### File operations
+
+System calls for working with files and directories.
+
+```c
+// Open file
+int fd = open("/path/to/file", O_RDONLY);
+
+// Read data
+ssize_t bytes_read = read(fd, buffer, sizeof(buffer));
+
+// Write data
+ssize_t bytes_written = write(fd, data, strlen(data));
+
+// Close file
+close(fd);
+
+// File information
+struct stat st;
+stat("/path/to/file", &st);
+
+// Create directory
+mkdir("/path/to/dir", 0755);
+```
+
+### Process management
+
+```c
+// Create new process
+pid_t pid = fork();
+
+if (pid == 0) {
+    // Child process
+    execve("/bin/ls", argv, envp);
+} else {
+    // Parent process
+    wait(&status);
+}
+
+// Get process ID
+pid_t my_pid = getpid();
+pid_t parent_pid = getppid();
+
+// Exit process
+exit(0);
+```
+
+### Memory operations
+
+```c
+// Allocate memory
+void *ptr = mmap(NULL, size, PROT_READ|PROT_WRITE,
+                 MAP_PRIVATE|MAP_ANONYMOUS, -1, 0);
+
+// Expand heap
+void *new_brk = brk(current_brk + 4096);
+
+// Free mapped memory
+munmap(ptr, size);
+```
+
+### Signal handling
+
+```c
+// Send signal
+kill(pid, SIGTERM);
+
+// Install signal handler
+signal(SIGINT, handler_function);
+```
+
+---
+
+## Virtual System Calls and Performance
+
+### Virtual Dynamic Shared Object (vDSO)
+
+A mechanism to execute certain system calls entirely in user space for improved performance.
+
+### How vDSO works
+
+- Kernel maps small shared library into each process
+- Contains implementations of frequently-used syscalls
+- Executes without kernel transition overhead
+- Transparent to applications
+
+### vDSO-accelerated calls
+
+```c
+// These can avoid kernel transition
+gettimeofday()  // Get current time
+clock_gettime() // High-resolution time
+getcpu()        // Which CPU am I on?
+time()          // Get Unix timestamp
+```
+
+### Performance comparison
+
+```
+Traditional syscall:  ~50-200 CPU cycles
+vDSO syscall:         ~10-30 CPU cycles
+Regular function:     ~5 CPU cycles
+```
+
+### Viewing vDSO
+
+```bash
+# Check process memory map
+cat /proc/self/maps | grep vdso
+# Output: 7ffff7ffa000-7ffff7ffc000 r-xp [vdso]
+
+# Examine with ldd
+ldd /bin/ls
+# Shows: linux-vdso.so.1
+```
+
+### Other optimization techniques
+
+- **System call batching**: Combine multiple operations
+- **Memory mapping**: Use mmap() instead of read()/write()
+- **Asynchronous I/O**: io_submit(), io_getevents()
+- **Direct I/O**: Bypass page cache (O_DIRECT flag)
+
+### Minimizing syscall overhead
+
+```c
+// Instead of multiple write() calls
+write(fd, data1, size1);
+write(fd, data2, size2);
+
+// Use writev() for vectored I/O
+struct iovec iov[2];
+iov[0].iov_base = data1;
+iov[0].iov_len = size1;
+iov[1].iov_base = data2;
+iov[1].iov_len = size2;
+writev(fd, iov, 2);
+```
+
+---
+
+## Memory Management Overview
+
+### Linux memory management
+
+The memory management subsystem handles physical RAM allocation, virtual memory, paging, and swapping to provide efficient and isolated memory access.
+
+### Key responsibilities
+
+- **Physical memory allocation**: Managing RAM pages
+- **Virtual memory**: Process address space abstraction
+- **Memory mapping**: Virtual to physical translation
+- **Caching**: Buffer cache and page cache
+- **Swapping**: Moving data to/from disk
+- **Memory protection**: Isolating process memory
+
+### Memory hierarchy
+
+```
+CPU Registers (< 1ns)
+    ↓
+L1 Cache (1-2ns)
+    ↓
+L2 Cache (4-10ns)
+    ↓
+L3 Cache (20-40ns)
+    ↓
+Main Memory / RAM (100ns)
+    ↓
+SSD Storage (10-100μs)
+    ↓
+HDD Storage (1-10ms)
+```
+
+### Memory zones
+
+- **ZONE_DMA**: < 16MB for legacy DMA devices
+- **ZONE_NORMAL**: 16MB - 896MB (32-bit) or all (64-bit)
+- **ZONE_HIGHMEM**: > 896MB (32-bit only)
+- **ZONE_MOVABLE**: For memory hotplug
+
+### Viewing memory usage
+
+```bash
+# Overall memory statistics
+free -h
+
+# Detailed memory info
+cat /proc/meminfo
+
+# Per-process memory
+ps aux --sort=-rss
+top -o %MEM
+```
+
+---
+
+## Virtual Memory and Address Translation
+
+### Virtual memory concept
+
+Virtual memory provides each process with its own virtual address space, creating the illusion of having more memory than physically available.
+
+### Benefits of virtual memory
+
+- **Process isolation**: Processes can't access each other's memory
+- **Memory abstraction**: Uniform address space regardless of physical RAM
+- **Efficient allocation**: Share physical pages, allocate on demand
+- **Memory protection**: Read/write/execute permissions per page
+- **Overcommitment**: Allocate more virtual than physical memory
+
+### Address translation
+
+Virtual addresses are translated to physical addresses using page tables:
+
+```
+Virtual Address (64-bit)
+    ↓
+TLB (Translation Lookaside Buffer) - Fast cache
+    ↓ (miss)
+Page Table Walk
+    ↓
+PGD → PUD → PMD → PTE
+    ↓
+Physical Address
+```
+
+### Page table entries
+
+Each entry contains:
+- **Physical page number**: Where data actually resides
+- **Present bit**: Page in memory or swapped out
+- **Dirty bit**: Page modified since loaded
+- **Accessed bit**: Page recently accessed
+- **Permission bits**: Read, write, execute flags
+
+### Memory allocation
+
+```c
+// Example: mmap system call
+void *addr = mmap(NULL, size, 
+                  PROT_READ | PROT_WRITE,
+                  MAP_PRIVATE | MAP_ANONYMOUS,
+                  -1, 0);
+```
+
+---
+
+## Paging and Page Faults
+
+### Paging mechanism
+
+Linux divides memory into fixed-size pages (typically 4KB) and manages memory at the page granularity rather than byte-level.
+
+### Page sizes
+
+- **Standard pages**: 4KB (most common)
+- **Huge pages**: 2MB (x86_64)
+- **Gigantic pages**: 1GB (x86_64)
+- **Transparent Huge Pages (THP)**: Automatic huge page allocation
+
+### Page faults
+
+A page fault occurs when a process accesses a virtual memory page not currently in physical RAM.
+
+**Minor page fault**:
+- Page in memory but not in page table
+- Fast to resolve
+- Common during lazy allocation
+
+**Major page fault**:
+- Page must be loaded from disk (swap or file)
+- Expensive operation (disk I/O)
+- Causes process to block
+
+### Page fault handling
+
+1. Process accesses unmapped address
+2. CPU generates page fault exception
+3. Kernel page fault handler invoked
+4. Determine fault type (invalid, protection, not present)
+5. Allocate physical page or load from disk
+6. Update page tables
+7. Resume process execution
+
+### Monitoring page faults
+
+```bash
+# System-wide page fault statistics
+vmstat 1
+
+# Per-process page faults
+ps -o min_flt,maj_flt,cmd -p PID
+
+# Detailed memory events
+perf stat -e page-faults command
+```
+
+---
+
+## Swap Space and Memory Pressure
+
+### What is swap space?
+
+Swap is disk space used as an extension of RAM, allowing the system to move infrequently used memory pages to disk and free up physical RAM.
+
+### Swap implementations
+
+**Swap partition**:
+- Dedicated disk partition
+- Better performance
+- Fixed size
+
+**Swap file**:
+- Regular file used as swap
+- Flexible sizing
+- Easier to resize
+
+### Creating and managing swap
+
+```bash
+# Create swap file
+sudo dd if=/dev/zero of=/swapfile bs=1G count=4
+sudo chmod 600 /swapfile
+sudo mkswap /swapfile
+sudo swapon /swapfile
+
+# Make permanent
+echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab
+
+# View swap usage
+swapon --show
+free -h
+
+# Adjust swappiness (0-100)
+sudo sysctl vm.swappiness=10
+
+# Clear swap
+sudo swapoff -a
+sudo swapon -a
+```
+
+### Memory pressure
+
+When RAM is low, kernel uses page reclaim:
+- **Anonymous pages**: Swapped to disk
+- **File-backed pages**: Dropped if clean, written if dirty
+- **Slab cache**: Kernel data structures shrunk
+
+### OOM Killer
+
+Out-Of-Memory killer terminates processes when memory is critically low based on oom_score.
+
+---
+
+## Memory Caching and Buffers
+
+### Linux caching philosophy
+
+Linux aggressively uses free RAM for caching to improve performance. Cached memory is freed immediately when applications need it.
+
+### Cache types
+
+**Page cache**:
+- Caches file data from disk
+- Speeds up file I/O operations
+- Read-ahead optimization
+- Write-back for dirty pages
+
+**Buffer cache**:
+- Caches disk block metadata
+- File system structures and inodes
+- Directory information
+
+**Slab cache**:
+- Kernel object caching
+- Pre-allocated data structures
+- Reduces allocation overhead
+
+### Understanding memory usage
+
+```bash
+# Detailed memory breakdown
+free -h
+              total    used    free   shared  buff/cache   available
+Mem:           16Gi    4.5Gi   3.2Gi    500Mi        8.3Gi      10.5Gi
+
+# Page cache statistics
+cat /proc/meminfo | grep -i cache
+
+# Drop caches (requires root)
+# 1: pagecache, 2: dentries/inodes, 3: both
+echo 3 | sudo tee /proc/sys/vm/drop_caches
+```
+
+### Cache effectiveness
+
+- **Cache hit**: Data found in cache (fast)
+- **Cache miss**: Data must be read from disk (slow)
+- **Working set**: Frequently accessed data kept in cache
+
+### Performance impact
+
+Cached data can be read orders of magnitude faster:
+- RAM access: ~100ns
+- SSD access: ~100μs (1000x slower)
+- HDD access: ~10ms (100,000x slower)
+
+---
+
+## Process Scheduling Introduction
+
+### Process scheduler role
+
+The process scheduler decides which process/thread runs on the CPU at any given moment, ensuring fair resource distribution and system responsiveness.
+
+### Scheduling objectives
+
+- **Fairness**: Equal CPU time for similar priority processes
+- **Responsiveness**: Quick response to user interaction
+- **Throughput**: Maximum work completion
+- **Efficiency**: Minimize context switch overhead
+- **Priority**: Honor process importance levels
+
+### Process states
+
+```
+           fork()
+             ↓
+         NEW/CREATED
+             ↓
+         READY (Runnable)
+         ↗   ↓   ↖
+    RUNNING  ←---→  WAITING (Blocked)
+         ↓              I/O, Event
+     TERMINATED
+```
+
+- **Running**: Executing on CPU
+- **Ready**: Waiting for CPU time
+- **Sleeping**: Waiting for event (interruptible/uninterruptible)
+- **Stopped**: Suspended by signal
+- **Zombie**: Terminated but not reaped
+
+### Viewing process states
+
+```bash
+# Process status
+ps aux
+
+# Real-time process viewer
+top
+htop
+
+# Specific process state
+cat /proc/PID/status | grep State
+```
+
+---
+
+## Completely Fair Scheduler (CFS)
+
+### What is CFS?
+
+The Completely Fair Scheduler is Linux's default scheduler since 2.6.23, designed to provide fair CPU time to all processes based on their priority.
+
+### CFS core concepts
+
+**Virtual runtime (vruntime)**:
+- Tracks how much CPU time a process has used
+- Weighted by process priority (nice value)
+- Lower vruntime = higher priority for scheduling
+
+**Red-black tree**:
+- Runnable processes organized in balanced tree
+- Sorted by vruntime
+- O(log n) insertion/removal
+- Leftmost node = next process to run
+
+### Scheduling decision
+
+1. Select process with lowest vruntime
+2. Run for time slice (typically 6-24ms)
+3. Update vruntime based on actual runtime
+4. Re-insert into red-black tree
+5. Repeat
+
+### Process priority (nice values)
+
+```bash
+# View process priorities
+ps -el
+
+# Run with lower priority (nice 10)
+nice -n 10 command
+
+# Adjust running process priority
+renice -n 5 -p PID
+
+# Requires privileges for negative nice
+sudo nice -n -10 high_priority_task
+
+# Nice range: -20 (highest) to +19 (lowest)
+```
+
+### Weight calculation
+
+Weight = 1024 / (1.25 ^ nice_value)
+- Nice -20: ~88 times more CPU than nice 0
+- Nice +19: ~1/88 CPU compared to nice 0
+
+---
+
+## Real-Time Scheduling
+
+### Real-time scheduling policies
+
+Linux provides real-time scheduling policies for time-critical tasks that need guaranteed CPU access.
+
+### Real-time policies
+
+**SCHED_FIFO (First-In-First-Out)**:
+- Highest priority scheduler
+- Runs until completion or yields
+- Priority levels: 1-99 (99 = highest)
+- No time slicing among same priority
+
+**SCHED_RR (Round-Robin)**:
+- Similar to FIFO with time slicing
+- Shares CPU among equal priority tasks
+- Fixed time quantum per process
+- More fair than FIFO
+
+**SCHED_DEADLINE**:
+- Earliest Deadline First (EDF) algorithm
+- Specify runtime, deadline, period
+- Guaranteed scheduling if schedulable
+- Most sophisticated RT policy
+
+### Setting scheduling policies
+
+```bash
+# View process scheduling info
+chrt -p PID
+
+# Run with FIFO policy (priority 50)
+sudo chrt -f 50 ./realtime_app
+
+# Run with RR policy (priority 30)
+sudo chrt -r 30 ./realtime_app
+
+# Change existing process
+sudo chrt -f -p 80 PID
+
+# View all real-time processes
+ps -eo pid,cls,pri,comm | grep -E 'FF|RR'
+```
+
+### Important considerations
+
+- Real-time processes can starve system
+- Use carefully, can freeze system
+- Requires CAP_SYS_NICE capability
+- Test thoroughly before production use
+
+---
+
+## CPU Affinity and NUMA
+
+### CPU affinity
+
+CPU affinity allows binding processes to specific CPU cores, improving cache efficiency and reducing context switch overhead.
+
+### Setting CPU affinity
+
+```bash
+# Run process on specific CPU cores
+taskset -c 0,1,2 ./my_program
+
+# Run on CPUs 0-3
+taskset -c 0-3 ./my_program
+
+# Set affinity for running process
+taskset -cp 0,1 PID
+
+# View current affinity
+taskset -cp PID
+
+# Using numactl
+numactl --cpunodebind=0 --membind=0 ./program
+```
+
+### Benefits of CPU affinity
+
+- **Cache locality**: Data stays in CPU cache
+- **Predictable performance**: Reduces jitter
+- **Interrupt handling**: Separate CPUs for I/O
+- **Real-time tasks**: Dedicated cores
+
+### NUMA (Non-Uniform Memory Access)
+
+In multi-socket systems, memory access speed depends on CPU-memory proximity.
+
+```bash
+# View NUMA topology
+numactl --hardware
+
+# Check NUMA statistics
+numastat
+
+# Per-process NUMA info
+numastat -p PID
+
+# Bind process to NUMA node
+numactl --cpunodebind=0 --membind=0 program
+```
+
+### NUMA best practices
+
+- Keep memory and CPU on same node
+- Use local memory allocation
+- Consider NUMA when designing multi-threaded apps
+
+---
+
+## Multiprocessing and Multithreading
+
+### Processes vs threads
+
+**Process**:
+- Independent execution unit
+- Separate memory space
+- Heavyweight context switches
+- IPC required for communication
+- Created with fork()
+
+**Thread**:
+- Lightweight execution unit within process
+- Shared memory space
+- Fast context switches
+- Direct memory communication
+- Created with pthread_create() or clone()
+
+### Process creation
+
+```c
+#include <unistd.h>
+#include <sys/types.h>
+
+pid_t pid = fork();
+
+if (pid == 0) {
+    // Child process
+    execl("/bin/ls", "ls", "-l", NULL);
+} else if (pid > 0) {
+    // Parent process
+    wait(NULL); // Wait for child
+} else {
+    // Fork failed
+    perror("fork");
+}
+```
+
+### Thread creation
+
+```c
+#include <pthread.h>
+
+void* thread_function(void* arg) {
+    // Thread code
+    return NULL;
+}
+
+pthread_t thread;
+pthread_create(&thread, NULL, thread_function, NULL);
+pthread_join(thread, NULL);
+```
+
+### Viewing processes and threads
+
+```bash
+# All processes
+ps aux
+
+# Process tree
+pstree
+
+# Threads of a process
+ps -L -p PID
+
+# Thread count
+ps -o nlwp PID
+
+# Detailed thread info
+top -H -p PID
+```
+
+---
+
+## Device Drivers Overview
+
+### What are device drivers?
+
+Device drivers are kernel modules that enable the operating system to communicate with hardware devices, abstracting hardware-specific details.
+
+### Driver types
+
+**Character drivers**:
+- Serial data streams
+- Examples: terminals, serial ports, mice, keyboards
+- Read/write byte by byte
+- No buffering in kernel
+
+**Block drivers**:
+- Random access to data blocks
+- Examples: hard drives, SSDs, USB drives, SD cards
+- Read/write in blocks (512B, 4KB)
+- Buffered and cached by kernel
+
+**Network drivers**:
+- Network interfaces
+- Examples: Ethernet, WiFi, Bluetooth
+- Packet-based communication
+- Asynchronous I/O
+
+### Device files
+
+Located in /dev directory, device files provide user space interface:
+
+```bash
+# List block devices
+ls -l /dev/sd* /dev/nvme*
+
+# List character devices
+ls -l /dev/tty* /dev/input/*
+
+# View device type (b=block, c=character)
+ls -l /dev/sda
+brw-rw---- 1 root disk 8, 0 Feb 16 /dev/sda
+#  ^                    ^  ^
+#  |                    |  |
+# type            major_num minor_num
+
+# Create device file (rarely needed)
+sudo mknod /dev/mydevice c 250 0
+```
+
+---
+
+## Hardware Interaction and I/O
+
+### Hardware communication methods
+
+Linux communicates with hardware through several mechanisms:
+
+**Memory-mapped I/O (MMIO)**:
+- Hardware registers mapped to memory addresses
+- Read/write operations like normal memory
+- Common in modern systems
+
+**Port-mapped I/O (PMIO)**:
+- Separate I/O address space
+- Special CPU instructions (IN/OUT on x86)
+- Legacy devices
+
+**Direct Memory Access (DMA)**:
+- Hardware accesses memory without CPU
+- High-speed data transfers
+- Reduces CPU overhead
+
+**Interrupts**:
+- Hardware signals to CPU
+- Asynchronous event notification
+- Efficient for sporadic events
+
+### Interrupt handling
+
+```bash
+# View interrupt statistics
+cat /proc/interrupts
+
+# Monitor interrupt rate
+watch -n1 'cat /proc/interrupts'
+
+# Per-CPU interrupt distribution
+mpstat -I SUM 1
+
+# IRQ affinity (bind to CPUs)
+echo 1 | sudo tee /proc/irq/IRQ_NUM/smp_affinity
+```
+
+### I/O scheduling
+
+Linux provides multiple I/O schedulers for block devices:
+
+```bash
+# View current I/O scheduler
+cat /sys/block/sda/queue/scheduler
+
+# Available schedulers
+# none, mq-deadline, bfq, kyber
+
+# Change scheduler
+echo mq-deadline | sudo tee /sys/block/sda/queue/scheduler
+```
+
+---
+
+## udev and Device Management
+
+### What is udev?
+
+udev is the Linux device manager responsible for dynamically creating device nodes, handling hotplug events, and managing device permissions.
+
+### udev responsibilities
+
+- **Dynamic /dev**: Creates device files as hardware is detected
+- **Persistent naming**: Consistent device names across reboots
+- **Permission management**: Sets ownership and permissions
+- **Event handling**: Runs scripts on device events
+- **Symlink creation**: Friendly device names
+
+### udev rules
+
+Rules located in:
+- `/lib/udev/rules.d/` - System rules
+- `/etc/udev/rules.d/` - Custom rules (override system)
+
+Example rule for USB device:
+```
+# /etc/udev/rules.d/99-usb-custom.rules
+SUBSYSTEM=="usb", ATTR{idVendor}=="1234", ATTR{idProduct}=="5678", \
+    SYMLINK+="mydevice", MODE="0666", GROUP="users"
+```
+
+### udev commands
+
+```bash
+# Monitor udev events in real-time
+udevadm monitor
+
+# Trigger udev events
+sudo udevadm trigger
+
+# Query device information
+udevadm info /dev/sda
+
+# Test rule matching
+udevadm test /sys/class/net/eth0
+
+# Reload udev rules
+sudo udevadm control --reload-rules
+```
+
+### Device information
+
+```bash
+# List all block devices
+lsblk
+
+# PCI devices
+lspci -v
+
+# USB devices
+lsusb -v
+
+# Hardware info
+sudo lshw
+```
+
+---
+
+## /proc and /sys Filesystems
+
+### Virtual filesystems
+
+/proc and /sys are virtual filesystems providing interfaces to kernel data structures and hardware information.
+
+### /proc filesystem
+
+Provides process and system information:
+
+```bash
+# Process information
+ls /proc/PID/
+cat /proc/PID/cmdline    # Command line
+cat /proc/PID/status     # Process status
+cat /proc/PID/maps       # Memory mappings
+cat /proc/PID/fd/        # Open file descriptors
+
+# System information
+cat /proc/cpuinfo        # CPU details
+cat /proc/meminfo        # Memory statistics
+cat /proc/uptime         # System uptime
+cat /proc/loadavg        # Load average
+cat /proc/version        # Kernel version
+cat /proc/mounts         # Mounted filesystems
+
+# Kernel parameters
+cat /proc/sys/net/ipv4/ip_forward
+echo 1 > /proc/sys/net/ipv4/ip_forward
+```
+
+### /sys filesystem
+
+Unified device and driver interface:
+
+```bash
+# Block device information
+ls /sys/block/sda/
+cat /sys/block/sda/size
+cat /sys/block/sda/queue/scheduler
+
+# Network interfaces
+ls /sys/class/net/
+cat /sys/class/net/eth0/address
+cat /sys/class/net/eth0/statistics/rx_bytes
+
+# Power management
+cat /sys/class/power_supply/BAT0/capacity
+
+# CPU frequency
+cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor
+```
+
+### Differences
+
+- **/proc**: Process-centric, legacy sysctl interface
+- **/sys**: Structured device/driver hierarchy
+
+---
+
+## Boot Process - BIOS to Kernel
+
+### Linux boot sequence
+
+The boot process involves several stages from power-on to running system.
+
+### Boot stages overview
+
+```
+Power On
+    ↓
+BIOS/UEFI (Firmware)
+    ↓
+Bootloader (GRUB2)
+    ↓
+Kernel Loading
+    ↓
+initramfs
+    ↓
+Init System (systemd)
+    ↓
+User Space
+```
+
+### Stage 1: BIOS/UEFI
+
+**BIOS (Legacy)**:
+- Power-On Self Test (POST)
+- Initialize hardware
+- Load MBR (Master Boot Record) from disk
+- Execute bootloader from MBR (512 bytes)
+
+**UEFI (Modern)**:
+- More features than BIOS
+- Secure Boot capability
+- Loads bootloader from EFI System Partition (ESP)
+- Supports larger disks (GPT)
+
+### Stage 2: Bootloader (GRUB2)
+
+GRUB (GRand Unified Bootloader) responsibilities:
+- Display boot menu
+- Load kernel image into memory
+- Pass boot parameters to kernel
+- Load initial RAM disk (initramfs/initrd)
+
+```bash
+# View GRUB configuration
+cat /boot/grub/grub.cfg
+
+# Edit GRUB defaults
+sudo nano /etc/default/grub
+sudo update-grub
+
+# Common boot parameters
+quiet splash acpi=off nomodeset
+```
+
+---
+
+## Boot Process - Kernel and initramfs
+
+### Stage 3: Kernel initialization
+
+After bootloader loads kernel into memory:
+
+1. **Decompress kernel**: Kernel is compressed (bzImage)
+2. **CPU initialization**: Set up CPU mode, memory
+3. **Memory setup**: Initialize memory management
+4. **Interrupt handlers**: Set up interrupt descriptor table
+5. **Device detection**: Probe for hardware
+6. **Mount root**: Temporary root filesystem
+
+### Kernel boot messages
+
+```bash
+# View kernel boot messages
+dmesg | less
+
+# Boot log since last boot
+journalctl -b
+
+# Kernel ring buffer
+cat /proc/kmsg
+
+# Boot time
+systemd-analyze
+
+# Critical path analysis
+systemd-analyze critical-chain
+```
+
+### Stage 4: initramfs
+
+Initial RAM filesystem provides:
+- **Minimal root filesystem**: Temporary environment
+- **Essential drivers**: Storage, filesystem modules
+- **Device detection**: Find root partition
+- **Root mounting**: Mount actual root filesystem
+- **Pivot root**: Switch to real root
+
+```bash
+# List initramfs contents
+lsinitramfs /boot/initrd.img-$(uname -r)
+
+# Rebuild initramfs
+sudo update-initramfs -u
+
+# Create new initramfs
+sudo mkinitramfs -o /boot/initrd.img-$(uname -r)
+```
+
+### Kernel command line
+
+```bash
+# View boot parameters
+cat /proc/cmdline
+
+# Example parameters
+# root=/dev/sda1 ro quiet splash
+```
+
+---
+
+## systemd - System and Service Manager
+
+### What is systemd?
+
+systemd is the modern init system and service manager for Linux, responsible for bootstrapping user space and managing system services.
+
+### systemd responsibilities
+
+- **Process 1 (init)**: First user space process
+- **Service management**: Start, stop, restart services
+- **Dependency resolution**: Manage service dependencies
+- **Parallel startup**: Speed up boot process
+- **Socket activation**: On-demand service starting
+- **Device management**: Integrate with udev
+- **Logging**: Centralized logging (journald)
+
+### systemd concepts
+
+**Units**: Configuration objects
+- **Service units** (.service): Daemons and processes
+- **Target units** (.target): Groups of units
+- **Mount units** (.mount): Filesystem mounts
+- **Socket units** (.socket): IPC sockets
+- **Timer units** (.timer): Scheduled tasks
+
+**Targets**: System states
+- `multi-user.target`: Multi-user text mode
+- `graphical.target`: Graphical interface
+- `rescue.target`: Single-user recovery mode
+- `emergency.target`: Minimal emergency mode
+
+### Basic systemd commands
+
+```bash
+# Service management
+systemctl start service_name
+systemctl stop service_name
+systemctl restart service_name
+systemctl status service_name
+
+# Enable/disable services
+systemctl enable service_name   # Start at boot
+systemctl disable service_name
+
+# List units
+systemctl list-units
+systemctl list-unit-files
+```
+
+---
+
+## System Initialization and Services
+
+### systemd boot targets
+
+Boot targets define system states and dependencies:
+
+```bash
+# View default target
+systemctl get-default
+
+# Set default target
+sudo systemctl set-default multi-user.target
+sudo systemctl set-default graphical.target
+
+# Switch to target
+sudo systemctl isolate rescue.target
+
+# List active target
+systemctl list-units --type=target
+```
+
+### Service unit files
+
+Located in:
+- `/lib/systemd/system/` - System packages
+- `/etc/systemd/system/` - Local customizations
+
+Example service file:
+```ini
+[Unit]
+Description=My Application
+After=network.target
+
+[Service]
+Type=simple
+User=myuser
+ExecStart=/usr/bin/myapp
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
+```
+
+### Creating custom service
+
+```bash
+# Create service file
+sudo nano /etc/systemd/system/myapp.service
+
+# Reload systemd
+sudo systemctl daemon-reload
+
+# Enable and start
+sudo systemctl enable myapp
+sudo systemctl start myapp
+
+# Check status
+systemctl status myapp
+
+# View logs
+journalctl -u myapp -f
+```
+
+### System analysis
+
+```bash
+# Boot time analysis
+systemd-analyze
+systemd-analyze blame
+systemd-analyze critical-chain
+
+# List failed services
+systemctl --failed
+
+# Dependency tree
+systemctl list-dependencies
+```48:T491,## Introduction to Linux Architecture
+
+### What is Linux Architecture?
+
+Linux architecture refers to the structured organization of the Linux operating system, consisting of multiple layers that work together to provide a complete computing environment.
+
+### Layered architecture
+
+- **Hardware Layer**: Physical components (CPU, RAM, storage, peripherals)
+- **Kernel Layer**: Core of the OS, manages hardware resources
+- **System Libraries**: Interfaces for applications to communicate with kernel
+- **User Space**: Applications and processes run by users
+
+### Key design principles
+
+- **Monolithic kernel**: All core services run in kernel space
+- **Modularity**: Loadable kernel modules for extended functionality
+- **Portability**: Runs on multiple hardware architectures
+- **Multi-user capability**: Multiple users can work simultaneously
+- **Multi-tasking**: Multiple processes execute concurrently
+
+### Architecture benefits
+
+- **Stability**: Clear separation between kernel and user space
+- **Security**: Protected memory and privilege levels
+- **Performance**: Direct hardware access for critical operations
+- **Flexibility**: Customizable for various use cases49:T4eb,## The Linux Kernel Overview
+
+### What is the kernel?
+
+The kernel is the core component of Linux that acts as a bridge between applications and hardware, managing system resources and providing essential services.
+
+### Kernel responsibilities
+
+- **Process Management**: Creating, scheduling, and terminating processes
+- **Memory Management**: Allocating and managing RAM
+- **Device Drivers**: Interfacing with hardware devices
+- **File System Management**: Organizing and accessing data on storage
+- **Network Stack**: Handling network communications
+- **Security**: Enforcing access control and permissions
+
+### Monolithic kernel design
+
+- All kernel services run in a single address space
+- Components communicate directly without message passing
+- Faster than microkernel due to direct function calls
+- Modules can be loaded dynamically to extend functionality
+
+### Kernel version numbering
+
+```bash
+# Check kernel version
+uname -r
+# Example output: 5.15.0-76-generic
+
+# Format: MAJOR.MINOR.PATCH-BUILD-VARIANT
+```
+
+### Kernel types
+
+- **Mainline**: Official kernel from kernel.org
+- **Stable**: Bug fixes for current release
+- **Long-term support (LTS)**: Extended maintenance period
+- **Distribution kernels**: Modified by distros (Ubuntu, Red Hat, etc.)4a:T4e8,## Kernel Space vs User Space
+
+### Memory space separation
+
+Linux divides virtual memory into two distinct regions to ensure system stability and security.
+
+### Kernel space
+
+- **Privileged mode**: CPU operates with full hardware access
+- **Memory region**: Typically upper 1GB on 32-bit systems
+- **Code execution**: Kernel code, device drivers, modules
+- **Access level**: Ring 0 (highest privilege)
+- **Protected**: User processes cannot directly access
+
+### User space
+
+- **Unprivileged mode**: CPU operates with restricted access
+- **Memory region**: Typically lower 3GB on 32-bit systems
+- **Code execution**: User applications and processes
+- **Access level**: Ring 3 (lowest privilege)
+- **Isolated**: Each process has its own virtual address space
+
+### Why separation matters
+
+- **Stability**: Crashed user process doesn't affect kernel
+- **Security**: Prevents malicious code from accessing hardware
+- **Memory protection**: Processes cannot interfere with each other
+- **Resource management**: Kernel mediates all hardware access
+
+### Interaction mechanism
+
+```c
+// User space code makes system call
+int fd = open("/etc/passwd", O_RDONLY);
+
+// Transitions to kernel space
+// Kernel validates and executes
+// Returns to user space with result
+```4b:T499,## Loadable Kernel Modules (LKM)
+
+### What are kernel modules?
+
+Loadable Kernel Modules are pieces of code that can be loaded into or unloaded from the kernel at runtime without rebooting the system.
+
+### Module advantages
+
+- **Dynamic loading**: Add functionality without recompilation
+- **Memory efficiency**: Load only needed drivers
+- **Easy development**: Test drivers without rebooting
+- **Flexibility**: Enable/disable features on demand
+
+### Common module types
+
+- **Device drivers**: Hardware interface modules
+- **File systems**: Support for different FS types
+- **Network protocols**: Additional networking features
+- **Security modules**: SELinux, AppArmor
+- **Cryptographic modules**: Encryption algorithms
+
+### Working with modules
+
+```bash
+# List loaded modules
+lsmod
+
+# Load a module
+sudo modprobe module_name
+
+# Remove a module
+sudo modprobe -r module_name
+
+# Get module information
+modinfo module_name
+
+# Show module parameters
+systool -v -m module_name
+```
+
+### Module dependencies
+
+- Modules can depend on other modules
+- `modprobe` automatically loads dependencies
+- Configuration in `/etc/modprobe.d/`
+- Module files located in `/lib/modules/$(uname -r)/`4c:T4e1,## Kernel Source Code Structure
+
+### Linux kernel source tree
+
+The kernel source code is organized into logical directories, each containing related functionality.
+
+### Key directories
+
+- **arch/**: Architecture-specific code (x86, ARM, etc.)
+- **drivers/**: Device drivers for hardware
+- **fs/**: File system implementations
+- **kernel/**: Core kernel code (scheduler, signals)
+- **mm/**: Memory management code
+- **net/**: Networking subsystem
+- **include/**: Header files
+- **lib/**: Library routines and helper functions
+- **init/**: Kernel initialization code
+- **ipc/**: Inter-process communication
+
+### Important subdirectories
+
+```
+drivers/
+├── block/      # Block device drivers
+├── char/       # Character device drivers
+├── net/        # Network device drivers
+├── gpu/        # Graphics drivers
+├── usb/        # USB drivers
+└── scsi/       # SCSI drivers
+```
+
+### Configuration files
+
+- **Kconfig**: Menu configuration system
+- **Makefile**: Build system rules
+- **.config**: Current kernel configuration
+
+### Exploring kernel source
+
+```bash
+# Download kernel source
+apt-get source linux-image-$(uname -r)
+
+# Or from kernel.org
+wget https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.15.tar.xz
+```4d:T431,## Kernel Configuration and Compilation
+
+### Kernel configuration
+
+Before compiling, the kernel must be configured to include desired features and drivers.
+
+### Configuration methods
+
+```bash
+# Text-based menu interface
+make menuconfig
+
+# Graphical configuration (Qt)
+make xconfig
+
+# Older graphical interface (GTK)
+make gconfig
+
+# Use current system config
+cp /boot/config-$(uname -r) .config
+make oldconfig
+```
+
+### Configuration options
+
+- **Built-in (Y)**: Compiled into kernel image
+- **Module (M)**: Compiled as loadable module
+- **Excluded (N)**: Not included in build
+
+### Compilation process
+
+```bash
+# Configure kernel
+make menuconfig
+
+# Compile kernel (use all CPU cores)
+make -j$(nproc)
+
+# Compile modules
+make modules
+
+# Install modules
+sudo make modules_install
+
+# Install kernel
+sudo make install
+
+# Update bootloader
+sudo update-grub
+```
+
+### Optimization flags
+
+- **Processor type**: Optimize for specific CPU
+- **Preemption model**: Desktop, server, or real-time
+- **Timer frequency**: 100Hz, 250Hz, 1000Hz
+- **Debug options**: Enable or disable debugging4e:T442,## Kernel Parameters and Tuning
+
+### Kernel parameters
+
+Runtime parameters that control kernel behavior without recompilation.
+
+### Viewing parameters
+
+```bash
+# View all kernel parameters
+sysctl -a
+
+# View specific parameter
+sysctl kernel.hostname
+
+# Kernel parameters via /proc
+cat /proc/sys/kernel/hostname
+
+# Boot parameters
+cat /proc/cmdline
+```
+
+### Setting parameters
+
+```bash
+# Temporary (until reboot)
+sudo sysctl -w net.ipv4.ip_forward=1
+
+# Persistent configuration
+sudo nano /etc/sysctl.conf
+# Add: net.ipv4.ip_forward = 1
+
+# Apply changes
+sudo sysctl -p
+```
+
+### Important parameter categories
+
+- **kernel.***: Core kernel settings (panic, threads-max)
+- **vm.***: Virtual memory tuning (swappiness, dirty_ratio)
+- **net.***: Network stack configuration
+- **fs.***: File system limits (file-max, inode-max)
+
+### Common tuning examples
+
+```bash
+# Increase file descriptors
+fs.file-max = 2097152
+
+# Reduce swap usage
+vm.swappiness = 10
+
+# Enable IP forwarding
+net.ipv4.ip_forward = 1
+
+# Increase network buffer sizes
+net.core.rmem_max = 134217728
+net.core.wmem_max = 134217728
+```4f:T541,## System Calls Introduction
+
+### What are system calls?
+
+System calls are the interface between user-space applications and the kernel, providing controlled access to system resources and services.
+
+### Purpose of system calls
+
+- **Hardware abstraction**: Uniform interface regardless of hardware
+- **Security enforcement**: Validate requests and check permissions
+- **Resource management**: Coordinate access to shared resources
+- **Stability**: Prevent direct hardware manipulation by applications
+
+### System call categories
+
+- **Process control**: fork(), exec(), exit(), wait()
+- **File management**: open(), read(), write(), close()
+- **Device management**: ioctl(), read(), write()
+- **Information maintenance**: getpid(), alarm(), time()
+- **Communication**: pipe(), shmget(), mmap()
+- **Protection**: chmod(), umask(), chown()
+
+### How system calls work
+
+```c
+// User space application
+int fd = open("/etc/passwd", O_RDONLY);
+
+// 1. Invokes system call wrapper (libc)
+// 2. Places syscall number in register
+// 3. Triggers software interrupt (int 0x80 or syscall)
+// 4. CPU switches to kernel mode
+// 5. Kernel executes sys_open()
+// 6. Returns result to user space
+```
+
+### System call overhead
+
+- Context switch from user to kernel mode
+- Parameter validation and copying
+- Execution of kernel code
+- Context switch back to user mode50:T4f1,## System Call Mechanism
+
+### System call invocation process
+
+When an application needs kernel services, it triggers a carefully orchestrated transition between user and kernel space.
+
+### Step-by-step flow
+
+1. **Application calls wrapper function** (e.g., `read()`)
+2. **Wrapper loads syscall number** into CPU register
+3. **Parameters placed** in designated registers
+4. **Software interrupt triggered** (`int 0x80` or `syscall` instruction)
+5. **CPU switches to kernel mode** and saves context
+6. **Kernel dispatcher** routes to appropriate handler
+7. **System call handler executes** in kernel space
+8. **Result placed** in return register
+9. **CPU switches back to user mode**
+10. **Wrapper returns result** to application
+
+### Register usage (x86-64)
+
+```
+System call number: %rax
+Arguments (in order):
+  arg1: %rdi
+  arg2: %rsi
+  arg3: %rdx
+  arg4: %r10
+  arg5: %r8
+  arg6: %r9
+Return value: %rax
+```
+
+### System call table
+
+```c
+// Simplified example
+sys_call_table[__NR_read] = sys_read;
+sys_call_table[__NR_write] = sys_write;
+sys_call_table[__NR_open] = sys_open;
+```
+
+### Tracing system calls
+
+```bash
+# Trace system calls of a command
+strace ls -l
+
+# Trace specific syscalls
+strace -e open,read cat file.txt
+
+# Trace running process
+strace -p <PID>
+```51:T464,## Common System Calls
+
+### File operations
+
+System calls for working with files and directories.
+
+```c
+// Open file
+int fd = open("/path/to/file", O_RDONLY);
+
+// Read data
+ssize_t bytes_read = read(fd, buffer, sizeof(buffer));
+
+// Write data
+ssize_t bytes_written = write(fd, data, strlen(data));
+
+// Close file
+close(fd);
+
+// File information
+struct stat st;
+stat("/path/to/file", &st);
+
+// Create directory
+mkdir("/path/to/dir", 0755);
+```
+
+### Process management
+
+```c
+// Create new process
+pid_t pid = fork();
+
+if (pid == 0) {
+    // Child process
+    execve("/bin/ls", argv, envp);
+} else {
+    // Parent process
+    wait(&status);
+}
+
+// Get process ID
+pid_t my_pid = getpid();
+pid_t parent_pid = getppid();
+
+// Exit process
+exit(0);
+```
+
+### Memory operations
+
+```c
+// Allocate memory
+void *ptr = mmap(NULL, size, PROT_READ|PROT_WRITE,
+                 MAP_PRIVATE|MAP_ANONYMOUS, -1, 0);
+
+// Expand heap
+void *new_brk = brk(current_brk + 4096);
+
+// Free mapped memory
+munmap(ptr, size);
+```
+
+### Signal handling
+
+```c
+// Send signal
+kill(pid, SIGTERM);
+
+// Install signal handler
+signal(SIGINT, handler_function);
+```52:T5ea,## Virtual System Calls and Performance
+
+### Virtual Dynamic Shared Object (vDSO)
+
+A mechanism to execute certain system calls entirely in user space for improved performance.
+
+### How vDSO works
+
+- Kernel maps small shared library into each process
+- Contains implementations of frequently-used syscalls
+- Executes without kernel transition overhead
+- Transparent to applications
+
+### vDSO-accelerated calls
+
+```c
+// These can avoid kernel transition
+gettimeofday()  // Get current time
+clock_gettime() // High-resolution time
+getcpu()        // Which CPU am I on?
+time()          // Get Unix timestamp
+```
+
+### Performance comparison
+
+```
+Traditional syscall:  ~50-200 CPU cycles
+vDSO syscall:         ~10-30 CPU cycles
+Regular function:     ~5 CPU cycles
+```
+
+### Viewing vDSO
+
+```bash
+# Check process memory map
+cat /proc/self/maps | grep vdso
+# Output: 7ffff7ffa000-7ffff7ffc000 r-xp [vdso]
+
+# Examine with ldd
+ldd /bin/ls
+# Shows: linux-vdso.so.1
+```
+
+### Other optimization techniques
+
+- **System call batching**: Combine multiple operations
+- **Memory mapping**: Use mmap() instead of read()/write()
+- **Asynchronous I/O**: io_submit(), io_getevents()
+- **Direct I/O**: Bypass page cache (O_DIRECT flag)
+
+### Minimizing syscall overhead
+
+```c
+// Instead of multiple write() calls
+write(fd, data1, size1);
+write(fd, data2, size2);
+
+// Use writev() for vectored I/O
+struct iovec iov[2];
+iov[0].iov_base = data1;
+iov[0].iov_len = size1;
+iov[1].iov_base = data2;
+iov[1].iov_len = size2;
+writev(fd, iov, 2);
+```53:T46d,## Memory Management Overview
+
+### Linux memory management
+
+The memory management subsystem handles physical RAM allocation, virtual memory, paging, and swapping to provide efficient and isolated memory access.
+
+### Key responsibilities
+
+- **Physical memory allocation**: Managing RAM pages
+- **Virtual memory**: Process address space abstraction
+- **Memory mapping**: Virtual to physical translation
+- **Caching**: Buffer cache and page cache
+- **Swapping**: Moving data to/from disk
+- **Memory protection**: Isolating process memory
+
+### Memory hierarchy
+
+```
+CPU Registers (< 1ns)
+    ↓
+L1 Cache (1-2ns)
+    ↓
+L2 Cache (4-10ns)
+    ↓
+L3 Cache (20-40ns)
+    ↓
+Main Memory / RAM (100ns)
+    ↓
+SSD Storage (10-100μs)
+    ↓
+HDD Storage (1-10ms)
+```
+
+### Memory zones
+
+- **ZONE_DMA**: < 16MB for legacy DMA devices
+- **ZONE_NORMAL**: 16MB - 896MB (32-bit) or all (64-bit)
+- **ZONE_HIGHMEM**: > 896MB (32-bit only)
+- **ZONE_MOVABLE**: For memory hotplug
+
+### Viewing memory usage
+
+```bash
+# Overall memory statistics
+free -h
+
+# Detailed memory info
+cat /proc/meminfo
+
+# Per-process memory
+ps aux --sort=-rss
+top -o %MEM
+```54:T557,## Virtual Memory and Address Translation
+
+### Virtual memory concept
+
+Virtual memory provides each process with its own virtual address space, creating the illusion of having more memory than physically available.
+
+### Benefits of virtual memory
+
+- **Process isolation**: Processes can't access each other's memory
+- **Memory abstraction**: Uniform address space regardless of physical RAM
+- **Efficient allocation**: Share physical pages, allocate on demand
+- **Memory protection**: Read/write/execute permissions per page
+- **Overcommitment**: Allocate more virtual than physical memory
+
+### Address translation
+
+Virtual addresses are translated to physical addresses using page tables:
+
+```
+Virtual Address (64-bit)
+    ↓
+TLB (Translation Lookaside Buffer) - Fast cache
+    ↓ (miss)
+Page Table Walk
+    ↓
+PGD → PUD → PMD → PTE
+    ↓
+Physical Address
+```
+
+### Page table entries
+
+Each entry contains:
+- **Physical page number**: Where data actually resides
+- **Present bit**: Page in memory or swapped out
+- **Dirty bit**: Page modified since loaded
+- **Accessed bit**: Page recently accessed
+- **Permission bits**: Read, write, execute flags
+
+### Memory allocation
+
+```c
+// Example: mmap system call
+void *addr = mmap(NULL, size, 
+                  PROT_READ | PROT_WRITE,
+                  MAP_PRIVATE | MAP_ANONYMOUS,
+                  -1, 0);
+```55:T4c0,## Paging and Page Faults
+
+### Paging mechanism
+
+Linux divides memory into fixed-size pages (typically 4KB) and manages memory at the page granularity rather than byte-level.
+
+### Page sizes
+
+- **Standard pages**: 4KB (most common)
+- **Huge pages**: 2MB (x86_64)
+- **Gigantic pages**: 1GB (x86_64)
+- **Transparent Huge Pages (THP)**: Automatic huge page allocation
+
+### Page faults
+
+A page fault occurs when a process accesses a virtual memory page not currently in physical RAM.
+
+**Minor page fault**:
+- Page in memory but not in page table
+- Fast to resolve
+- Common during lazy allocation
+
+**Major page fault**:
+- Page must be loaded from disk (swap or file)
+- Expensive operation (disk I/O)
+- Causes process to block
+
+### Page fault handling
+
+1. Process accesses unmapped address
+2. CPU generates page fault exception
+3. Kernel page fault handler invoked
+4. Determine fault type (invalid, protection, not present)
+5. Allocate physical page or load from disk
+6. Update page tables
+7. Resume process execution
+
+### Monitoring page faults
+
+```bash
+# System-wide page fault statistics
+vmstat 1
+
+# Per-process page faults
+ps -o min_flt,maj_flt,cmd -p PID
+
+# Detailed memory events
+perf stat -e page-faults command
+```56:T458,## Swap Space and Memory Pressure
+
+### What is swap space?
+
+Swap is disk space used as an extension of RAM, allowing the system to move infrequently used memory pages to disk and free up physical RAM.
+
+### Swap implementations
+
+**Swap partition**:
+- Dedicated disk partition
+- Better performance
+- Fixed size
+
+**Swap file**:
+- Regular file used as swap
+- Flexible sizing
+- Easier to resize
+
+### Creating and managing swap
+
+```bash
+# Create swap file
+sudo dd if=/dev/zero of=/swapfile bs=1G count=4
+sudo chmod 600 /swapfile
+sudo mkswap /swapfile
+sudo swapon /swapfile
+
+# Make permanent
+echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab
+
+# View swap usage
+swapon --show
+free -h
+
+# Adjust swappiness (0-100)
+sudo sysctl vm.swappiness=10
+
+# Clear swap
+sudo swapoff -a
+sudo swapon -a
+```
+
+### Memory pressure
+
+When RAM is low, kernel uses page reclaim:
+- **Anonymous pages**: Swapped to disk
+- **File-backed pages**: Dropped if clean, written if dirty
+- **Slab cache**: Kernel data structures shrunk
+
+### OOM Killer
+
+Out-Of-Memory killer terminates processes when memory is critically low based on oom_score.57:T518,## Memory Caching and Buffers
+
+### Linux caching philosophy
+
+Linux aggressively uses free RAM for caching to improve performance. Cached memory is freed immediately when applications need it.
+
+### Cache types
+
+**Page cache**:
+- Caches file data from disk
+- Speeds up file I/O operations
+- Read-ahead optimization
+- Write-back for dirty pages
+
+**Buffer cache**:
+- Caches disk block metadata
+- File system structures and inodes
+- Directory information
+
+**Slab cache**:
+- Kernel object caching
+- Pre-allocated data structures
+- Reduces allocation overhead
+
+### Understanding memory usage
+
+```bash
+# Detailed memory breakdown
+free -h
+              total    used    free   shared  buff/cache   available
+Mem:           16Gi    4.5Gi   3.2Gi    500Mi        8.3Gi      10.5Gi
+
+# Page cache statistics
+cat /proc/meminfo | grep -i cache
+
+# Drop caches (requires root)
+# 1: pagecache, 2: dentries/inodes, 3: both
+echo 3 | sudo tee /proc/sys/vm/drop_caches
+```
+
+### Cache effectiveness
+
+- **Cache hit**: Data found in cache (fast)
+- **Cache miss**: Data must be read from disk (slow)
+- **Working set**: Frequently accessed data kept in cache
+
+### Performance impact
+
+Cached data can be read orders of magnitude faster:
+- RAM access: ~100ns
+- SSD access: ~100μs (1000x slower)
+- HDD access: ~10ms (100,000x slower)58:T460,## Process Scheduling Introduction
+
+### Process scheduler role
+
+The process scheduler decides which process/thread runs on the CPU at any given moment, ensuring fair resource distribution and system responsiveness.
+
+### Scheduling objectives
+
+- **Fairness**: Equal CPU time for similar priority processes
+- **Responsiveness**: Quick response to user interaction
+- **Throughput**: Maximum work completion
+- **Efficiency**: Minimize context switch overhead
+- **Priority**: Honor process importance levels
+
+### Process states
+
+```
+           fork()
+             ↓
+         NEW/CREATED
+             ↓
+         READY (Runnable)
+         ↗   ↓   ↖
+    RUNNING  ←---→  WAITING (Blocked)
+         ↓              I/O, Event
+     TERMINATED
+```
+
+- **Running**: Executing on CPU
+- **Ready**: Waiting for CPU time
+- **Sleeping**: Waiting for event (interruptible/uninterruptible)
+- **Stopped**: Suspended by signal
+- **Zombie**: Terminated but not reaped
+
+### Viewing process states
+
+```bash
+# Process status
+ps aux
+
+# Real-time process viewer
+top
+htop
+
+# Specific process state
+cat /proc/PID/status | grep State
+```59:T4b6,## Completely Fair Scheduler (CFS)
+
+### What is CFS?
+
+The Completely Fair Scheduler is Linux's default scheduler since 2.6.23, designed to provide fair CPU time to all processes based on their priority.
+
+### CFS core concepts
+
+**Virtual runtime (vruntime)**:
+- Tracks how much CPU time a process has used
+- Weighted by process priority (nice value)
+- Lower vruntime = higher priority for scheduling
+
+**Red-black tree**:
+- Runnable processes organized in balanced tree
+- Sorted by vruntime
+- O(log n) insertion/removal
+- Leftmost node = next process to run
+
+### Scheduling decision
+
+1. Select process with lowest vruntime
+2. Run for time slice (typically 6-24ms)
+3. Update vruntime based on actual runtime
+4. Re-insert into red-black tree
+5. Repeat
+
+### Process priority (nice values)
+
+```bash
+# View process priorities
+ps -el
+
+# Run with lower priority (nice 10)
+nice -n 10 command
+
+# Adjust running process priority
+renice -n 5 -p PID
+
+# Requires privileges for negative nice
+sudo nice -n -10 high_priority_task
+
+# Nice range: -20 (highest) to +19 (lowest)
+```
+
+### Weight calculation
+
+Weight = 1024 / (1.25 ^ nice_value)
+- Nice -20: ~88 times more CPU than nice 0
+- Nice +19: ~1/88 CPU compared to nice 05a:T4c6,## Real-Time Scheduling
+
+### Real-time scheduling policies
+
+Linux provides real-time scheduling policies for time-critical tasks that need guaranteed CPU access.
+
+### Real-time policies
+
+**SCHED_FIFO (First-In-First-Out)**:
+- Highest priority scheduler
+- Runs until completion or yields
+- Priority levels: 1-99 (99 = highest)
+- No time slicing among same priority
+
+**SCHED_RR (Round-Robin)**:
+- Similar to FIFO with time slicing
+- Shares CPU among equal priority tasks
+- Fixed time quantum per process
+- More fair than FIFO
+
+**SCHED_DEADLINE**:
+- Earliest Deadline First (EDF) algorithm
+- Specify runtime, deadline, period
+- Guaranteed scheduling if schedulable
+- Most sophisticated RT policy
+
+### Setting scheduling policies
+
+```bash
+# View process scheduling info
+chrt -p PID
+
+# Run with FIFO policy (priority 50)
+sudo chrt -f 50 ./realtime_app
+
+# Run with RR policy (priority 30)
+sudo chrt -r 30 ./realtime_app
+
+# Change existing process
+sudo chrt -f -p 80 PID
+
+# View all real-time processes
+ps -eo pid,cls,pri,comm | grep -E 'FF|RR'
+```
+
+### Important considerations
+
+- Real-time processes can starve system
+- Use carefully, can freeze system
+- Requires CAP_SYS_NICE capability
+- Test thoroughly before production use5b:T47f,## CPU Affinity and NUMA
+
+### CPU affinity
+
+CPU affinity allows binding processes to specific CPU cores, improving cache efficiency and reducing context switch overhead.
+
+### Setting CPU affinity
+
+```bash
+# Run process on specific CPU cores
+taskset -c 0,1,2 ./my_program
+
+# Run on CPUs 0-3
+taskset -c 0-3 ./my_program
+
+# Set affinity for running process
+taskset -cp 0,1 PID
+
+# View current affinity
+taskset -cp PID
+
+# Using numactl
+numactl --cpunodebind=0 --membind=0 ./program
+```
+
+### Benefits of CPU affinity
+
+- **Cache locality**: Data stays in CPU cache
+- **Predictable performance**: Reduces jitter
+- **Interrupt handling**: Separate CPUs for I/O
+- **Real-time tasks**: Dedicated cores
+
+### NUMA (Non-Uniform Memory Access)
+
+In multi-socket systems, memory access speed depends on CPU-memory proximity.
+
+```bash
+# View NUMA topology
+numactl --hardware
+
+# Check NUMA statistics
+numastat
+
+# Per-process NUMA info
+numastat -p PID
+
+# Bind process to NUMA node
+numactl --cpunodebind=0 --membind=0 program
+```
+
+### NUMA best practices
+
+- Keep memory and CPU on same node
+- Use local memory allocation
+- Consider NUMA when designing multi-threaded apps5c:T461,## Multiprocessing and Multithreading
+
+### Processes vs threads
+
+**Process**:
+- Independent execution unit
+- Separate memory space
+- Heavyweight context switches
+- IPC required for communication
+- Created with fork()
+
+**Thread**:
+- Lightweight execution unit within process
+- Shared memory space
+- Fast context switches
+- Direct memory communication
+- Created with pthread_create() or clone()
+
+### Process creation
+
+```c
+#include <unistd.h>
+#include <sys/types.h>
+
+pid_t pid = fork();
+
+if (pid == 0) {
+    // Child process
+    execl("/bin/ls", "ls", "-l", NULL);
+} else if (pid > 0) {
+    // Parent process
+    wait(NULL); // Wait for child
+} else {
+    // Fork failed
+    perror("fork");
+}
+```
+
+### Thread creation
+
+```c
+#include <pthread.h>
+
+void* thread_function(void* arg) {
+    // Thread code
+    return NULL;
+}
+
+pthread_t thread;
+pthread_create(&thread, NULL, thread_function, NULL);
+pthread_join(thread, NULL);
+```
+
+### Viewing processes and threads
+
+```bash
+# All processes
+ps aux
+
+# Process tree
+pstree
+
+# Threads of a process
+ps -L -p PID
+
+# Thread count
+ps -o nlwp PID
+
+# Detailed thread info
+top -H -p PID
+```5d:T475,## Device Drivers Overview
+
+### What are device drivers?
+
+Device drivers are kernel modules that enable the operating system to communicate with hardware devices, abstracting hardware-specific details.
+
+### Driver types
+
+**Character drivers**:
+- Serial data streams
+- Examples: terminals, serial ports, mice, keyboards
+- Read/write byte by byte
+- No buffering in kernel
+
+**Block drivers**:
+- Random access to data blocks
+- Examples: hard drives, SSDs, USB drives, SD cards
+- Read/write in blocks (512B, 4KB)
+- Buffered and cached by kernel
+
+**Network drivers**:
+- Network interfaces
+- Examples: Ethernet, WiFi, Bluetooth
+- Packet-based communication
+- Asynchronous I/O
+
+### Device files
+
+Located in /dev directory, device files provide user space interface:
+
+```bash
+# List block devices
+ls -l /dev/sd* /dev/nvme*
+
+# List character devices
+ls -l /dev/tty* /dev/input/*
+
+# View device type (b=block, c=character)
+ls -l /dev/sda
+brw-rw---- 1 root disk 8, 0 Feb 16 /dev/sda
+#  ^                    ^  ^
+#  |                    |  |
+# type            major_num minor_num
+
+# Create device file (rarely needed)
+sudo mknod /dev/mydevice c 250 0
+```5e:T4aa,## Hardware Interaction and I/O
+
+### Hardware communication methods
+
+Linux communicates with hardware through several mechanisms:
+
+**Memory-mapped I/O (MMIO)**:
+- Hardware registers mapped to memory addresses
+- Read/write operations like normal memory
+- Common in modern systems
+
+**Port-mapped I/O (PMIO)**:
+- Separate I/O address space
+- Special CPU instructions (IN/OUT on x86)
+- Legacy devices
+
+**Direct Memory Access (DMA)**:
+- Hardware accesses memory without CPU
+- High-speed data transfers
+- Reduces CPU overhead
+
+**Interrupts**:
+- Hardware signals to CPU
+- Asynchronous event notification
+- Efficient for sporadic events
+
+### Interrupt handling
+
+```bash
+# View interrupt statistics
+cat /proc/interrupts
+
+# Monitor interrupt rate
+watch -n1 'cat /proc/interrupts'
+
+# Per-CPU interrupt distribution
+mpstat -I SUM 1
+
+# IRQ affinity (bind to CPUs)
+echo 1 | sudo tee /proc/irq/IRQ_NUM/smp_affinity
+```
+
+### I/O scheduling
+
+Linux provides multiple I/O schedulers for block devices:
+
+```bash
+# View current I/O scheduler
+cat /sys/block/sda/queue/scheduler
+
+# Available schedulers
+# none, mq-deadline, bfq, kyber
+
+# Change scheduler
+echo mq-deadline | sudo tee /sys/block/sda/queue/scheduler
+```5f:T4f2,## udev and Device Management
+
+### What is udev?
+
+udev is the Linux device manager responsible for dynamically creating device nodes, handling hotplug events, and managing device permissions.
+
+### udev responsibilities
+
+- **Dynamic /dev**: Creates device files as hardware is detected
+- **Persistent naming**: Consistent device names across reboots
+- **Permission management**: Sets ownership and permissions
+- **Event handling**: Runs scripts on device events
+- **Symlink creation**: Friendly device names
+
+### udev rules
+
+Rules located in:
+- `/lib/udev/rules.d/` - System rules
+- `/etc/udev/rules.d/` - Custom rules (override system)
+
+Example rule for USB device:
+```
+# /etc/udev/rules.d/99-usb-custom.rules
+SUBSYSTEM=="usb", ATTR{idVendor}=="1234", ATTR{idProduct}=="5678", \
+    SYMLINK+="mydevice", MODE="0666", GROUP="users"
+```
+
+### udev commands
+
+```bash
+# Monitor udev events in real-time
+udevadm monitor
+
+# Trigger udev events
+sudo udevadm trigger
+
+# Query device information
+udevadm info /dev/sda
+
+# Test rule matching
+udevadm test /sys/class/net/eth0
+
+# Reload udev rules
+sudo udevadm control --reload-rules
+```
+
+### Device information
+
+```bash
+# List all block devices
+lsblk
+
+# PCI devices
+lspci -v
+
+# USB devices
+lsusb -v
+
+# Hardware info
+sudo lshw
+```60:T55e,## /proc and /sys Filesystems
+
+### Virtual filesystems
+
+/proc and /sys are virtual filesystems providing interfaces to kernel data structures and hardware information.
+
+### /proc filesystem
+
+Provides process and system information:
+
+```bash
+# Process information
+ls /proc/PID/
+cat /proc/PID/cmdline    # Command line
+cat /proc/PID/status     # Process status
+cat /proc/PID/maps       # Memory mappings
+cat /proc/PID/fd/        # Open file descriptors
+
+# System information
+cat /proc/cpuinfo        # CPU details
+cat /proc/meminfo        # Memory statistics
+cat /proc/uptime         # System uptime
+cat /proc/loadavg        # Load average
+cat /proc/version        # Kernel version
+cat /proc/mounts         # Mounted filesystems
+
+# Kernel parameters
+cat /proc/sys/net/ipv4/ip_forward
+echo 1 > /proc/sys/net/ipv4/ip_forward
+```
+
+### /sys filesystem
+
+Unified device and driver interface:
+
+```bash
+# Block device information
+ls /sys/block/sda/
+cat /sys/block/sda/size
+cat /sys/block/sda/queue/scheduler
+
+# Network interfaces
+ls /sys/class/net/
+cat /sys/class/net/eth0/address
+cat /sys/class/net/eth0/statistics/rx_bytes
+
+# Power management
+cat /sys/class/power_supply/BAT0/capacity
+
+# CPU frequency
+cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor
+```
+
+### Differences
+
+- **/proc**: Process-centric, legacy sysctl interface
+- **/sys**: Structured device/driver hierarchy61:T41c,## Boot Process - BIOS to Kernel
+
+### Linux boot sequence
+
+The boot process involves several stages from power-on to running system.
+
+### Boot stages overview
+
+```
+Power On
+    ↓
+BIOS/UEFI (Firmware)
+    ↓
+Bootloader (GRUB2)
+    ↓
+Kernel Loading
+    ↓
+initramfs
+    ↓
+Init System (systemd)
+    ↓
+User Space
+```
+
+### Stage 1: BIOS/UEFI
+
+**BIOS (Legacy)**:
+- Power-On Self Test (POST)
+- Initialize hardware
+- Load MBR (Master Boot Record) from disk
+- Execute bootloader from MBR (512 bytes)
+
+**UEFI (Modern)**:
+- More features than BIOS
+- Secure Boot capability
+- Loads bootloader from EFI System Partition (ESP)
+- Supports larger disks (GPT)
+
+### Stage 2: Bootloader (GRUB2)
+
+GRUB (GRand Unified Bootloader) responsibilities:
+- Display boot menu
+- Load kernel image into memory
+- Pass boot parameters to kernel
+- Load initial RAM disk (initramfs/initrd)
+
+```bash
+# View GRUB configuration
+cat /boot/grub/grub.cfg
+
+# Edit GRUB defaults
+sudo nano /etc/default/grub
+sudo update-grub
+
+# Common boot parameters
+quiet splash acpi=off nomodeset
+```62:T515,## Boot Process - Kernel and initramfs
+
+### Stage 3: Kernel initialization
+
+After bootloader loads kernel into memory:
+
+1. **Decompress kernel**: Kernel is compressed (bzImage)
+2. **CPU initialization**: Set up CPU mode, memory
+3. **Memory setup**: Initialize memory management
+4. **Interrupt handlers**: Set up interrupt descriptor table
+5. **Device detection**: Probe for hardware
+6. **Mount root**: Temporary root filesystem
+
+### Kernel boot messages
+
+```bash
+# View kernel boot messages
+dmesg | less
+
+# Boot log since last boot
+journalctl -b
+
+# Kernel ring buffer
+cat /proc/kmsg
+
+# Boot time
+systemd-analyze
+
+# Critical path analysis
+systemd-analyze critical-chain
+```
+
+### Stage 4: initramfs
+
+Initial RAM filesystem provides:
+- **Minimal root filesystem**: Temporary environment
+- **Essential drivers**: Storage, filesystem modules
+- **Device detection**: Find root partition
+- **Root mounting**: Mount actual root filesystem
+- **Pivot root**: Switch to real root
+
+```bash
+# List initramfs contents
+lsinitramfs /boot/initrd.img-$(uname -r)
+
+# Rebuild initramfs
+sudo update-initramfs -u
+
+# Create new initramfs
+sudo mkinitramfs -o /boot/initrd.img-$(uname -r)
+```
+
+### Kernel command line
+
+```bash
+# View boot parameters
+cat /proc/cmdline
+
+# Example parameters
+# root=/dev/sda1 ro quiet splash
+```63:T58b,## systemd - System and Service Manager
+
+### What is systemd?
+
+systemd is the modern init system and service manager for Linux, responsible for bootstrapping user space and managing system services.
+
+### systemd responsibilities
+
+- **Process 1 (init)**: First user space process
+- **Service management**: Start, stop, restart services
+- **Dependency resolution**: Manage service dependencies
+- **Parallel startup**: Speed up boot process
+- **Socket activation**: On-demand service starting
+- **Device management**: Integrate with udev
+- **Logging**: Centralized logging (journald)
+
+### systemd concepts
+
+**Units**: Configuration objects
+- **Service units** (.service): Daemons and processes
+- **Target units** (.target): Groups of units
+- **Mount units** (.mount): Filesystem mounts
+- **Socket units** (.socket): IPC sockets
+- **Timer units** (.timer): Scheduled tasks
+
+**Targets**: System states
+- `multi-user.target`: Multi-user text mode
+- `graphical.target`: Graphical interface
+- `rescue.target`: Single-user recovery mode
+- `emergency.target`: Minimal emergency mode
+
+### Basic systemd commands
+
+```bash
+# Service management
+systemctl start service_name
+systemctl stop service_name
+systemctl restart service_name
+systemctl status service_name
+
+# Enable/disable services
+systemctl enable service_name   # Start at boot
+systemctl disable service_name
+
+# List units
+systemctl list-units
+systemctl list-unit-files
+```64:T4f0,## System Initialization and Services
+
+### systemd boot targets
+
+Boot targets define system states and dependencies:
+
+```bash
+# View default target
+systemctl get-default
+
+# Set default target
+sudo systemctl set-default multi-user.target
+sudo systemctl set-default graphical.target
+
+# Switch to target
+sudo systemctl isolate rescue.target
+
+# List active target
+systemctl list-units --type=target
+```
+
+### Service unit files
+
+Located in:
+- `/lib/systemd/system/` - System packages
+- `/etc/systemd/system/` - Local customizations
+
+Example service file:
+```ini
+[Unit]
+Description=My Application
+After=network.target
+
+[Service]
+Type=simple
+User=myuser
+ExecStart=/usr/bin/myapp
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
+```
+
+### Creating custom service
+
+```bash
+# Create service file
+sudo nano /etc/systemd/system/myapp.service
+
+# Reload systemd
+sudo systemctl daemon-reload
+
+# Enable and start
+sudo systemctl enable myapp
+sudo systemctl start myapp
+
+# Check status
+systemctl status myapp
+
+# View logs
+journalctl -u myapp -f
+```
+
+### System analysis
+
+```bash
+# Boot time analysis
+systemd-analyze
+systemd-analyze blame
+systemd-analyze critical-chain
+
+# List failed services
+systemctl --failed
+
+# Dependency tree
+systemctl list-dependencies
+```14:["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"LearningResource\",\"@id\":\"https://learn.procoder.work/courses/linux-fundamentals/01-introduction/\",\"name\":\"Introduction to Linux\",\"description\":\"Comprehensive foundation of Linux, its history, distributions, and core concepts for beginners\",\"timeRequired\":\"PT180M\",\"inLanguage\":\"en\",\"isPartOf\":{\"@type\":\"Course\",\"@id\":\"https://learn.procoder.work/courses/linux-fundamentals/\",\"name\":\"Linux Fundamentals\"},\"provider\":{\"@id\":\"https://learn.procoder.work/#organization\"}}"}}],["$","$L30",null,{"courses":[{"slug":"nextjs-foundations","manifest":{"title":"Next.js App Router Foundations","description":"Build reliable, server-first web applications with the Next.js App Router.","order":1,"icon":"Layers","prerequisites":["JavaScript fundamentals","Basic React components"]},"lessons":[{"slug":"01-routing","title":"Routing and Route Boundaries","summary":"Understand how folders, layouts, pages, and dynamic segments become application routes.","duration":12,"order":1},{"slug":"02-server-and-client","title":"Server and Client Boundaries","summary":"Choose where rendering, interactivity, secrets, and effects belong.","duration":15,"order":2},{"slug":"03-caching","title":"Rendering and Caching","summary":"Align static generation, dynamic rendering, and caching with the product's update needs.","duration":14,"order":3}]},{"slug":"typescript-patterns","manifest":{"title":"Practical TypeScript Patterns","description":"Model application behavior with safe interfaces, discriminated unions, and dependency boundaries.","order":2,"icon":"Braces","prerequisites":["JavaScript fundamentals"]},"lessons":[{"slug":"01-domain-models","title":"Domain Models","summary":"Represent valid application states with TypeScript types instead of scattered booleans.","duration":11,"order":1},{"slug":"02-dependency-boundaries","title":"Dependency Boundaries","summary":"Depend on stable contracts so infrastructure can change without rewriting the learner experience.","duration":13,"order":2},{"slug":"03-error-handling","title":"Explicit Error Handling","summary":"Turn malformed or missing content into observable, typed outcomes.","duration":10,"order":3}]},{"slug":"computer-networks","manifest":{"title":"Computer Networks","description":"Comprehensive course covering networking fundamentals, protocols, security, and modern technologies","order":3,"icon":"Network","prerequisites":["Basic understanding of computers and operating systems","Familiarity with internet usage","Basic mathematics and logical thinking"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Computer Networks","summary":"Comprehensive foundation of computer networking fundamentals for college students","duration":180,"order":1},{"slug":"02-osi-model","title":"OSI Reference Model","summary":"Comprehensive deep dive into the 7-layer OSI model with detailed protocols, examples, and practical applications","duration":240,"order":2},{"slug":"03-tcp-ip","title":"TCP/IP Protocol Suite","summary":"In-depth study of TCP/IP stack, addressing, routing, transport protocols, and application layer protocols","duration":300,"order":3},{"slug":"04-network-devices","title":"Network Devices and Infrastructure","summary":"Comprehensive study of hubs, switches, routers, firewalls, load balancers, and modern network appliances","duration":240,"order":4},{"slug":"05-routing-protocols","title":"Routing Protocols","summary":"Detailed coverage of RIP, OSPF, BGP, static routing, dynamic routing, and routing algorithms","duration":270,"order":5},{"slug":"06-network-security","title":"Network Security","summary":"Extensive coverage of threats, vulnerabilities, encryption, firewalls, VPNs, IDS/IPS, and security best practices","duration":300,"order":6},{"slug":"07-troubleshooting","title":"Network Troubleshooting","summary":"Comprehensive guide to diagnostic tools, methodology, common issues, performance optimization, and maintenance","duration":240,"order":7},{"slug":"08-advanced-topics","title":"Advanced Networking Topics","summary":"In-depth coverage of SDN, cloud networking, virtualization, QoS, and emerging technologies","duration":300,"order":8}]},{"slug":"linux-fundamentals","manifest":{"title":"Linux Fundamentals","description":"Comprehensive course covering Linux operating system fundamentals, command-line, system administration, and shell scripting","order":4,"icon":"Terminal","prerequisites":["Basic computer literacy","Understanding of operating system concepts","Willingness to learn command-line interface"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Linux","summary":"Comprehensive foundation of Linux, its history, distributions, and core concepts for beginners","duration":180,"order":1},{"slug":"02-linux-architecture","title":"Linux System Architecture","summary":"Deep dive into Linux kernel, system components, boot process, and system structure","duration":240,"order":2},{"slug":"03-file-system","title":"Linux File System","summary":"In-depth study of file system hierarchy, file types, permissions, and file management","duration":300,"order":3},{"slug":"04-command-line","title":"Command Line Essentials","summary":"Comprehensive guide to bash shell, essential commands, text processing, and command-line utilities","duration":300,"order":4},{"slug":"05-user-management","title":"User and Group Management","summary":"Detailed coverage of user accounts, groups, permissions, sudo, and access control","duration":240,"order":5},{"slug":"06-package-management","title":"Package Management","summary":"Extensive coverage of package managers (apt, yum, dnf), repositories, and software installation","duration":240,"order":6},{"slug":"07-shell-scripting","title":"Shell Scripting","summary":"Comprehensive guide to bash scripting, automation, variables, loops, and functions","duration":270,"order":7},{"slug":"08-system-administration","title":"System Administration","summary":"In-depth coverage of processes, services, monitoring, logging, and system maintenance","duration":300,"order":8}]},{"slug":"cloud-computing","manifest":{"title":"Cloud Computing","description":"Comprehensive course covering cloud computing fundamentals, service models, architecture, security, and major cloud platforms","order":5,"icon":"Cloud","prerequisites":["Basic understanding of computer networks","Familiarity with operating systems","Basic programming knowledge helpful but not required","Understanding of web technologies"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Cloud Computing","summary":"Comprehensive foundation of cloud computing concepts, history, characteristics, and benefits","duration":180,"order":1},{"slug":"02-cloud-service-models","title":"Cloud Service Models","summary":"In-depth study of IaaS, PaaS, SaaS, and emerging service models with real-world examples","duration":240,"order":2},{"slug":"03-cloud-deployment-models","title":"Cloud Deployment Models","summary":"Detailed coverage of public, private, hybrid, and multi-cloud deployment strategies","duration":240,"order":3},{"slug":"04-virtualization","title":"Virtualization Technologies","summary":"Comprehensive study of hypervisors, containers, virtual machines, and virtualization platforms","duration":300,"order":4},{"slug":"05-cloud-storage","title":"Cloud Storage Solutions","summary":"Extensive coverage of object storage, block storage, file storage, databases, and data management","duration":270,"order":5},{"slug":"06-cloud-security","title":"Cloud Security and Compliance","summary":"In-depth coverage of security models, encryption, identity management, compliance, and best practices","duration":300,"order":6},{"slug":"07-cloud-providers","title":"Major Cloud Providers","summary":"Comprehensive overview of AWS, Azure, GCP, and their core services and architectures","duration":360,"order":7},{"slug":"08-advanced-topics","title":"Advanced Cloud Topics","summary":"Serverless computing, cloud-native applications, microservices, DevOps, and emerging trends","duration":300,"order":8}]}],"course":{"slug":"linux-fundamentals","manifest":{"title":"Linux Fundamentals","description":"Comprehensive course covering Linux operating system fundamentals, command-line, system administration, and shell scripting","order":4,"icon":"Terminal","prerequisites":["Basic computer literacy","Understanding of operating system concepts","Willingness to learn command-line interface"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Linux","summary":"Comprehensive foundation of Linux, its history, distributions, and core concepts for beginners","duration":180,"order":1},{"slug":"02-linux-architecture","title":"Linux System Architecture","summary":"Deep dive into Linux kernel, system components, boot process, and system structure","duration":240,"order":2},{"slug":"03-file-system","title":"Linux File System","summary":"In-depth study of file system hierarchy, file types, permissions, and file management","duration":300,"order":3},{"slug":"04-command-line","title":"Command Line Essentials","summary":"Comprehensive guide to bash shell, essential commands, text processing, and command-line utilities","duration":300,"order":4},{"slug":"05-user-management","title":"User and Group Management","summary":"Detailed coverage of user accounts, groups, permissions, sudo, and access control","duration":240,"order":5},{"slug":"06-package-management","title":"Package Management","summary":"Extensive coverage of package managers (apt, yum, dnf), repositories, and software installation","duration":240,"order":6},{"slug":"07-shell-scripting","title":"Shell Scripting","summary":"Comprehensive guide to bash scripting, automation, variables, loops, and functions","duration":270,"order":7},{"slug":"08-system-administration","title":"System Administration","summary":"In-depth coverage of processes, services, monitoring, logging, and system maintenance","duration":300,"order":8}]},"lesson":{"slug":"01-introduction","courseSlug":"linux-fundamentals","title":"Introduction to Linux","summary":"Comprehensive foundation of Linux, its history, distributions, and core concepts for beginners","duration":180,"order":1,"markdown":"$31","slides":[{"id":"1-introduction-to-linux","title":"Introduction to Linux","markdown":"# Introduction to Linux","type":"concept"},{"id":"2-what-is-linux","title":"What is Linux?","markdown":"$32","type":"concept"},{"id":"3-history-of-linux","title":"History of Linux","markdown":"## History of Linux\n\n### The Beginning (1991)\n\nLinus Torvalds, a Finnish computer science student, created Linux as a hobby project to develop a free Unix-like kernel for his personal computer.\n\n### Key Milestones\n\n- **1991**: Linux 0.01 released (10,000 lines of code)\n- **1992**: Linux adopted GPL license\n- **1994**: Linux 1.0 released\n- **1996**: Tux the penguin becomes official mascot\n- **2000s**: Enterprise adoption grows rapidly\n- **Today**: Powers billions of devices worldwide\n\n### The GNU Connection\n\nLinux kernel combined with GNU Project tools created a complete free operating system:\n- **GNU**: Utilities, compilers, libraries\n- **Linux**: Kernel\n- **Result**: GNU/Linux operating system\n\n### Modern Impact\n\n- **Servers**: 90%+ of internet servers\n- **Mobile**: Android is Linux-based\n- **Cloud**: AWS, Azure, Google Cloud\n- **Embedded**: IoT devices, routers, smart TVs","type":"concept"},{"id":"4-linux-distributions","title":"Linux Distributions","markdown":"## Linux Distributions\n\n### What is a Distribution?\n\nA Linux distribution (distro) is a complete operating system built on the Linux kernel, bundled with software packages, package manager, and installation system.\n\n### Major Distribution Families\n\n### Debian-based\n- **Ubuntu**: User-friendly, popular for desktops and servers\n- **Debian**: Stable, community-driven\n- **Linux Mint**: Desktop-focused, beginner-friendly\n- **Kali Linux**: Security testing and penetration testing\n\n### Red Hat-based\n- **RHEL**: Enterprise-grade commercial distribution\n- **Fedora**: Cutting-edge, community version\n- **CentOS**: Free enterprise alternative (now CentOS Stream)\n- **Rocky Linux**: Community-driven RHEL clone\n\n### Independent\n- **Arch Linux**: Minimalist, rolling release\n- **openSUSE**: Professional and community versions\n- **Slackware**: Oldest surviving distribution\n\n### Choosing a Distribution\n\nConsider: purpose, support, package management, community, stability vs. latest features","type":"concept"},{"id":"5-open-source-philosophy","title":"Open Source Philosophy","markdown":"## Open Source Philosophy\n\n### Core Principles\n\nOpen source software grants users the freedom to:\n- **Use**: Run the program for any purpose\n- **Study**: Access and examine source code\n- **Modify**: Change the software to suit needs\n- **Share**: Distribute copies and modifications\n\n### Licensing\n\n### GPL (GNU General Public License)\n- Most common for Linux software\n- Requires derivative works to be open source\n- \"Copyleft\" licensing model\n\n### Other Common Licenses\n- **MIT**: Permissive, minimal restrictions\n- **Apache**: Permissive with patent protection\n- **BSD**: Simple, permissive license\n\n### Community Benefits\n\n- **Collaboration**: Global developers contribute\n- **Transparency**: Code is auditable for security\n- **Innovation**: Rapid development and improvement\n- **No Vendor Lock-in**: Freedom to choose and switch\n\n### Business Models\n\nOrganizations profit through: support services, training, certification, enterprise features, cloud hosting","type":"concept"},{"id":"6-linux-vs-other-operating-systems","title":"Linux vs Other Operating Systems","markdown":"## Linux vs Other Operating Systems\n\n### Linux vs Windows\n\n| Feature | Linux | Windows |\n|---------|-------|---------|\n| **Cost** | Free | Paid licensing |\n| **Source Code** | Open source | Proprietary |\n| **Security** | Generally more secure | More malware targets |\n| **Customization** | Highly customizable | Limited customization |\n| **Software** | Package managers | .exe installers |\n| **Gaming** | Improving (Proton/Steam) | Native gaming support |\n\n### Linux vs macOS\n\n| Feature | Linux | macOS |\n|---------|-------|-------|\n| **Hardware** | Runs on any hardware | Apple hardware only |\n| **Cost** | Free | Bundled with hardware |\n| **Customization** | Unlimited | Limited |\n| **Terminal** | Native strength | Unix-based, similar |\n\n### Use Cases\n\n- **Linux**: Servers, development, embedded systems, privacy-focused\n- **Windows**: Gaming, enterprise software, Office suite\n- **macOS**: Creative work, Apple ecosystem integration","type":"comparison"},{"id":"7-desktop-environments","title":"Desktop Environments","markdown":"## Desktop Environments\n\n### What is a Desktop Environment?\n\nA desktop environment (DE) is a graphical user interface that provides a complete user experience with windows, icons, panels, and applications.\n\n### Popular Desktop Environments\n\n### GNOME\n- Modern, clean design\n- Used by Ubuntu, Fedora\n- Resource-intensive\n- Extension support\n\n### KDE Plasma\n- Highly customizable\n- Feature-rich\n- Windows-like feel\n- Used by Kubuntu, openSUSE\n\n### XFCE\n- Lightweight\n- Traditional desktop\n- Good for older hardware\n- Used by Xubuntu\n\n### Other Options\n- **Cinnamon**: Linux Mint default, traditional layout\n- **MATE**: GNOME 2 fork, lightweight\n- **LXQt**: Ultra-lightweight Qt-based\n- **i3/Sway**: Tiling window managers for power users\n\n### Choosing a DE\n\nConsider: system resources, workflow preferences, aesthetics, customization needs","type":"concept"},{"id":"8-installation-methods","title":"Installation Methods","markdown":"$33","type":"concept"},{"id":"9-system-requirements","title":"System Requirements","markdown":"## System Requirements\n\n### Minimum Requirements\n\n### Ultra-Lightweight Distributions\n- **CPU**: 1 GHz single-core\n- **RAM**: 512 MB\n- **Storage**: 5 GB\n- **Examples**: Puppy Linux, Tiny Core Linux\n\n### Lightweight Distributions\n- **CPU**: 1 GHz dual-core\n- **RAM**: 1-2 GB\n- **Storage**: 10 GB\n- **Examples**: Lubuntu, Xubuntu, Linux Mint XFCE\n\n### Standard Desktop Distributions\n- **CPU**: 2 GHz dual-core or better\n- **RAM**: 4 GB (8 GB recommended)\n- **Storage**: 20-25 GB\n- **Examples**: Ubuntu, Fedora, openSUSE\n\n### Recommended Specifications\n\nFor comfortable modern usage:\n- **CPU**: Intel i5/AMD Ryzen 5 or better\n- **RAM**: 8-16 GB\n- **Storage**: 50+ GB SSD\n- **Graphics**: Integrated or dedicated GPU\n\n### Hardware Compatibility\n\nLinux supports vast hardware, but check:\n- WiFi chipsets (some require proprietary drivers)\n- Graphics cards (NVIDIA may need additional drivers)\n- Fingerprint readers and special laptop features","type":"concept"},{"id":"10-getting-help-and-documentation","title":"Getting Help and Documentation","markdown":"## Getting Help and Documentation\n\n### Built-in Documentation\n\n### Man Pages (Manual Pages)\n```bash\nman command_name\nman ls\nman mkdir\n```\n\n### Info Pages\n```bash\ninfo command_name\n```\n\n### Help Option\n```bash\ncommand_name --help\nls --help\n```\n\n### Documentation Directories\n```bash\n/usr/share/doc/\n/usr/share/man/\n```\n\n### Online Resources\n\n### Official Documentation\n- Distribution-specific docs (Ubuntu, Fedora, Arch Wiki)\n- Project websites and wikis\n\n### Community Forums\n- StackOverflow\n- Unix & Linux Stack Exchange\n- Distribution forums (Ubuntu Forums, Fedora Discussion)\n\n### Learning Platforms\n- Linux Journey\n- The Linux Documentation Project\n- DigitalOcean Tutorials\n\n### Getting Community Help\n\n- Be specific about your problem\n- Include error messages\n- Mention your distribution and version\n- Show what you've tried\n- Be patient and respectful","type":"code-walkthrough"},{"id":"11-the-linux-philosophy","title":"The Linux Philosophy","markdown":"$34","type":"code-walkthrough"},{"id":"12-command-line-interface-basics","title":"Command Line Interface Basics","markdown":"$35","type":"code-walkthrough"},{"id":"13-linux-directory-structure","title":"Linux Directory Structure","markdown":"$36","type":"concept"},{"id":"14-root-vs-regular-users","title":"Root vs Regular Users","markdown":"$37","type":"code-walkthrough"},{"id":"15-file-permissions-introduction","title":"File Permissions Introduction","markdown":"$38","type":"code-walkthrough"},{"id":"16-package-management-concept","title":"Package Management Concept","markdown":"$39","type":"concept"},{"id":"17-process-management-basics","title":"Process Management Basics","markdown":"$3a","type":"code-walkthrough"},{"id":"18-text-editors-overview","title":"Text Editors Overview","markdown":"$3b","type":"code-walkthrough"},{"id":"19-linux-in-the-real-world","title":"Linux in the Real World","markdown":"$3c","type":"concept"},{"id":"20-linux-security-model","title":"Linux Security Model","markdown":"$3d","type":"concept"},{"id":"21-the-linux-kernel","title":"The Linux Kernel","markdown":"$3e","type":"concept"},{"id":"22-system-boot-process","title":"System Boot Process","markdown":"## System Boot Process\n\n### Boot Sequence Overview\n\nUnderstanding how Linux starts helps troubleshoot boot issues.\n\n### Boot Stages\n\n### 1. BIOS/UEFI\n- Power-on self-test (POST)\n- Initialize hardware\n- Load boot loader from disk\n\n### 2. Boot Loader (GRUB)\n- GRUB (Grand Unified Bootloader) is most common\n- Displays boot menu\n- Loads Linux kernel into memory\n- Passes kernel parameters\n\n### 3. Kernel Initialization\n- Decompresses itself\n- Initializes hardware\n- Mounts initial RAM filesystem (initramfs)\n- Starts init system\n\n### 4. Init System (systemd)\n- First process (PID 1)\n- Starts system services\n- Mounts filesystems\n- Configures network\n- Reaches target state (multi-user, graphical)\n\n### 5. Login\n- Display manager (graphical) or getty (text)\n- User authentication\n- Start user session\n\n### Boot Targets/Runlevels\n\n- **multi-user.target**: Text mode, full system\n- **graphical.target**: GUI desktop\n- **rescue.target**: Single-user maintenance mode\n- **emergency.target**: Minimal emergency shell","type":"concept"},{"id":"23-system-services-and-daemons","title":"System Services and Daemons","markdown":"$3f","type":"code-walkthrough"},{"id":"24-logging-and-troubleshooting","title":"Logging and Troubleshooting","markdown":"$40","type":"code-walkthrough"},{"id":"25-networking-basics","title":"Networking Basics","markdown":"## Networking Basics\n\n### Network Configuration\n\nLinux provides various tools for network management.\n\n### Viewing Network Information\n\n### IP Address\n```bash\n# Modern command\nip addr show\nip a\n\n# Older command (still common)\nifconfig\n```\n\n### Network Interfaces\n- **lo**: Loopback (127.0.0.1)\n- **eth0/ens33**: Ethernet\n- **wlan0/wlp3s0**: WiFi\n\n### Routing Table\n```bash\nip route show\nroute -n\n```\n\n### DNS Configuration\n```bash\n# View DNS servers\ncat /etc/resolv.conf\n\n# Test DNS resolution\nnslookup example.com\ndig example.com\n```\n\n### Network Testing\n\n### Connectivity\n```bash\n# Test reachability\nping google.com\nping -c 4 8.8.8.8\n\n# Trace route\ntraceroute google.com\nmtr google.com  # Better traceroute\n```\n\n### Port Testing\n```bash\n# Check open ports\nnetstat -tulpn\nss -tulpn\n\n# Test specific port\ntelnet example.com 80\nnc -zv example.com 80\n```\n\n### Network Managers\n\n- **NetworkManager**: Desktop and laptop default\n- **systemd-networkd**: Server and minimal systems\n- **netplan**: Ubuntu configuration abstraction","type":"code-walkthrough"},{"id":"26-remote-access-with-ssh","title":"Remote Access with SSH","markdown":"$41","type":"code-walkthrough"},{"id":"27-essential-linux-commands","title":"Essential Linux Commands","markdown":"$42","type":"code-walkthrough"},{"id":"28-working-with-archives","title":"Working with Archives","markdown":"$43","type":"code-walkthrough"},{"id":"29-environment-variables","title":"Environment Variables","markdown":"$44","type":"code-walkthrough"},{"id":"30-getting-system-information","title":"Getting System Information","markdown":"$45","type":"code-walkthrough"},{"id":"31-next-steps-in-your-linux-journey","title":"Next Steps in Your Linux Journey","markdown":"$46","type":"concept"}]},"nextLesson":{"slug":"02-linux-architecture","courseSlug":"linux-fundamentals","title":"Linux System Architecture","summary":"Deep dive into Linux kernel, system components, boot process, and system structure","duration":240,"order":2,"markdown":"$47","slides":[{"id":"1-linux-system-architecture","title":"Linux System Architecture","markdown":"# Linux System Architecture","type":"concept"},{"id":"2-introduction-to-linux-architecture","title":"Introduction to Linux Architecture","markdown":"$48","type":"concept"},{"id":"3-the-linux-kernel-overview","title":"The Linux Kernel Overview","markdown":"$49","type":"code-walkthrough"},{"id":"4-kernel-space-vs-user-space","title":"Kernel Space vs User Space","markdown":"$4a","type":"code-walkthrough"},{"id":"5-kernel-components-overview","title":"Kernel Components Overview","markdown":"## Kernel Components Overview\n\n### Major kernel subsystems\n\nThe Linux kernel consists of several interconnected subsystems, each responsible for specific functionality.\n\n### Process scheduler\n\n- Decides which process runs when\n- Implements various scheduling algorithms (CFS, real-time)\n- Manages CPU time allocation\n- Handles process priorities and nice values\n\n### Memory manager\n\n- Virtual memory management\n- Page allocation and deallocation\n- Swap space management\n- Memory mapping and protection\n\n### Virtual File System (VFS)\n\n- Abstraction layer for different file systems\n- Provides common interface for file operations\n- Supports ext4, XFS, Btrfs, FAT, NTFS, and more\n- Manages inodes, dentries, and file descriptors\n\n### Network subsystem\n\n- Protocol stack implementation (TCP/IP)\n- Socket interface\n- Network device drivers\n- Packet filtering and routing\n\n### Inter-Process Communication (IPC)\n\n- Signals, pipes, message queues\n- Shared memory\n- Semaphores\n- Unix domain sockets","type":"concept"},{"id":"6-loadable-kernel-modules-lkm","title":"Loadable Kernel Modules (LKM)","markdown":"$4b","type":"architecture"},{"id":"7-kernel-source-code-structure","title":"Kernel Source Code Structure","markdown":"$4c","type":"code-walkthrough"},{"id":"8-kernel-configuration-and-compilation","title":"Kernel Configuration and Compilation","markdown":"$4d","type":"architecture"},{"id":"9-kernel-parameters-and-tuning","title":"Kernel Parameters and Tuning","markdown":"$4e","type":"code-walkthrough"},{"id":"10-system-calls-introduction","title":"System Calls Introduction","markdown":"$4f","type":"code-walkthrough"},{"id":"11-system-call-mechanism","title":"System Call Mechanism","markdown":"$50","type":"code-walkthrough"},{"id":"12-common-system-calls","title":"Common System Calls","markdown":"$51","type":"code-walkthrough"},{"id":"13-virtual-system-calls-and-performance","title":"Virtual System Calls and Performance","markdown":"$52","type":"code-walkthrough"},{"id":"14-memory-management-overview","title":"Memory Management Overview","markdown":"$53","type":"code-walkthrough"},{"id":"15-virtual-memory-and-address-translation","title":"Virtual Memory and Address Translation","markdown":"$54","type":"code-walkthrough"},{"id":"16-paging-and-page-faults","title":"Paging and Page Faults","markdown":"$55","type":"code-walkthrough"},{"id":"17-swap-space-and-memory-pressure","title":"Swap Space and Memory Pressure","markdown":"$56","type":"code-walkthrough"},{"id":"18-memory-caching-and-buffers","title":"Memory Caching and Buffers","markdown":"$57","type":"code-walkthrough"},{"id":"19-process-scheduling-introduction","title":"Process Scheduling Introduction","markdown":"$58","type":"code-walkthrough"},{"id":"20-completely-fair-scheduler-cfs","title":"Completely Fair Scheduler (CFS)","markdown":"$59","type":"code-walkthrough"},{"id":"21-real-time-scheduling","title":"Real-Time Scheduling","markdown":"$5a","type":"code-walkthrough"},{"id":"22-cpu-affinity-and-numa","title":"CPU Affinity and NUMA","markdown":"$5b","type":"code-walkthrough"},{"id":"23-multiprocessing-and-multithreading","title":"Multiprocessing and Multithreading","markdown":"$5c","type":"code-walkthrough"},{"id":"24-device-drivers-overview","title":"Device Drivers Overview","markdown":"$5d","type":"code-walkthrough"},{"id":"25-hardware-interaction-and-io","title":"Hardware Interaction and I/O","markdown":"$5e","type":"code-walkthrough"},{"id":"26-udev-and-device-management","title":"udev and Device Management","markdown":"$5f","type":"code-walkthrough"},{"id":"27-proc-and-sys-filesystems","title":"/proc and /sys Filesystems","markdown":"$60","type":"code-walkthrough"},{"id":"28-boot-process-bios-to-kernel","title":"Boot Process - BIOS to Kernel","markdown":"$61","type":"code-walkthrough"},{"id":"29-boot-process-kernel-and-initramfs","title":"Boot Process - Kernel and initramfs","markdown":"$62","type":"code-walkthrough"},{"id":"30-systemd-system-and-service-manager","title":"systemd - System and Service Manager","markdown":"$63","type":"architecture"},{"id":"31-system-initialization-and-services","title":"System Initialization and Services","markdown":"$64","type":"architecture"}]}}]],["$L65","$L66","$L67"],"$L68"]}]
+1b:["$","meta","1",{"name":"description","content":"Comprehensive foundation of Linux, its history, distributions, and core concepts for beginners"}]
+1c:["$","meta","2",{"name":"robots","content":"index, follow"}]
+1d:["$","meta","3",{"name":"content-signal","content":"search=yes, ai-input=yes, ai-train=no"}]
+1e:["$","link","4",{"rel":"canonical","href":"https://learn.procoder.work/courses/linux-fundamentals/01-introduction/"}]
+1f:["$","meta","5",{"property":"og:title","content":"Introduction to Linux"}]
+20:["$","meta","6",{"property":"og:description","content":"Comprehensive foundation of Linux, its history, distributions, and core concepts for beginners"}]
+21:["$","meta","7",{"property":"og:url","content":"https://learn.procoder.work/courses/linux-fundamentals/01-introduction/"}]
+22:["$","meta","8",{"property":"og:type","content":"article"}]
+23:["$","meta","9",{"name":"twitter:card","content":"summary"}]
+24:["$","meta","10",{"name":"twitter:title","content":"ProCoder Learning"}]
+25:["$","meta","11",{"name":"twitter:description","content":"Open technical courses with accessible reading mode, animated slide decks, code examples, and Mermaid diagrams."}]
+26:["$","link","12",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}]
+27:["$","$L69","13",{}]
+28:null
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+6a:I[897367,["$2","$3"],"OutletBoundary"]
+a:300
+65:["$","script","script-0",{"src":"/_next/static/chunks/3-y0-gxjgupsp.js","async":true}]
+66:["$","script","script-1",{"src":"/_next/static/chunks/1eer-mvfokpjj.js","async":true}]
+67:["$","script","script-2",{"src":"/_next/static/chunks/3nxwyvuegl92d.js","async":true}]
+68:["$","$L6a",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@6b"}]}]
+2b:true
+a:C
+6b:null
+12:"$undefined"
+f:"$undefined"
+c:"$undefined"
+9:"$undefined"
+2a:"$undefined"
+15:"$undefined"

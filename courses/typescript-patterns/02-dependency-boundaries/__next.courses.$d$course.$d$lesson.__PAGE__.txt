@@ -1,0 +1,140 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/30-bamu4stf9q.js"
+3:"/_next/static/chunks/1ssbycq58uyzm.js"
+4:I[582102,["$2","$3"],"ThemeProvider"]
+5:I[91976,["$2","$3"],"Navbar"]
+6:I[339756,["$2","$3"],"default"]
+7:I[837457,["$2","$3"],"default"]
+8:I[522016,["$2","$3"],""]
+16:"ViewportBoundary"
+17:I[897367,["$2","$3"],"$16"]
+18:"MetadataBoundary"
+19:I[897367,["$2","$3"],"$18"]
+1a:"$Sreact.suspense"
+:HL["/_next/static/chunks/3sqot0dzufsyk.css","style"]
+a:X
+d:X
+d:C
+13:[["children",{"s":"__PAGE__","h":160,"d":{"r":"$L14","p":"$@15","v":null,"s":"$a"}}]]
+10:[["children",{"s":{"n":"lesson","t":"d","k":"02-dependency-boundaries","s":[]},"h":96,"d":{"r":"$L11","p":"$@12","v":"$d","s":"$a"},"c":"$Q13"}]]
+e:[["children",{"s":{"n":"course","t":"d","k":"typescript-patterns","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@f","v":"$d","s":"$a"},"c":"$Q10"}]]
+b:[["children",{"s":"courses","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@c","v":"$d","s":"$a"},"c":"$Qe"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3sqot0dzufsyk.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/30-bamu4stf9q.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/1ssbycq58uyzm.js","async":true}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"className":"T19VSG_variable _8Li5zG_variable antialiased","children":["$","$L4",null,{"attribute":"class","defaultTheme":"system","enableSystem":true,"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://learn.procoder.work/#organization\",\"name\":\"ProCoder Learning\",\"url\":\"https://learn.procoder.work\",\"email\":\"info@procoder.work\",\"sameAs\":[\"https://github.com/ak-procoder\",\"https://github.com/ak-procoder/learn\",\"https://twitter.com/akprocoder\"],\"logo\":\"https://learn.procoder.work/favicon.ico\"},{\"@type\":\"WebSite\",\"@id\":\"https://learn.procoder.work/#website\",\"url\":\"https://learn.procoder.work\",\"name\":\"ProCoder Learning\",\"description\":\"Open technical courses with accessible reading mode, animated slide decks, code examples, and Mermaid diagrams.\",\"publisher\":{\"@id\":\"https://learn.procoder.work/#organization\"},\"inLanguage\":\"en\"}]}"}}],["$","$L5",null,{}],["$","main",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}],["$","footer",null,{"className":"site-footer","children":[["$","div",null,{"children":[["$","strong",null,{"children":"ProCoder Learning"}],["$","p",null,{"children":"Open technical learning, designed for focus."}]]}],["$","nav",null,{"aria-label":"Footer navigation","children":[["$","$L8",null,{"href":"/courses","children":"Courses"}],["$","$L8",null,{"href":"/about","children":"About"}],["$","$L8",null,{"href":"/contact","children":"Contact"}],["$","$L8",null,{"href":"/terms","children":"Terms"}],["$","a",null,{"href":"https://github.com/ak-procoder/learn","target":"_blank","rel":"noopener noreferrer","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":15,"height":15,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-github","aria-hidden":"true","children":[["$","path","tonef",{"d":"M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"}],["$","path","9comsn",{"d":"M9 18c-4.51 2-5-2-7-2"}],"$undefined"]}],"GitHub"]}]]}],["$","small",null,{"children":["© ",2026," ProCoder"]}]]}]]}]}]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Dependency Boundaries | ProCoder Learning"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27"]}]}],"$L28"]}],"$L29"]}],"p":"$@2a","v":null,"s":"$a"}},"u":"$@2b","b":"t5Mzx1IRRb6kkHghMJgrM"}
+2c:"/_next/static/chunks/3-y0-gxjgupsp.js"
+2d:"/_next/static/chunks/1eer-mvfokpjj.js"
+2e:"/_next/static/chunks/3nxwyvuegl92d.js"
+2f:"LessonExperience"
+30:I[625064,["$2","$3","$2c","$2d","$2e"],"$2f"]
+37:I[27201,["$2","$3"],"IconMark"]
+11:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}]
+31:T436,# Dependency Boundaries
+
+High-level components should consume behavior contracts rather than concrete infrastructure.
+
+## Repository contract
+
+```ts
+interface CourseRepository {
+  getCourses(): Promise<Course[]>;
+  getCourse(slug: string): Promise<Course | undefined>;
+  getLesson(courseSlug: string, lessonSlug: string): Promise<Lesson | undefined>;
+}
+```
+
+The current implementation reads the filesystem. A CMS implementation can satisfy the same contract later.
+
+## Dependency direction
+
+```mermaid
+flowchart TB
+  LessonRoute --> RepositoryContract
+  RepositoryContract --> FileSystemRepository
+  RepositoryContract -. future .-> ContentApiRepository
+```
+
+## Adapter responsibilities
+
+| Layer | Responsibility |
+| --- | --- |
+| Route | Coordinate request and rendering |
+| Repository | Read and validate course data |
+| Parser | Convert Markdown into lessons and slides |
+| Component | Render validated domain values |
+
+## Quick check
+
+Should a React component import `node:fs` directly?
+
+No. Filesystem access should remain behind a repository adapter and a server boundary.32:T466,# Explicit Error Handling
+
+Error handling should preserve useful context without pretending that failed content loaded successfully.
+
+## Distinguish expected absence
+
+```ts
+async function loadLesson(
+  repository: CourseRepository,
+  course: string,
+  lesson: string,
+): Promise<Lesson> {
+  const result = await repository.getLesson(course, lesson);
+  if (!result) throw new Error(`Lesson not found: ${course}/${lesson}`);
+  return result;
+}
+```
+
+Missing routes are expected outcomes. Invalid JSON, malformed YAML, and duplicate orders are configuration errors.
+
+## Failure flow
+
+```mermaid
+flowchart LR
+  File --> Parse
+  Parse -->|valid| Lesson
+  Parse -->|invalid| ValidationError
+  ValidationError --> BuildLog
+```
+
+## Guard comparison
+
+| Response | Meaning |
+| --- | --- |
+| `undefined` | A requested route/resource was not found |
+| `throw` | Content or infrastructure violated an invariant |
+| Empty array | The resource exists and contains no items |
+
+## Quick check
+
+Why avoid returning an empty array when JSON parsing fails?
+
+An empty result hides the failure and makes a broken build look like valid empty content.14:["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"LearningResource\",\"@id\":\"https://learn.procoder.work/courses/typescript-patterns/02-dependency-boundaries/\",\"name\":\"Dependency Boundaries\",\"description\":\"Depend on stable contracts so infrastructure can change without rewriting the learner experience.\",\"timeRequired\":\"PT13M\",\"inLanguage\":\"en\",\"isPartOf\":{\"@type\":\"Course\",\"@id\":\"https://learn.procoder.work/courses/typescript-patterns/\",\"name\":\"Practical TypeScript Patterns\"},\"provider\":{\"@id\":\"https://learn.procoder.work/#organization\"}}"}}],["$","$L30",null,{"courses":[{"slug":"nextjs-foundations","manifest":{"title":"Next.js App Router Foundations","description":"Build reliable, server-first web applications with the Next.js App Router.","order":1,"icon":"Layers","prerequisites":["JavaScript fundamentals","Basic React components"]},"lessons":[{"slug":"01-routing","title":"Routing and Route Boundaries","summary":"Understand how folders, layouts, pages, and dynamic segments become application routes.","duration":12,"order":1},{"slug":"02-server-and-client","title":"Server and Client Boundaries","summary":"Choose where rendering, interactivity, secrets, and effects belong.","duration":15,"order":2},{"slug":"03-caching","title":"Rendering and Caching","summary":"Align static generation, dynamic rendering, and caching with the product's update needs.","duration":14,"order":3}]},{"slug":"typescript-patterns","manifest":{"title":"Practical TypeScript Patterns","description":"Model application behavior with safe interfaces, discriminated unions, and dependency boundaries.","order":2,"icon":"Braces","prerequisites":["JavaScript fundamentals"]},"lessons":[{"slug":"01-domain-models","title":"Domain Models","summary":"Represent valid application states with TypeScript types instead of scattered booleans.","duration":11,"order":1},{"slug":"02-dependency-boundaries","title":"Dependency Boundaries","summary":"Depend on stable contracts so infrastructure can change without rewriting the learner experience.","duration":13,"order":2},{"slug":"03-error-handling","title":"Explicit Error Handling","summary":"Turn malformed or missing content into observable, typed outcomes.","duration":10,"order":3}]},{"slug":"computer-networks","manifest":{"title":"Computer Networks","description":"Comprehensive course covering networking fundamentals, protocols, security, and modern technologies","order":3,"icon":"Network","prerequisites":["Basic understanding of computers and operating systems","Familiarity with internet usage","Basic mathematics and logical thinking"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Computer Networks","summary":"Comprehensive foundation of computer networking fundamentals for college students","duration":180,"order":1},{"slug":"02-osi-model","title":"OSI Reference Model","summary":"Comprehensive deep dive into the 7-layer OSI model with detailed protocols, examples, and practical applications","duration":240,"order":2},{"slug":"03-tcp-ip","title":"TCP/IP Protocol Suite","summary":"In-depth study of TCP/IP stack, addressing, routing, transport protocols, and application layer protocols","duration":300,"order":3},{"slug":"04-network-devices","title":"Network Devices and Infrastructure","summary":"Comprehensive study of hubs, switches, routers, firewalls, load balancers, and modern network appliances","duration":240,"order":4},{"slug":"05-routing-protocols","title":"Routing Protocols","summary":"Detailed coverage of RIP, OSPF, BGP, static routing, dynamic routing, and routing algorithms","duration":270,"order":5},{"slug":"06-network-security","title":"Network Security","summary":"Extensive coverage of threats, vulnerabilities, encryption, firewalls, VPNs, IDS/IPS, and security best practices","duration":300,"order":6},{"slug":"07-troubleshooting","title":"Network Troubleshooting","summary":"Comprehensive guide to diagnostic tools, methodology, common issues, performance optimization, and maintenance","duration":240,"order":7},{"slug":"08-advanced-topics","title":"Advanced Networking Topics","summary":"In-depth coverage of SDN, cloud networking, virtualization, QoS, and emerging technologies","duration":300,"order":8}]},{"slug":"linux-fundamentals","manifest":{"title":"Linux Fundamentals","description":"Comprehensive course covering Linux operating system fundamentals, command-line, system administration, and shell scripting","order":4,"icon":"Terminal","prerequisites":["Basic computer literacy","Understanding of operating system concepts","Willingness to learn command-line interface"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Linux","summary":"Comprehensive foundation of Linux, its history, distributions, and core concepts for beginners","duration":180,"order":1},{"slug":"02-linux-architecture","title":"Linux System Architecture","summary":"Deep dive into Linux kernel, system components, boot process, and system structure","duration":240,"order":2},{"slug":"03-file-system","title":"Linux File System","summary":"In-depth study of file system hierarchy, file types, permissions, and file management","duration":300,"order":3},{"slug":"04-command-line","title":"Command Line Essentials","summary":"Comprehensive guide to bash shell, essential commands, text processing, and command-line utilities","duration":300,"order":4},{"slug":"05-user-management","title":"User and Group Management","summary":"Detailed coverage of user accounts, groups, permissions, sudo, and access control","duration":240,"order":5},{"slug":"06-package-management","title":"Package Management","summary":"Extensive coverage of package managers (apt, yum, dnf), repositories, and software installation","duration":240,"order":6},{"slug":"07-shell-scripting","title":"Shell Scripting","summary":"Comprehensive guide to bash scripting, automation, variables, loops, and functions","duration":270,"order":7},{"slug":"08-system-administration","title":"System Administration","summary":"In-depth coverage of processes, services, monitoring, logging, and system maintenance","duration":300,"order":8}]},{"slug":"cloud-computing","manifest":{"title":"Cloud Computing","description":"Comprehensive course covering cloud computing fundamentals, service models, architecture, security, and major cloud platforms","order":5,"icon":"Cloud","prerequisites":["Basic understanding of computer networks","Familiarity with operating systems","Basic programming knowledge helpful but not required","Understanding of web technologies"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Cloud Computing","summary":"Comprehensive foundation of cloud computing concepts, history, characteristics, and benefits","duration":180,"order":1},{"slug":"02-cloud-service-models","title":"Cloud Service Models","summary":"In-depth study of IaaS, PaaS, SaaS, and emerging service models with real-world examples","duration":240,"order":2},{"slug":"03-cloud-deployment-models","title":"Cloud Deployment Models","summary":"Detailed coverage of public, private, hybrid, and multi-cloud deployment strategies","duration":240,"order":3},{"slug":"04-virtualization","title":"Virtualization Technologies","summary":"Comprehensive study of hypervisors, containers, virtual machines, and virtualization platforms","duration":300,"order":4},{"slug":"05-cloud-storage","title":"Cloud Storage Solutions","summary":"Extensive coverage of object storage, block storage, file storage, databases, and data management","duration":270,"order":5},{"slug":"06-cloud-security","title":"Cloud Security and Compliance","summary":"In-depth coverage of security models, encryption, identity management, compliance, and best practices","duration":300,"order":6},{"slug":"07-cloud-providers","title":"Major Cloud Providers","summary":"Comprehensive overview of AWS, Azure, GCP, and their core services and architectures","duration":360,"order":7},{"slug":"08-advanced-topics","title":"Advanced Cloud Topics","summary":"Serverless computing, cloud-native applications, microservices, DevOps, and emerging trends","duration":300,"order":8}]}],"course":{"slug":"typescript-patterns","manifest":{"title":"Practical TypeScript Patterns","description":"Model application behavior with safe interfaces, discriminated unions, and dependency boundaries.","order":2,"icon":"Braces","prerequisites":["JavaScript fundamentals"]},"lessons":[{"slug":"01-domain-models","title":"Domain Models","summary":"Represent valid application states with TypeScript types instead of scattered booleans.","duration":11,"order":1},{"slug":"02-dependency-boundaries","title":"Dependency Boundaries","summary":"Depend on stable contracts so infrastructure can change without rewriting the learner experience.","duration":13,"order":2},{"slug":"03-error-handling","title":"Explicit Error Handling","summary":"Turn malformed or missing content into observable, typed outcomes.","duration":10,"order":3}]},"lesson":{"slug":"02-dependency-boundaries","courseSlug":"typescript-patterns","title":"Dependency Boundaries","summary":"Depend on stable contracts so infrastructure can change without rewriting the learner experience.","duration":13,"order":2,"markdown":"$31","slides":[{"id":"1-dependency-boundaries","title":"Dependency Boundaries","markdown":"# Dependency Boundaries\n\nHigh-level components should consume behavior contracts rather than concrete infrastructure.","type":"concept"},{"id":"2-repository-contract","title":"Repository contract","markdown":"## Repository contract\n\n```ts\ninterface CourseRepository {\n  getCourses(): Promise<Course[]>;\n  getCourse(slug: string): Promise<Course | undefined>;\n  getLesson(courseSlug: string, lessonSlug: string): Promise<Lesson | undefined>;\n}\n```\n\nThe current implementation reads the filesystem. A CMS implementation can satisfy the same contract later.","type":"code-walkthrough"},{"id":"3-dependency-direction","title":"Dependency direction","markdown":"## Dependency direction\n\n```mermaid\nflowchart TB\n  LessonRoute --> RepositoryContract\n  RepositoryContract --> FileSystemRepository\n  RepositoryContract -. future .-> ContentApiRepository\n```","type":"architecture"},{"id":"4-adapter-responsibilities","title":"Adapter responsibilities","markdown":"## Adapter responsibilities\n\n| Layer | Responsibility |\n| --- | --- |\n| Route | Coordinate request and rendering |\n| Repository | Read and validate course data |\n| Parser | Convert Markdown into lessons and slides |\n| Component | Render validated domain values |","type":"comparison"},{"id":"5-quick-check","title":"Quick check","markdown":"## Quick check\n\nShould a React component import `node:fs` directly?\n\nNo. Filesystem access should remain behind a repository adapter and a server boundary.","type":"quiz"}]},"previousLesson":{"slug":"01-domain-models","courseSlug":"typescript-patterns","title":"Domain Models","summary":"Represent valid application states with TypeScript types instead of scattered booleans.","duration":11,"order":1,"markdown":"# Domain Models\n\nTypes become valuable when they encode the rules of the domain rather than merely mirroring runtime values.\n\n## Avoid impossible states\n\n```ts\ntype LessonView =\n  | { mode: \"reading\"; scrollPosition: number }\n  | { mode: \"slides\"; slideIndex: number };\n```\n\nThis model makes combinations such as reading mode with an active slide unavailable at compile time.\n\n## Unions in navigation\n\n```mermaid\nflowchart LR\n  Lesson --> Reading\n  Lesson --> Slides\n  Slides --> Previous\n  Slides --> Next\n  Slides --> Overview\n```\n\n## Model comparison\n\n| Shape | Risk |\n| --- | --- |\n| Independent booleans | Invalid combinations are possible |\n| Discriminated union | Allowed states are explicit |\n| `unknown` boundary data | Validation is required before use |\n\n## Quick check\n\nWhat is the immediate advantage of a discriminated union?\n\nIt makes invalid states impossible or visibly exceptional in the code.","slides":[{"id":"1-domain-models","title":"Domain Models","markdown":"# Domain Models\n\nTypes become valuable when they encode the rules of the domain rather than merely mirroring runtime values.","type":"concept"},{"id":"2-avoid-impossible-states","title":"Avoid impossible states","markdown":"## Avoid impossible states\n\n```ts\ntype LessonView =\n  | { mode: \"reading\"; scrollPosition: number }\n  | { mode: \"slides\"; slideIndex: number };\n```\n\nThis model makes combinations such as reading mode with an active slide unavailable at compile time.","type":"code-walkthrough"},{"id":"3-unions-in-navigation","title":"Unions in navigation","markdown":"## Unions in navigation\n\n```mermaid\nflowchart LR\n  Lesson --> Reading\n  Lesson --> Slides\n  Slides --> Previous\n  Slides --> Next\n  Slides --> Overview\n```","type":"architecture"},{"id":"4-model-comparison","title":"Model comparison","markdown":"## Model comparison\n\n| Shape | Risk |\n| --- | --- |\n| Independent booleans | Invalid combinations are possible |\n| Discriminated union | Allowed states are explicit |\n| `unknown` boundary data | Validation is required before use |","type":"comparison"},{"id":"5-quick-check","title":"Quick check","markdown":"## Quick check\n\nWhat is the immediate advantage of a discriminated union?\n\nIt makes invalid states impossible or visibly exceptional in the code.","type":"quiz"}]},"nextLesson":{"slug":"03-error-handling","courseSlug":"typescript-patterns","title":"Explicit Error Handling","summary":"Turn malformed or missing content into observable, typed outcomes.","duration":10,"order":3,"markdown":"$32","slides":[{"id":"1-explicit-error-handling","title":"Explicit Error Handling","markdown":"# Explicit Error Handling\n\nError handling should preserve useful context without pretending that failed content loaded successfully.","type":"concept"},{"id":"2-distinguish-expected-absence","title":"Distinguish expected absence","markdown":"## Distinguish expected absence\n\n```ts\nasync function loadLesson(\n  repository: CourseRepository,\n  course: string,\n  lesson: string,\n): Promise<Lesson> {\n  const result = await repository.getLesson(course, lesson);\n  if (!result) throw new Error(`Lesson not found: ${course}/${lesson}`);\n  return result;\n}\n```\n\nMissing routes are expected outcomes. Invalid JSON, malformed YAML, and duplicate orders are configuration errors.","type":"code-walkthrough"},{"id":"3-failure-flow","title":"Failure flow","markdown":"## Failure flow\n\n```mermaid\nflowchart LR\n  File --> Parse\n  Parse -->|valid| Lesson\n  Parse -->|invalid| ValidationError\n  ValidationError --> BuildLog\n```","type":"architecture"},{"id":"4-guard-comparison","title":"Guard comparison","markdown":"## Guard comparison\n\n| Response | Meaning |\n| --- | --- |\n| `undefined` | A requested route/resource was not found |\n| `throw` | Content or infrastructure violated an invariant |\n| Empty array | The resource exists and contains no items |","type":"comparison"},{"id":"5-quick-check","title":"Quick check","markdown":"## Quick check\n\nWhy avoid returning an empty array when JSON parsing fails?\n\nAn empty result hides the failure and makes a broken build look like valid empty content.","type":"quiz"}]}}]],["$L33","$L34","$L35"],"$L36"]}]
+1b:["$","meta","1",{"name":"description","content":"Depend on stable contracts so infrastructure can change without rewriting the learner experience."}]
+1c:["$","meta","2",{"name":"robots","content":"index, follow"}]
+1d:["$","meta","3",{"name":"content-signal","content":"search=yes, ai-input=yes, ai-train=no"}]
+1e:["$","link","4",{"rel":"canonical","href":"https://learn.procoder.work/courses/typescript-patterns/02-dependency-boundaries/"}]
+1f:["$","meta","5",{"property":"og:title","content":"Dependency Boundaries"}]
+20:["$","meta","6",{"property":"og:description","content":"Depend on stable contracts so infrastructure can change without rewriting the learner experience."}]
+21:["$","meta","7",{"property":"og:url","content":"https://learn.procoder.work/courses/typescript-patterns/02-dependency-boundaries/"}]
+22:["$","meta","8",{"property":"og:type","content":"article"}]
+23:["$","meta","9",{"name":"twitter:card","content":"summary"}]
+24:["$","meta","10",{"name":"twitter:title","content":"ProCoder Learning"}]
+25:["$","meta","11",{"name":"twitter:description","content":"Open technical courses with accessible reading mode, animated slide decks, code examples, and Mermaid diagrams."}]
+26:["$","link","12",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}]
+27:["$","$L37","13",{}]
+28:null
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+38:I[897367,["$2","$3"],"OutletBoundary"]
+a:300
+33:["$","script","script-0",{"src":"/_next/static/chunks/3-y0-gxjgupsp.js","async":true}]
+34:["$","script","script-1",{"src":"/_next/static/chunks/1eer-mvfokpjj.js","async":true}]
+35:["$","script","script-2",{"src":"/_next/static/chunks/3nxwyvuegl92d.js","async":true}]
+36:["$","$L38",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@39"}]}]
+2b:true
+a:C
+39:null
+12:"$undefined"
+f:"$undefined"
+c:"$undefined"
+9:"$undefined"
+2a:"$undefined"
+15:"$undefined"
