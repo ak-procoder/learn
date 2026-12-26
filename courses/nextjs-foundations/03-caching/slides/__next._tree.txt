@@ -1,0 +1,8 @@
+:HL["/_next/static/chunks/1l2s9iexhtll0.css","style"]
+:HL["/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+5:[["children",{"s":"__PAGE__","h":160}]]
+4:[["children",{"s":"slides","h":96,"c":"$Q5"}]]
+3:[["children",{"s":{"n":"lesson","t":"d","k":"03-caching","s":[]},"h":96,"c":"$Q4"}]]
+2:[["children",{"s":{"n":"course","t":"d","k":"nextjs-foundations","s":[]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"courses","h":64,"c":"$Q2"}]]
+0:{"b":"BStvN8EeGWvhOiEhDnWhW","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
