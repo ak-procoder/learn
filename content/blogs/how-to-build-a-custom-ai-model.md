@@ -1,7 +1,7 @@
 ---
 title: "How to Build a Custom AI Model: A Practical Roadmap"
 summary: A step-by-step path from an idea to a model you can trust, with runnable code, and an honest guide to when you should not train a model at all.
-date: 2026-12-26
+date: 2026-12-20
 tags: [machine-learning, ai, python, pytorch]
 ---
 
