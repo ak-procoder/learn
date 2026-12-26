@@ -6,6 +6,7 @@ import { siteConfig } from "@/lib/site";
 
 const footerLinks = [
   { href: routes.courses, label: "Courses" },
+  { href: routes.blogs, label: "Blog" },
   { href: routes.about, label: "About" },
   { href: routes.contact, label: "Contact" },
   { href: routes.terms, label: "Terms" },

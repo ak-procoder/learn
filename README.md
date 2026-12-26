@@ -93,6 +93,24 @@ Rules:
 
 No code change is needed: new courses appear in the catalog, sidebar, sitemap and `llms.txt` automatically.
 
+## Adding a blog post
+
+Create `content/blogs/<slug>.md`:
+
+```md
+---
+title: Why I started with chess engines
+summary: One or two sentences shown in the list and in search results.
+date: 2026-03-14        # YYYY-MM-DD, newest first
+tags: [programming, chess]   # optional
+draft: true             # optional; hidden everywhere until removed
+---
+
+Write in Markdown. Code blocks, tables and `##` headings work as in lessons.
+```
+
+The post appears at `/blogs/<slug>/`, in the blog list and in the sitemap. Until the first post exists, `/blogs/` shows an empty state.
+
 ## Keyboard shortcuts (slide mode)
 
 | Key | Action |
@@ -115,6 +133,7 @@ src/
 ├── app/                  Routes: fetch data, set metadata, compose features. No logic.
 ├── features/             One folder per product capability
 │   ├── catalog/          Course cards, search, icon registry
+│   ├── blog/             Post list, post meta, empty state
 │   ├── course/           Course overview parts
 │   ├── lesson/           Sidebar, toolbar, reading view, table of contents
 │   ├── markdown/         Server-rendered Markdown, Shiki code blocks, Mermaid
@@ -127,6 +146,7 @@ src/
 ├── hooks/                Generic hooks (hotkeys, fullscreen, swipe)
 └── lib/                  Framework-free domain logic, fully unit-tested
     ├── courses/          Types, repository, selectors
+    ├── blogs/            Types, filesystem repository, date formatting
     ├── progress/         Progress model, selectors, storage-backed store
     ├── markdown-to-slides.ts, headings.ts, routes.ts, site.ts
     └── ai/               Offline lesson enhancer

@@ -38,6 +38,7 @@ export function renderHomeMarkdown(courses: readonly Course[]): string {
     "## About this site",
     "",
     `- ${link("All courses", routes.courses)}`,
+    `- ${link("Blog", routes.blogs)}`,
     `- ${link("About", routes.about)}`,
     `- ${link("Contact", routes.contact)}: ${siteConfig.email}`,
     `- ${link("Terms and content use", routes.terms)}`,

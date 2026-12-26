@@ -9,6 +9,7 @@ import { cn } from "@/lib/utils";
 const links = [
   { href: routes.courses, label: "Courses", className: "" },
   // Secondary links live in the footer on phones, where header space is scarce.
+  { href: routes.blogs, label: "Blog", className: "hidden sm:block" },
   { href: routes.about, label: "About", className: "hidden sm:block" },
 ] as const;
 

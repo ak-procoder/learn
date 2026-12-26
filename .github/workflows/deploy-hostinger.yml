@@ -50,6 +50,7 @@ jobs:
       - name: Verify exported course routes
         run: |
           test -f out/.htaccess
+          test -f out/blogs/index.html
           test -f out/computer-networks/index.html
           test -f out/courses/computer-networks/index.html
           test -f out/courses/computer-networks/01-introduction/index.html
