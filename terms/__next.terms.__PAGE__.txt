@@ -6,54 +6,51 @@
 6:I[339756,["$2","$3"],"default"]
 7:I[837457,["$2","$3"],"default"]
 8:I[522016,["$2","$3"],""]
-1d:"ViewportBoundary"
-1e:I[897367,["$2","$3"],"$1d"]
-1f:"MetadataBoundary"
-20:I[897367,["$2","$3"],"$1f"]
-21:"$Sreact.suspense"
+1c:"ViewportBoundary"
+1d:I[897367,["$2","$3"],"$1c"]
+1e:"MetadataBoundary"
+1f:I[897367,["$2","$3"],"$1e"]
+20:"$Sreact.suspense"
 :HL["/_next/static/chunks/3sqot0dzufsyk.css","style"]
 a:X
 d:X
 d:C
-e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"legal-page","children":[["$","span",null,{"className":"eyebrow","children":"Legal"}],["$","h1",null,{"children":"Terms and content use"}],"$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a"]}],null,"$L1b"]}],"p":"$@1c","v":null,"s":"$a"}}]]
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"legal-page","children":[["$","span",null,{"className":"eyebrow","children":"Legal"}],["$","h1",null,{"children":"Terms and content use"}],["$","p",null,{"children":"Last updated: December 26, 2026"}],"$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19"]}],null,"$L1a"]}],"p":"$@1b","v":null,"s":"$a"}}]]
 b:[["children",{"s":"terms","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@c","v":"$d","s":"$a"},"c":"$Qe"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3sqot0dzufsyk.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/30-bamu4stf9q.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/1ssbycq58uyzm.js","async":true}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"className":"T19VSG_variable _8Li5zG_variable antialiased","children":["$","$L4",null,{"attribute":"class","defaultTheme":"system","enableSystem":true,"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://learn.procoder.work/#organization\",\"name\":\"ProCoder Learning\",\"url\":\"https://learn.procoder.work\",\"email\":\"info@procoder.work\",\"sameAs\":[\"https://github.com/ak-procoder\",\"https://github.com/ak-procoder/learn\",\"https://twitter.com/akprocoder\"],\"logo\":\"https://learn.procoder.work/favicon.ico\"},{\"@type\":\"WebSite\",\"@id\":\"https://learn.procoder.work/#website\",\"url\":\"https://learn.procoder.work\",\"name\":\"ProCoder Learning\",\"description\":\"Open technical courses with accessible reading mode, animated slide decks, code examples, and Mermaid diagrams.\",\"publisher\":{\"@id\":\"https://learn.procoder.work/#organization\"},\"inLanguage\":\"en\"}]}"}}],["$","$L5",null,{}],["$","main",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}],["$","footer",null,{"className":"site-footer","children":[["$","div",null,{"children":[["$","strong",null,{"children":"ProCoder Learning"}],["$","p",null,{"children":"Open technical learning, designed for focus."}]]}],["$","nav",null,{"aria-label":"Footer navigation","children":[["$","$L8",null,{"href":"/courses","children":"Courses"}],["$","$L8",null,{"href":"/about","children":"About"}],["$","$L8",null,{"href":"/contact","children":"Contact"}],["$","$L8",null,{"href":"/terms","children":"Terms"}],["$","a",null,{"href":"https://github.com/ak-procoder/learn","target":"_blank","rel":"noopener noreferrer","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":15,"height":15,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-github","aria-hidden":"true","children":[["$","path","tonef",{"d":"M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"}],["$","path","9comsn",{"d":"M9 18c-4.51 2-5-2-7-2"}],"$undefined"]}],"GitHub"]}]]}],["$","small",null,{"children":["© ",2026," ProCoder"]}]]}]]}]}]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Terms and Content Use | ProCoder Learning"}],"$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f"]}]}],"$L30"]}],"$L31"]}],"p":"$@32","v":null,"s":"$a"}},"u":"$@33","b":"t5Mzx1IRRb6kkHghMJgrM"}
-34:I[897367,["$2","$3"],"OutletBoundary"]
-36:I[27201,["$2","$3"],"IconMark"]
-f:["$","p",null,{"children":"Last updated: December 26, 2026"}]
-10:["$","h2",null,{"children":"Educational material"}]
-11:["$","p",null,{"children":"Course material is provided for general educational use. It is not a substitute for professional advice, production documentation, certification requirements, or an audited security review."}]
-12:["$","h2",null,{"children":"Repository content"}]
-13:["$","p",null,{"children":"Source code and course files are governed by the licenses included in the public repository. Check the applicable license before redistributing or adapting material."}]
-14:["$","h2",null,{"children":"AI and search use signals"}]
-15:["$","p",null,{"children":"Public pages may be indexed for search and directly supplied to AI systems as user-requested input. Training on this content is not authorized through the site's current Content-Signal policy:"}]
-16:["$","code",null,{"children":"Content-Signal: search=yes, ai-input=yes, ai-train=no"}]
-17:["$","h2",null,{"children":"Progress and privacy"}]
-18:["$","p",null,{"children":"Lesson completion and slide position are stored in the learner's browser local storage. The application does not require an account to read courses."}]
-19:["$","h2",null,{"children":"Contact"}]
-1a:["$","p",null,{"children":["Questions about these terms can be sent to"," ",["$","a",null,{"href":"mailto:info@procoder.work","children":"info@procoder.work"}],"."]}]
-1b:["$","$L34",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@35"}]}]
-22:["$","meta","1",{"name":"description","content":"Terms, content permissions, and limitations for ProCoder Learning."}]
-23:["$","meta","2",{"name":"robots","content":"index, follow"}]
-24:["$","meta","3",{"name":"content-signal","content":"search=yes, ai-input=yes, ai-train=no"}]
-25:["$","link","4",{"rel":"canonical","href":"https://learn.procoder.work/terms/"}]
-26:["$","meta","5",{"property":"og:title","content":"ProCoder Learning"}]
-27:["$","meta","6",{"property":"og:description","content":"Open technical courses with accessible reading mode, animated slide decks, code examples, and Mermaid diagrams."}]
-28:["$","meta","7",{"property":"og:url","content":"https://learn.procoder.work/"}]
-29:["$","meta","8",{"property":"og:site_name","content":"ProCoder Learning"}]
-2a:["$","meta","9",{"property":"og:type","content":"website"}]
-2b:["$","meta","10",{"name":"twitter:card","content":"summary"}]
-2c:["$","meta","11",{"name":"twitter:title","content":"ProCoder Learning"}]
-2d:["$","meta","12",{"name":"twitter:description","content":"Open technical courses with accessible reading mode, animated slide decks, code examples, and Mermaid diagrams."}]
-2e:["$","link","13",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}]
-2f:["$","$L36","14",{}]
-30:null
-31:["$","meta",null,{"name":"next-size-adjust","content":""}]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3sqot0dzufsyk.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/30-bamu4stf9q.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/1ssbycq58uyzm.js","async":true}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"className":"T19VSG_variable _8Li5zG_variable antialiased","children":["$","$L4",null,{"attribute":"class","defaultTheme":"system","enableSystem":true,"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://procoder.work/#organization\",\"name\":\"ProCoder Learning\",\"url\":\"https://procoder.work\",\"email\":\"info@procoder.work\",\"sameAs\":[\"https://github.com/ak-procoder\",\"https://github.com/ak-procoder/learn\",\"https://twitter.com/akprocoder\"],\"logo\":\"https://procoder.work/favicon.ico\"},{\"@type\":\"WebSite\",\"@id\":\"https://procoder.work/#website\",\"url\":\"https://procoder.work\",\"name\":\"ProCoder Learning\",\"description\":\"Open technical courses with accessible reading mode, animated slide decks, code examples, and Mermaid diagrams.\",\"publisher\":{\"@id\":\"https://procoder.work/#organization\"},\"inLanguage\":\"en\"}]}"}}],["$","$L5",null,{}],["$","main",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}],["$","footer",null,{"className":"site-footer","children":[["$","div",null,{"children":[["$","strong",null,{"children":"ProCoder Learning"}],["$","p",null,{"children":"Open technical learning, designed for focus."}]]}],["$","nav",null,{"aria-label":"Footer navigation","children":[["$","$L8",null,{"href":"/courses","children":"Courses"}],["$","$L8",null,{"href":"/about","children":"About"}],["$","$L8",null,{"href":"/contact","children":"Contact"}],["$","$L8",null,{"href":"/terms","children":"Terms"}],["$","a",null,{"href":"https://github.com/ak-procoder/learn","target":"_blank","rel":"noopener noreferrer","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":15,"height":15,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-github","aria-hidden":"true","children":[["$","path","tonef",{"d":"M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"}],["$","path","9comsn",{"d":"M9 18c-4.51 2-5-2-7-2"}],"$undefined"]}],"GitHub"]}]]}],["$","small",null,{"children":["© ",2026," ProCoder"]}]]}]]}]}]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$20",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Terms and Content Use | ProCoder Learning"}],["$","meta","1",{"name":"description","content":"Terms, content permissions, and limitations for ProCoder Learning."}],"$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}],null]}],"$L2e"]}],"p":"$@2f","v":null,"s":"$a"}},"u":"$@30","b":"vkeGtS2DLtnvTlw35I1mq"}
+31:I[897367,["$2","$3"],"OutletBoundary"]
+33:I[27201,["$2","$3"],"IconMark"]
+f:["$","h2",null,{"children":"Educational material"}]
+10:["$","p",null,{"children":"Course material is provided for general educational use. It is not a substitute for professional advice, production documentation, certification requirements, or an audited security review."}]
+11:["$","h2",null,{"children":"Repository content"}]
+12:["$","p",null,{"children":"Source code and course files are governed by the licenses included in the public repository. Check the applicable license before redistributing or adapting material."}]
+13:["$","h2",null,{"children":"AI and search use signals"}]
+14:["$","p",null,{"children":"Public pages may be indexed for search and directly supplied to AI systems as user-requested input. Training on this content is not authorized through the site's current Content-Signal policy:"}]
+15:["$","code",null,{"children":"Content-Signal: search=yes, ai-input=yes, ai-train=no"}]
+16:["$","h2",null,{"children":"Progress and privacy"}]
+17:["$","p",null,{"children":"Lesson completion and slide position are stored in the learner's browser local storage. The application does not require an account to read courses."}]
+18:["$","h2",null,{"children":"Contact"}]
+19:["$","p",null,{"children":["Questions about these terms can be sent to"," ",["$","a",null,{"href":"mailto:info@procoder.work","children":"info@procoder.work"}],"."]}]
+1a:["$","$L31",null,{"children":["$","$20",null,{"name":"Next.MetadataOutlet","children":"$@32"}]}]
+21:["$","meta","2",{"name":"robots","content":"index, follow"}]
+22:["$","meta","3",{"name":"content-signal","content":"search=yes, ai-input=yes, ai-train=no"}]
+23:["$","link","4",{"rel":"canonical","href":"https://procoder.work/terms/"}]
+24:["$","meta","5",{"property":"og:title","content":"ProCoder Learning"}]
+25:["$","meta","6",{"property":"og:description","content":"Open technical courses with accessible reading mode, animated slide decks, code examples, and Mermaid diagrams."}]
+26:["$","meta","7",{"property":"og:url","content":"https://procoder.work/"}]
+27:["$","meta","8",{"property":"og:site_name","content":"ProCoder Learning"}]
+28:["$","meta","9",{"property":"og:type","content":"website"}]
+29:["$","meta","10",{"name":"twitter:card","content":"summary"}]
+2a:["$","meta","11",{"name":"twitter:title","content":"ProCoder Learning"}]
+2b:["$","meta","12",{"name":"twitter:description","content":"Open technical courses with accessible reading mode, animated slide decks, code examples, and Mermaid diagrams."}]
+2c:["$","link","13",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}]
+2d:["$","$L33","14",{}]
+2e:["$","meta",null,{"name":"next-size-adjust","content":""}]
 a:300
-35:null
-33:true
+32:null
+30:true
 a:C
 c:"$undefined"
 9:"$undefined"
-32:"$undefined"
-1c:"$undefined"
+2f:"$undefined"
+1b:"$undefined"

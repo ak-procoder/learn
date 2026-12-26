@@ -10,7 +10,8 @@
 13:I[897367,["$2","$3"],"$12"]
 15:"MetadataBoundary"
 16:I[897367,["$2","$3"],"$15"]
-1a:I[168027,["$2","$3"],"default",1]
+17:"$Sreact.suspense"
+1b:I[168027,["$2","$3"],"default",1]
 :HL["/_next/static/chunks/3sqot0dzufsyk.css","style"]
 :HL["/_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -19,28 +20,26 @@ b:X
 e:[["children",{"s":{"n":"lesson","t":"d","k":"01-introduction","s":[]},"h":512,"d":{"r":"$Lf","p":false,"v":"$b"},"c":"$Q10"}]]
 c:[["children",{"s":{"n":"course","t":"d","k":"computer-networks","s":[]},"h":512,"d":{"r":"$Ld","p":false,"v":"$b"},"c":"$Qe"}]]
 9:[["children",{"s":"courses","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":"$La","templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$b"},"c":"$Qc"}]]
-0:{"P":null,"c":["","courses","computer-networks","01-introduction",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3sqot0dzufsyk.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/30-bamu4stf9q.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1ssbycq58uyzm.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"className":"T19VSG_variable _8Li5zG_variable antialiased","children":["$","$L4",null,{"attribute":"class","defaultTheme":"system","enableSystem":true,"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://learn.procoder.work/#organization\",\"name\":\"ProCoder Learning\",\"url\":\"https://learn.procoder.work\",\"email\":\"info@procoder.work\",\"sameAs\":[\"https://github.com/ak-procoder\",\"https://github.com/ak-procoder/learn\",\"https://twitter.com/akprocoder\"],\"logo\":\"https://learn.procoder.work/favicon.ico\"},{\"@type\":\"WebSite\",\"@id\":\"https://learn.procoder.work/#website\",\"url\":\"https://learn.procoder.work\",\"name\":\"ProCoder Learning\",\"description\":\"Open technical courses with accessible reading mode, animated slide decks, code examples, and Mermaid diagrams.\",\"publisher\":{\"@id\":\"https://learn.procoder.work/#organization\"},\"inLanguage\":\"en\"}]}"}}],["$","$L5",null,{}],["$","main",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"site-footer","children":[["$","div",null,{"children":[["$","strong",null,{"children":"ProCoder Learning"}],["$","p",null,{"children":"Open technical learning, designed for focus."}]]}],["$","nav",null,{"aria-label":"Footer navigation","children":[["$","$L8",null,{"href":"/courses","children":"Courses"}],["$","$L8",null,{"href":"/about","children":"About"}],["$","$L8",null,{"href":"/contact","children":"Contact"}],["$","$L8",null,{"href":"/terms","children":"Terms"}],["$","a",null,{"href":"https://github.com/ak-procoder/learn","target":"_blank","rel":"noopener noreferrer","children":[["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":15,"height":15,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-github","aria-hidden":"true","children":[["$","path","tonef",{"d":"M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"}],["$","path","9comsn",{"d":"M9 18c-4.51 2-5-2-7-2"}],"$undefined"]}],"GitHub"]}]]}],["$","small",null,{"children":["© ",2026," ProCoder"]}]]}]]}]}]}]]}],"p":false,"v":null},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L13",null,{"children":"$L14"}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":"$L17"}],"$L18"]}],"$L19"]}],"p":false,"v":null}},"m":"$undefined","G":["$1a",["$L1b"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"t5Mzx1IRRb6kkHghMJgrM"}
-1d:I[897367,["$2","$3"],"OutletBoundary"]
-1e:"$Sreact.suspense"
+0:{"P":null,"c":["","courses","computer-networks","01-introduction",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3sqot0dzufsyk.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/30-bamu4stf9q.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1ssbycq58uyzm.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"className":"T19VSG_variable _8Li5zG_variable antialiased","children":["$","$L4",null,{"attribute":"class","defaultTheme":"system","enableSystem":true,"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://procoder.work/#organization\",\"name\":\"ProCoder Learning\",\"url\":\"https://procoder.work\",\"email\":\"info@procoder.work\",\"sameAs\":[\"https://github.com/ak-procoder\",\"https://github.com/ak-procoder/learn\",\"https://twitter.com/akprocoder\"],\"logo\":\"https://procoder.work/favicon.ico\"},{\"@type\":\"WebSite\",\"@id\":\"https://procoder.work/#website\",\"url\":\"https://procoder.work\",\"name\":\"ProCoder Learning\",\"description\":\"Open technical courses with accessible reading mode, animated slide decks, code examples, and Mermaid diagrams.\",\"publisher\":{\"@id\":\"https://procoder.work/#organization\"},\"inLanguage\":\"en\"}]}"}}],["$","$L5",null,{}],["$","main",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"site-footer","children":[["$","div",null,{"children":[["$","strong",null,{"children":"ProCoder Learning"}],["$","p",null,{"children":"Open technical learning, designed for focus."}]]}],["$","nav",null,{"aria-label":"Footer navigation","children":[["$","$L8",null,{"href":"/courses","children":"Courses"}],["$","$L8",null,{"href":"/about","children":"About"}],["$","$L8",null,{"href":"/contact","children":"Contact"}],["$","$L8",null,{"href":"/terms","children":"Terms"}],["$","a",null,{"href":"https://github.com/ak-procoder/learn","target":"_blank","rel":"noopener noreferrer","children":[["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":15,"height":15,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-github","aria-hidden":"true","children":[["$","path","tonef",{"d":"M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"}],["$","path","9comsn",{"d":"M9 18c-4.51 2-5-2-7-2"}],"$undefined"]}],"GitHub"]}]]}],["$","small",null,{"children":["© ",2026," ProCoder"]}]]}]]}]}]}]]}],"p":false,"v":null},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L13",null,{"children":"$L14"}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":"$L18"}]}],"$L19"]}],"$L1a"]}],"p":false,"v":null}},"m":"$undefined","G":["$1b",["$L1c"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"vkeGtS2DLtnvTlw35I1mq"}
+1e:I[897367,["$2","$3"],"OutletBoundary"]
 a:["$","$L7",null,{}]
 d:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
 f:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
-11:["$","$1","c",{"children":["$L1c",[["$","script","script-0",{"src":"/_next/static/chunks/3-y0-gxjgupsp.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1eer-mvfokpjj.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3nxwyvuegl92d.js","async":true,"nonce":"$undefined"}]],["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}]
-17:["$","$1e",null,{"name":"Next.Metadata","children":"$L20"}]
-18:null
-19:["$","meta",null,{"name":"next-size-adjust","content":""}]
-1b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3sqot0dzufsyk.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+11:["$","$1","c",{"children":["$L1d",[["$","script","script-0",{"src":"/_next/static/chunks/3-y0-gxjgupsp.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1eer-mvfokpjj.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3nxwyvuegl92d.js","async":true,"nonce":"$undefined"}]],["$","$L1e",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}]
+19:null
+1a:["$","meta",null,{"name":"next-size-adjust","content":""}]
+1c:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3sqot0dzufsyk.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
 b:C
 14:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-21:I[27201,["$2","$3"],"IconMark"]
+20:I[27201,["$2","$3"],"IconMark"]
 1f:null
-20:[["$","title","0",{"children":"Introduction to Computer Networks | ProCoder Learning"}],["$","meta","1",{"name":"description","content":"Comprehensive foundation of computer networking fundamentals for college students"}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","meta","3",{"name":"content-signal","content":"search=yes, ai-input=yes, ai-train=no"}],["$","link","4",{"rel":"canonical","href":"https://learn.procoder.work/courses/computer-networks/01-introduction/"}],["$","meta","5",{"property":"og:title","content":"Introduction to Computer Networks"}],["$","meta","6",{"property":"og:description","content":"Comprehensive foundation of computer networking fundamentals for college students"}],["$","meta","7",{"property":"og:url","content":"https://learn.procoder.work/courses/computer-networks/01-introduction/"}],["$","meta","8",{"property":"og:type","content":"article"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"ProCoder Learning"}],["$","meta","11",{"name":"twitter:description","content":"Open technical courses with accessible reading mode, animated slide decks, code examples, and Mermaid diagrams."}],["$","link","12",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L21","13",{}]]
-22:"/_next/static/chunks/3-y0-gxjgupsp.js"
-23:"/_next/static/chunks/1eer-mvfokpjj.js"
-24:"/_next/static/chunks/3nxwyvuegl92d.js"
-25:"LessonExperience"
-26:I[625064,["$2","$3","$22","$23","$24"],"$25"]
-27:T9642,# Introduction to Computer Networks
+18:[["$","title","0",{"children":"Introduction to Computer Networks | ProCoder Learning"}],["$","meta","1",{"name":"description","content":"Comprehensive foundation of computer networking fundamentals for college students"}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","meta","3",{"name":"content-signal","content":"search=yes, ai-input=yes, ai-train=no"}],["$","link","4",{"rel":"canonical","href":"https://procoder.work/courses/computer-networks/01-introduction/"}],["$","meta","5",{"property":"og:title","content":"Introduction to Computer Networks"}],["$","meta","6",{"property":"og:description","content":"Comprehensive foundation of computer networking fundamentals for college students"}],["$","meta","7",{"property":"og:url","content":"https://procoder.work/courses/computer-networks/01-introduction/"}],["$","meta","8",{"property":"og:type","content":"article"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"ProCoder Learning"}],["$","meta","11",{"name":"twitter:description","content":"Open technical courses with accessible reading mode, animated slide decks, code examples, and Mermaid diagrams."}],["$","link","12",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L20","13",{}]]
+21:"/_next/static/chunks/3-y0-gxjgupsp.js"
+22:"/_next/static/chunks/1eer-mvfokpjj.js"
+23:"/_next/static/chunks/3nxwyvuegl92d.js"
+24:"LessonExperience"
+25:I[625064,["$2","$3","$21","$22","$23"],"$24"]
+26:T9642,# Introduction to Computer Networks
 
 ## What is a Computer Network?
 
@@ -1166,7 +1165,7 @@ A computer network is a collection of interconnected computing devices that can 
 - **Deep protocol analysis**: Understanding OSI layers in detail
 - **Routing and switching**: Advanced forwarding mechanisms
 - **Network security**: Comprehensive threat analysis and mitigation
-- **Specialized areas**: Wireless, optical, and data center networking28:T44d,## The Internet Revolution (1990s-2000s)
+- **Specialized areas**: Wireless, optical, and data center networking27:T44d,## The Internet Revolution (1990s-2000s)
 
 ### 1990s - world wide web
 
@@ -1195,7 +1194,7 @@ A computer network is a collection of interconnected computing devices that can 
 - **Information accessibility**: Global knowledge sharing
 - **Economic transformation**: E-commerce and digital economy
 - **Communication revolution**: Instant global connectivity
-- **Educational changes**: Online learning and resources29:T506,## Network Classifications by Geographic Scope
+- **Educational changes**: Online learning and resources28:T506,## Network Classifications by Geographic Scope
 
 ### Personal  Area  Network ( P A N)
 
@@ -1230,7 +1229,7 @@ A computer network is a collection of interconnected computing devices that can 
 - **Cost**: PAN < LAN < MAN < WAN
 - **Speed**: LAN > PAN > MAN > WAN
 - **Latency**: PAN < LAN < MAN < WAN
-- **Complexity**: PAN < LAN < MAN < WAN2a:T506,## Network Classifications by Geographic Scope
+- **Complexity**: PAN < LAN < MAN < WAN29:T506,## Network Classifications by Geographic Scope
 
 ### Personal  Area  Network ( P A N)
 
@@ -1265,7 +1264,7 @@ A computer network is a collection of interconnected computing devices that can 
 - **Cost**: PAN < LAN < MAN < WAN
 - **Speed**: LAN > PAN > MAN > WAN
 - **Latency**: PAN < LAN < MAN < WAN
-- **Complexity**: PAN < LAN < MAN < WAN2b:T538,## Network Classifications by Topology
+- **Complexity**: PAN < LAN < MAN < WAN2a:T538,## Network Classifications by Topology
 
 ### Physical vs logical topology
 
@@ -1300,7 +1299,7 @@ A computer network is a collection of interconnected computing devices that can 
 - **Structure**: Multiple paths between devices
 - **Full mesh**: Every device connected to every other
 - **Partial mesh**: Some devices have multiple connections
-- **Applications**: Internet backbone, fault-critical networks2c:T435,## Network Classifications by Ownership and Access
+- **Applications**: Internet backbone, fault-critical networks2b:T435,## Network Classifications by Ownership and Access
 
 ### Public networks
 
@@ -1328,7 +1327,7 @@ A computer network is a collection of interconnected computing devices that can 
 - **Definition**: Shared networks for specific groups
 - **Examples**: Campus networks, residential complexes
 - **Characteristics**: Semi-private, shared costs
-- **Benefits**: Better service than public, lower cost than private2d:T452,## Network Architectures and Models
+- **Benefits**: Better service than public, lower cost than private2c:T452,## Network Architectures and Models
 
 ### Client-server architecture
 
@@ -1356,7 +1355,7 @@ A computer network is a collection of interconnected computing devices that can 
 - **Structure**: Services delivered over the internet
 - **Types**: Public, private, hybrid, multi-cloud
 - **Benefits**: Scalability, cost efficiency, accessibility
-- **Challenges**: Internet dependency, data privacy2e:T52f,## Network Performance Metrics
+- **Challenges**: Internet dependency, data privacy2d:T52f,## Network Performance Metrics
 
 ### Bandwidth
 
@@ -1391,7 +1390,7 @@ A computer network is a collection of interconnected computing devices that can 
 - **Definition**: Percentage of packets that fail to reach destination
 - **Causes**: Network congestion, errors, equipment failure
 - **Impact**: Reduces throughput, triggers retransmissions
-- **Acceptable levels**: <1% for most applications, <0.1% for voice2f:T564,## Network Transmission Media
+- **Acceptable levels**: <1% for most applications, <0.1% for voice2e:T564,## Network Transmission Media
 
 ### Guided media overview
 
@@ -1425,7 +1424,7 @@ A computer network is a collection of interconnected computing devices that can 
 - **Radio waves**: Omnidirectional, penetrate walls, affected by weather
 - **Microwaves**: Line-of-sight, high frequency, terrestrial/satellite
 - **Infrared**: Short range, line-of-sight, high security
-- **Applications**: WiFi, cellular, Bluetooth, satellite communications30:T52f,## Network Protocols and Standards
+- **Applications**: WiFi, cellular, Bluetooth, satellite communications2f:T52f,## Network Protocols and Standards
 
 ### What are protocols
 
@@ -1460,7 +1459,7 @@ A computer network is a collection of interconnected computing devices that can 
 - **Interoperability**: Different vendors' equipment works together
 - **Competition**: Multiple suppliers drive innovation and cost reduction
 - **Reliability**: Proven protocols reduce development risks
-- **Scalability**: Standards support network growth31:T491,## Network Services and Applications
+- **Scalability**: Standards support network growth30:T491,## Network Services and Applications
 
 ### File services
 
@@ -1495,7 +1494,7 @@ A computer network is a collection of interconnected computing devices that can 
 - **Monitoring**: SNMP, network management systems
 - **Configuration**: Network device management
 - **Security**: Intrusion detection, firewall management
-- **Performance**: Bandwidth monitoring, QoS management32:T536,## Network Security Fundamentals
+- **Performance**: Bandwidth monitoring, QoS management31:T536,## Network Security Fundamentals
 
 ### Security threats
 
@@ -1530,7 +1529,7 @@ A computer network is a collection of interconnected computing devices that can 
 - **Defense in depth**: Multiple security layers
 - **Principle of least privilege**: Minimum necessary access
 - **Regular updates**: Security patches and firmware updates
-- **Security awareness**: User education and training33:T523,## Network Design Principles
+- **Security awareness**: User education and training32:T523,## Network Design Principles
 
 ### Hierarchical design
 
@@ -1565,7 +1564,7 @@ A computer network is a collection of interconnected computing devices that can 
 - **CAPEX**: Initial equipment and installation costs
 - **OPEX**: Ongoing operational and maintenance costs
 - **Total cost of ownership**: Lifecycle cost analysis
-- **Cost-benefit analysis**: ROI of network investments34:T48f,## Network Addressing Fundamentals
+- **Cost-benefit analysis**: ROI of network investments33:T48f,## Network Addressing Fundamentals
 
 ### Addressing hierarchy
 
@@ -1600,7 +1599,7 @@ A computer network is a collection of interconnected computing devices that can 
 - **IPv4 exhaustion**: Limited address space
 - **Address management**: Tracking and allocation
 - **Mobility**: Addresses change with location
-- **Security**: Address spoofing and privacy concerns35:T4fb,## Network Switching Concepts
+- **Security**: Address spoofing and privacy concerns34:T4fb,## Network Switching Concepts
 
 ### Circuit switching
 
@@ -1631,7 +1630,7 @@ A computer network is a collection of interconnected computing devices that can 
 - **ATM**: Fixed-size cells combining circuit and packet benefits
 - **MPLS**: Label switching for traffic engineering
 - **Quality of Service**: Treating different traffic types differently
-- **Virtual circuits**: Packet switching with circuit-like guarantees36:T4ec,## Network Error Detection and Correction
+- **Virtual circuits**: Packet switching with circuit-like guarantees35:T4ec,## Network Error Detection and Correction
 
 ### Sources of errors
 
@@ -1666,7 +1665,7 @@ A computer network is a collection of interconnected computing devices that can 
 - **Overhead vs reliability**: More bits for better protection
 - **Speed vs accuracy**: Real-time vs error-free transmission
 - **Complexity vs performance**: Simple checks vs sophisticated codes
-- **Cost vs benefit**: Error rates vs correction costs37:T4db,## Network Flow Control Mechanisms
+- **Cost vs benefit**: Error rates vs correction costs36:T4db,## Network Flow Control Mechanisms
 
 ### Flow control purpose
 
@@ -1701,7 +1700,7 @@ A computer network is a collection of interconnected computing devices that can 
 - **Credit-based flow control**: Explicit buffer management
 - **Rate-based flow control**: Transmission rate regulation
 - **Priority-based flow control**: Different treatment for traffic types
-- **Adaptive algorithms**: Dynamic adjustment to network conditions38:T5a2,## Network Multiplexing Techniques
+- **Adaptive algorithms**: Dynamic adjustment to network conditions37:T5a2,## Network Multiplexing Techniques
 
 ### Multiplexing concept
 
@@ -1736,7 +1735,7 @@ A computer network is a collection of interconnected computing devices that can 
 - **Principle**: Unique codes distinguish different signals
 - **Implementation**: Spread spectrum techniques
 - **Applications**: CDMA cellular, GPS, military communications
-- **Advantages**: Security, interference resistance39:T549,## Network Virtualization Concepts
+- **Advantages**: Security, interference resistance38:T549,## Network Virtualization Concepts
 
 ### Virtualization fundamentals
 
@@ -1771,7 +1770,7 @@ A computer network is a collection of interconnected computing devices that can 
 - **Concept**: Centralized network control plane
 - **Benefits**: Programmability, agility, centralized management
 - **Components**: Controller, southbound/northbound APIs
-- **Applications**: Data centers, campus networks, WANs3a:T538,## Quality of Service (QoS) Introduction
+- **Applications**: Data centers, campus networks, WANs39:T538,## Quality of Service (QoS) Introduction
 
 ### Qo S fundamentals
 
@@ -1806,7 +1805,7 @@ A computer network is a collection of interconnected computing devices that can 
 - **End-to-end guarantees**: Coordination across multiple networks
 - **Scalability**: Managing QoS for millions of flows
 - **Fairness**: Balancing different users' needs
-- **Economics**: Pricing models for premium services3b:T546,## Network Management Fundamentals
+- **Economics**: Pricing models for premium services3a:T546,## Network Management Fundamentals
 
 ### Network management goals
 
@@ -1842,7 +1841,7 @@ A computer network is a collection of interconnected computing devices that can 
 - **Intent-based networking**: High-level policy specification
 - **AI/ML in management**: Automated problem detection and resolution
 - **Cloud management**: Centralized management of distributed resources
-- **DevOps integration**: Network as code, CI/CD pipelines3c:T514,## Emerging Network Technologies
+- **DevOps integration**: Network as code, CI/CD pipelines3b:T514,## Emerging Network Technologies
 
 ### 5 G and beyond
 
@@ -1877,7 +1876,7 @@ A computer network is a collection of interconnected computing devices that can 
 - **Scale**: Billions of connected devices
 - **Challenges**: Security, scalability, interoperability
 - **Applications**: Smart cities, industrial automation, healthcare
-- **Technologies**: LoRaWAN, NB-IoT, 6LoWPAN, Thread3d:T508,## Network Economics and Business Models
+- **Technologies**: LoRaWAN, NB-IoT, 6LoWPAN, Thread3c:T508,## Network Economics and Business Models
 
 ### Network economics principles
 
@@ -1912,7 +1911,7 @@ A computer network is a collection of interconnected computing devices that can 
 - **Network as a Service**: Subscription-based networking
 - **Edge monetization**: Revenue from edge computing
 - **5G business models**: New service opportunities
-- **Sustainability focus**: Green networking initiatives3e:T525,## Network Research and Future Directions
+- **Sustainability focus**: Green networking initiatives3d:T525,## Network Research and Future Directions
 
 ### Current research areas
 
@@ -1947,7 +1946,7 @@ A computer network is a collection of interconnected computing devices that can 
 - **Network engineering**: Design and implementation
 - **Network security**: Cybersecurity specialization
 - **Research and development**: Academic and industrial research
-- **Product management**: Technology commercialization3f:T511,## Laboratory and Practical Skills
+- **Product management**: Technology commercialization3e:T511,## Laboratory and Practical Skills
 
 ### Essential tools
 
@@ -1982,7 +1981,7 @@ A computer network is a collection of interconnected computing devices that can 
 - **Continuous learning**: Technology evolution tracking
 - **Industry engagement**: Professional organizations and conferences
 - **Practical experience**: Internships and entry-level positions
-- **Specialization**: Focus areas like security, wireless, or data center40:T541,## Network Standards and Compliance
+- **Specialization**: Focus areas like security, wireless, or data center3f:T541,## Network Standards and Compliance
 
 ### Standards development process
 
@@ -2017,7 +2016,7 @@ A computer network is a collection of interconnected computing devices that can 
 - **Backward compatibility**: Supporting legacy systems
 - **Migration strategies**: Gradual transition approaches
 - **Versioning schemes**: Managing standard revisions
-- **Future-proofing**: Anticipating technology evolution41:T568,## Global Internet Infrastructure
+- **Future-proofing**: Anticipating technology evolution40:T568,## Global Internet Infrastructure
 
 ### Internet hierarchy
 
@@ -2052,7 +2051,7 @@ A computer network is a collection of interconnected computing devices that can 
 - **Digital divide**: Unequal access to internet resources
 - **Censorship and filtering**: Government internet controls
 - **Cybersecurity threats**: Global security challenges
-- **Net neutrality debates**: Traffic treatment policies42:T5bb,## Environmental and Sustainability Considerations
+- **Net neutrality debates**: Traffic treatment policies41:T5bb,## Environmental and Sustainability Considerations
 
 ### Energy consumption
 
@@ -2087,7 +2086,7 @@ A computer network is a collection of interconnected computing devices that can 
 - **Carbon footprint reduction**: Industry-wide sustainability goals
 - **Regulatory pressure**: Government environmental requirements
 - **Innovation drivers**: Economic and environmental benefits
-- **User awareness**: Demand for sustainable technology choices43:T5a0,## Course Summary and Next Steps
+- **User awareness**: Demand for sustainable technology choices42:T5a0,## Course Summary and Next Steps
 
 ### Key concepts covered
 
@@ -2122,7 +2121,7 @@ A computer network is a collection of interconnected computing devices that can 
 - **Deep protocol analysis**: Understanding OSI layers in detail
 - **Routing and switching**: Advanced forwarding mechanisms
 - **Network security**: Comprehensive threat analysis and mitigation
-- **Specialized areas**: Wireless, optical, and data center networking44:T9d35,# OSI Reference Model
+- **Specialized areas**: Wireless, optical, and data center networking43:T9d35,# OSI Reference Model
 
 ## Introduction to the OSI Model
 
@@ -3394,7 +3393,7 @@ Application Layer - Provides network services directly to end-user applications 
 - OSI model remains fundamental framework
 - Essential for network education and troubleshooting
 - Reference point for new protocol development
-- Foundation for understanding network operations45:T57e,## Introduction to the OSI Model
+- Foundation for understanding network operations44:T57e,## Introduction to the OSI Model
 
 ### Historical background
 
@@ -3429,7 +3428,7 @@ Open Systems Interconnection (OSI) Model - A conceptual framework that standardi
 - Enables vendor independence and competition
 - Promotes innovation within individual layers
 - Simplifies troubleshooting with systematic approach
-- Facilitates protocol standardization and development46:T57b,## OSI Layer Overview and Interaction
+- Facilitates protocol standardization and development45:T57b,## OSI Layer Overview and Interaction
 
 ### Seven layers summary
 
@@ -3468,7 +3467,7 @@ Open Systems Interconnection (OSI) Model - A conceptual framework that standardi
 - **Transport**: Segments (TCP) or Datagrams (UDP)
 - **Network**: Packets
 - **Data Link**: Frames
-- **Physical**: Bits47:T58a,## Layer 1: Physical Layer - Fundamentals
+- **Physical**: Bits46:T58a,## Layer 1: Physical Layer - Fundamentals
 
 ### Layer 1 definition
 
@@ -3502,7 +3501,7 @@ Physical Layer - The lowest layer responsible for transmission and reception of 
 
 - **Asynchronous**: Each character independently synchronized
 - **Synchronous**: Continuous stream with clock synchronization
-- **Isochronous**: Guaranteed timing for real-time applications48:T4c9,## Layer 1: Physical Media Types
+- **Isochronous**: Guaranteed timing for real-time applications47:T4c9,## Layer 1: Physical Media Types
 
 ### Guided media
 
@@ -3536,7 +3535,7 @@ Physical Layer - The lowest layer responsible for transmission and reception of 
 - **Radio waves**: Omnidirectional, penetrate obstacles
 - **Microwaves**: Line-of-sight, high frequency
 - **Infrared**: Short range, line-of-sight, secure
-- **Satellite**: Very long distance, weather dependent49:T486,## Layer 1: Physical Layer Devices and Standards
+- **Satellite**: Very long distance, weather dependent48:T486,## Layer 1: Physical Layer Devices and Standards
 
 ### Physical layer devices
 
@@ -3570,7 +3569,7 @@ Physical Layer - The lowest layer responsible for transmission and reception of 
 - **Signal-to-Noise Ratio (SNR)**: Signal strength vs noise
 - **Bit Error Rate (BER)**: Probability of bit errors
 - **Eye diagram**: Visual representation of signal quality
-- **Jitter**: Timing variations in digital signals4a:T4b8,## Layer 2: Data Link Layer - Fundamentals
+- **Jitter**: Timing variations in digital signals49:T4b8,## Layer 2: Data Link Layer - Fundamentals
 
 ### Layer 2 definition
 
@@ -3604,7 +3603,7 @@ Data Link Layer - Provides node-to-node communication and handles errors that ma
 - **Parity bits**: Simple odd/even checking
 - **Checksums**: Mathematical sum verification
 - **Cyclic Redundancy Check (CRC)**: Polynomial division
-- **Hamming codes**: Single-bit error detection/correction4b:T4a3,## Layer 2: MAC Addressing and ARP
+- **Hamming codes**: Single-bit error detection/correction4a:T4a3,## Layer 2: MAC Addressing and ARP
 
 ### M A C address structure
 
@@ -3640,7 +3639,7 @@ Data Link Layer - Provides node-to-node communication and handles errors that ma
 - Check ARP table for MAC address mapping
 - If not found, broadcast ARP request
 - Target host responds with ARP reply containing MAC
-- Sender caches mapping and transmits original packet4c:T5ed,## Layer 2: Ethernet and Frame Structure
+- Sender caches mapping and transmits original packet4b:T5ed,## Layer 2: Ethernet and Frame Structure
 
 ### Ethernet overview
 
@@ -3680,7 +3679,7 @@ Data Link Layer - Provides node-to-node communication and handles errors that ma
 - **Full-duplex operation**: No collisions in switched networks
 - **Auto-negotiation**: Automatic speed and duplex configuration
 - **Power over Ethernet (PoE)**: Power delivery over data cables
-- **Energy Efficient Ethernet (EEE)**: Power saving features4d:T58d,## Layer 2: Switching and VLANs
+- **Energy Efficient Ethernet (EEE)**: Power saving features4c:T58d,## Layer 2: Switching and VLANs
 
 ### Ethernet switching
 
@@ -3717,7 +3716,7 @@ Data Link Layer - Provides node-to-node communication and handles errors that ma
 - **Access ports**: Belong to single VLAN (untagged)
 - **Trunk ports**: Carry multiple VLANs (tagged)
 - **Native VLAN**: Default VLAN for untagged frames
-- **Inter-VLAN routing**: Router or layer 3 switch required4e:T480,## Layer 2: Wireless Data Link Technologies
+- **Inter-VLAN routing**: Router or layer 3 switch required4d:T480,## Layer 2: Wireless Data Link Technologies
 
 ### Wi Fi ( I E E E 802.11)
 
@@ -3748,7 +3747,7 @@ Data Link Layer - Provides node-to-node communication and handles errors that ma
 - **Bluetooth**: Personal Area Network (PAN) technology
 - **ZigBee**: Low-power mesh networking for IoT
 - **LoRaWAN**: Long-range, low-power WAN technology
-- **Cellular**: 3G, 4G LTE, 5G mobile technologies4f:T580,## Layer 3: Network Layer - Fundamentals
+- **Cellular**: 3G, 4G LTE, 5G mobile technologies4e:T580,## Layer 3: Network Layer - Fundamentals
 
 ### Layer 3 definition
 
@@ -3786,7 +3785,7 @@ Network Layer - Responsible for routing packets between different networks and p
 - **Path MTU Discovery**: Finding smallest MTU in path
 - **Fragment offset**: Position of fragment in original packet
 - **More Fragments flag**: Indicates more fragments follow
-- **Don't Fragment flag**: Prohibits fragmentation50:T599,## Layer 3: IP Addressing Fundamentals
+- **Don't Fragment flag**: Prohibits fragmentation4f:T599,## Layer 3: IP Addressing Fundamentals
 
 ### I Pv4 address structure
 
@@ -3826,7 +3825,7 @@ Network Layer - Responsible for routing packets between different networks and p
 - **Hexadecimal notation**: 2001
 - **Address compression**: Remove leading zeros and consecutive zeros
 - **Address types**: Unicast, multicast, anycast
-- No broadcast addresses (replaced by multicast)51:T46d,## Layer 3: Subnetting and VLSM
+- No broadcast addresses (replaced by multicast)50:T46d,## Layer 3: Subnetting and VLSM
 
 ### Subnetting purpose
 
@@ -3865,7 +3864,7 @@ Network Layer - Responsible for routing packets between different networks and p
 - **Large subnet**: 172.16.1.0/24 (254 hosts)
 - **Medium subnet**: 172.16.2.0/25 (126 hosts)
 - **Small subnet**: 172.16.2.128/26 (62 hosts)
-- **Point-to-point**: 172.16.2.192/30 (2 hosts)52:T458,## Layer 3: Routing Protocols Overview
+- **Point-to-point**: 172.16.2.192/30 (2 hosts)51:T458,## Layer 3: Routing Protocols Overview
 
 ### Static vs dynamic routing
 
@@ -3905,7 +3904,7 @@ Network Layer - Responsible for routing packets between different networks and p
 - **Delay**: Time to traverse link
 - **Reliability**: Link error rate
 - **Load**: Link utilization
-- **Cost**: Administrative weight53:T4f3,## Layer 3: ICMP and Network Diagnostics
+- **Cost**: Administrative weight52:T4f3,## Layer 3: ICMP and Network Diagnostics
 
 ### Internet  Control  Message  Protocol ( I C M P)
 
@@ -3945,7 +3944,7 @@ Network Layer - Responsible for routing packets between different networks and p
 - **Layer 2**: Verify switching and MAC tables
 - **Layer 3**: Test IP connectivity and routing
 - Use ping for basic connectivity
-- Use traceroute for path analysis54:T523,## Layer 4: Transport Layer - Fundamentals
+- Use traceroute for path analysis53:T523,## Layer 4: Transport Layer - Fundamentals
 
 ### Layer 4 definition
 
@@ -3980,7 +3979,7 @@ Transport Layer - Provides end-to-end communication services and ensures reliabl
 - **Connection-oriented**: Establish session before data transfer
 - **Connectionless**: Send data without session establishment
 - **Reliable**: Guarantee delivery and order
-- **Unreliable**: Best-effort delivery without guarantees55:T637,## Layer 4: TCP (Transmission Control Protocol)
+- **Unreliable**: Best-effort delivery without guarantees54:T637,## Layer 4: TCP (Transmission Control Protocol)
 
 ### T C P characteristics
 
@@ -4021,7 +4020,7 @@ Transport Layer - Provides end-to-end communication services and ensures reliabl
 - **Slow start**: Exponential window growth
 - **Congestion avoidance**: Linear window growth
 - **Fast retransmit**: Retransmit on duplicate ACKs
-- **Fast recovery**: Avoid slow start after fast retransmit56:T5c2,## Layer 4: UDP (User Datagram Protocol)
+- **Fast recovery**: Avoid slow start after fast retransmit55:T5c2,## Layer 4: UDP (User Datagram Protocol)
 
 ### U D P characteristics
 
@@ -4063,7 +4062,7 @@ Transport Layer - Provides end-to-end communication services and ensures reliabl
 - Application handles its own error recovery
 - One-to-many communication required
 - Real-time constraints exist
-- Simple request-response transactions57:T547,## Layer 4: Port Numbers and Well-Known Services
+- Simple request-response transactions56:T547,## Layer 4: Port Numbers and Well-Known Services
 
 ### Well-known ports (0-1023)
 
@@ -4106,7 +4105,7 @@ Transport Layer - Provides end-to-end communication services and ensures reliabl
 - Allow/deny specific ports and protocols
 - Stateful inspection of connections
 - Application-layer gateway filtering
-- Security through port closure58:T628,## Layer 5: Session Layer - Dialog Control
+- Security through port closure57:T628,## Layer 5: Session Layer - Dialog Control
 
 ### Session layer definition
 
@@ -4149,7 +4148,7 @@ Session Layer - Manages dialog control between applications and provides service
 - **Web sessions**: HTTP cookies and session IDs
 - **TLS sessions**: Secure communication sessions
 - **Database connections**: Connection pooling
-- **Video conferencing**: Call establishment and management59:T66d,## Layer 6: Presentation Layer - Data Formatting
+- **Video conferencing**: Call establishment and management58:T66d,## Layer 6: Presentation Layer - Data Formatting
 
 ### Presentation layer definition
 
@@ -4192,7 +4191,7 @@ Presentation Layer - Responsible for data formatting, encryption, compression, a
 - **JPEG**: Image compression standard
 - **MPEG**: Video compression standard
 - **ZIP**: File compression format
-- **XML/JSON**: Data interchange formats5a:T68d,## Layer 7: Application Layer - Network Services
+- **XML/JSON**: Data interchange formats59:T68d,## Layer 7: Application Layer - Network Services
 
 ### Application layer definition
 
@@ -4236,7 +4235,7 @@ Application Layer - Provides network services directly to end-user applications 
 - **DNS**: Domain Name System (name resolution)
 - **LDAP**: Lightweight Directory Access Protocol
 - **NIS**: Network Information Service
-- **Active Directory**: Microsoft directory service5b:T6a1,## OSI Model Data Flow and Encapsulation
+- **Active Directory**: Microsoft directory service5a:T6a1,## OSI Model Data Flow and Encapsulation
 
 ### Sending process (top-down)
 
@@ -4280,7 +4279,7 @@ Application Layer - Provides network services directly to end-user applications 
 - **Transport**: TCP segment with destination port 80
 - **Network**: IP packet with web server's IP address
 - **Data Link**: Ethernet frame with router's MAC address
-- **Physical**: Electrical signals on network cable5c:T43f,## OSI vs TCP/IP Model Comparison
+- **Physical**: Electrical signals on network cable5b:T43f,## OSI vs TCP/IP Model Comparison
 
 ### T C P/ I P model layers
 
@@ -4317,7 +4316,7 @@ Application Layer - Provides network services directly to end-user applications 
 - **OSI**: Troubleshooting, education, protocol design
 - **TCP/IP**: Practical implementation, internet protocols
 - **Both**: Understanding network concepts and operations
-- **Industry**: TCP/IP predominant, OSI for reference5d:T49d,## OSI Model in Network Troubleshooting
+- **Industry**: TCP/IP predominant, OSI for reference5c:T49d,## OSI Model in Network Troubleshooting
 
 ### Systematic troubleshooting approach
 
@@ -4356,7 +4355,7 @@ Application Layer - Provides network services directly to end-user applications 
 - Check firewall rules and port access
 - Verify service availability and configuration
 - Analyze application logs
-- **Symptoms**: Specific applications not working5e:T5c3,## OSI Model Security Considerations
+- **Symptoms**: Specific applications not working5d:T5c3,## OSI Model Security Considerations
 
 ### Security framework
 
@@ -4403,7 +4402,7 @@ Application Layer - Provides network services directly to end-user applications 
 - Input validation and sanitization
 - Web application firewalls (WAF)
 - Content filtering and malware detection
-- **Threats**: SQL injection, XSS, application exploits5f:T4a9,## Modern Protocol Examples by OSI Layer
+- **Threats**: SQL injection, XSS, application exploits5e:T4a9,## Modern Protocol Examples by OSI Layer
 
 ### Layer 1 examples
 
@@ -4442,7 +4441,7 @@ Application Layer - Provides network services directly to end-user applications 
 - **FTP/SFTP**: File transfer protocols
 - **SMTP/IMAP**: Email protocols
 - **DNS**: Domain Name System
-- **SSH**: Secure Shell protocol60:T447,## Quality of Service (QoS) and OSI Layers
+- **SSH**: Secure Shell protocol5f:T447,## Quality of Service (QoS) and OSI Layers
 
 ### Qo S overview
 
@@ -4478,7 +4477,7 @@ Application Layer - Provides network services directly to end-user applications 
 - **Marking**: Adding QoS tags to packets
 - **Queuing**: Managing transmission order
 - **Shaping**: Controlling transmission rate
-- **Policing**: Enforcing traffic contracts61:T408,## OSI Model and Network Virtualization
+- **Policing**: Enforcing traffic contracts60:T408,## OSI Model and Network Virtualization
 
 ### Network virtualization overview
 
@@ -4513,7 +4512,7 @@ Application Layer - Provides network services directly to end-user applications 
 - Resource efficiency and cost reduction
 - Network isolation and security
 - Flexibility and rapid deployment
-- Centralized management and control62:T49e,## OSI Model Future Trends and Evolution
+- Centralized management and control61:T49e,## OSI Model Future Trends and Evolution
 
 ### Emerging technologies
 
@@ -4548,4 +4547,4 @@ Application Layer - Provides network services directly to end-user applications 
 - OSI model remains fundamental framework
 - Essential for network education and troubleshooting
 - Reference point for new protocol development
-- Foundation for understanding network operations1c:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"LearningResource\",\"@id\":\"https://learn.procoder.work/courses/computer-networks/01-introduction/\",\"name\":\"Introduction to Computer Networks\",\"description\":\"Comprehensive foundation of computer networking fundamentals for college students\",\"timeRequired\":\"PT180M\",\"inLanguage\":\"en\",\"isPartOf\":{\"@type\":\"Course\",\"@id\":\"https://learn.procoder.work/courses/computer-networks/\",\"name\":\"Computer Networks\"},\"provider\":{\"@id\":\"https://learn.procoder.work/#organization\"}}"}}],["$","$L26",null,{"courses":[{"slug":"nextjs-foundations","manifest":{"title":"Next.js App Router Foundations","description":"Build reliable, server-first web applications with the Next.js App Router.","order":1,"icon":"Layers","prerequisites":["JavaScript fundamentals","Basic React components"]},"lessons":[{"slug":"01-routing","title":"Routing and Route Boundaries","summary":"Understand how folders, layouts, pages, and dynamic segments become application routes.","duration":12,"order":1},{"slug":"02-server-and-client","title":"Server and Client Boundaries","summary":"Choose where rendering, interactivity, secrets, and effects belong.","duration":15,"order":2},{"slug":"03-caching","title":"Rendering and Caching","summary":"Align static generation, dynamic rendering, and caching with the product's update needs.","duration":14,"order":3}]},{"slug":"typescript-patterns","manifest":{"title":"Practical TypeScript Patterns","description":"Model application behavior with safe interfaces, discriminated unions, and dependency boundaries.","order":2,"icon":"Braces","prerequisites":["JavaScript fundamentals"]},"lessons":[{"slug":"01-domain-models","title":"Domain Models","summary":"Represent valid application states with TypeScript types instead of scattered booleans.","duration":11,"order":1},{"slug":"02-dependency-boundaries","title":"Dependency Boundaries","summary":"Depend on stable contracts so infrastructure can change without rewriting the learner experience.","duration":13,"order":2},{"slug":"03-error-handling","title":"Explicit Error Handling","summary":"Turn malformed or missing content into observable, typed outcomes.","duration":10,"order":3}]},{"slug":"computer-networks","manifest":{"title":"Computer Networks","description":"Comprehensive course covering networking fundamentals, protocols, security, and modern technologies","order":3,"icon":"Network","prerequisites":["Basic understanding of computers and operating systems","Familiarity with internet usage","Basic mathematics and logical thinking"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Computer Networks","summary":"Comprehensive foundation of computer networking fundamentals for college students","duration":180,"order":1},{"slug":"02-osi-model","title":"OSI Reference Model","summary":"Comprehensive deep dive into the 7-layer OSI model with detailed protocols, examples, and practical applications","duration":240,"order":2},{"slug":"03-tcp-ip","title":"TCP/IP Protocol Suite","summary":"In-depth study of TCP/IP stack, addressing, routing, transport protocols, and application layer protocols","duration":300,"order":3},{"slug":"04-network-devices","title":"Network Devices and Infrastructure","summary":"Comprehensive study of hubs, switches, routers, firewalls, load balancers, and modern network appliances","duration":240,"order":4},{"slug":"05-routing-protocols","title":"Routing Protocols","summary":"Detailed coverage of RIP, OSPF, BGP, static routing, dynamic routing, and routing algorithms","duration":270,"order":5},{"slug":"06-network-security","title":"Network Security","summary":"Extensive coverage of threats, vulnerabilities, encryption, firewalls, VPNs, IDS/IPS, and security best practices","duration":300,"order":6},{"slug":"07-troubleshooting","title":"Network Troubleshooting","summary":"Comprehensive guide to diagnostic tools, methodology, common issues, performance optimization, and maintenance","duration":240,"order":7},{"slug":"08-advanced-topics","title":"Advanced Networking Topics","summary":"In-depth coverage of SDN, cloud networking, virtualization, QoS, and emerging technologies","duration":300,"order":8}]},{"slug":"linux-fundamentals","manifest":{"title":"Linux Fundamentals","description":"Comprehensive course covering Linux operating system fundamentals, command-line, system administration, and shell scripting","order":4,"icon":"Terminal","prerequisites":["Basic computer literacy","Understanding of operating system concepts","Willingness to learn command-line interface"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Linux","summary":"Comprehensive foundation of Linux, its history, distributions, and core concepts for beginners","duration":180,"order":1},{"slug":"02-linux-architecture","title":"Linux System Architecture","summary":"Deep dive into Linux kernel, system components, boot process, and system structure","duration":240,"order":2},{"slug":"03-file-system","title":"Linux File System","summary":"In-depth study of file system hierarchy, file types, permissions, and file management","duration":300,"order":3},{"slug":"04-command-line","title":"Command Line Essentials","summary":"Comprehensive guide to bash shell, essential commands, text processing, and command-line utilities","duration":300,"order":4},{"slug":"05-user-management","title":"User and Group Management","summary":"Detailed coverage of user accounts, groups, permissions, sudo, and access control","duration":240,"order":5},{"slug":"06-package-management","title":"Package Management","summary":"Extensive coverage of package managers (apt, yum, dnf), repositories, and software installation","duration":240,"order":6},{"slug":"07-shell-scripting","title":"Shell Scripting","summary":"Comprehensive guide to bash scripting, automation, variables, loops, and functions","duration":270,"order":7},{"slug":"08-system-administration","title":"System Administration","summary":"In-depth coverage of processes, services, monitoring, logging, and system maintenance","duration":300,"order":8}]},{"slug":"cloud-computing","manifest":{"title":"Cloud Computing","description":"Comprehensive course covering cloud computing fundamentals, service models, architecture, security, and major cloud platforms","order":5,"icon":"Cloud","prerequisites":["Basic understanding of computer networks","Familiarity with operating systems","Basic programming knowledge helpful but not required","Understanding of web technologies"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Cloud Computing","summary":"Comprehensive foundation of cloud computing concepts, history, characteristics, and benefits","duration":180,"order":1},{"slug":"02-cloud-service-models","title":"Cloud Service Models","summary":"In-depth study of IaaS, PaaS, SaaS, and emerging service models with real-world examples","duration":240,"order":2},{"slug":"03-cloud-deployment-models","title":"Cloud Deployment Models","summary":"Detailed coverage of public, private, hybrid, and multi-cloud deployment strategies","duration":240,"order":3},{"slug":"04-virtualization","title":"Virtualization Technologies","summary":"Comprehensive study of hypervisors, containers, virtual machines, and virtualization platforms","duration":300,"order":4},{"slug":"05-cloud-storage","title":"Cloud Storage Solutions","summary":"Extensive coverage of object storage, block storage, file storage, databases, and data management","duration":270,"order":5},{"slug":"06-cloud-security","title":"Cloud Security and Compliance","summary":"In-depth coverage of security models, encryption, identity management, compliance, and best practices","duration":300,"order":6},{"slug":"07-cloud-providers","title":"Major Cloud Providers","summary":"Comprehensive overview of AWS, Azure, GCP, and their core services and architectures","duration":360,"order":7},{"slug":"08-advanced-topics","title":"Advanced Cloud Topics","summary":"Serverless computing, cloud-native applications, microservices, DevOps, and emerging trends","duration":300,"order":8}]}],"course":{"slug":"computer-networks","manifest":{"title":"Computer Networks","description":"Comprehensive course covering networking fundamentals, protocols, security, and modern technologies","order":3,"icon":"Network","prerequisites":["Basic understanding of computers and operating systems","Familiarity with internet usage","Basic mathematics and logical thinking"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Computer Networks","summary":"Comprehensive foundation of computer networking fundamentals for college students","duration":180,"order":1},{"slug":"02-osi-model","title":"OSI Reference Model","summary":"Comprehensive deep dive into the 7-layer OSI model with detailed protocols, examples, and practical applications","duration":240,"order":2},{"slug":"03-tcp-ip","title":"TCP/IP Protocol Suite","summary":"In-depth study of TCP/IP stack, addressing, routing, transport protocols, and application layer protocols","duration":300,"order":3},{"slug":"04-network-devices","title":"Network Devices and Infrastructure","summary":"Comprehensive study of hubs, switches, routers, firewalls, load balancers, and modern network appliances","duration":240,"order":4},{"slug":"05-routing-protocols","title":"Routing Protocols","summary":"Detailed coverage of RIP, OSPF, BGP, static routing, dynamic routing, and routing algorithms","duration":270,"order":5},{"slug":"06-network-security","title":"Network Security","summary":"Extensive coverage of threats, vulnerabilities, encryption, firewalls, VPNs, IDS/IPS, and security best practices","duration":300,"order":6},{"slug":"07-troubleshooting","title":"Network Troubleshooting","summary":"Comprehensive guide to diagnostic tools, methodology, common issues, performance optimization, and maintenance","duration":240,"order":7},{"slug":"08-advanced-topics","title":"Advanced Networking Topics","summary":"In-depth coverage of SDN, cloud networking, virtualization, QoS, and emerging technologies","duration":300,"order":8}]},"lesson":{"slug":"01-introduction","courseSlug":"computer-networks","title":"Introduction to Computer Networks","summary":"Comprehensive foundation of computer networking fundamentals for college students","duration":180,"order":1,"markdown":"$27","slides":[{"id":"1-introduction-to-computer-networks","title":"Introduction to Computer Networks","markdown":"# Introduction to Computer Networks","type":"concept"},{"id":"2-what-is-a-computer-network","title":"What is a Computer Network?","markdown":"## What is a Computer Network?\n\n### Definition\n\nA computer network is a collection of interconnected computing devices that can communicate and share resources through various transmission media.\n\n### Core components\n\n- **Nodes**: End devices and intermediary devices\n- **Links**: Physical or wireless connections\n- **Protocols**: Rules governing communication\n- **Services**: Applications and resources shared\n\n### Device types\n\n- **End Devices**: Computers, smartphones, tablets, servers\n- **Intermediary Devices**: Routers, switches, hubs, access points\n- **Specialized Devices**: Firewalls, load balancers, proxies\n- **IoT Devices**: Smart sensors, cameras, appliances, wearables\n\n### Fundamental purposes\n\n- **Resource Sharing**: Files, printers, internet access\n- **Communication**: Email, messaging, video conferencing\n- **Data Processing**: Distributed computing, cloud services\n- **Entertainment**: Streaming, gaming, social media","type":"concept"},{"id":"3-historical-evolution-of-networking","title":"Historical Evolution of Networking","markdown":"## Historical Evolution of Networking\n\n### Pre-computer era\n\n- **Telegraph Networks (1840s)**: First electrical communication\n- **Telephone Networks (1876)**: Circuit-switched voice communication\n- **Radio Networks (1895)**: Wireless broadcast communication\n\n### 1960s - birth of packet switching\n\n- **ARPANET (1969)**: First packet-switched network\n- Funded by DARPA for military resilience\n- Connected UCLA, Stanford, UCSB, and University of Utah\n- Introduced concept of distributed networking\n\n### 1970s - networking protocols\n\n- **Ethernet (1973)**: Local area networking by Xerox\n- **TCP development (1974)**: Reliable data transmission\n- **X.25 (1976)**: First public packet-switched network\n- **UUCP (1976)**: Unix-to-Unix file transfer\n\n### 1980s - standardization\n\n- **TCP/IP adoption (1983)**: Internet protocol suite\n- **DNS introduction (1984)**: Domain name system\n- **OSI model (1984)**: Seven-layer networking framework\n- **CSNET (1981)**: Computer Science Network","type":"concept"},{"id":"4-the-internet-revolution-1990s-2000s","title":"The Internet Revolution (1990s-2000s)","markdown":"$28","type":"concept"},{"id":"5-network-classifications-by-geographic-scope","title":"Network Classifications by Geographic Scope","markdown":"$29","type":"concept"},{"id":"6-network-classifications-by-geographic-scope","title":"Network Classifications by Geographic Scope","markdown":"$2a","type":"concept"},{"id":"7-network-classifications-by-topology","title":"Network Classifications by Topology","markdown":"$2b","type":"concept"},{"id":"8-network-classifications-by-ownership-and-access","title":"Network Classifications by Ownership and Access","markdown":"$2c","type":"concept"},{"id":"9-network-architectures-and-models","title":"Network Architectures and Models","markdown":"$2d","type":"concept"},{"id":"10-network-performance-metrics","title":"Network Performance Metrics","markdown":"$2e","type":"concept"},{"id":"11-network-transmission-media","title":"Network Transmission Media","markdown":"$2f","type":"concept"},{"id":"12-network-protocols-and-standards","title":"Network Protocols and Standards","markdown":"$30","type":"concept"},{"id":"13-network-services-and-applications","title":"Network Services and Applications","markdown":"$31","type":"concept"},{"id":"14-network-security-fundamentals","title":"Network Security Fundamentals","markdown":"$32","type":"concept"},{"id":"15-network-design-principles","title":"Network Design Principles","markdown":"$33","type":"concept"},{"id":"16-network-addressing-fundamentals","title":"Network Addressing Fundamentals","markdown":"$34","type":"concept"},{"id":"17-network-switching-concepts","title":"Network Switching Concepts","markdown":"$35","type":"concept"},{"id":"18-network-error-detection-and-correction","title":"Network Error Detection and Correction","markdown":"$36","type":"concept"},{"id":"19-network-flow-control-mechanisms","title":"Network Flow Control Mechanisms","markdown":"$37","type":"concept"},{"id":"20-network-multiplexing-techniques","title":"Network Multiplexing Techniques","markdown":"$38","type":"concept"},{"id":"21-network-virtualization-concepts","title":"Network Virtualization Concepts","markdown":"$39","type":"concept"},{"id":"22-quality-of-service-qos-introduction","title":"Quality of Service (QoS) Introduction","markdown":"$3a","type":"concept"},{"id":"23-network-management-fundamentals","title":"Network Management Fundamentals","markdown":"$3b","type":"concept"},{"id":"24-emerging-network-technologies","title":"Emerging Network Technologies","markdown":"$3c","type":"concept"},{"id":"25-network-economics-and-business-models","title":"Network Economics and Business Models","markdown":"$3d","type":"concept"},{"id":"26-network-research-and-future-directions","title":"Network Research and Future Directions","markdown":"$3e","type":"concept"},{"id":"27-laboratory-and-practical-skills","title":"Laboratory and Practical Skills","markdown":"$3f","type":"concept"},{"id":"28-network-standards-and-compliance","title":"Network Standards and Compliance","markdown":"$40","type":"concept"},{"id":"29-global-internet-infrastructure","title":"Global Internet Infrastructure","markdown":"$41","type":"concept"},{"id":"30-environmental-and-sustainability-considerations","title":"Environmental and Sustainability Considerations","markdown":"$42","type":"concept"},{"id":"31-course-summary-and-next-steps","title":"Course Summary and Next Steps","markdown":"$43","type":"concept"}]},"previousLesson":"$undefined","nextLesson":{"slug":"02-osi-model","courseSlug":"computer-networks","title":"OSI Reference Model","summary":"Comprehensive deep dive into the 7-layer OSI model with detailed protocols, examples, and practical applications","duration":240,"order":2,"markdown":"$44","slides":[{"id":"1-osi-reference-model","title":"OSI Reference Model","markdown":"# OSI Reference Model","type":"concept"},{"id":"2-introduction-to-the-osi-model","title":"Introduction to the OSI Model","markdown":"$45","type":"concept"},{"id":"3-osi-layer-overview-and-interaction","title":"OSI Layer Overview and Interaction","markdown":"$46","type":"concept"},{"id":"4-layer-1-physical-layer-fundamentals","title":"Layer 1: Physical Layer - Fundamentals","markdown":"$47","type":"concept"},{"id":"5-layer-1-physical-media-types","title":"Layer 1: Physical Media Types","markdown":"$48","type":"concept"},{"id":"6-layer-1-physical-layer-devices-and-standards","title":"Layer 1: Physical Layer Devices and Standards","markdown":"$49","type":"concept"},{"id":"7-layer-2-data-link-layer-fundamentals","title":"Layer 2: Data Link Layer - Fundamentals","markdown":"$4a","type":"concept"},{"id":"8-layer-2-mac-addressing-and-arp","title":"Layer 2: MAC Addressing and ARP","markdown":"$4b","type":"concept"},{"id":"9-layer-2-ethernet-and-frame-structure","title":"Layer 2: Ethernet and Frame Structure","markdown":"$4c","type":"concept"},{"id":"10-layer-2-switching-and-vlans","title":"Layer 2: Switching and VLANs","markdown":"$4d","type":"concept"},{"id":"11-layer-2-wireless-data-link-technologies","title":"Layer 2: Wireless Data Link Technologies","markdown":"$4e","type":"concept"},{"id":"12-layer-3-network-layer-fundamentals","title":"Layer 3: Network Layer - Fundamentals","markdown":"$4f","type":"concept"},{"id":"13-layer-3-ip-addressing-fundamentals","title":"Layer 3: IP Addressing Fundamentals","markdown":"$50","type":"concept"},{"id":"14-layer-3-subnetting-and-vlsm","title":"Layer 3: Subnetting and VLSM","markdown":"$51","type":"concept"},{"id":"15-layer-3-routing-protocols-overview","title":"Layer 3: Routing Protocols Overview","markdown":"$52","type":"concept"},{"id":"16-layer-3-icmp-and-network-diagnostics","title":"Layer 3: ICMP and Network Diagnostics","markdown":"$53","type":"concept"},{"id":"17-layer-4-transport-layer-fundamentals","title":"Layer 4: Transport Layer - Fundamentals","markdown":"$54","type":"concept"},{"id":"18-layer-4-tcp-transmission-control-protocol","title":"Layer 4: TCP (Transmission Control Protocol)","markdown":"$55","type":"concept"},{"id":"19-layer-4-udp-user-datagram-protocol","title":"Layer 4: UDP (User Datagram Protocol)","markdown":"$56","type":"concept"},{"id":"20-layer-4-port-numbers-and-well-known-services","title":"Layer 4: Port Numbers and Well-Known Services","markdown":"$57","type":"concept"},{"id":"21-layer-5-session-layer-dialog-control","title":"Layer 5: Session Layer - Dialog Control","markdown":"$58","type":"concept"},{"id":"22-layer-6-presentation-layer-data-formatting","title":"Layer 6: Presentation Layer - Data Formatting","markdown":"$59","type":"concept"},{"id":"23-layer-7-application-layer-network-services","title":"Layer 7: Application Layer - Network Services","markdown":"$5a","type":"concept"},{"id":"24-osi-model-data-flow-and-encapsulation","title":"OSI Model Data Flow and Encapsulation","markdown":"$5b","type":"concept"},{"id":"25-osi-vs-tcpip-model-comparison","title":"OSI vs TCP/IP Model Comparison","markdown":"$5c","type":"concept"},{"id":"26-osi-model-in-network-troubleshooting","title":"OSI Model in Network Troubleshooting","markdown":"$5d","type":"concept"},{"id":"27-osi-model-security-considerations","title":"OSI Model Security Considerations","markdown":"$5e","type":"concept"},{"id":"28-modern-protocol-examples-by-osi-layer","title":"Modern Protocol Examples by OSI Layer","markdown":"$5f","type":"concept"},{"id":"29-quality-of-service-qos-and-osi-layers","title":"Quality of Service (QoS) and OSI Layers","markdown":"$60","type":"concept"},{"id":"30-osi-model-and-network-virtualization","title":"OSI Model and Network Virtualization","markdown":"$61","type":"concept"},{"id":"31-osi-model-future-trends-and-evolution","title":"OSI Model Future Trends and Evolution","markdown":"$62","type":"concept"}]}}]]
+- Foundation for understanding network operations1d:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"LearningResource\",\"@id\":\"https://procoder.work/courses/computer-networks/01-introduction/\",\"name\":\"Introduction to Computer Networks\",\"description\":\"Comprehensive foundation of computer networking fundamentals for college students\",\"timeRequired\":\"PT180M\",\"inLanguage\":\"en\",\"isPartOf\":{\"@type\":\"Course\",\"@id\":\"https://procoder.work/courses/computer-networks/\",\"name\":\"Computer Networks\"},\"provider\":{\"@id\":\"https://procoder.work/#organization\"}}"}}],["$","$L25",null,{"courses":[{"slug":"nextjs-foundations","manifest":{"title":"Next.js App Router Foundations","description":"Build reliable, server-first web applications with the Next.js App Router.","order":1,"icon":"Layers","prerequisites":["JavaScript fundamentals","Basic React components"]},"lessons":[{"slug":"01-routing","title":"Routing and Route Boundaries","summary":"Understand how folders, layouts, pages, and dynamic segments become application routes.","duration":12,"order":1},{"slug":"02-server-and-client","title":"Server and Client Boundaries","summary":"Choose where rendering, interactivity, secrets, and effects belong.","duration":15,"order":2},{"slug":"03-caching","title":"Rendering and Caching","summary":"Align static generation, dynamic rendering, and caching with the product's update needs.","duration":14,"order":3}]},{"slug":"typescript-patterns","manifest":{"title":"Practical TypeScript Patterns","description":"Model application behavior with safe interfaces, discriminated unions, and dependency boundaries.","order":2,"icon":"Braces","prerequisites":["JavaScript fundamentals"]},"lessons":[{"slug":"01-domain-models","title":"Domain Models","summary":"Represent valid application states with TypeScript types instead of scattered booleans.","duration":11,"order":1},{"slug":"02-dependency-boundaries","title":"Dependency Boundaries","summary":"Depend on stable contracts so infrastructure can change without rewriting the learner experience.","duration":13,"order":2},{"slug":"03-error-handling","title":"Explicit Error Handling","summary":"Turn malformed or missing content into observable, typed outcomes.","duration":10,"order":3}]},{"slug":"computer-networks","manifest":{"title":"Computer Networks","description":"Comprehensive course covering networking fundamentals, protocols, security, and modern technologies","order":3,"icon":"Network","prerequisites":["Basic understanding of computers and operating systems","Familiarity with internet usage","Basic mathematics and logical thinking"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Computer Networks","summary":"Comprehensive foundation of computer networking fundamentals for college students","duration":180,"order":1},{"slug":"02-osi-model","title":"OSI Reference Model","summary":"Comprehensive deep dive into the 7-layer OSI model with detailed protocols, examples, and practical applications","duration":240,"order":2},{"slug":"03-tcp-ip","title":"TCP/IP Protocol Suite","summary":"In-depth study of TCP/IP stack, addressing, routing, transport protocols, and application layer protocols","duration":300,"order":3},{"slug":"04-network-devices","title":"Network Devices and Infrastructure","summary":"Comprehensive study of hubs, switches, routers, firewalls, load balancers, and modern network appliances","duration":240,"order":4},{"slug":"05-routing-protocols","title":"Routing Protocols","summary":"Detailed coverage of RIP, OSPF, BGP, static routing, dynamic routing, and routing algorithms","duration":270,"order":5},{"slug":"06-network-security","title":"Network Security","summary":"Extensive coverage of threats, vulnerabilities, encryption, firewalls, VPNs, IDS/IPS, and security best practices","duration":300,"order":6},{"slug":"07-troubleshooting","title":"Network Troubleshooting","summary":"Comprehensive guide to diagnostic tools, methodology, common issues, performance optimization, and maintenance","duration":240,"order":7},{"slug":"08-advanced-topics","title":"Advanced Networking Topics","summary":"In-depth coverage of SDN, cloud networking, virtualization, QoS, and emerging technologies","duration":300,"order":8}]},{"slug":"linux-fundamentals","manifest":{"title":"Linux Fundamentals","description":"Comprehensive course covering Linux operating system fundamentals, command-line, system administration, and shell scripting","order":4,"icon":"Terminal","prerequisites":["Basic computer literacy","Understanding of operating system concepts","Willingness to learn command-line interface"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Linux","summary":"Comprehensive foundation of Linux, its history, distributions, and core concepts for beginners","duration":180,"order":1},{"slug":"02-linux-architecture","title":"Linux System Architecture","summary":"Deep dive into Linux kernel, system components, boot process, and system structure","duration":240,"order":2},{"slug":"03-file-system","title":"Linux File System","summary":"In-depth study of file system hierarchy, file types, permissions, and file management","duration":300,"order":3},{"slug":"04-command-line","title":"Command Line Essentials","summary":"Comprehensive guide to bash shell, essential commands, text processing, and command-line utilities","duration":300,"order":4},{"slug":"05-user-management","title":"User and Group Management","summary":"Detailed coverage of user accounts, groups, permissions, sudo, and access control","duration":240,"order":5},{"slug":"06-package-management","title":"Package Management","summary":"Extensive coverage of package managers (apt, yum, dnf), repositories, and software installation","duration":240,"order":6},{"slug":"07-shell-scripting","title":"Shell Scripting","summary":"Comprehensive guide to bash scripting, automation, variables, loops, and functions","duration":270,"order":7},{"slug":"08-system-administration","title":"System Administration","summary":"In-depth coverage of processes, services, monitoring, logging, and system maintenance","duration":300,"order":8}]},{"slug":"cloud-computing","manifest":{"title":"Cloud Computing","description":"Comprehensive course covering cloud computing fundamentals, service models, architecture, security, and major cloud platforms","order":5,"icon":"Cloud","prerequisites":["Basic understanding of computer networks","Familiarity with operating systems","Basic programming knowledge helpful but not required","Understanding of web technologies"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Cloud Computing","summary":"Comprehensive foundation of cloud computing concepts, history, characteristics, and benefits","duration":180,"order":1},{"slug":"02-cloud-service-models","title":"Cloud Service Models","summary":"In-depth study of IaaS, PaaS, SaaS, and emerging service models with real-world examples","duration":240,"order":2},{"slug":"03-cloud-deployment-models","title":"Cloud Deployment Models","summary":"Detailed coverage of public, private, hybrid, and multi-cloud deployment strategies","duration":240,"order":3},{"slug":"04-virtualization","title":"Virtualization Technologies","summary":"Comprehensive study of hypervisors, containers, virtual machines, and virtualization platforms","duration":300,"order":4},{"slug":"05-cloud-storage","title":"Cloud Storage Solutions","summary":"Extensive coverage of object storage, block storage, file storage, databases, and data management","duration":270,"order":5},{"slug":"06-cloud-security","title":"Cloud Security and Compliance","summary":"In-depth coverage of security models, encryption, identity management, compliance, and best practices","duration":300,"order":6},{"slug":"07-cloud-providers","title":"Major Cloud Providers","summary":"Comprehensive overview of AWS, Azure, GCP, and their core services and architectures","duration":360,"order":7},{"slug":"08-advanced-topics","title":"Advanced Cloud Topics","summary":"Serverless computing, cloud-native applications, microservices, DevOps, and emerging trends","duration":300,"order":8}]}],"course":{"slug":"computer-networks","manifest":{"title":"Computer Networks","description":"Comprehensive course covering networking fundamentals, protocols, security, and modern technologies","order":3,"icon":"Network","prerequisites":["Basic understanding of computers and operating systems","Familiarity with internet usage","Basic mathematics and logical thinking"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Computer Networks","summary":"Comprehensive foundation of computer networking fundamentals for college students","duration":180,"order":1},{"slug":"02-osi-model","title":"OSI Reference Model","summary":"Comprehensive deep dive into the 7-layer OSI model with detailed protocols, examples, and practical applications","duration":240,"order":2},{"slug":"03-tcp-ip","title":"TCP/IP Protocol Suite","summary":"In-depth study of TCP/IP stack, addressing, routing, transport protocols, and application layer protocols","duration":300,"order":3},{"slug":"04-network-devices","title":"Network Devices and Infrastructure","summary":"Comprehensive study of hubs, switches, routers, firewalls, load balancers, and modern network appliances","duration":240,"order":4},{"slug":"05-routing-protocols","title":"Routing Protocols","summary":"Detailed coverage of RIP, OSPF, BGP, static routing, dynamic routing, and routing algorithms","duration":270,"order":5},{"slug":"06-network-security","title":"Network Security","summary":"Extensive coverage of threats, vulnerabilities, encryption, firewalls, VPNs, IDS/IPS, and security best practices","duration":300,"order":6},{"slug":"07-troubleshooting","title":"Network Troubleshooting","summary":"Comprehensive guide to diagnostic tools, methodology, common issues, performance optimization, and maintenance","duration":240,"order":7},{"slug":"08-advanced-topics","title":"Advanced Networking Topics","summary":"In-depth coverage of SDN, cloud networking, virtualization, QoS, and emerging technologies","duration":300,"order":8}]},"lesson":{"slug":"01-introduction","courseSlug":"computer-networks","title":"Introduction to Computer Networks","summary":"Comprehensive foundation of computer networking fundamentals for college students","duration":180,"order":1,"markdown":"$26","slides":[{"id":"1-introduction-to-computer-networks","title":"Introduction to Computer Networks","markdown":"# Introduction to Computer Networks","type":"concept"},{"id":"2-what-is-a-computer-network","title":"What is a Computer Network?","markdown":"## What is a Computer Network?\n\n### Definition\n\nA computer network is a collection of interconnected computing devices that can communicate and share resources through various transmission media.\n\n### Core components\n\n- **Nodes**: End devices and intermediary devices\n- **Links**: Physical or wireless connections\n- **Protocols**: Rules governing communication\n- **Services**: Applications and resources shared\n\n### Device types\n\n- **End Devices**: Computers, smartphones, tablets, servers\n- **Intermediary Devices**: Routers, switches, hubs, access points\n- **Specialized Devices**: Firewalls, load balancers, proxies\n- **IoT Devices**: Smart sensors, cameras, appliances, wearables\n\n### Fundamental purposes\n\n- **Resource Sharing**: Files, printers, internet access\n- **Communication**: Email, messaging, video conferencing\n- **Data Processing**: Distributed computing, cloud services\n- **Entertainment**: Streaming, gaming, social media","type":"concept"},{"id":"3-historical-evolution-of-networking","title":"Historical Evolution of Networking","markdown":"## Historical Evolution of Networking\n\n### Pre-computer era\n\n- **Telegraph Networks (1840s)**: First electrical communication\n- **Telephone Networks (1876)**: Circuit-switched voice communication\n- **Radio Networks (1895)**: Wireless broadcast communication\n\n### 1960s - birth of packet switching\n\n- **ARPANET (1969)**: First packet-switched network\n- Funded by DARPA for military resilience\n- Connected UCLA, Stanford, UCSB, and University of Utah\n- Introduced concept of distributed networking\n\n### 1970s - networking protocols\n\n- **Ethernet (1973)**: Local area networking by Xerox\n- **TCP development (1974)**: Reliable data transmission\n- **X.25 (1976)**: First public packet-switched network\n- **UUCP (1976)**: Unix-to-Unix file transfer\n\n### 1980s - standardization\n\n- **TCP/IP adoption (1983)**: Internet protocol suite\n- **DNS introduction (1984)**: Domain name system\n- **OSI model (1984)**: Seven-layer networking framework\n- **CSNET (1981)**: Computer Science Network","type":"concept"},{"id":"4-the-internet-revolution-1990s-2000s","title":"The Internet Revolution (1990s-2000s)","markdown":"$27","type":"concept"},{"id":"5-network-classifications-by-geographic-scope","title":"Network Classifications by Geographic Scope","markdown":"$28","type":"concept"},{"id":"6-network-classifications-by-geographic-scope","title":"Network Classifications by Geographic Scope","markdown":"$29","type":"concept"},{"id":"7-network-classifications-by-topology","title":"Network Classifications by Topology","markdown":"$2a","type":"concept"},{"id":"8-network-classifications-by-ownership-and-access","title":"Network Classifications by Ownership and Access","markdown":"$2b","type":"concept"},{"id":"9-network-architectures-and-models","title":"Network Architectures and Models","markdown":"$2c","type":"concept"},{"id":"10-network-performance-metrics","title":"Network Performance Metrics","markdown":"$2d","type":"concept"},{"id":"11-network-transmission-media","title":"Network Transmission Media","markdown":"$2e","type":"concept"},{"id":"12-network-protocols-and-standards","title":"Network Protocols and Standards","markdown":"$2f","type":"concept"},{"id":"13-network-services-and-applications","title":"Network Services and Applications","markdown":"$30","type":"concept"},{"id":"14-network-security-fundamentals","title":"Network Security Fundamentals","markdown":"$31","type":"concept"},{"id":"15-network-design-principles","title":"Network Design Principles","markdown":"$32","type":"concept"},{"id":"16-network-addressing-fundamentals","title":"Network Addressing Fundamentals","markdown":"$33","type":"concept"},{"id":"17-network-switching-concepts","title":"Network Switching Concepts","markdown":"$34","type":"concept"},{"id":"18-network-error-detection-and-correction","title":"Network Error Detection and Correction","markdown":"$35","type":"concept"},{"id":"19-network-flow-control-mechanisms","title":"Network Flow Control Mechanisms","markdown":"$36","type":"concept"},{"id":"20-network-multiplexing-techniques","title":"Network Multiplexing Techniques","markdown":"$37","type":"concept"},{"id":"21-network-virtualization-concepts","title":"Network Virtualization Concepts","markdown":"$38","type":"concept"},{"id":"22-quality-of-service-qos-introduction","title":"Quality of Service (QoS) Introduction","markdown":"$39","type":"concept"},{"id":"23-network-management-fundamentals","title":"Network Management Fundamentals","markdown":"$3a","type":"concept"},{"id":"24-emerging-network-technologies","title":"Emerging Network Technologies","markdown":"$3b","type":"concept"},{"id":"25-network-economics-and-business-models","title":"Network Economics and Business Models","markdown":"$3c","type":"concept"},{"id":"26-network-research-and-future-directions","title":"Network Research and Future Directions","markdown":"$3d","type":"concept"},{"id":"27-laboratory-and-practical-skills","title":"Laboratory and Practical Skills","markdown":"$3e","type":"concept"},{"id":"28-network-standards-and-compliance","title":"Network Standards and Compliance","markdown":"$3f","type":"concept"},{"id":"29-global-internet-infrastructure","title":"Global Internet Infrastructure","markdown":"$40","type":"concept"},{"id":"30-environmental-and-sustainability-considerations","title":"Environmental and Sustainability Considerations","markdown":"$41","type":"concept"},{"id":"31-course-summary-and-next-steps","title":"Course Summary and Next Steps","markdown":"$42","type":"concept"}]},"previousLesson":"$undefined","nextLesson":{"slug":"02-osi-model","courseSlug":"computer-networks","title":"OSI Reference Model","summary":"Comprehensive deep dive into the 7-layer OSI model with detailed protocols, examples, and practical applications","duration":240,"order":2,"markdown":"$43","slides":[{"id":"1-osi-reference-model","title":"OSI Reference Model","markdown":"# OSI Reference Model","type":"concept"},{"id":"2-introduction-to-the-osi-model","title":"Introduction to the OSI Model","markdown":"$44","type":"concept"},{"id":"3-osi-layer-overview-and-interaction","title":"OSI Layer Overview and Interaction","markdown":"$45","type":"concept"},{"id":"4-layer-1-physical-layer-fundamentals","title":"Layer 1: Physical Layer - Fundamentals","markdown":"$46","type":"concept"},{"id":"5-layer-1-physical-media-types","title":"Layer 1: Physical Media Types","markdown":"$47","type":"concept"},{"id":"6-layer-1-physical-layer-devices-and-standards","title":"Layer 1: Physical Layer Devices and Standards","markdown":"$48","type":"concept"},{"id":"7-layer-2-data-link-layer-fundamentals","title":"Layer 2: Data Link Layer - Fundamentals","markdown":"$49","type":"concept"},{"id":"8-layer-2-mac-addressing-and-arp","title":"Layer 2: MAC Addressing and ARP","markdown":"$4a","type":"concept"},{"id":"9-layer-2-ethernet-and-frame-structure","title":"Layer 2: Ethernet and Frame Structure","markdown":"$4b","type":"concept"},{"id":"10-layer-2-switching-and-vlans","title":"Layer 2: Switching and VLANs","markdown":"$4c","type":"concept"},{"id":"11-layer-2-wireless-data-link-technologies","title":"Layer 2: Wireless Data Link Technologies","markdown":"$4d","type":"concept"},{"id":"12-layer-3-network-layer-fundamentals","title":"Layer 3: Network Layer - Fundamentals","markdown":"$4e","type":"concept"},{"id":"13-layer-3-ip-addressing-fundamentals","title":"Layer 3: IP Addressing Fundamentals","markdown":"$4f","type":"concept"},{"id":"14-layer-3-subnetting-and-vlsm","title":"Layer 3: Subnetting and VLSM","markdown":"$50","type":"concept"},{"id":"15-layer-3-routing-protocols-overview","title":"Layer 3: Routing Protocols Overview","markdown":"$51","type":"concept"},{"id":"16-layer-3-icmp-and-network-diagnostics","title":"Layer 3: ICMP and Network Diagnostics","markdown":"$52","type":"concept"},{"id":"17-layer-4-transport-layer-fundamentals","title":"Layer 4: Transport Layer - Fundamentals","markdown":"$53","type":"concept"},{"id":"18-layer-4-tcp-transmission-control-protocol","title":"Layer 4: TCP (Transmission Control Protocol)","markdown":"$54","type":"concept"},{"id":"19-layer-4-udp-user-datagram-protocol","title":"Layer 4: UDP (User Datagram Protocol)","markdown":"$55","type":"concept"},{"id":"20-layer-4-port-numbers-and-well-known-services","title":"Layer 4: Port Numbers and Well-Known Services","markdown":"$56","type":"concept"},{"id":"21-layer-5-session-layer-dialog-control","title":"Layer 5: Session Layer - Dialog Control","markdown":"$57","type":"concept"},{"id":"22-layer-6-presentation-layer-data-formatting","title":"Layer 6: Presentation Layer - Data Formatting","markdown":"$58","type":"concept"},{"id":"23-layer-7-application-layer-network-services","title":"Layer 7: Application Layer - Network Services","markdown":"$59","type":"concept"},{"id":"24-osi-model-data-flow-and-encapsulation","title":"OSI Model Data Flow and Encapsulation","markdown":"$5a","type":"concept"},{"id":"25-osi-vs-tcpip-model-comparison","title":"OSI vs TCP/IP Model Comparison","markdown":"$5b","type":"concept"},{"id":"26-osi-model-in-network-troubleshooting","title":"OSI Model in Network Troubleshooting","markdown":"$5c","type":"concept"},{"id":"27-osi-model-security-considerations","title":"OSI Model Security Considerations","markdown":"$5d","type":"concept"},{"id":"28-modern-protocol-examples-by-osi-layer","title":"Modern Protocol Examples by OSI Layer","markdown":"$5e","type":"concept"},{"id":"29-quality-of-service-qos-and-osi-layers","title":"Quality of Service (QoS) and OSI Layers","markdown":"$5f","type":"concept"},{"id":"30-osi-model-and-network-virtualization","title":"OSI Model and Network Virtualization","markdown":"$60","type":"concept"},{"id":"31-osi-model-future-trends-and-evolution","title":"OSI Model Future Trends and Evolution","markdown":"$61","type":"concept"}]}}]]

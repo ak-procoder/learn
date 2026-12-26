@@ -10,7 +10,8 @@
 13:I[897367,["$2","$3"],"$12"]
 15:"MetadataBoundary"
 16:I[897367,["$2","$3"],"$15"]
-1a:I[168027,["$2","$3"],"default",1]
+17:"$Sreact.suspense"
+1b:I[168027,["$2","$3"],"default",1]
 :HL["/_next/static/chunks/3sqot0dzufsyk.css","style"]
 :HL["/_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -19,28 +20,26 @@ b:X
 e:[["children",{"s":{"n":"lesson","t":"d","k":"04-virtualization","s":[]},"h":512,"d":{"r":"$Lf","p":false,"v":"$b"},"c":"$Q10"}]]
 c:[["children",{"s":{"n":"course","t":"d","k":"cloud-computing","s":[]},"h":512,"d":{"r":"$Ld","p":false,"v":"$b"},"c":"$Qe"}]]
 9:[["children",{"s":"courses","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":"$La","templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$b"},"c":"$Qc"}]]
-0:{"P":null,"c":["","courses","cloud-computing","04-virtualization",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3sqot0dzufsyk.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/30-bamu4stf9q.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1ssbycq58uyzm.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"className":"T19VSG_variable _8Li5zG_variable antialiased","children":["$","$L4",null,{"attribute":"class","defaultTheme":"system","enableSystem":true,"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://learn.procoder.work/#organization\",\"name\":\"ProCoder Learning\",\"url\":\"https://learn.procoder.work\",\"email\":\"info@procoder.work\",\"sameAs\":[\"https://github.com/ak-procoder\",\"https://github.com/ak-procoder/learn\",\"https://twitter.com/akprocoder\"],\"logo\":\"https://learn.procoder.work/favicon.ico\"},{\"@type\":\"WebSite\",\"@id\":\"https://learn.procoder.work/#website\",\"url\":\"https://learn.procoder.work\",\"name\":\"ProCoder Learning\",\"description\":\"Open technical courses with accessible reading mode, animated slide decks, code examples, and Mermaid diagrams.\",\"publisher\":{\"@id\":\"https://learn.procoder.work/#organization\"},\"inLanguage\":\"en\"}]}"}}],["$","$L5",null,{}],["$","main",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"site-footer","children":[["$","div",null,{"children":[["$","strong",null,{"children":"ProCoder Learning"}],["$","p",null,{"children":"Open technical learning, designed for focus."}]]}],["$","nav",null,{"aria-label":"Footer navigation","children":[["$","$L8",null,{"href":"/courses","children":"Courses"}],["$","$L8",null,{"href":"/about","children":"About"}],["$","$L8",null,{"href":"/contact","children":"Contact"}],["$","$L8",null,{"href":"/terms","children":"Terms"}],["$","a",null,{"href":"https://github.com/ak-procoder/learn","target":"_blank","rel":"noopener noreferrer","children":[["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":15,"height":15,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-github","aria-hidden":"true","children":[["$","path","tonef",{"d":"M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"}],["$","path","9comsn",{"d":"M9 18c-4.51 2-5-2-7-2"}],"$undefined"]}],"GitHub"]}]]}],["$","small",null,{"children":["© ",2026," ProCoder"]}]]}]]}]}]}]]}],"p":false,"v":null},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L13",null,{"children":"$L14"}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":"$L17"}],"$L18"]}],"$L19"]}],"p":false,"v":null}},"m":"$undefined","G":["$1a",["$L1b"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"t5Mzx1IRRb6kkHghMJgrM"}
-1d:I[897367,["$2","$3"],"OutletBoundary"]
-1e:"$Sreact.suspense"
+0:{"P":null,"c":["","courses","cloud-computing","04-virtualization",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3sqot0dzufsyk.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/30-bamu4stf9q.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1ssbycq58uyzm.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"className":"T19VSG_variable _8Li5zG_variable antialiased","children":["$","$L4",null,{"attribute":"class","defaultTheme":"system","enableSystem":true,"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://procoder.work/#organization\",\"name\":\"ProCoder Learning\",\"url\":\"https://procoder.work\",\"email\":\"info@procoder.work\",\"sameAs\":[\"https://github.com/ak-procoder\",\"https://github.com/ak-procoder/learn\",\"https://twitter.com/akprocoder\"],\"logo\":\"https://procoder.work/favicon.ico\"},{\"@type\":\"WebSite\",\"@id\":\"https://procoder.work/#website\",\"url\":\"https://procoder.work\",\"name\":\"ProCoder Learning\",\"description\":\"Open technical courses with accessible reading mode, animated slide decks, code examples, and Mermaid diagrams.\",\"publisher\":{\"@id\":\"https://procoder.work/#organization\"},\"inLanguage\":\"en\"}]}"}}],["$","$L5",null,{}],["$","main",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"site-footer","children":[["$","div",null,{"children":[["$","strong",null,{"children":"ProCoder Learning"}],["$","p",null,{"children":"Open technical learning, designed for focus."}]]}],["$","nav",null,{"aria-label":"Footer navigation","children":[["$","$L8",null,{"href":"/courses","children":"Courses"}],["$","$L8",null,{"href":"/about","children":"About"}],["$","$L8",null,{"href":"/contact","children":"Contact"}],["$","$L8",null,{"href":"/terms","children":"Terms"}],["$","a",null,{"href":"https://github.com/ak-procoder/learn","target":"_blank","rel":"noopener noreferrer","children":[["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":15,"height":15,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-github","aria-hidden":"true","children":[["$","path","tonef",{"d":"M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"}],["$","path","9comsn",{"d":"M9 18c-4.51 2-5-2-7-2"}],"$undefined"]}],"GitHub"]}]]}],["$","small",null,{"children":["© ",2026," ProCoder"]}]]}]]}]}]}]]}],"p":false,"v":null},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L13",null,{"children":"$L14"}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":"$L18"}]}],"$L19"]}],"$L1a"]}],"p":false,"v":null}},"m":"$undefined","G":["$1b",["$L1c"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"vkeGtS2DLtnvTlw35I1mq"}
+1e:I[897367,["$2","$3"],"OutletBoundary"]
 a:["$","$L7",null,{}]
 d:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
 f:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
-11:["$","$1","c",{"children":["$L1c",[["$","script","script-0",{"src":"/_next/static/chunks/3-y0-gxjgupsp.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1eer-mvfokpjj.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3nxwyvuegl92d.js","async":true,"nonce":"$undefined"}]],["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}]
-17:["$","$1e",null,{"name":"Next.Metadata","children":"$L20"}]
-18:null
-19:["$","meta",null,{"name":"next-size-adjust","content":""}]
-1b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3sqot0dzufsyk.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+11:["$","$1","c",{"children":["$L1d",[["$","script","script-0",{"src":"/_next/static/chunks/3-y0-gxjgupsp.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1eer-mvfokpjj.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3nxwyvuegl92d.js","async":true,"nonce":"$undefined"}]],["$","$L1e",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}]
+19:null
+1a:["$","meta",null,{"name":"next-size-adjust","content":""}]
+1c:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3sqot0dzufsyk.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
 b:C
 14:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-21:I[27201,["$2","$3"],"IconMark"]
+20:I[27201,["$2","$3"],"IconMark"]
 1f:null
-20:[["$","title","0",{"children":"Virtualization Technologies | ProCoder Learning"}],["$","meta","1",{"name":"description","content":"Comprehensive study of hypervisors, containers, virtual machines, and virtualization platforms"}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","meta","3",{"name":"content-signal","content":"search=yes, ai-input=yes, ai-train=no"}],["$","link","4",{"rel":"canonical","href":"https://learn.procoder.work/courses/cloud-computing/04-virtualization/"}],["$","meta","5",{"property":"og:title","content":"Virtualization Technologies"}],["$","meta","6",{"property":"og:description","content":"Comprehensive study of hypervisors, containers, virtual machines, and virtualization platforms"}],["$","meta","7",{"property":"og:url","content":"https://learn.procoder.work/courses/cloud-computing/04-virtualization/"}],["$","meta","8",{"property":"og:type","content":"article"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"ProCoder Learning"}],["$","meta","11",{"name":"twitter:description","content":"Open technical courses with accessible reading mode, animated slide decks, code examples, and Mermaid diagrams."}],["$","link","12",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L21","13",{}]]
-22:"/_next/static/chunks/3-y0-gxjgupsp.js"
-23:"/_next/static/chunks/1eer-mvfokpjj.js"
-24:"/_next/static/chunks/3nxwyvuegl92d.js"
-25:"LessonExperience"
-26:I[625064,["$2","$3","$22","$23","$24"],"$25"]
-27:Ted1c,# Virtualization Technologies
+18:[["$","title","0",{"children":"Virtualization Technologies | ProCoder Learning"}],["$","meta","1",{"name":"description","content":"Comprehensive study of hypervisors, containers, virtual machines, and virtualization platforms"}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","meta","3",{"name":"content-signal","content":"search=yes, ai-input=yes, ai-train=no"}],["$","link","4",{"rel":"canonical","href":"https://procoder.work/courses/cloud-computing/04-virtualization/"}],["$","meta","5",{"property":"og:title","content":"Virtualization Technologies"}],["$","meta","6",{"property":"og:description","content":"Comprehensive study of hypervisors, containers, virtual machines, and virtualization platforms"}],["$","meta","7",{"property":"og:url","content":"https://procoder.work/courses/cloud-computing/04-virtualization/"}],["$","meta","8",{"property":"og:type","content":"article"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"ProCoder Learning"}],["$","meta","11",{"name":"twitter:description","content":"Open technical courses with accessible reading mode, animated slide decks, code examples, and Mermaid diagrams."}],["$","link","12",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L20","13",{}]]
+21:"/_next/static/chunks/3-y0-gxjgupsp.js"
+22:"/_next/static/chunks/1eer-mvfokpjj.js"
+23:"/_next/static/chunks/3nxwyvuegl92d.js"
+24:"LessonExperience"
+25:I[625064,["$2","$3","$21","$22","$23"],"$24"]
+26:Ted1c,# Virtualization Technologies
 
 ## Introduction to Virtualization
 
@@ -3135,7 +3134,7 @@ Let's recap the key concepts of virtualization and container orchestration cover
 - Study for CKA/CKAD certifications
 - Implement production-grade clusters
 
-Container orchestration is a fundamental skill for modern cloud computing and DevOps.28:T8dc,## Introduction to Virtualization
+Container orchestration is a fundamental skill for modern cloud computing and DevOps.27:T8dc,## Introduction to Virtualization
 
 ### What is Virtualization?
 
@@ -3226,7 +3225,7 @@ Lightweight application virtualization
 - **2000s**: x86 virtualization mainstream
 - **2010s**: Containers emerge (Docker 2013)
 - **2014**: Kubernetes released
-- **Present**: Hybrid virtualization and container orchestration29:Tbf6,## Hypervisors - The Foundation
+- **Present**: Hybrid virtualization and container orchestration28:Tbf6,## Hypervisors - The Foundation
 
 ### What is a Hypervisor?
 
@@ -3365,7 +3364,7 @@ Lightweight application virtualization
 
 **Development**: VirtualBox, VMware Workstation
 
-**Cloud**: KVM (AWS, GCP), Hyper-V (Azure)2a:Tdfb,## Virtual Machines - Deep Dive
+**Cloud**: KVM (AWS, GCP), Hyper-V (Azure)29:Tdfb,## Virtual Machines - Deep Dive
 
 ### Virtual Machine Architecture
 
@@ -3550,7 +3549,7 @@ Lightweight application virtualization
 - Enable hardware virtualization
 - Use para-virtualized drivers
 - Regular monitoring
-- Avoid overcommitment of critical resources2b:T10c1,## Introduction to Containers
+- Avoid overcommitment of critical resources2a:T10c1,## Introduction to Containers
 
 ### What are Containers?
 
@@ -3776,7 +3775,7 @@ Lightweight application virtualization
 **Use Both (Common)**:
 - Containers on VM infrastructure
 - Kubernetes on VMs
-- Hybrid approach for different workloads2c:T14c7,## Docker - Container Platform
+- Hybrid approach for different workloads2b:T14c7,## Docker - Container Platform
 
 ### What is Docker?
 
@@ -4090,7 +4089,7 @@ docker-compose logs      # View logs
 - Scan for vulnerabilities
 - Use secrets management
 - Limit container privileges
-- Network segmentation2d:T16da,## Introduction to Kubernetes
+- Network segmentation2c:T16da,## Introduction to Kubernetes
 
 ### What is Kubernetes?
 
@@ -4406,7 +4405,7 @@ kubectl scale deployment <name> --replicas=5
 
 **Package Management**:
 - Helm
-- Kustomize2e:T109b,## Kubernetes Workloads and Controllers
+- Kustomize2d:T109b,## Kubernetes Workloads and Controllers
 
 ### Kubernetes Workload Resources
 
@@ -4639,7 +4638,7 @@ spec:
 
 **Job**: One-time tasks
 
-**CronJob**: Scheduled recurring tasks2f:T13cf,## Kubernetes Storage
+**CronJob**: Scheduled recurring tasks2e:T13cf,## Kubernetes Storage
 
 ### Storage in Kubernetes
 
@@ -4931,7 +4930,7 @@ volumes:
 - Backup important data
 - Monitor storage usage
 - Use Secrets for sensitive data
-- Rotate secrets regularly30:T420,## Kubernetes Networking Fundamentals
+- Rotate secrets regularly2f:T420,## Kubernetes Networking Fundamentals
 
 # Kubernetes Networking Fundamentals
 
@@ -4961,7 +4960,7 @@ Popular CNI plugins include:
 - **Weave**: Encrypted mesh network
 - **Cilium**: eBPF-based networking
 
-Understanding Kubernetes networking is essential for designing distributed applications.31:T464,## Kubernetes Secrets
+Understanding Kubernetes networking is essential for designing distributed applications.30:T464,## Kubernetes Secrets
 
 # Kubernetes Secrets
 
@@ -5012,7 +5011,7 @@ spec:
 - Enable encryption at rest
 - Use RBAC to restrict access
 - Rotate secrets regularly
-- Consider external secret management (Vault, AWS Secrets Manager)32:T455,## Kubernetes Horizontal Pod Autoscaling
+- Consider external secret management (Vault, AWS Secrets Manager)31:T455,## Kubernetes Horizontal Pod Autoscaling
 
 # Kubernetes Horizontal Pod Autoscaling (HPA)
 
@@ -5065,7 +5064,7 @@ metrics:
 
 - Metrics Server installed
 - Resource requests defined in pods
-- Appropriate monitoring infrastructure for custom metrics33:T4eb,## Kubernetes Vertical Pod Autoscaling
+- Appropriate monitoring infrastructure for custom metrics32:T4eb,## Kubernetes Vertical Pod Autoscaling
 
 # Kubernetes Vertical Pod Autoscaling (VPA)
 
@@ -5116,7 +5115,7 @@ spec:
 - Reducing costs
 - Handling unpredictable workloads
 
-**Note**: Do not use VPA with HPA on CPU/memory metrics (use custom metrics for HPA instead).34:T4f7,## Kubernetes Cluster Autoscaling
+**Note**: Do not use VPA with HPA on CPU/memory metrics (use custom metrics for HPA instead).33:T4f7,## Kubernetes Cluster Autoscaling
 
 # Kubernetes Cluster Autoscaling
 
@@ -5164,7 +5163,7 @@ spec:
 
 - **AWS**: Auto Scaling Groups
 - **GCP**: Managed Instance Groups
-- **Azure**: Virtual Machine Scale Sets35:T430,## Kubernetes Monitoring Fundamentals
+- **Azure**: Virtual Machine Scale Sets34:T430,## Kubernetes Monitoring Fundamentals
 
 # Kubernetes Monitoring Fundamentals
 
@@ -5211,7 +5210,7 @@ Effective monitoring is essential for maintaining healthy Kubernetes clusters an
 **Grafana**: Visualization and dashboards
 **Alertmanager**: Alert routing and notification
 
-Comprehensive monitoring provides visibility into cluster health and application performance.36:T4f8,## Prometheus and Kubernetes
+Comprehensive monitoring provides visibility into cluster health and application performance.35:T4f8,## Prometheus and Kubernetes
 
 # Prometheus and Kubernetes
 
@@ -5263,7 +5262,7 @@ rate(http_requests_total[5m])
 
 - **kube-state-metrics**: Cluster state metrics
 - **node-exporter**: Node hardware and OS metrics
-- **cAdvisor**: Container resource metrics (built into kubelet)37:T508,## Kubernetes Logging
+- **cAdvisor**: Container resource metrics (built into kubelet)36:T508,## Kubernetes Logging
 
 # Kubernetes Logging
 
@@ -5321,7 +5320,7 @@ data:
     </match>
 ```
 
-Structured logging (JSON) makes log parsing and analysis more efficient.38:T516,## Helm - Kubernetes Package Manager
+Structured logging (JSON) makes log parsing and analysis more efficient.37:T516,## Helm - Kubernetes Package Manager
 
 # Helm - Kubernetes Package Manager
 
@@ -5380,7 +5379,7 @@ helm rollback my-nginx 1
 - Configuration templating
 - Dependency management
 
-Helm is essential for managing complex Kubernetes applications.39:T59b,## Creating Helm Charts
+Helm is essential for managing complex Kubernetes applications.38:T59b,## Creating Helm Charts
 
 # Creating Helm Charts
 
@@ -5459,7 +5458,7 @@ spec:
           {{- toYaml .Values.resources | nindent 12 }}
 ```
 
-Template functions and helpers make charts flexible and reusable.3a:T4b2,## Container Security Best Practices
+Template functions and helpers make charts flexible and reusable.39:T4b2,## Container Security Best Practices
 
 # Container Security Best Practices
 
@@ -5519,7 +5518,7 @@ resources:
 - Use Pod Security Standards
 - Implement admission controllers
 - Regular security audits
-- Monitor for anomalies3b:T511,## Pod Security Standards
+- Monitor for anomalies3a:T511,## Pod Security Standards
 
 # Pod Security Standards
 
@@ -5574,7 +5573,7 @@ metadata:
 - Allowed volume types restricted
 - No privilege escalation
 
-Implementing Pod Security Standards is crucial for production Kubernetes clusters.3c:T562,## Cloud-Native Application Patterns
+Implementing Pod Security Standards is crucial for production Kubernetes clusters.3b:T562,## Cloud-Native Application Patterns
 
 # Cloud-Native Application Patterns
 
@@ -5612,7 +5611,7 @@ Cloud-native patterns help build resilient, scalable applications optimized for 
 - CQRS (Command Query Responsibility Segregation)
 - Saga pattern for distributed transactions
 
-Following cloud-native patterns ensures applications run reliably in dynamic container environments.3d:T4d8,## Serverless Containers
+Following cloud-native patterns ensures applications run reliably in dynamic container environments.3c:T4d8,## Serverless Containers
 
 # Serverless Containers
 
@@ -5665,7 +5664,7 @@ Serverless containers combine the benefits of containerization with the simplici
 - Cold start latency
 - Limited customization
 
-Choose serverless containers for simpler workloads; Kubernetes for complex, custom requirements.3e:T520,## Service Mesh Introduction
+Choose serverless containers for simpler workloads; Kubernetes for complex, custom requirements.3d:T520,## Service Mesh Introduction
 
 # Service Mesh Introduction
 
@@ -5726,7 +5725,7 @@ A service mesh provides:
 - Service graphing
 - Performance monitoring
 
-Service meshes add operational complexity but provide powerful features for microservices.3f:T567,## Istio Service Mesh
+Service meshes add operational complexity but provide powerful features for microservices.3e:T567,## Istio Service Mesh
 
 # Istio Service Mesh
 
@@ -5798,7 +5797,7 @@ spec:
 - Service graph (Kiali)
 - Access logs
 
-Istio enables sophisticated traffic management and security without changing application code.40:T63c,## Container Orchestration Best Practices
+Istio enables sophisticated traffic management and security without changing application code.3f:T63c,## Container Orchestration Best Practices
 
 # Container Orchestration Best Practices
 
@@ -5862,7 +5861,7 @@ Follow these best practices to run production-grade containerized applications e
 - Use spot instances where appropriate
 - Monitor and optimize costs
 
-Following these practices ensures reliable, secure, and cost-effective container operations.41:T607,## Virtualization and Containers Summary
+Following these practices ensures reliable, secure, and cost-effective container operations.40:T607,## Virtualization and Containers Summary
 
 # Virtualization and Containers Summary
 
@@ -5918,7 +5917,7 @@ Let's recap the key concepts of virtualization and container orchestration cover
 - Study for CKA/CKAD certifications
 - Implement production-grade clusters
 
-Container orchestration is a fundamental skill for modern cloud computing and DevOps.42:T149fb,# Cloud Deployment Models
+Container orchestration is a fundamental skill for modern cloud computing and DevOps.41:T149fb,# Cloud Deployment Models
 
 ## Overview of Cloud Deployment Models
 
@@ -9878,7 +9877,7 @@ Continue to:
 
 ### Congratulations!
 
-You now understand cloud deployment models and can make informed decisions about which model or combination of models best fits your organization's needs. Good luck on your cloud journey! ☁️43:T4b9,## Overview of Cloud Deployment Models
+You now understand cloud deployment models and can make informed decisions about which model or combination of models best fits your organization's needs. Good luck on your cloud journey! ☁️42:T4b9,## Overview of Cloud Deployment Models
 
 ### What are Cloud Deployment Models?
 
@@ -9937,7 +9936,7 @@ Different ways cloud infrastructure can be deployed and accessed.
 - Scalability needs
 - Control requirements
 - Existing infrastructure
-- Technical expertise44:T58f,## Public Cloud - Deep Dive
+- Technical expertise43:T58f,## Public Cloud - Deep Dive
 
 ### Public Cloud Characteristics
 
@@ -10011,7 +10010,7 @@ Services hosted by third-party providers and shared across multiple customers.
 **Google Cloud Platform**
 **Alibaba Cloud**
 **IBM Cloud**
-**Oracle Cloud**45:T648,## Private Cloud - Deep Dive
+**Oracle Cloud**44:T648,## Private Cloud - Deep Dive
 
 ### Private Cloud Overview
 
@@ -10091,7 +10090,7 @@ Dedicated cloud infrastructure for a single organization.
 - Azure Stack
 - Google Anthos
 - IBM Cloud Private
-- Oracle Cloud at Customer46:T7ec,## Hybrid Cloud - Deep Dive
+- Oracle Cloud at Customer45:T7ec,## Hybrid Cloud - Deep Dive
 
 ### Hybrid Cloud Overview
 
@@ -10190,7 +10189,7 @@ Integration of public and private cloud environments working together.
 **Management**:
 - Cloud management platforms
 - Multi-cloud tools
-- Unified monitoring47:Ta09,## Multi-Cloud Strategy
+- Unified monitoring46:Ta09,## Multi-Cloud Strategy
 
 ### Multi-Cloud Overview
 
@@ -10314,7 +10313,7 @@ Using services from multiple cloud providers simultaneously.
 **Terraform**:
 - Multi-cloud IaC
 - Provider-agnostic
-- Single workflow48:T884,## Community Cloud
+- Single workflow47:T884,## Community Cloud
 
 ### Community Cloud Overview
 
@@ -10420,7 +10419,7 @@ Cloud infrastructure shared by organizations with common concerns.
 
 **Member-Managed**: Jointly operated
 
-**Hybrid Model**: Mix of approaches49:Tafd,## Choosing the Right Deployment Model
+**Hybrid Model**: Mix of approaches48:Tafd,## Choosing the Right Deployment Model
 
 ### Decision Framework
 
@@ -10532,7 +10531,7 @@ Select deployment model based on requirements and constraints.
 **Step 4: Implement and Iterate**
 - Phased approach
 - Monitor and optimize
-- Adjust as needed4a:T690,## Hybrid Cloud Architecture Patterns
+- Adjust as needed49:T690,## Hybrid Cloud Architecture Patterns
 
 ### Common Hybrid Cloud Architectures
 
@@ -10604,7 +10603,7 @@ Select deployment model based on requirements and constraints.
 - Real-time replication
 - Scheduled batch sync
 - Event-driven sync
-- Conflict resolution strategies4b:T7ff,## Multi-Cloud Management and Orchestration
+- Conflict resolution strategies4a:T7ff,## Multi-Cloud Management and Orchestration
 
 ### Managing Multiple Cloud Providers
 
@@ -10720,7 +10719,7 @@ Select deployment model based on requirements and constraints.
 - Unified dashboards
 - Cross-cloud correlation
 - Distributed tracing
-- Alert aggregation4c:T97d,## Deployment Model Cost Comparison
+- Alert aggregation4b:T97d,## Deployment Model Cost Comparison
 
 ### Total Cost of Ownership (TCO) Analysis
 
@@ -10841,7 +10840,7 @@ Select deployment model based on requirements and constraints.
 - Cost savings
 - Revenue opportunities
 - Efficiency gains
-- Competitive advantages4d:Tc22,## Deployment Model Security Considerations
+- Competitive advantages4c:Tc22,## Deployment Model Security Considerations
 
 ### Security by Deployment Model
 
@@ -10980,7 +10979,7 @@ Select deployment model based on requirements and constraints.
 **Deployment Model Impact**:
 - Public: Rely on provider certifications
 - Private: Full control, full responsibility
-- Hybrid/Multi: Complex compliance mapping4e:Tb26,## Deployment Model Migration Strategies
+- Hybrid/Multi: Complex compliance mapping4d:Tb26,## Deployment Model Migration Strategies
 
 ### Migration Planning
 
@@ -11122,7 +11121,7 @@ Different deployment models require different migration approaches.
 - Inadequate security
 - No rollback plan
 - Cost surprises
-- Resistance to change4f:Te37,## Deployment Models - Real-World Examples
+- Resistance to change4e:Te37,## Deployment Models - Real-World Examples
 
 ### Case Studies by Deployment Model
 
@@ -11284,7 +11283,7 @@ Different deployment models require different migration approaches.
 - Strong leadership
 - Technical expertise
 - Change management
-- Ongoing investment50:T948,## Edge Computing and Deployment Models
+- Ongoing investment4f:T948,## Edge Computing and Deployment Models
 
 ### Edge Computing Overview
 
@@ -11398,7 +11397,7 @@ Different deployment models require different migration approaches.
 
 **Edge-Native Apps**: Applications designed for edge-first
 
-**Distributed Clouds**: Seamless cloud-to-edge continuum51:Td7d,## Compliance and Governance Across Deployment Models
+**Distributed Clouds**: Seamless cloud-to-edge continuum50:Td7d,## Compliance and Governance Across Deployment Models
 
 ### Governance Framework
 
@@ -11572,7 +11571,7 @@ Different deployment models require different migration approaches.
 - Insurance
 - Vendor diversification
 - Skills development
-- Redundancy and failover52:Td19,## Performance Optimization by Deployment Model
+- Redundancy and failover51:Td19,## Performance Optimization by Deployment Model
 
 ### Performance Considerations
 
@@ -11743,7 +11742,7 @@ Different deployment models require different migration approaches.
 - Baseline measurements
 - Regular monitoring
 - Comparison across models
-- Business impact analysis53:Tfcd,## Deployment Model Best Practices Summary
+- Business impact analysis52:Tfcd,## Deployment Model Best Practices Summary
 
 ### Best Practices by Deployment Model
 
@@ -11953,7 +11952,7 @@ Different deployment models require different migration approaches.
 - Start simple
 - Learn and adapt
 - Continuous optimization
-- Regular reassessment54:T11e4,## Future Trends in Cloud Deployment Models
+- Regular reassessment53:T11e4,## Future Trends in Cloud Deployment Models
 
 ### Emerging Trends
 
@@ -12178,7 +12177,7 @@ Different deployment models require different migration approaches.
 **AI-Everything**:
 - AI manages all cloud operations
 - Self-optimizing clouds
-- Predictive everything55:T1496,## Deployment Models - Key Takeaways and Review
+- Predictive everything54:T1496,## Deployment Models - Key Takeaways and Review
 
 ### Summary of Deployment Models
 
@@ -12408,7 +12407,7 @@ After understanding deployment models, explore:
 5. When would you choose hybrid over public or private cloud?
 6. What challenges does multi-cloud introduce?
 7. How is edge computing related to deployment models?
-8. What future trends will impact deployment models?56:Tec8,## Deployment Models - Industry Examples
+8. What future trends will impact deployment models?55:Tec8,## Deployment Models - Industry Examples
 
 ### Industry-Specific Deployment Patterns
 
@@ -12567,7 +12566,7 @@ After understanding deployment models, explore:
 - E-commerce, media, gaming
 
 **Legacy Integration Needs**: Hybrid cloud
-- Manufacturing, large enterprises, financial services57:Tf12,## Deployment Model Selection Criteria
+- Manufacturing, large enterprises, financial services56:Tf12,## Deployment Model Selection Criteria
 
 ### Decision-Making Framework
 
@@ -12727,7 +12726,7 @@ After understanding deployment models, explore:
 3. **Build business case** with TCO analysis
 4. **Prototype** if possible
 5. **Plan migration** in phases
-6. **Review regularly** and adjust58:T1314,## Deployment Models - Tools and Technologies
+6. **Review regularly** and adjust57:T1314,## Deployment Models - Tools and Technologies
 
 ### Management and Orchestration Tools
 
@@ -12944,7 +12943,7 @@ azure_storage = azure.storage.StorageAccount(
 - Native cloud tools (learn the basics)
 - Add third-party tools as complexity grows
 - Evaluate open source options
-- Build expertise gradually59:T16bd,## Deployment Model Migration Checklist
+- Build expertise gradually58:T16bd,## Deployment Model Migration Checklist
 
 ### Pre-Migration Planning
 
@@ -13188,7 +13187,7 @@ azure_storage = azure.storage.StorageAccount(
 - Availability/uptime
 - Security incidents
 - Cost savings realized
-- Time to market improvements5a:T19b5,## Common Deployment Model Pitfalls
+- Time to market improvements59:T19b5,## Common Deployment Model Pitfalls
 
 ### Public Cloud Pitfalls
 
@@ -13501,7 +13500,7 @@ azure_storage = azure.storage.StorageAccount(
 
 **Review regularly**: Adjust based on experience
 
-**Document everything**: Future you will thank present you5b:T1a22,## Deployment Models - Summary and Conclusion
+**Document everything**: Future you will thank present you5a:T1a22,## Deployment Models - Summary and Conclusion
 
 ### Deployment Models Recap
 
@@ -13740,7 +13739,7 @@ Continue to:
 
 ### Congratulations!
 
-You now understand cloud deployment models and can make informed decisions about which model or combination of models best fits your organization's needs. Good luck on your cloud journey! ☁️5c:Tb036,# Cloud Storage Solutions
+You now understand cloud deployment models and can make informed decisions about which model or combination of models best fits your organization's needs. Good luck on your cloud journey! ☁️5b:Tb036,# Cloud Storage Solutions
 
 ## Cloud Storage Fundamentals
 
@@ -15745,7 +15744,7 @@ Let's summarize key concepts and best practices for cloud storage.
 - Practice hands-on with provider consoles
 - Explore advanced features
 
-Cloud storage is a foundation of cloud computing. Understanding and properly implementing storage solutions is critical for successful cloud adoption.5d:T4df,## Cloud Storage Fundamentals
+Cloud storage is a foundation of cloud computing. Understanding and properly implementing storage solutions is critical for successful cloud adoption.5c:T4df,## Cloud Storage Fundamentals
 
 # Cloud Storage Fundamentals
 
@@ -15791,7 +15790,7 @@ Cloud storage is a service model where data is:
 - Media streaming
 - Disaster recovery
 
-Understanding these fundamentals helps choose the right storage solution for your needs.5e:T4d8,## Object Storage Overview
+Understanding these fundamentals helps choose the right storage solution for your needs.5d:T4d8,## Object Storage Overview
 
 # Object Storage Overview
 
@@ -15839,7 +15838,7 @@ Metadata:
 - Low-latency applications
 - Operating system boot volumes
 
-Object storage provides the most cost-effective solution for large-scale data storage.5f:T5a9,## Amazon S3 (Simple Storage Service)
+Object storage provides the most cost-effective solution for large-scale data storage.5e:T5a9,## Amazon S3 (Simple Storage Service)
 
 # Amazon S3 (Simple Storage Service)
 
@@ -15894,7 +15893,7 @@ aws s3 ls s3://my-bucket/
 - Content distribution
 - Big data analytics
 
-S3 is one of the most widely used cloud services globally.60:T59f,## Azure Blob Storage
+S3 is one of the most widely used cloud services globally.5f:T59f,## Azure Blob Storage
 
 # Azure Blob Storage
 
@@ -15953,7 +15952,7 @@ az storage blob download \
   --file downloaded.txt
 ```
 
-Security features include encryption at rest, Azure AD integration, and shared access signatures (SAS).61:T5dd,## Google Cloud Storage
+Security features include encryption at rest, Azure AD integration, and shared access signatures (SAS).60:T5dd,## Google Cloud Storage
 
 # Google Cloud Storage
 
@@ -16017,7 +16016,7 @@ gsutil rewrite -s NEARLINE gs://my-bucket/object
 - Cloud CDN for content delivery
 - Cloud Pub/Sub for notifications
 
-GCS offers strong consistency and global edge caching for optimal performance.62:T594,## Block Storage Fundamentals
+GCS offers strong consistency and global edge caching for optimal performance.61:T594,## Block Storage Fundamentals
 
 # Block Storage Fundamentals
 
@@ -16069,7 +16068,7 @@ Block storage divides data into fixed-size blocks:
 **HDD-backed**: Throughput-optimized, cost-effective
 **Provisioned IOPS**: Guaranteed performance levels
 
-Block storage is essential for applications requiring consistent, low-latency disk access.63:T5a1,## Amazon EBS (Elastic Block Store)
+Block storage is essential for applications requiring consistent, low-latency disk access.62:T5a1,## Amazon EBS (Elastic Block Store)
 
 # Amazon EBS (Elastic Block Store)
 
@@ -16133,7 +16132,7 @@ aws ec2 create-snapshot \
 - Monitor CloudWatch metrics
 - Right-size volumes
 
-EBS provides reliable, high-performance block storage for EC2 instances.64:T57b,## Azure Managed Disks
+EBS provides reliable, high-performance block storage for EC2 instances.63:T57b,## Azure Managed Disks
 
 # Azure Managed Disks
 
@@ -16197,7 +16196,7 @@ az disk update --resource-group myRG \
   --set tier=P50
 ```
 
-Azure Managed Disks simplify storage management while providing enterprise-grade performance.65:T653,## Google Persistent Disks
+Azure Managed Disks simplify storage management while providing enterprise-grade performance.64:T653,## Google Persistent Disks
 
 # Google Persistent Disks
 
@@ -16269,7 +16268,7 @@ gcloud compute disks snapshot my-disk \
   --snapshot-names=my-snapshot
 ```
 
-Persistent Disks offer reliable, flexible block storage for GCP workloads.66:T5cb,## File Storage Fundamentals
+Persistent Disks offer reliable, flexible block storage for GCP workloads.65:T5cb,## File Storage Fundamentals
 
 # File Storage Fundamentals
 
@@ -16326,7 +16325,7 @@ File storage organizes data in hierarchical folders:
 **SMB/CIFS**: Windows file sharing
 **AFP**: Apple Filing Protocol (legacy)
 
-File storage bridges the gap between local file systems and cloud-native storage.67:T607,## Amazon EFS (Elastic File System)
+File storage bridges the gap between local file systems and cloud-native storage.66:T607,## Amazon EFS (Elastic File System)
 
 # Amazon EFS (Elastic File System)
 
@@ -16386,7 +16385,7 @@ fs-12345678:/ /mnt/efs efs defaults,_netdev 0 0
 - Machine learning training data
 - Home directories
 
-EFS provides simple, scalable file storage for AWS compute services.68:T57e,## Azure Files and NetApp Files
+EFS provides simple, scalable file storage for AWS compute services.67:T57e,## Azure Files and NetApp Files
 
 # Azure Files and NetApp Files
 
@@ -16441,7 +16440,7 @@ Enterprise-grade file storage powered by NetApp.
 - Database workloads
 - Enterprise applications
 
-Choose Azure Files for general use and Azure NetApp Files for enterprise, high-performance requirements.69:T5f7,## Google Filestore
+Choose Azure Files for general use and Azure NetApp Files for enterprise, high-performance requirements.68:T5f7,## Google Filestore
 
 # Google Filestore
 
@@ -16517,7 +16516,7 @@ spec:
     server: 10.0.0.2
 ```
 
-Filestore is ideal for applications migrating from on-premises NFS storage.6a:T5b5,## Database Storage Options
+Filestore is ideal for applications migrating from on-premises NFS storage.69:T5b5,## Database Storage Options
 
 # Database Storage Options
 
@@ -16594,7 +16593,7 @@ Cloud providers offer various storage options optimized for different database w
 - IOPS costs
 - Backup retention
 
-Choose storage based on workload characteristics, performance needs, and budget constraints.6b:T672,## Storage Tiers and Classes
+Choose storage based on workload characteristics, performance needs, and budget constraints.6a:T672,## Storage Tiers and Classes
 
 # Storage Tiers and Classes
 
@@ -16657,7 +16656,7 @@ Consider:
 **Lifecycle Policies**: Rule-based transitions
 **Azure Lifecycle Management**: Automated tiering
 
-Strategic use of storage tiers can reduce costs by 70% or more.6c:T75a,## Data Lifecycle Management
+Strategic use of storage tiers can reduce costs by 70% or more.6b:T75a,## Data Lifecycle Management
 
 # Data Lifecycle Management
 
@@ -16744,7 +16743,7 @@ Data lifecycle management automates actions on data based on age, access pattern
 - Test policies on subset of data
 - Document lifecycle strategies
 
-Effective lifecycle management reduces storage costs while maintaining data accessibility.6d:T6f4,## Backup and Disaster Recovery
+Effective lifecycle management reduces storage costs while maintaining data accessibility.6c:T6f4,## Backup and Disaster Recovery
 
 # Backup and Disaster Recovery
 
@@ -16815,7 +16814,7 @@ Example:
 - Document recovery procedures
 - Regular DR drills
 
-Never assume backups work until you've tested a restore!6e:T692,## Content Delivery Networks (CDN)
+Never assume backups work until you've tested a restore!6d:T692,## Content Delivery Networks (CDN)
 
 # Content Delivery Networks (CDN)
 
@@ -16898,7 +16897,7 @@ Cache-Control: private, no-cache
 Cache-Control: no-store
 ```
 
-CDNs are essential for global content delivery and performance optimization.6f:T7fd,## Data Migration Strategies
+CDNs are essential for global content delivery and performance optimization.6e:T7fd,## Data Migration Strategies
 
 # Data Migration Strategies
 
@@ -16987,7 +16986,7 @@ Moving data to the cloud requires careful planning and the right tools for succe
 6. **Optimize**: Clean up and optimize
 7. **Monitor**: Track performance
 
-Plan for network bandwidth, costs, and downtime requirements.70:T7b7,## Storage Security Fundamentals
+Plan for network bandwidth, costs, and downtime requirements.6f:T7b7,## Storage Security Fundamentals
 
 # Storage Security Fundamentals
 
@@ -17075,7 +17074,7 @@ Securing cloud storage requires multiple layers of protection including encrypti
 - Use VPC endpoints
 - Implement data classification
 
-Security is a shared responsibility between provider and customer.71:T9eb,## Storage Cost Optimization
+Security is a shared responsibility between provider and customer.70:T9eb,## Storage Cost Optimization
 
 # Storage Cost Optimization
 
@@ -17176,7 +17175,7 @@ Optimizing cloud storage costs requires understanding pricing models and impleme
 7. **Leverage committed use**: Discounts for predictable usage
 8. **Tag resources**: Track costs by project/team
 
-Proper storage optimization can reduce costs by 50-70% without impacting performance.72:Ta4e,## Storage Performance Optimization
+Proper storage optimization can reduce costs by 50-70% without impacting performance.71:Ta4e,## Storage Performance Optimization
 
 # Storage Performance Optimization
 
@@ -17296,7 +17295,7 @@ Optimizing storage performance ensures applications meet latency, throughput, an
 - Regular performance reviews
 - Test under realistic load
 
-Performance optimization is an iterative process of measurement and improvement.73:Tac4,## Multi-Cloud Storage Strategies
+Performance optimization is an iterative process of measurement and improvement.72:Tac4,## Multi-Cloud Storage Strategies
 
 # Multi-Cloud Storage Strategies
 
@@ -17426,7 +17425,7 @@ Archive: Google Cloud Storage (Global)
   └─ Cost optimization
 ```
 
-Multi-cloud storage requires careful planning but provides significant benefits for resilience and flexibility.74:Tb7e,## Storage Use Cases and Patterns
+Multi-cloud storage requires careful planning but provides significant benefits for resilience and flexibility.73:Tb7e,## Storage Use Cases and Patterns
 
 # Storage Use Cases and Patterns
 
@@ -17534,7 +17533,7 @@ Different applications require different storage solutions. Understanding common
 - **Synthetic Data**: Generated datasets
 - **Production Clones**: Anonymized copies
 
-Match storage solution to application requirements for optimal performance and cost.75:Tb17,## Cloud Storage Summary and Best Practices
+Match storage solution to application requirements for optimal performance and cost.74:Tb17,## Cloud Storage Summary and Best Practices
 
 # Cloud Storage Summary and Best Practices
 
@@ -17652,4 +17651,4 @@ Let's summarize key concepts and best practices for cloud storage.
 - Practice hands-on with provider consoles
 - Explore advanced features
 
-Cloud storage is a foundation of cloud computing. Understanding and properly implementing storage solutions is critical for successful cloud adoption.1c:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"LearningResource\",\"@id\":\"https://learn.procoder.work/courses/cloud-computing/04-virtualization/\",\"name\":\"Virtualization Technologies\",\"description\":\"Comprehensive study of hypervisors, containers, virtual machines, and virtualization platforms\",\"timeRequired\":\"PT300M\",\"inLanguage\":\"en\",\"isPartOf\":{\"@type\":\"Course\",\"@id\":\"https://learn.procoder.work/courses/cloud-computing/\",\"name\":\"Cloud Computing\"},\"provider\":{\"@id\":\"https://learn.procoder.work/#organization\"}}"}}],["$","$L26",null,{"courses":[{"slug":"nextjs-foundations","manifest":{"title":"Next.js App Router Foundations","description":"Build reliable, server-first web applications with the Next.js App Router.","order":1,"icon":"Layers","prerequisites":["JavaScript fundamentals","Basic React components"]},"lessons":[{"slug":"01-routing","title":"Routing and Route Boundaries","summary":"Understand how folders, layouts, pages, and dynamic segments become application routes.","duration":12,"order":1},{"slug":"02-server-and-client","title":"Server and Client Boundaries","summary":"Choose where rendering, interactivity, secrets, and effects belong.","duration":15,"order":2},{"slug":"03-caching","title":"Rendering and Caching","summary":"Align static generation, dynamic rendering, and caching with the product's update needs.","duration":14,"order":3}]},{"slug":"typescript-patterns","manifest":{"title":"Practical TypeScript Patterns","description":"Model application behavior with safe interfaces, discriminated unions, and dependency boundaries.","order":2,"icon":"Braces","prerequisites":["JavaScript fundamentals"]},"lessons":[{"slug":"01-domain-models","title":"Domain Models","summary":"Represent valid application states with TypeScript types instead of scattered booleans.","duration":11,"order":1},{"slug":"02-dependency-boundaries","title":"Dependency Boundaries","summary":"Depend on stable contracts so infrastructure can change without rewriting the learner experience.","duration":13,"order":2},{"slug":"03-error-handling","title":"Explicit Error Handling","summary":"Turn malformed or missing content into observable, typed outcomes.","duration":10,"order":3}]},{"slug":"computer-networks","manifest":{"title":"Computer Networks","description":"Comprehensive course covering networking fundamentals, protocols, security, and modern technologies","order":3,"icon":"Network","prerequisites":["Basic understanding of computers and operating systems","Familiarity with internet usage","Basic mathematics and logical thinking"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Computer Networks","summary":"Comprehensive foundation of computer networking fundamentals for college students","duration":180,"order":1},{"slug":"02-osi-model","title":"OSI Reference Model","summary":"Comprehensive deep dive into the 7-layer OSI model with detailed protocols, examples, and practical applications","duration":240,"order":2},{"slug":"03-tcp-ip","title":"TCP/IP Protocol Suite","summary":"In-depth study of TCP/IP stack, addressing, routing, transport protocols, and application layer protocols","duration":300,"order":3},{"slug":"04-network-devices","title":"Network Devices and Infrastructure","summary":"Comprehensive study of hubs, switches, routers, firewalls, load balancers, and modern network appliances","duration":240,"order":4},{"slug":"05-routing-protocols","title":"Routing Protocols","summary":"Detailed coverage of RIP, OSPF, BGP, static routing, dynamic routing, and routing algorithms","duration":270,"order":5},{"slug":"06-network-security","title":"Network Security","summary":"Extensive coverage of threats, vulnerabilities, encryption, firewalls, VPNs, IDS/IPS, and security best practices","duration":300,"order":6},{"slug":"07-troubleshooting","title":"Network Troubleshooting","summary":"Comprehensive guide to diagnostic tools, methodology, common issues, performance optimization, and maintenance","duration":240,"order":7},{"slug":"08-advanced-topics","title":"Advanced Networking Topics","summary":"In-depth coverage of SDN, cloud networking, virtualization, QoS, and emerging technologies","duration":300,"order":8}]},{"slug":"linux-fundamentals","manifest":{"title":"Linux Fundamentals","description":"Comprehensive course covering Linux operating system fundamentals, command-line, system administration, and shell scripting","order":4,"icon":"Terminal","prerequisites":["Basic computer literacy","Understanding of operating system concepts","Willingness to learn command-line interface"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Linux","summary":"Comprehensive foundation of Linux, its history, distributions, and core concepts for beginners","duration":180,"order":1},{"slug":"02-linux-architecture","title":"Linux System Architecture","summary":"Deep dive into Linux kernel, system components, boot process, and system structure","duration":240,"order":2},{"slug":"03-file-system","title":"Linux File System","summary":"In-depth study of file system hierarchy, file types, permissions, and file management","duration":300,"order":3},{"slug":"04-command-line","title":"Command Line Essentials","summary":"Comprehensive guide to bash shell, essential commands, text processing, and command-line utilities","duration":300,"order":4},{"slug":"05-user-management","title":"User and Group Management","summary":"Detailed coverage of user accounts, groups, permissions, sudo, and access control","duration":240,"order":5},{"slug":"06-package-management","title":"Package Management","summary":"Extensive coverage of package managers (apt, yum, dnf), repositories, and software installation","duration":240,"order":6},{"slug":"07-shell-scripting","title":"Shell Scripting","summary":"Comprehensive guide to bash scripting, automation, variables, loops, and functions","duration":270,"order":7},{"slug":"08-system-administration","title":"System Administration","summary":"In-depth coverage of processes, services, monitoring, logging, and system maintenance","duration":300,"order":8}]},{"slug":"cloud-computing","manifest":{"title":"Cloud Computing","description":"Comprehensive course covering cloud computing fundamentals, service models, architecture, security, and major cloud platforms","order":5,"icon":"Cloud","prerequisites":["Basic understanding of computer networks","Familiarity with operating systems","Basic programming knowledge helpful but not required","Understanding of web technologies"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Cloud Computing","summary":"Comprehensive foundation of cloud computing concepts, history, characteristics, and benefits","duration":180,"order":1},{"slug":"02-cloud-service-models","title":"Cloud Service Models","summary":"In-depth study of IaaS, PaaS, SaaS, and emerging service models with real-world examples","duration":240,"order":2},{"slug":"03-cloud-deployment-models","title":"Cloud Deployment Models","summary":"Detailed coverage of public, private, hybrid, and multi-cloud deployment strategies","duration":240,"order":3},{"slug":"04-virtualization","title":"Virtualization Technologies","summary":"Comprehensive study of hypervisors, containers, virtual machines, and virtualization platforms","duration":300,"order":4},{"slug":"05-cloud-storage","title":"Cloud Storage Solutions","summary":"Extensive coverage of object storage, block storage, file storage, databases, and data management","duration":270,"order":5},{"slug":"06-cloud-security","title":"Cloud Security and Compliance","summary":"In-depth coverage of security models, encryption, identity management, compliance, and best practices","duration":300,"order":6},{"slug":"07-cloud-providers","title":"Major Cloud Providers","summary":"Comprehensive overview of AWS, Azure, GCP, and their core services and architectures","duration":360,"order":7},{"slug":"08-advanced-topics","title":"Advanced Cloud Topics","summary":"Serverless computing, cloud-native applications, microservices, DevOps, and emerging trends","duration":300,"order":8}]}],"course":{"slug":"cloud-computing","manifest":{"title":"Cloud Computing","description":"Comprehensive course covering cloud computing fundamentals, service models, architecture, security, and major cloud platforms","order":5,"icon":"Cloud","prerequisites":["Basic understanding of computer networks","Familiarity with operating systems","Basic programming knowledge helpful but not required","Understanding of web technologies"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Cloud Computing","summary":"Comprehensive foundation of cloud computing concepts, history, characteristics, and benefits","duration":180,"order":1},{"slug":"02-cloud-service-models","title":"Cloud Service Models","summary":"In-depth study of IaaS, PaaS, SaaS, and emerging service models with real-world examples","duration":240,"order":2},{"slug":"03-cloud-deployment-models","title":"Cloud Deployment Models","summary":"Detailed coverage of public, private, hybrid, and multi-cloud deployment strategies","duration":240,"order":3},{"slug":"04-virtualization","title":"Virtualization Technologies","summary":"Comprehensive study of hypervisors, containers, virtual machines, and virtualization platforms","duration":300,"order":4},{"slug":"05-cloud-storage","title":"Cloud Storage Solutions","summary":"Extensive coverage of object storage, block storage, file storage, databases, and data management","duration":270,"order":5},{"slug":"06-cloud-security","title":"Cloud Security and Compliance","summary":"In-depth coverage of security models, encryption, identity management, compliance, and best practices","duration":300,"order":6},{"slug":"07-cloud-providers","title":"Major Cloud Providers","summary":"Comprehensive overview of AWS, Azure, GCP, and their core services and architectures","duration":360,"order":7},{"slug":"08-advanced-topics","title":"Advanced Cloud Topics","summary":"Serverless computing, cloud-native applications, microservices, DevOps, and emerging trends","duration":300,"order":8}]},"lesson":{"slug":"04-virtualization","courseSlug":"cloud-computing","title":"Virtualization Technologies","summary":"Comprehensive study of hypervisors, containers, virtual machines, and virtualization platforms","duration":300,"order":4,"markdown":"$27","slides":[{"id":"1-virtualization-technologies","title":"Virtualization Technologies","markdown":"# Virtualization Technologies","type":"concept"},{"id":"2-introduction-to-virtualization","title":"Introduction to Virtualization","markdown":"$28","type":"concept"},{"id":"3-hypervisors-the-foundation","title":"Hypervisors - The Foundation","markdown":"$29","type":"comparison"},{"id":"4-virtual-machines-deep-dive","title":"Virtual Machines - Deep Dive","markdown":"$2a","type":"concept"},{"id":"5-introduction-to-containers","title":"Introduction to Containers","markdown":"$2b","type":"code-walkthrough"},{"id":"6-docker-container-platform","title":"Docker - Container Platform","markdown":"$2c","type":"code-walkthrough"},{"id":"7-introduction-to-kubernetes","title":"Introduction to Kubernetes","markdown":"$2d","type":"code-walkthrough"},{"id":"8-kubernetes-workloads-and-controllers","title":"Kubernetes Workloads and Controllers","markdown":"$2e","type":"code-walkthrough"},{"id":"9-kubernetes-storage","title":"Kubernetes Storage","markdown":"$2f","type":"code-walkthrough"},{"id":"10-kubernetes-networking-fundamentals","title":"Kubernetes Networking Fundamentals","markdown":"$30","type":"concept"},{"id":"11-kubernetes-services","title":"Kubernetes Services","markdown":"## Kubernetes Services\n\n# Kubernetes Services\n\nServices provide stable networking endpoints for accessing pods.\n\n### Service Types\n\n**ClusterIP** (default):\n- Internal cluster access only\n- Assigned a virtual IP\n- Use for internal microservices\n\n**NodePort**:\n- Exposes service on each node's IP\n- Port range: 30000-32767\n- Use for development/testing\n\n**LoadBalancer**:\n- Creates external load balancer\n- Requires cloud provider support\n- Use for production external access\n\n**ExternalName**:\n- Maps service to external DNS name\n- No proxying involved\n\n### Service Discovery\n\n```yaml\napiVersion: v1\nkind: Service\nmetadata:\n  name: my-service\nspec:\n  selector:\n    app: myapp\n  ports:\n  - port: 80\n    targetPort: 8080\n  type: LoadBalancer\n```\n\nServices use selectors to find pods and provide load balancing automatically.","type":"code-walkthrough"},{"id":"12-kubernetes-ingress","title":"Kubernetes Ingress","markdown":"## Kubernetes Ingress\n\n# Kubernetes Ingress\n\nIngress manages external HTTP/HTTPS access to services, providing routing, SSL termination, and virtual hosting.\n\n### Ingress Components\n\n**Ingress Resource**:\n- Defines routing rules\n- Specifies hosts and paths\n- Configures TLS/SSL\n\n**Ingress Controller**:\n- Implements the rules\n- Popular controllers: NGINX, Traefik, HAProxy, Istio\n\n### Ingress Example\n\n```yaml\napiVersion: networking.k8s.io/v1\nkind: Ingress\nmetadata:\n  name: app-ingress\nspec:\n  rules:\n  - host: myapp.example.com\n    http:\n      paths:\n      - path: /api\n        pathType: Prefix\n        backend:\n          service:\n            name: api-service\n            port:\n              number: 80\n  tls:\n  - hosts:\n    - myapp.example.com\n    secretName: tls-secret\n```\n\n### Benefits\n\n- Centralized routing\n- SSL/TLS termination\n- Name-based virtual hosting\n- Cost-effective (single load balancer)","type":"code-walkthrough"},{"id":"13-kubernetes-network-policies","title":"Kubernetes Network Policies","markdown":"## Kubernetes Network Policies\n\n# Kubernetes Network Policies\n\nNetwork Policies control traffic flow between pods, providing security at the network layer.\n\n### Policy Types\n\n**Ingress Policies**: Control incoming traffic to pods\n**Egress Policies**: Control outgoing traffic from pods\n\n### Example Network Policy\n\n```yaml\napiVersion: networking.k8s.io/v1\nkind: NetworkPolicy\nmetadata:\n  name: api-policy\nspec:\n  podSelector:\n    matchLabels:\n      app: api\n  policyTypes:\n  - Ingress\n  - Egress\n  ingress:\n  - from:\n    - podSelector:\n        matchLabels:\n          app: frontend\n    ports:\n    - protocol: TCP\n      port: 8080\n  egress:\n  - to:\n    - podSelector:\n        matchLabels:\n          app: database\n    ports:\n    - protocol: TCP\n      port: 5432\n```\n\n### Use Cases\n\n- Zero-trust networking\n- Microsegmentation\n- Compliance requirements\n- Attack surface reduction\n\nNetwork policies require CNI plugin support (Calico, Cilium, Weave).","type":"code-walkthrough"},{"id":"14-kubernetes-configmaps","title":"Kubernetes ConfigMaps","markdown":"## Kubernetes ConfigMaps\n\n# Kubernetes ConfigMaps\n\nConfigMaps store non-confidential configuration data as key-value pairs, separating configuration from container images.\n\n### Creating ConfigMaps\n\n**From literal values**:\n```bash\nkubectl create configmap app-config \\\n  --from-literal=database_url=postgres://db:5432 \\\n  --from-literal=cache_enabled=true\n```\n\n**From files**:\n```bash\nkubectl create configmap app-config \\\n  --from-file=config.json\n```\n\n**From YAML**:\n```yaml\napiVersion: v1\nkind: ConfigMap\nmetadata:\n  name: app-config\ndata:\n  database_url: \"postgres://db:5432\"\n  cache_enabled: \"true\"\n  config.json: |\n    {\n      \"timeout\": 30,\n      \"retries\": 3\n    }\n```\n\n### Using ConfigMaps\n\n**Environment variables**:\n```yaml\nenvFrom:\n- configMapRef:\n    name: app-config\n```\n\n**Volume mounts**:\n```yaml\nvolumes:\n- name: config\n  configMap:\n    name: app-config\n```\n\nConfigMaps enable flexible, environment-specific configuration without rebuilding images.","type":"code-walkthrough"},{"id":"15-kubernetes-secrets","title":"Kubernetes Secrets","markdown":"$31","type":"code-walkthrough"},{"id":"16-kubernetes-horizontal-pod-autoscaling","title":"Kubernetes Horizontal Pod Autoscaling","markdown":"$32","type":"code-walkthrough"},{"id":"17-kubernetes-vertical-pod-autoscaling","title":"Kubernetes Vertical Pod Autoscaling","markdown":"$33","type":"code-walkthrough"},{"id":"18-kubernetes-cluster-autoscaling","title":"Kubernetes Cluster Autoscaling","markdown":"$34","type":"code-walkthrough"},{"id":"19-kubernetes-monitoring-fundamentals","title":"Kubernetes Monitoring Fundamentals","markdown":"$35","type":"concept"},{"id":"20-prometheus-and-kubernetes","title":"Prometheus and Kubernetes","markdown":"$36","type":"code-walkthrough"},{"id":"21-kubernetes-logging","title":"Kubernetes Logging","markdown":"$37","type":"code-walkthrough"},{"id":"22-helm-kubernetes-package-manager","title":"Helm - Kubernetes Package Manager","markdown":"$38","type":"code-walkthrough"},{"id":"23-creating-helm-charts","title":"Creating Helm Charts","markdown":"$39","type":"code-walkthrough"},{"id":"24-container-security-best-practices","title":"Container Security Best Practices","markdown":"$3a","type":"code-walkthrough"},{"id":"25-pod-security-standards","title":"Pod Security Standards","markdown":"$3b","type":"code-walkthrough"},{"id":"26-cloud-native-application-patterns","title":"Cloud-Native Application Patterns","markdown":"$3c","type":"concept"},{"id":"27-serverless-containers","title":"Serverless Containers","markdown":"$3d","type":"concept"},{"id":"28-service-mesh-introduction","title":"Service Mesh Introduction","markdown":"$3e","type":"concept"},{"id":"29-istio-service-mesh","title":"Istio Service Mesh","markdown":"$3f","type":"architecture"},{"id":"30-container-orchestration-best-practices","title":"Container Orchestration Best Practices","markdown":"$40","type":"concept"},{"id":"31-virtualization-and-containers-summary","title":"Virtualization and Containers Summary","markdown":"$41","type":"concept"}]},"previousLesson":{"slug":"03-cloud-deployment-models","courseSlug":"cloud-computing","title":"Cloud Deployment Models","summary":"Detailed coverage of public, private, hybrid, and multi-cloud deployment strategies","duration":240,"order":3,"markdown":"$42","slides":[{"id":"1-cloud-deployment-models","title":"Cloud Deployment Models","markdown":"# Cloud Deployment Models","type":"concept"},{"id":"2-overview-of-cloud-deployment-models","title":"Overview of Cloud Deployment Models","markdown":"$43","type":"concept"},{"id":"3-public-cloud-deep-dive","title":"Public Cloud - Deep Dive","markdown":"$44","type":"concept"},{"id":"4-private-cloud-deep-dive","title":"Private Cloud - Deep Dive","markdown":"$45","type":"concept"},{"id":"5-hybrid-cloud-deep-dive","title":"Hybrid Cloud - Deep Dive","markdown":"$46","type":"concept"},{"id":"6-multi-cloud-strategy","title":"Multi-Cloud Strategy","markdown":"$47","type":"concept"},{"id":"7-community-cloud","title":"Community Cloud","markdown":"$48","type":"concept"},{"id":"8-choosing-the-right-deployment-model","title":"Choosing the Right Deployment Model","markdown":"$49","type":"comparison"},{"id":"9-hybrid-cloud-architecture-patterns","title":"Hybrid Cloud Architecture Patterns","markdown":"$4a","type":"concept"},{"id":"10-multi-cloud-management-and-orchestration","title":"Multi-Cloud Management and Orchestration","markdown":"$4b","type":"concept"},{"id":"11-deployment-model-cost-comparison","title":"Deployment Model Cost Comparison","markdown":"$4c","type":"concept"},{"id":"12-deployment-model-security-considerations","title":"Deployment Model Security Considerations","markdown":"$4d","type":"concept"},{"id":"13-deployment-model-migration-strategies","title":"Deployment Model Migration Strategies","markdown":"$4e","type":"concept"},{"id":"14-deployment-models-real-world-examples","title":"Deployment Models - Real-World Examples","markdown":"$4f","type":"concept"},{"id":"15-edge-computing-and-deployment-models","title":"Edge Computing and Deployment Models","markdown":"$50","type":"concept"},{"id":"16-compliance-and-governance-across-deployment-models","title":"Compliance and Governance Across Deployment Models","markdown":"$51","type":"concept"},{"id":"17-performance-optimization-by-deployment-model","title":"Performance Optimization by Deployment Model","markdown":"$52","type":"concept"},{"id":"18-deployment-model-best-practices-summary","title":"Deployment Model Best Practices Summary","markdown":"$53","type":"concept"},{"id":"19-future-trends-in-cloud-deployment-models","title":"Future Trends in Cloud Deployment Models","markdown":"$54","type":"concept"},{"id":"20-deployment-models-key-takeaways-and-review","title":"Deployment Models - Key Takeaways and Review","markdown":"$55","type":"concept"},{"id":"21-deployment-models-industry-examples","title":"Deployment Models - Industry Examples","markdown":"$56","type":"concept"},{"id":"22-deployment-model-selection-criteria","title":"Deployment Model Selection Criteria","markdown":"$57","type":"comparison"},{"id":"23-deployment-models-tools-and-technologies","title":"Deployment Models - Tools and Technologies","markdown":"$58","type":"code-walkthrough"},{"id":"24-deployment-model-migration-checklist","title":"Deployment Model Migration Checklist","markdown":"$59","type":"concept"},{"id":"25-common-deployment-model-pitfalls","title":"Common Deployment Model Pitfalls","markdown":"$5a","type":"concept"},{"id":"26-deployment-models-summary-and-conclusion","title":"Deployment Models - Summary and Conclusion","markdown":"$5b","type":"concept"}]},"nextLesson":{"slug":"05-cloud-storage","courseSlug":"cloud-computing","title":"Cloud Storage Solutions","summary":"Extensive coverage of object storage, block storage, file storage, databases, and data management","duration":270,"order":5,"markdown":"$5c","slides":[{"id":"1-cloud-storage-solutions","title":"Cloud Storage Solutions","markdown":"# Cloud Storage Solutions","type":"concept"},{"id":"2-cloud-storage-fundamentals","title":"Cloud Storage Fundamentals","markdown":"$5d","type":"concept"},{"id":"3-object-storage-overview","title":"Object Storage Overview","markdown":"$5e","type":"code-walkthrough"},{"id":"4-amazon-s3-simple-storage-service","title":"Amazon S3 (Simple Storage Service)","markdown":"$5f","type":"architecture"},{"id":"5-azure-blob-storage","title":"Azure Blob Storage","markdown":"$60","type":"code-walkthrough"},{"id":"6-google-cloud-storage","title":"Google Cloud Storage","markdown":"$61","type":"code-walkthrough"},{"id":"7-block-storage-fundamentals","title":"Block Storage Fundamentals","markdown":"$62","type":"concept"},{"id":"8-amazon-ebs-elastic-block-store","title":"Amazon EBS (Elastic Block Store)","markdown":"$63","type":"code-walkthrough"},{"id":"9-azure-managed-disks","title":"Azure Managed Disks","markdown":"$64","type":"code-walkthrough"},{"id":"10-google-persistent-disks","title":"Google Persistent Disks","markdown":"$65","type":"code-walkthrough"},{"id":"11-file-storage-fundamentals","title":"File Storage Fundamentals","markdown":"$66","type":"concept"},{"id":"12-amazon-efs-elastic-file-system","title":"Amazon EFS (Elastic File System)","markdown":"$67","type":"code-walkthrough"},{"id":"13-azure-files-and-netapp-files","title":"Azure Files and NetApp Files","markdown":"$68","type":"code-walkthrough"},{"id":"14-google-filestore","title":"Google Filestore","markdown":"$69","type":"code-walkthrough"},{"id":"15-database-storage-options","title":"Database Storage Options","markdown":"$6a","type":"concept"},{"id":"16-storage-tiers-and-classes","title":"Storage Tiers and Classes","markdown":"$6b","type":"concept"},{"id":"17-data-lifecycle-management","title":"Data Lifecycle Management","markdown":"$6c","type":"code-walkthrough"},{"id":"18-backup-and-disaster-recovery","title":"Backup and Disaster Recovery","markdown":"$6d","type":"concept"},{"id":"19-content-delivery-networks-cdn","title":"Content Delivery Networks (CDN)","markdown":"$6e","type":"code-walkthrough"},{"id":"20-data-migration-strategies","title":"Data Migration Strategies","markdown":"$6f","type":"concept"},{"id":"21-storage-security-fundamentals","title":"Storage Security Fundamentals","markdown":"$70","type":"concept"},{"id":"22-storage-cost-optimization","title":"Storage Cost Optimization","markdown":"$71","type":"concept"},{"id":"23-storage-performance-optimization","title":"Storage Performance Optimization","markdown":"$72","type":"concept"},{"id":"24-multi-cloud-storage-strategies","title":"Multi-Cloud Storage Strategies","markdown":"$73","type":"architecture"},{"id":"25-storage-use-cases-and-patterns","title":"Storage Use Cases and Patterns","markdown":"$74","type":"concept"},{"id":"26-cloud-storage-summary-and-best-practices","title":"Cloud Storage Summary and Best Practices","markdown":"$75","type":"concept"}]}}]]
+Cloud storage is a foundation of cloud computing. Understanding and properly implementing storage solutions is critical for successful cloud adoption.1d:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"LearningResource\",\"@id\":\"https://procoder.work/courses/cloud-computing/04-virtualization/\",\"name\":\"Virtualization Technologies\",\"description\":\"Comprehensive study of hypervisors, containers, virtual machines, and virtualization platforms\",\"timeRequired\":\"PT300M\",\"inLanguage\":\"en\",\"isPartOf\":{\"@type\":\"Course\",\"@id\":\"https://procoder.work/courses/cloud-computing/\",\"name\":\"Cloud Computing\"},\"provider\":{\"@id\":\"https://procoder.work/#organization\"}}"}}],["$","$L25",null,{"courses":[{"slug":"nextjs-foundations","manifest":{"title":"Next.js App Router Foundations","description":"Build reliable, server-first web applications with the Next.js App Router.","order":1,"icon":"Layers","prerequisites":["JavaScript fundamentals","Basic React components"]},"lessons":[{"slug":"01-routing","title":"Routing and Route Boundaries","summary":"Understand how folders, layouts, pages, and dynamic segments become application routes.","duration":12,"order":1},{"slug":"02-server-and-client","title":"Server and Client Boundaries","summary":"Choose where rendering, interactivity, secrets, and effects belong.","duration":15,"order":2},{"slug":"03-caching","title":"Rendering and Caching","summary":"Align static generation, dynamic rendering, and caching with the product's update needs.","duration":14,"order":3}]},{"slug":"typescript-patterns","manifest":{"title":"Practical TypeScript Patterns","description":"Model application behavior with safe interfaces, discriminated unions, and dependency boundaries.","order":2,"icon":"Braces","prerequisites":["JavaScript fundamentals"]},"lessons":[{"slug":"01-domain-models","title":"Domain Models","summary":"Represent valid application states with TypeScript types instead of scattered booleans.","duration":11,"order":1},{"slug":"02-dependency-boundaries","title":"Dependency Boundaries","summary":"Depend on stable contracts so infrastructure can change without rewriting the learner experience.","duration":13,"order":2},{"slug":"03-error-handling","title":"Explicit Error Handling","summary":"Turn malformed or missing content into observable, typed outcomes.","duration":10,"order":3}]},{"slug":"computer-networks","manifest":{"title":"Computer Networks","description":"Comprehensive course covering networking fundamentals, protocols, security, and modern technologies","order":3,"icon":"Network","prerequisites":["Basic understanding of computers and operating systems","Familiarity with internet usage","Basic mathematics and logical thinking"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Computer Networks","summary":"Comprehensive foundation of computer networking fundamentals for college students","duration":180,"order":1},{"slug":"02-osi-model","title":"OSI Reference Model","summary":"Comprehensive deep dive into the 7-layer OSI model with detailed protocols, examples, and practical applications","duration":240,"order":2},{"slug":"03-tcp-ip","title":"TCP/IP Protocol Suite","summary":"In-depth study of TCP/IP stack, addressing, routing, transport protocols, and application layer protocols","duration":300,"order":3},{"slug":"04-network-devices","title":"Network Devices and Infrastructure","summary":"Comprehensive study of hubs, switches, routers, firewalls, load balancers, and modern network appliances","duration":240,"order":4},{"slug":"05-routing-protocols","title":"Routing Protocols","summary":"Detailed coverage of RIP, OSPF, BGP, static routing, dynamic routing, and routing algorithms","duration":270,"order":5},{"slug":"06-network-security","title":"Network Security","summary":"Extensive coverage of threats, vulnerabilities, encryption, firewalls, VPNs, IDS/IPS, and security best practices","duration":300,"order":6},{"slug":"07-troubleshooting","title":"Network Troubleshooting","summary":"Comprehensive guide to diagnostic tools, methodology, common issues, performance optimization, and maintenance","duration":240,"order":7},{"slug":"08-advanced-topics","title":"Advanced Networking Topics","summary":"In-depth coverage of SDN, cloud networking, virtualization, QoS, and emerging technologies","duration":300,"order":8}]},{"slug":"linux-fundamentals","manifest":{"title":"Linux Fundamentals","description":"Comprehensive course covering Linux operating system fundamentals, command-line, system administration, and shell scripting","order":4,"icon":"Terminal","prerequisites":["Basic computer literacy","Understanding of operating system concepts","Willingness to learn command-line interface"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Linux","summary":"Comprehensive foundation of Linux, its history, distributions, and core concepts for beginners","duration":180,"order":1},{"slug":"02-linux-architecture","title":"Linux System Architecture","summary":"Deep dive into Linux kernel, system components, boot process, and system structure","duration":240,"order":2},{"slug":"03-file-system","title":"Linux File System","summary":"In-depth study of file system hierarchy, file types, permissions, and file management","duration":300,"order":3},{"slug":"04-command-line","title":"Command Line Essentials","summary":"Comprehensive guide to bash shell, essential commands, text processing, and command-line utilities","duration":300,"order":4},{"slug":"05-user-management","title":"User and Group Management","summary":"Detailed coverage of user accounts, groups, permissions, sudo, and access control","duration":240,"order":5},{"slug":"06-package-management","title":"Package Management","summary":"Extensive coverage of package managers (apt, yum, dnf), repositories, and software installation","duration":240,"order":6},{"slug":"07-shell-scripting","title":"Shell Scripting","summary":"Comprehensive guide to bash scripting, automation, variables, loops, and functions","duration":270,"order":7},{"slug":"08-system-administration","title":"System Administration","summary":"In-depth coverage of processes, services, monitoring, logging, and system maintenance","duration":300,"order":8}]},{"slug":"cloud-computing","manifest":{"title":"Cloud Computing","description":"Comprehensive course covering cloud computing fundamentals, service models, architecture, security, and major cloud platforms","order":5,"icon":"Cloud","prerequisites":["Basic understanding of computer networks","Familiarity with operating systems","Basic programming knowledge helpful but not required","Understanding of web technologies"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Cloud Computing","summary":"Comprehensive foundation of cloud computing concepts, history, characteristics, and benefits","duration":180,"order":1},{"slug":"02-cloud-service-models","title":"Cloud Service Models","summary":"In-depth study of IaaS, PaaS, SaaS, and emerging service models with real-world examples","duration":240,"order":2},{"slug":"03-cloud-deployment-models","title":"Cloud Deployment Models","summary":"Detailed coverage of public, private, hybrid, and multi-cloud deployment strategies","duration":240,"order":3},{"slug":"04-virtualization","title":"Virtualization Technologies","summary":"Comprehensive study of hypervisors, containers, virtual machines, and virtualization platforms","duration":300,"order":4},{"slug":"05-cloud-storage","title":"Cloud Storage Solutions","summary":"Extensive coverage of object storage, block storage, file storage, databases, and data management","duration":270,"order":5},{"slug":"06-cloud-security","title":"Cloud Security and Compliance","summary":"In-depth coverage of security models, encryption, identity management, compliance, and best practices","duration":300,"order":6},{"slug":"07-cloud-providers","title":"Major Cloud Providers","summary":"Comprehensive overview of AWS, Azure, GCP, and their core services and architectures","duration":360,"order":7},{"slug":"08-advanced-topics","title":"Advanced Cloud Topics","summary":"Serverless computing, cloud-native applications, microservices, DevOps, and emerging trends","duration":300,"order":8}]}],"course":{"slug":"cloud-computing","manifest":{"title":"Cloud Computing","description":"Comprehensive course covering cloud computing fundamentals, service models, architecture, security, and major cloud platforms","order":5,"icon":"Cloud","prerequisites":["Basic understanding of computer networks","Familiarity with operating systems","Basic programming knowledge helpful but not required","Understanding of web technologies"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Cloud Computing","summary":"Comprehensive foundation of cloud computing concepts, history, characteristics, and benefits","duration":180,"order":1},{"slug":"02-cloud-service-models","title":"Cloud Service Models","summary":"In-depth study of IaaS, PaaS, SaaS, and emerging service models with real-world examples","duration":240,"order":2},{"slug":"03-cloud-deployment-models","title":"Cloud Deployment Models","summary":"Detailed coverage of public, private, hybrid, and multi-cloud deployment strategies","duration":240,"order":3},{"slug":"04-virtualization","title":"Virtualization Technologies","summary":"Comprehensive study of hypervisors, containers, virtual machines, and virtualization platforms","duration":300,"order":4},{"slug":"05-cloud-storage","title":"Cloud Storage Solutions","summary":"Extensive coverage of object storage, block storage, file storage, databases, and data management","duration":270,"order":5},{"slug":"06-cloud-security","title":"Cloud Security and Compliance","summary":"In-depth coverage of security models, encryption, identity management, compliance, and best practices","duration":300,"order":6},{"slug":"07-cloud-providers","title":"Major Cloud Providers","summary":"Comprehensive overview of AWS, Azure, GCP, and their core services and architectures","duration":360,"order":7},{"slug":"08-advanced-topics","title":"Advanced Cloud Topics","summary":"Serverless computing, cloud-native applications, microservices, DevOps, and emerging trends","duration":300,"order":8}]},"lesson":{"slug":"04-virtualization","courseSlug":"cloud-computing","title":"Virtualization Technologies","summary":"Comprehensive study of hypervisors, containers, virtual machines, and virtualization platforms","duration":300,"order":4,"markdown":"$26","slides":[{"id":"1-virtualization-technologies","title":"Virtualization Technologies","markdown":"# Virtualization Technologies","type":"concept"},{"id":"2-introduction-to-virtualization","title":"Introduction to Virtualization","markdown":"$27","type":"concept"},{"id":"3-hypervisors-the-foundation","title":"Hypervisors - The Foundation","markdown":"$28","type":"comparison"},{"id":"4-virtual-machines-deep-dive","title":"Virtual Machines - Deep Dive","markdown":"$29","type":"concept"},{"id":"5-introduction-to-containers","title":"Introduction to Containers","markdown":"$2a","type":"code-walkthrough"},{"id":"6-docker-container-platform","title":"Docker - Container Platform","markdown":"$2b","type":"code-walkthrough"},{"id":"7-introduction-to-kubernetes","title":"Introduction to Kubernetes","markdown":"$2c","type":"code-walkthrough"},{"id":"8-kubernetes-workloads-and-controllers","title":"Kubernetes Workloads and Controllers","markdown":"$2d","type":"code-walkthrough"},{"id":"9-kubernetes-storage","title":"Kubernetes Storage","markdown":"$2e","type":"code-walkthrough"},{"id":"10-kubernetes-networking-fundamentals","title":"Kubernetes Networking Fundamentals","markdown":"$2f","type":"concept"},{"id":"11-kubernetes-services","title":"Kubernetes Services","markdown":"## Kubernetes Services\n\n# Kubernetes Services\n\nServices provide stable networking endpoints for accessing pods.\n\n### Service Types\n\n**ClusterIP** (default):\n- Internal cluster access only\n- Assigned a virtual IP\n- Use for internal microservices\n\n**NodePort**:\n- Exposes service on each node's IP\n- Port range: 30000-32767\n- Use for development/testing\n\n**LoadBalancer**:\n- Creates external load balancer\n- Requires cloud provider support\n- Use for production external access\n\n**ExternalName**:\n- Maps service to external DNS name\n- No proxying involved\n\n### Service Discovery\n\n```yaml\napiVersion: v1\nkind: Service\nmetadata:\n  name: my-service\nspec:\n  selector:\n    app: myapp\n  ports:\n  - port: 80\n    targetPort: 8080\n  type: LoadBalancer\n```\n\nServices use selectors to find pods and provide load balancing automatically.","type":"code-walkthrough"},{"id":"12-kubernetes-ingress","title":"Kubernetes Ingress","markdown":"## Kubernetes Ingress\n\n# Kubernetes Ingress\n\nIngress manages external HTTP/HTTPS access to services, providing routing, SSL termination, and virtual hosting.\n\n### Ingress Components\n\n**Ingress Resource**:\n- Defines routing rules\n- Specifies hosts and paths\n- Configures TLS/SSL\n\n**Ingress Controller**:\n- Implements the rules\n- Popular controllers: NGINX, Traefik, HAProxy, Istio\n\n### Ingress Example\n\n```yaml\napiVersion: networking.k8s.io/v1\nkind: Ingress\nmetadata:\n  name: app-ingress\nspec:\n  rules:\n  - host: myapp.example.com\n    http:\n      paths:\n      - path: /api\n        pathType: Prefix\n        backend:\n          service:\n            name: api-service\n            port:\n              number: 80\n  tls:\n  - hosts:\n    - myapp.example.com\n    secretName: tls-secret\n```\n\n### Benefits\n\n- Centralized routing\n- SSL/TLS termination\n- Name-based virtual hosting\n- Cost-effective (single load balancer)","type":"code-walkthrough"},{"id":"13-kubernetes-network-policies","title":"Kubernetes Network Policies","markdown":"## Kubernetes Network Policies\n\n# Kubernetes Network Policies\n\nNetwork Policies control traffic flow between pods, providing security at the network layer.\n\n### Policy Types\n\n**Ingress Policies**: Control incoming traffic to pods\n**Egress Policies**: Control outgoing traffic from pods\n\n### Example Network Policy\n\n```yaml\napiVersion: networking.k8s.io/v1\nkind: NetworkPolicy\nmetadata:\n  name: api-policy\nspec:\n  podSelector:\n    matchLabels:\n      app: api\n  policyTypes:\n  - Ingress\n  - Egress\n  ingress:\n  - from:\n    - podSelector:\n        matchLabels:\n          app: frontend\n    ports:\n    - protocol: TCP\n      port: 8080\n  egress:\n  - to:\n    - podSelector:\n        matchLabels:\n          app: database\n    ports:\n    - protocol: TCP\n      port: 5432\n```\n\n### Use Cases\n\n- Zero-trust networking\n- Microsegmentation\n- Compliance requirements\n- Attack surface reduction\n\nNetwork policies require CNI plugin support (Calico, Cilium, Weave).","type":"code-walkthrough"},{"id":"14-kubernetes-configmaps","title":"Kubernetes ConfigMaps","markdown":"## Kubernetes ConfigMaps\n\n# Kubernetes ConfigMaps\n\nConfigMaps store non-confidential configuration data as key-value pairs, separating configuration from container images.\n\n### Creating ConfigMaps\n\n**From literal values**:\n```bash\nkubectl create configmap app-config \\\n  --from-literal=database_url=postgres://db:5432 \\\n  --from-literal=cache_enabled=true\n```\n\n**From files**:\n```bash\nkubectl create configmap app-config \\\n  --from-file=config.json\n```\n\n**From YAML**:\n```yaml\napiVersion: v1\nkind: ConfigMap\nmetadata:\n  name: app-config\ndata:\n  database_url: \"postgres://db:5432\"\n  cache_enabled: \"true\"\n  config.json: |\n    {\n      \"timeout\": 30,\n      \"retries\": 3\n    }\n```\n\n### Using ConfigMaps\n\n**Environment variables**:\n```yaml\nenvFrom:\n- configMapRef:\n    name: app-config\n```\n\n**Volume mounts**:\n```yaml\nvolumes:\n- name: config\n  configMap:\n    name: app-config\n```\n\nConfigMaps enable flexible, environment-specific configuration without rebuilding images.","type":"code-walkthrough"},{"id":"15-kubernetes-secrets","title":"Kubernetes Secrets","markdown":"$30","type":"code-walkthrough"},{"id":"16-kubernetes-horizontal-pod-autoscaling","title":"Kubernetes Horizontal Pod Autoscaling","markdown":"$31","type":"code-walkthrough"},{"id":"17-kubernetes-vertical-pod-autoscaling","title":"Kubernetes Vertical Pod Autoscaling","markdown":"$32","type":"code-walkthrough"},{"id":"18-kubernetes-cluster-autoscaling","title":"Kubernetes Cluster Autoscaling","markdown":"$33","type":"code-walkthrough"},{"id":"19-kubernetes-monitoring-fundamentals","title":"Kubernetes Monitoring Fundamentals","markdown":"$34","type":"concept"},{"id":"20-prometheus-and-kubernetes","title":"Prometheus and Kubernetes","markdown":"$35","type":"code-walkthrough"},{"id":"21-kubernetes-logging","title":"Kubernetes Logging","markdown":"$36","type":"code-walkthrough"},{"id":"22-helm-kubernetes-package-manager","title":"Helm - Kubernetes Package Manager","markdown":"$37","type":"code-walkthrough"},{"id":"23-creating-helm-charts","title":"Creating Helm Charts","markdown":"$38","type":"code-walkthrough"},{"id":"24-container-security-best-practices","title":"Container Security Best Practices","markdown":"$39","type":"code-walkthrough"},{"id":"25-pod-security-standards","title":"Pod Security Standards","markdown":"$3a","type":"code-walkthrough"},{"id":"26-cloud-native-application-patterns","title":"Cloud-Native Application Patterns","markdown":"$3b","type":"concept"},{"id":"27-serverless-containers","title":"Serverless Containers","markdown":"$3c","type":"concept"},{"id":"28-service-mesh-introduction","title":"Service Mesh Introduction","markdown":"$3d","type":"concept"},{"id":"29-istio-service-mesh","title":"Istio Service Mesh","markdown":"$3e","type":"architecture"},{"id":"30-container-orchestration-best-practices","title":"Container Orchestration Best Practices","markdown":"$3f","type":"concept"},{"id":"31-virtualization-and-containers-summary","title":"Virtualization and Containers Summary","markdown":"$40","type":"concept"}]},"previousLesson":{"slug":"03-cloud-deployment-models","courseSlug":"cloud-computing","title":"Cloud Deployment Models","summary":"Detailed coverage of public, private, hybrid, and multi-cloud deployment strategies","duration":240,"order":3,"markdown":"$41","slides":[{"id":"1-cloud-deployment-models","title":"Cloud Deployment Models","markdown":"# Cloud Deployment Models","type":"concept"},{"id":"2-overview-of-cloud-deployment-models","title":"Overview of Cloud Deployment Models","markdown":"$42","type":"concept"},{"id":"3-public-cloud-deep-dive","title":"Public Cloud - Deep Dive","markdown":"$43","type":"concept"},{"id":"4-private-cloud-deep-dive","title":"Private Cloud - Deep Dive","markdown":"$44","type":"concept"},{"id":"5-hybrid-cloud-deep-dive","title":"Hybrid Cloud - Deep Dive","markdown":"$45","type":"concept"},{"id":"6-multi-cloud-strategy","title":"Multi-Cloud Strategy","markdown":"$46","type":"concept"},{"id":"7-community-cloud","title":"Community Cloud","markdown":"$47","type":"concept"},{"id":"8-choosing-the-right-deployment-model","title":"Choosing the Right Deployment Model","markdown":"$48","type":"comparison"},{"id":"9-hybrid-cloud-architecture-patterns","title":"Hybrid Cloud Architecture Patterns","markdown":"$49","type":"concept"},{"id":"10-multi-cloud-management-and-orchestration","title":"Multi-Cloud Management and Orchestration","markdown":"$4a","type":"concept"},{"id":"11-deployment-model-cost-comparison","title":"Deployment Model Cost Comparison","markdown":"$4b","type":"concept"},{"id":"12-deployment-model-security-considerations","title":"Deployment Model Security Considerations","markdown":"$4c","type":"concept"},{"id":"13-deployment-model-migration-strategies","title":"Deployment Model Migration Strategies","markdown":"$4d","type":"concept"},{"id":"14-deployment-models-real-world-examples","title":"Deployment Models - Real-World Examples","markdown":"$4e","type":"concept"},{"id":"15-edge-computing-and-deployment-models","title":"Edge Computing and Deployment Models","markdown":"$4f","type":"concept"},{"id":"16-compliance-and-governance-across-deployment-models","title":"Compliance and Governance Across Deployment Models","markdown":"$50","type":"concept"},{"id":"17-performance-optimization-by-deployment-model","title":"Performance Optimization by Deployment Model","markdown":"$51","type":"concept"},{"id":"18-deployment-model-best-practices-summary","title":"Deployment Model Best Practices Summary","markdown":"$52","type":"concept"},{"id":"19-future-trends-in-cloud-deployment-models","title":"Future Trends in Cloud Deployment Models","markdown":"$53","type":"concept"},{"id":"20-deployment-models-key-takeaways-and-review","title":"Deployment Models - Key Takeaways and Review","markdown":"$54","type":"concept"},{"id":"21-deployment-models-industry-examples","title":"Deployment Models - Industry Examples","markdown":"$55","type":"concept"},{"id":"22-deployment-model-selection-criteria","title":"Deployment Model Selection Criteria","markdown":"$56","type":"comparison"},{"id":"23-deployment-models-tools-and-technologies","title":"Deployment Models - Tools and Technologies","markdown":"$57","type":"code-walkthrough"},{"id":"24-deployment-model-migration-checklist","title":"Deployment Model Migration Checklist","markdown":"$58","type":"concept"},{"id":"25-common-deployment-model-pitfalls","title":"Common Deployment Model Pitfalls","markdown":"$59","type":"concept"},{"id":"26-deployment-models-summary-and-conclusion","title":"Deployment Models - Summary and Conclusion","markdown":"$5a","type":"concept"}]},"nextLesson":{"slug":"05-cloud-storage","courseSlug":"cloud-computing","title":"Cloud Storage Solutions","summary":"Extensive coverage of object storage, block storage, file storage, databases, and data management","duration":270,"order":5,"markdown":"$5b","slides":[{"id":"1-cloud-storage-solutions","title":"Cloud Storage Solutions","markdown":"# Cloud Storage Solutions","type":"concept"},{"id":"2-cloud-storage-fundamentals","title":"Cloud Storage Fundamentals","markdown":"$5c","type":"concept"},{"id":"3-object-storage-overview","title":"Object Storage Overview","markdown":"$5d","type":"code-walkthrough"},{"id":"4-amazon-s3-simple-storage-service","title":"Amazon S3 (Simple Storage Service)","markdown":"$5e","type":"architecture"},{"id":"5-azure-blob-storage","title":"Azure Blob Storage","markdown":"$5f","type":"code-walkthrough"},{"id":"6-google-cloud-storage","title":"Google Cloud Storage","markdown":"$60","type":"code-walkthrough"},{"id":"7-block-storage-fundamentals","title":"Block Storage Fundamentals","markdown":"$61","type":"concept"},{"id":"8-amazon-ebs-elastic-block-store","title":"Amazon EBS (Elastic Block Store)","markdown":"$62","type":"code-walkthrough"},{"id":"9-azure-managed-disks","title":"Azure Managed Disks","markdown":"$63","type":"code-walkthrough"},{"id":"10-google-persistent-disks","title":"Google Persistent Disks","markdown":"$64","type":"code-walkthrough"},{"id":"11-file-storage-fundamentals","title":"File Storage Fundamentals","markdown":"$65","type":"concept"},{"id":"12-amazon-efs-elastic-file-system","title":"Amazon EFS (Elastic File System)","markdown":"$66","type":"code-walkthrough"},{"id":"13-azure-files-and-netapp-files","title":"Azure Files and NetApp Files","markdown":"$67","type":"code-walkthrough"},{"id":"14-google-filestore","title":"Google Filestore","markdown":"$68","type":"code-walkthrough"},{"id":"15-database-storage-options","title":"Database Storage Options","markdown":"$69","type":"concept"},{"id":"16-storage-tiers-and-classes","title":"Storage Tiers and Classes","markdown":"$6a","type":"concept"},{"id":"17-data-lifecycle-management","title":"Data Lifecycle Management","markdown":"$6b","type":"code-walkthrough"},{"id":"18-backup-and-disaster-recovery","title":"Backup and Disaster Recovery","markdown":"$6c","type":"concept"},{"id":"19-content-delivery-networks-cdn","title":"Content Delivery Networks (CDN)","markdown":"$6d","type":"code-walkthrough"},{"id":"20-data-migration-strategies","title":"Data Migration Strategies","markdown":"$6e","type":"concept"},{"id":"21-storage-security-fundamentals","title":"Storage Security Fundamentals","markdown":"$6f","type":"concept"},{"id":"22-storage-cost-optimization","title":"Storage Cost Optimization","markdown":"$70","type":"concept"},{"id":"23-storage-performance-optimization","title":"Storage Performance Optimization","markdown":"$71","type":"concept"},{"id":"24-multi-cloud-storage-strategies","title":"Multi-Cloud Storage Strategies","markdown":"$72","type":"architecture"},{"id":"25-storage-use-cases-and-patterns","title":"Storage Use Cases and Patterns","markdown":"$73","type":"concept"},{"id":"26-cloud-storage-summary-and-best-practices","title":"Cloud Storage Summary and Best Practices","markdown":"$74","type":"concept"}]}}]]

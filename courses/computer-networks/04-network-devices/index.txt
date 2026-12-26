@@ -10,7 +10,8 @@
 13:I[897367,["$2","$3"],"$12"]
 15:"MetadataBoundary"
 16:I[897367,["$2","$3"],"$15"]
-1a:I[168027,["$2","$3"],"default",1]
+17:"$Sreact.suspense"
+1b:I[168027,["$2","$3"],"default",1]
 :HL["/_next/static/chunks/3sqot0dzufsyk.css","style"]
 :HL["/_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -19,28 +20,26 @@ b:X
 e:[["children",{"s":{"n":"lesson","t":"d","k":"04-network-devices","s":[]},"h":512,"d":{"r":"$Lf","p":false,"v":"$b"},"c":"$Q10"}]]
 c:[["children",{"s":{"n":"course","t":"d","k":"computer-networks","s":[]},"h":512,"d":{"r":"$Ld","p":false,"v":"$b"},"c":"$Qe"}]]
 9:[["children",{"s":"courses","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":"$La","templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$b"},"c":"$Qc"}]]
-0:{"P":null,"c":["","courses","computer-networks","04-network-devices",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3sqot0dzufsyk.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/30-bamu4stf9q.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1ssbycq58uyzm.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"className":"T19VSG_variable _8Li5zG_variable antialiased","children":["$","$L4",null,{"attribute":"class","defaultTheme":"system","enableSystem":true,"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://learn.procoder.work/#organization\",\"name\":\"ProCoder Learning\",\"url\":\"https://learn.procoder.work\",\"email\":\"info@procoder.work\",\"sameAs\":[\"https://github.com/ak-procoder\",\"https://github.com/ak-procoder/learn\",\"https://twitter.com/akprocoder\"],\"logo\":\"https://learn.procoder.work/favicon.ico\"},{\"@type\":\"WebSite\",\"@id\":\"https://learn.procoder.work/#website\",\"url\":\"https://learn.procoder.work\",\"name\":\"ProCoder Learning\",\"description\":\"Open technical courses with accessible reading mode, animated slide decks, code examples, and Mermaid diagrams.\",\"publisher\":{\"@id\":\"https://learn.procoder.work/#organization\"},\"inLanguage\":\"en\"}]}"}}],["$","$L5",null,{}],["$","main",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"site-footer","children":[["$","div",null,{"children":[["$","strong",null,{"children":"ProCoder Learning"}],["$","p",null,{"children":"Open technical learning, designed for focus."}]]}],["$","nav",null,{"aria-label":"Footer navigation","children":[["$","$L8",null,{"href":"/courses","children":"Courses"}],["$","$L8",null,{"href":"/about","children":"About"}],["$","$L8",null,{"href":"/contact","children":"Contact"}],["$","$L8",null,{"href":"/terms","children":"Terms"}],["$","a",null,{"href":"https://github.com/ak-procoder/learn","target":"_blank","rel":"noopener noreferrer","children":[["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":15,"height":15,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-github","aria-hidden":"true","children":[["$","path","tonef",{"d":"M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"}],["$","path","9comsn",{"d":"M9 18c-4.51 2-5-2-7-2"}],"$undefined"]}],"GitHub"]}]]}],["$","small",null,{"children":["© ",2026," ProCoder"]}]]}]]}]}]}]]}],"p":false,"v":null},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L13",null,{"children":"$L14"}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":"$L17"}],"$L18"]}],"$L19"]}],"p":false,"v":null}},"m":"$undefined","G":["$1a",["$L1b"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"t5Mzx1IRRb6kkHghMJgrM"}
-1d:I[897367,["$2","$3"],"OutletBoundary"]
-1e:"$Sreact.suspense"
+0:{"P":null,"c":["","courses","computer-networks","04-network-devices",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3sqot0dzufsyk.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/30-bamu4stf9q.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1ssbycq58uyzm.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"className":"T19VSG_variable _8Li5zG_variable antialiased","children":["$","$L4",null,{"attribute":"class","defaultTheme":"system","enableSystem":true,"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://procoder.work/#organization\",\"name\":\"ProCoder Learning\",\"url\":\"https://procoder.work\",\"email\":\"info@procoder.work\",\"sameAs\":[\"https://github.com/ak-procoder\",\"https://github.com/ak-procoder/learn\",\"https://twitter.com/akprocoder\"],\"logo\":\"https://procoder.work/favicon.ico\"},{\"@type\":\"WebSite\",\"@id\":\"https://procoder.work/#website\",\"url\":\"https://procoder.work\",\"name\":\"ProCoder Learning\",\"description\":\"Open technical courses with accessible reading mode, animated slide decks, code examples, and Mermaid diagrams.\",\"publisher\":{\"@id\":\"https://procoder.work/#organization\"},\"inLanguage\":\"en\"}]}"}}],["$","$L5",null,{}],["$","main",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"site-footer","children":[["$","div",null,{"children":[["$","strong",null,{"children":"ProCoder Learning"}],["$","p",null,{"children":"Open technical learning, designed for focus."}]]}],["$","nav",null,{"aria-label":"Footer navigation","children":[["$","$L8",null,{"href":"/courses","children":"Courses"}],["$","$L8",null,{"href":"/about","children":"About"}],["$","$L8",null,{"href":"/contact","children":"Contact"}],["$","$L8",null,{"href":"/terms","children":"Terms"}],["$","a",null,{"href":"https://github.com/ak-procoder/learn","target":"_blank","rel":"noopener noreferrer","children":[["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":15,"height":15,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-github","aria-hidden":"true","children":[["$","path","tonef",{"d":"M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"}],["$","path","9comsn",{"d":"M9 18c-4.51 2-5-2-7-2"}],"$undefined"]}],"GitHub"]}]]}],["$","small",null,{"children":["© ",2026," ProCoder"]}]]}]]}]}]}]]}],"p":false,"v":null},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L13",null,{"children":"$L14"}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":"$L18"}]}],"$L19"]}],"$L1a"]}],"p":false,"v":null}},"m":"$undefined","G":["$1b",["$L1c"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"vkeGtS2DLtnvTlw35I1mq"}
+1e:I[897367,["$2","$3"],"OutletBoundary"]
 a:["$","$L7",null,{}]
 d:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
 f:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
-11:["$","$1","c",{"children":["$L1c",[["$","script","script-0",{"src":"/_next/static/chunks/3-y0-gxjgupsp.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1eer-mvfokpjj.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3nxwyvuegl92d.js","async":true,"nonce":"$undefined"}]],["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}]
-17:["$","$1e",null,{"name":"Next.Metadata","children":"$L20"}]
-18:null
-19:["$","meta",null,{"name":"next-size-adjust","content":""}]
-1b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3sqot0dzufsyk.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+11:["$","$1","c",{"children":["$L1d",[["$","script","script-0",{"src":"/_next/static/chunks/3-y0-gxjgupsp.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1eer-mvfokpjj.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3nxwyvuegl92d.js","async":true,"nonce":"$undefined"}]],["$","$L1e",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}]
+19:null
+1a:["$","meta",null,{"name":"next-size-adjust","content":""}]
+1c:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3sqot0dzufsyk.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
 b:C
 14:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-21:I[27201,["$2","$3"],"IconMark"]
+20:I[27201,["$2","$3"],"IconMark"]
 1f:null
-20:[["$","title","0",{"children":"Network Devices and Infrastructure | ProCoder Learning"}],["$","meta","1",{"name":"description","content":"Comprehensive study of hubs, switches, routers, firewalls, load balancers, and modern network appliances"}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","meta","3",{"name":"content-signal","content":"search=yes, ai-input=yes, ai-train=no"}],["$","link","4",{"rel":"canonical","href":"https://learn.procoder.work/courses/computer-networks/04-network-devices/"}],["$","meta","5",{"property":"og:title","content":"Network Devices and Infrastructure"}],["$","meta","6",{"property":"og:description","content":"Comprehensive study of hubs, switches, routers, firewalls, load balancers, and modern network appliances"}],["$","meta","7",{"property":"og:url","content":"https://learn.procoder.work/courses/computer-networks/04-network-devices/"}],["$","meta","8",{"property":"og:type","content":"article"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"ProCoder Learning"}],["$","meta","11",{"name":"twitter:description","content":"Open technical courses with accessible reading mode, animated slide decks, code examples, and Mermaid diagrams."}],["$","link","12",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L21","13",{}]]
-22:"/_next/static/chunks/3-y0-gxjgupsp.js"
-23:"/_next/static/chunks/1eer-mvfokpjj.js"
-24:"/_next/static/chunks/3nxwyvuegl92d.js"
-25:"LessonExperience"
-26:I[625064,["$2","$3","$22","$23","$24"],"$25"]
-27:T2da1c,# Network Devices and Infrastructure
+18:[["$","title","0",{"children":"Network Devices and Infrastructure | ProCoder Learning"}],["$","meta","1",{"name":"description","content":"Comprehensive study of hubs, switches, routers, firewalls, load balancers, and modern network appliances"}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","meta","3",{"name":"content-signal","content":"search=yes, ai-input=yes, ai-train=no"}],["$","link","4",{"rel":"canonical","href":"https://procoder.work/courses/computer-networks/04-network-devices/"}],["$","meta","5",{"property":"og:title","content":"Network Devices and Infrastructure"}],["$","meta","6",{"property":"og:description","content":"Comprehensive study of hubs, switches, routers, firewalls, load balancers, and modern network appliances"}],["$","meta","7",{"property":"og:url","content":"https://procoder.work/courses/computer-networks/04-network-devices/"}],["$","meta","8",{"property":"og:type","content":"article"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"ProCoder Learning"}],["$","meta","11",{"name":"twitter:description","content":"Open technical courses with accessible reading mode, animated slide decks, code examples, and Mermaid diagrams."}],["$","link","12",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L20","13",{}]]
+21:"/_next/static/chunks/3-y0-gxjgupsp.js"
+22:"/_next/static/chunks/1eer-mvfokpjj.js"
+23:"/_next/static/chunks/3nxwyvuegl92d.js"
+24:"LessonExperience"
+25:I[625064,["$2","$3","$21","$22","$23"],"$24"]
+26:T2da1c,# Network Devices and Infrastructure
 
 ## Introduction to Network Devices
 
@@ -4897,7 +4896,7 @@ Internet of Things gateways serve as critical intermediaries between IoT devices
 - **Software optimization**: Improved algorithm efficiency
 - **Resource consolidation**: Efficient resource utilization
 - **Performance monitoring**: Continuous optimization
-- **Capacity expansion**: Future growth planning28:T42d7,## Introduction to Network Devices
+- **Capacity expansion**: Future growth planning27:T42d7,## Introduction to Network Devices
 
 ### What are Network Devices?
 
@@ -5257,7 +5256,7 @@ Network devices have evolved from simple signal repeaters to intelligent, softwa
 - **Modular Architecture**: Component-based growth
 - **Standards Compliance**: Interoperability assurance
 - **Future-Proofing**: Technology evolution accommodation
-- **Resource Planning**: Capacity management29:T1365,## Physical Layer Devices - Hubs and Repeaters
+- **Resource Planning**: Capacity management28:T1365,## Physical Layer Devices - Hubs and Repeaters
 
 ### Network Hubs
 
@@ -5383,7 +5382,7 @@ While largely obsolete in modern networks, understanding hubs and repeaters is c
 
 - **Switching Capacity**: Total throughput
 - **Forwarding Rate**: Packets per second
-- **MAC Address Table Size**: Learning capacity2a:T14f3,## Network Bridges - Intelligent Segmentation
+- **MAC Address Table Size**: Learning capacity29:T14f3,## Network Bridges - Intelligent Segmentation
 
 ### What is a Network Bridge?
 
@@ -5517,7 +5516,7 @@ Understanding port states is crucial for network troubleshooting:
 
 - **Disabled**: Port administratively shut down| MAC Learning | No | Yes | Yes |
 | Port Density | Low | Low | High |
-| Performance | Shared | Improved | Dedicated |2b:T15f8,## Network Switches - Advanced Layer 2 Intelligence
+| Performance | Shared | Improved | Dedicated |2a:T15f8,## Network Switches - Advanced Layer 2 Intelligence
 
 ### What is a Network Switch?
 
@@ -5654,7 +5653,7 @@ The router selects the route with the most specific (longest) subnet mask:
 - **Traffic Filtering**: Permit or deny specific traffic
 - **Security Implementation**: Enforce network policies
 - **Standard ACLs**: Source IP address filtering
-- **Extended ACLs**: Detailed traffic criteria2c:T1860,## Network Routers - Layer 3 Intelligence
+- **Extended ACLs**: Detailed traffic criteria2b:T1860,## Network Routers - Layer 3 Intelligence
 
 ### What is a Network Router?
 
@@ -5812,7 +5811,7 @@ Access Points bridge wireless and wired networks, enabling wireless devices to c
 - **Non-overlapping Channels**: Prevent co-channel interference
 - **Channel Reuse**: Strategic placement for frequency reuse
 - **Dynamic Channel Assignment**: Automatic optimization based on conditions
-- **Power Management**: Adjust transmit power for optimal coverage2d:T18cd,## VLANs and Inter-VLAN Routing
+- **Power Management**: Adjust transmit power for optimal coverage2c:T18cd,## VLANs and Inter-VLAN Routing
 
 ### Virtual Local Area Networks (VLANs)
 
@@ -6017,7 +6016,7 @@ interface GigabitEthernet0/1
 - **Service provider networks**: Customer isolation
 - **DMZ implementations**: Security zone separation
 - **Guest networks**: Limited access environments
-- **Compliance requirements**: Regulatory separation needs2e:T2085,## Wireless Access Points and Infrastructure
+- **Compliance requirements**: Regulatory separation needs2d:T2085,## Wireless Access Points and Infrastructure
 
 ### Wireless Networking Fundamentals
 
@@ -6229,7 +6228,7 @@ Wireless access points (APs) provide wireless connectivity to network infrastruc
 - **Harsh environment tolerance**: Dust and vibration resistance
 - **Explosion-proof ratings**: Hazardous location certification
 - **DIN rail mounting**: Industrial installation compatibility
-- **Redundant power**: High availability requirements2f:T2113,## Network Firewalls and Security Devices
+- **Redundant power**: High availability requirements2e:T2113,## Network Firewalls and Security Devices
 
 ### Network Security Device Overview
 
@@ -6450,7 +6449,7 @@ Traditional Firewall + Application Control + IPS + User ID + Threat Intelligence
 - **Least privilege access**: Minimal required permissions
 - **Micro-segmentation**: Granular network isolation
 - **Encryption everywhere**: Data protection at all times
-- **Continuous monitoring**: Real-time security assessment30:T2402,## Load Balancers and Application Delivery
+- **Continuous monitoring**: Real-time security assessment2f:T2402,## Load Balancers and Application Delivery
 
 ### Load Balancing Fundamentals
 
@@ -6678,7 +6677,7 @@ Load balancers distribute network traffic across multiple servers to ensure high
 - **Capacity planning**: Adequate resources for peak loads
 - **Security integration**: WAF and DDoS protection
 - **Monitoring strategy**: Comprehensive visibility and alerting
-- **Documentation**: Configuration and procedure documentation31:T2062,## Network Gateways and Protocol Converters
+- **Documentation**: Configuration and procedure documentation30:T2062,## Network Gateways and Protocol Converters
 
 ### Gateway Fundamentals
 
@@ -6879,7 +6878,7 @@ Network gateways serve as intermediary devices that enable communication between
 - **Protocol bridging**: Different messaging protocols
 - **Transformation**: Message format conversion
 - **Delivery guarantee**: Reliable message delivery
-- **Scalability**: High-throughput message processing32:T22a4,## Network Attached Storage (NAS) Devices
+- **Scalability**: High-throughput message processing31:T22a4,## Network Attached Storage (NAS) Devices
 
 ### NAS Fundamentals
 
@@ -7119,7 +7118,7 @@ Network Attached Storage devices provide centralized file storage and sharing ca
 - **QoS requirements**: Traffic prioritization needs
 - **Redundancy**: Network failure tolerance
 - **Security**: Network security integration
-- **Management**: Monitoring and maintenance access33:T2009,## Modems and Broadband Access Devices
+- **Management**: Monitoring and maintenance access32:T2009,## Modems and Broadband Access Devices
 
 ### Modem Technology Evolution
 
@@ -7340,7 +7339,7 @@ Modems (modulator-demodulator) convert digital signals to analog and vice versa,
 - **Speed testing**: Throughput measurement
 - **Connection logs**: Event and error logging
 - **Remote management**: ISP diagnostic capabilities
-- **Firmware updates**: Software maintenance and features34:T218e,## Network Monitoring and Management Devices
+- **Firmware updates**: Software maintenance and features33:T218e,## Network Monitoring and Management Devices
 
 ### Network Monitoring Infrastructure
 
@@ -7548,7 +7547,7 @@ Network monitoring devices provide visibility into network performance, security
 - **Change detection**: Unauthorized modification alerts
 - **Compliance monitoring**: Regulatory requirement adherence
 - **Incident response**: Coordinated security response
-- **Business continuity**: Service availability assurance35:T24ec,## Intrusion Detection and Prevention Systems
+- **Business continuity**: Service availability assurance34:T24ec,## Intrusion Detection and Prevention Systems
 
 ### IDS/IPS Fundamentals
 
@@ -7790,7 +7789,7 @@ Intrusion Detection Systems (IDS) and Intrusion Prevention Systems (IPS) are cri
 - **Testing procedures**: Update validation processes
 - **Rollback capabilities**: Change reversal mechanisms
 - **Performance impact**: Update effect assessment
-- **Custom signature development**: Organization-specific rules36:T2a2e,## WAN Optimization and Acceleration
+- **Custom signature development**: Organization-specific rules35:T2a2e,## WAN Optimization and Acceleration
 
 ### WAN Challenges and Solutions
 
@@ -8066,7 +8065,7 @@ Wide Area Network optimization addresses bandwidth limitations, latency issues, 
 - **Alert mechanisms**: Performance threshold notifications
 - **Proactive monitoring**: Predictive performance analysis
 - **Automated response**: Self-healing optimization
-- **Integration platforms**: SIEM and monitoring tool integration37:T2eb5,## Network Time Protocol Servers
+- **Integration platforms**: SIEM and monitoring tool integration36:T2eb5,## Network Time Protocol Servers
 
 ### NTP Architecture and Fundamentals
 
@@ -8408,7 +8407,7 @@ ntpq -c "rv 0"
 - **Statistics files**: Performance data collection
 - **Network traces**: Packet-level analysis
 - **Performance graphs**: Historical trend analysis
-- **Alert systems**: Automated problem detection38:T2de6,## Proxy Servers and Web Gateways
+- **Alert systems**: Automated problem detection37:T2de6,## Proxy Servers and Web Gateways
 
 ### Proxy Server Fundamentals
 
@@ -8718,7 +8717,7 @@ Proxy servers act as intermediaries between clients and servers, providing secur
 - **Security events**: Incident documentation
 - **Compliance reports**: Regulatory requirement reporting
 - **Forensic analysis**: Incident investigation support
-- **Real-time alerts**: Immediate threat notification39:T2ef9,## VPN Concentrators and Remote Access
+- **Real-time alerts**: Immediate threat notification38:T2ef9,## VPN Concentrators and Remote Access
 
 ### VPN Technology Overview
 
@@ -9024,7 +9023,7 @@ Virtual Private Network (VPN) concentrators enable secure remote access and site
 - **Group-based policies**: Role-based access control
 - **Usage reporting**: Individual user activity tracking
 - **License management**: Concurrent user limitations
-- **Self-service portals**: User-initiated password reset3a:T31e4,## Unified Threat Management (UTM) Appliances
+- **Self-service portals**: User-initiated password reset39:T31e4,## Unified Threat Management (UTM) Appliances
 
 ### UTM Architecture and Concepts
 
@@ -9366,7 +9365,7 @@ Unified Threat Management appliances integrate multiple security functions into 
 - **Vulnerability management**: Security gap identification
 - **Risk mitigation**: Threat reduction strategies
 - **Security metrics**: Risk quantification
-- **Continuous improvement**: Ongoing security enhancement3b:T3054,## IoT Gateways and Edge Computing
+- **Continuous improvement**: Ongoing security enhancement3a:T3054,## IoT Gateways and Edge Computing
 
 ### IoT Gateway Architecture
 
@@ -9676,7 +9675,7 @@ Internet of Things gateways serve as critical intermediaries between IoT devices
 - **Software optimization**: Improved algorithm efficiency
 - **Resource consolidation**: Efficient resource utilization
 - **Performance monitoring**: Continuous optimization
-- **Capacity expansion**: Future growth planning3c:Tabf5,# TCP/IP Protocol Suite
+- **Capacity expansion**: Future growth planning3b:Tabf5,# TCP/IP Protocol Suite
 
 ## TCP/IP Model Overview
 
@@ -11372,7 +11371,7 @@ Essential tools and methodologies for diagnosing and resolving TCP/IP network is
 - ✓ Verify gateway accessibility
 - ✓ Test DNS resolution
 - ✓ Check routing tables
-- ✓ Analyze firewall rules3d:T400,## Internet Protocol (IP) Addressing
+- ✓ Analyze firewall rules3c:T400,## Internet Protocol (IP) Addressing
 
 ### I Pv4 addressing
 
@@ -11404,7 +11403,7 @@ IPv4 addressing uses 32-bit addresses (4 bytes) in dotted decimal notation (e.g.
 
 - Define network and host portions
 - CIDR notation (e.g., /24 = 255.255.255.0)
-- Enable subnetting for efficient address use3e:T491,## TCP - Reliable Transport
+- Enable subnetting for efficient address use3d:T491,## TCP - Reliable Transport
 
 ### T C P characteristics
 
@@ -11450,7 +11449,7 @@ TCP provides reliable, connection-oriented communication with comprehensive erro
 - FTP (file transfer)
 - SMTP (email)
 - SSH (secure shell)
-- Telnet (remote terminal)3f:T4b2,## UDP and Other Transport Protocols
+- Telnet (remote terminal)3e:T4b2,## UDP and Other Transport Protocols
 
 ### U D P ( User  Datagram  Protocol)
 
@@ -11497,7 +11496,7 @@ UDP provides fast, connectionless communication with minimal overhead.
 - **QUIC**: Quick UDP Internet Connections
 - - Google-developed
 - - HTTP/3 foundation
-- - Reduced latency40:T43e,## IPv4 Addressing Fundamentals
+- - Reduced latency3f:T43e,## IPv4 Addressing Fundamentals
 
 ### Description
 
@@ -11530,7 +11529,7 @@ IPv4 uses 32-bit addresses to uniquely identify devices on a network, written in
 - **127.x.x.x**: Loopback addresses
 - **255.255.255.255**: Limited broadcast
 - **Network address**: All host bits = 0
-- **Broadcast address**: All host bits = 141:T4f1,## IPv4 Address Classes
+- **Broadcast address**: All host bits = 140:T4f1,## IPv4 Address Classes
 
 ### Description
 
@@ -11574,7 +11573,7 @@ Traditional IPv4 addressing divides addresses into classes based on the first oc
 - **Class A**: 10.0.0.0/8 (10.0.0.0 - 10.255.255.255)
 - **Class B**: 172.16.0.0/12 (172.16.0.0 - 172.31.255.255)
 - **Class C**: 192.168.0.0/16 (192.168.0.0 - 192.168.255.255)
-- Not routed on public internet (RFC 1918)42:T4db,## Subnet Masks and Network Identification
+- Not routed on public internet (RFC 1918)41:T4db,## Subnet Masks and Network Identification
 
 ### Description
 
@@ -11612,7 +11611,7 @@ Subnet masks determine which part of an IP address represents the network and wh
 - **Network**: 192.168.1.128 (network address)
 - **Broadcast**: 192.168.1.191 (broadcast address)
 - **Usable range**: 192.168.1.129 - 192.168.1.190
-- **Total hosts**: 62 (2^6 - 2)43:T4c1,## IPv6 Addressing Overview
+- **Total hosts**: 62 (2^6 - 2)42:T4c1,## IPv6 Addressing Overview
 
 ### Description
 
@@ -11657,7 +11656,7 @@ IPv6 uses 128-bit addresses to solve IPv4 address exhaustion, providing virtuall
 - **Dual stack**: Run IPv4 and IPv6 simultaneously
 - **Tunneling**: IPv6 over IPv4 infrastructure
 - **Translation**: Convert between protocols
-- **6to4**: Automatic IPv6 tunneling44:T59c,## ARP and Address Resolution
+- **6to4**: Automatic IPv6 tunneling43:T59c,## ARP and Address Resolution
 
 ### Description
 
@@ -11707,7 +11706,7 @@ Address Resolution Protocol (ARP) maps IP addresses to MAC addresses for local n
 - ARP spoofing/poisoning attacks
 - No authentication in basic ARP
 - Can redirect traffic to attacker
-- **Mitigation**: Static ARP entries, DAI45:T55e,## ICMP and Network Diagnostics
+- **Mitigation**: Static ARP entries, DAI44:T55e,## ICMP and Network Diagnostics
 
 ### Description
 
@@ -11760,7 +11759,7 @@ Internet Control Message Protocol (ICMP) provides error reporting and diagnostic
 - Used in reconnaissance attacks
 - DDoS amplification potential
 - Often filtered by firewalls
-- Rate limiting recommended46:T56a,## Introduction to Subnetting
+- Rate limiting recommended45:T56a,## Introduction to Subnetting
 
 ### Description
 
@@ -11803,7 +11802,7 @@ Subnetting divides a large network into smaller, more manageable subnetworks for
 - **Subnet 0**: 192.168.1.0/26 (0-63)
 - **Subnet 1**: 192.168.1.64/26 (64-127)
 - **Subnet 2**: 192.168.1.128/26 (128-191)
-- **Subnet 3**: 192.168.1.192/26 (192-255)47:T5c5,## Subnetting Calculations Step-by-Step
+- **Subnet 3**: 192.168.1.192/26 (192-255)46:T5c5,## Subnetting Calculations Step-by-Step
 
 ### Description
 
@@ -11851,7 +11850,7 @@ Master the mathematical process of subnetting with systematic calculation method
 - **/28**: 16 addresses, 14 usable (department)
 - **/27**: 32 addresses, 30 usable (small network)
 - **/26**: 64 addresses, 62 usable (medium network)
-- **/25**: 128 addresses, 126 usable (large network)48:T5ae,## Subnetting Practice Examples
+- **/25**: 128 addresses, 126 usable (large network)47:T5ae,## Subnetting Practice Examples
 
 ### Description
 
@@ -11901,7 +11900,7 @@ Practice subnetting with real-world scenarios and various network requirements.
 - ✓ Enough hosts per subnet?
 - ✓ No overlapping address ranges?
 - ✓ Proper network and broadcast addresses?
-- ✓ Room for future growth?49:T679,## Binary Subnetting and Bit Manipulation
+- ✓ Room for future growth?48:T679,## Binary Subnetting and Bit Manipulation
 
 ### Description
 
@@ -11955,7 +11954,7 @@ Understanding subnetting at the binary level provides deeper insight into addres
 - Convert only the changing octet to binary
 - Focus on borrowed bits for subnet identification
 - Use powers of 2 for quick calculations
-- Practice with different mask lengths4a:T62d,## Supernetting and Route Summarization
+- Practice with different mask lengths49:T62d,## Supernetting and Route Summarization
 
 ### Description
 
@@ -12015,7 +12014,7 @@ Supernetting combines multiple networks into a single larger network for efficie
 - 8 x /24 networks → /21 summary
 - 4 x /26 networks → /24 summary
 - 2 x /25 networks → /24 summary
-- 16 x /28 networks → /24 summary4b:T664,## Advanced Subnetting Scenarios
+- 16 x /28 networks → /24 summary4a:T664,## Advanced Subnetting Scenarios
 
 ### Description
 
@@ -12075,7 +12074,7 @@ Complex subnetting scenarios involving multiple requirements and constraints.
 - Allocating non-contiguous blocks
 - Ignoring summarization opportunities
 - Over-subnetting small networks
-- Poor documentation practices4c:T717,## Subnet Design Best Practices
+- Poor documentation practices4b:T717,## Subnet Design Best Practices
 
 ### Description
 
@@ -12137,7 +12136,7 @@ Industry best practices for designing efficient and scalable subnet architecture
 - Monitor for address conflicts
 - Regular audits of allocations
 - Plan for IPv6 transition
-- Automate where possible4d:T6fa,## Subnetting Troubleshooting
+- Automate where possible4c:T6fa,## Subnetting Troubleshooting
 
 ### Description
 
@@ -12201,7 +12200,7 @@ Common subnetting problems and systematic troubleshooting approaches.
 - Network documentation tools
 - IP address management systems
 - Network monitoring software
-- Configuration management tools4e:T655,## CIDR (Classless Inter-Domain Routing)
+- Configuration management tools4d:T655,## CIDR (Classless Inter-Domain Routing)
 
 ### Description
 
@@ -12254,7 +12253,7 @@ CIDR eliminates address class limitations and enables more flexible addressing a
 - **Customer A needs 100 hosts**: 203.0.113.0/25
 - **Customer B needs 50 hosts**: 203.0.113.128/26
 - **Customer C needs 20 hosts**: 203.0.113.192/27
-- **Remaining**: 203.0.113.224/27 for future use4f:T6c1,## VLSM (Variable Length Subnet Masks)
+- **Remaining**: 203.0.113.224/27 for future use4e:T6c1,## VLSM (Variable Length Subnet Masks)
 
 ### Description
 
@@ -12313,7 +12312,7 @@ VLSM allows different subnet masks within the same network, optimizing address s
 - Careful documentation essential
 - Routing protocol compatibility
 - Potential for addressing errors
-- Requires skilled network administrators50:T728,## Route Aggregation and Summarization
+- Requires skilled network administrators4f:T728,## Route Aggregation and Summarization
 
 ### Description
 
@@ -12383,7 +12382,7 @@ Route aggregation combines multiple network advertisements into single summary r
 - Use contiguous address blocks
 - Document summarization points
 - Test routing after changes
-- Monitor for black holes51:T6bb,## IPv4 Address Exhaustion and Solutions
+- Monitor for black holes50:T6bb,## IPv4 Address Exhaustion and Solutions
 
 ### Description
 
@@ -12451,7 +12450,7 @@ Understanding IPv4 address exhaustion and the technologies developed to address 
 - IPv6 deployment accelerating
 - Dual-stack remains necessary
 - Legacy IPv4 support ongoing
-- Eventually IPv6-only networks52:T64b,## Advanced IPv6 and Dual-Stack Networks
+- Eventually IPv6-only networks51:T64b,## Advanced IPv6 and Dual-Stack Networks
 
 ### Description
 
@@ -12518,7 +12517,7 @@ Advanced IPv6 concepts and strategies for dual-stack network deployment.
 - IPSec integration
 - Privacy extensions
 - Secure Neighbor Discovery
-- First-hop security challenges53:T65f,## NAT (Network Address Translation)
+- First-hop security challenges52:T65f,## NAT (Network Address Translation)
 
 ### Description
 
@@ -12577,7 +12576,7 @@ NAT translates private IP addresses to public addresses, enabling internet conne
 - **STUN**: Session Traversal Utilities
 - **TURN**: Traversal Using Relays
 - **ICE**: Interactive Connectivity Establishment
-- Application Layer Gateways (ALG)54:T6b2,## DHCP (Dynamic Host Configuration Protocol)
+- Application Layer Gateways (ALG)53:T6b2,## DHCP (Dynamic Host Configuration Protocol)
 
 ### Description
 
@@ -12641,7 +12640,7 @@ DHCP automatically assigns IP addresses and network configuration to devices on 
 - DHCP starvation attacks
 - Unauthorized network access
 - DHCP snooping protection
-- Port security integration55:T682,## DNS (Domain Name System)
+- Port security integration54:T682,## DNS (Domain Name System)
 
 ### Description
 
@@ -12706,7 +12705,7 @@ DNS translates human-readable domain names into IP addresses, enabling user-frie
 - Incorrect record configuration
 - Propagation delays
 - Cache poisoning
-- Split-brain DNS problems56:T67b,## TCP/IP Routing Fundamentals
+- Split-brain DNS problems55:T67b,## TCP/IP Routing Fundamentals
 
 ### Description
 
@@ -12771,7 +12770,7 @@ Understanding how routers forward packets between networks using routing tables 
 - **Route poisoning**: Advertise unreachable
 - **Hold-down timers**: Ignore updates
 - **TTL field**: Packets expire
-- **Maximum hop counts**: Limit distance57:T7d0,## TCP/IP Troubleshooting and Tools
+- **Maximum hop counts**: Limit distance56:T7d0,## TCP/IP Troubleshooting and Tools
 
 ### Description
 
@@ -12849,7 +12848,7 @@ Essential tools and methodologies for diagnosing and resolving TCP/IP network is
 - ✓ Verify gateway accessibility
 - ✓ Test DNS resolution
 - ✓ Check routing tables
-- ✓ Analyze firewall rules58:T1f5d0,# Routing Protocols
+- ✓ Analyze firewall rules57:T1f5d0,# Routing Protocols
 
 ## Introduction to Routing Protocols
 
@@ -16917,7 +16916,7 @@ Emerging routing technologies and trends shaping the next generation of network 
 - **Interoperability**: Multi-vendor compatibility
 - **Security**: Advanced threat protection
 - **Scalability**: Massive network growth
-- **Sustainability**: Energy-efficient operations59:T637b,## Introduction to Routing Protocols
+- **Sustainability**: Energy-efficient operations58:T637b,## Introduction to Routing Protocols
 
 ### Overview of Routing Protocols
 
@@ -17614,7 +17613,7 @@ Administrative distance (AD) is a rating of trustworthiness for routing informat
 - Hybrid cloud connectivity
 - Micro-segmentation and security
 
-This comprehensive introduction establishes the foundation for understanding routing protocols, their classification, basic operations, and the challenges they address in modern networks. The subsequent modules will dive deeper into specific protocols, their detailed operations, configuration, and advanced features.5a:T543d,## Routing Fundamentals and Concepts
+This comprehensive introduction establishes the foundation for understanding routing protocols, their classification, basic operations, and the challenges they address in modern networks. The subsequent modules will dive deeper into specific protocols, their detailed operations, configuration, and advanced features.59:T543d,## Routing Fundamentals and Concepts
 
 ### Core Routing Principles
 
@@ -18285,7 +18284,7 @@ Routing is the process of selecting optimal paths through a network to forward d
 - Dynamic topology changes
 - Service mobility support
 
-This comprehensive coverage of routing fundamentals provides the theoretical foundation necessary for understanding specific routing protocols, their implementations, and their applications in modern networks. The concepts presented here form the basis for all subsequent routing protocol discussions and practical implementations.5b:T5e8a,## Static vs Dynamic Routing
+This comprehensive coverage of routing fundamentals provides the theoretical foundation necessary for understanding specific routing protocols, their implementations, and their applications in modern networks. The concepts presented here form the basis for all subsequent routing protocol discussions and practical implementations.5a:T5e8a,## Static vs Dynamic Routing
 
 ### Introduction to Routing Methods
 
@@ -19100,7 +19099,7 @@ debug ip rip
 - Performance analysis tools
 - Automated alerting systems
 
-This comprehensive exploration of static versus dynamic routing provides the foundation for making informed decisions about routing implementation strategies. Understanding the characteristics, advantages, and limitations of each approach enables network professionals to design and implement optimal routing solutions for diverse network environments and requirements.5c:T415a,## Distance Vector Routing Algorithms
+This comprehensive exploration of static versus dynamic routing provides the foundation for making informed decisions about routing implementation strategies. Understanding the characteristics, advantages, and limitations of each approach enables network professionals to design and implement optimal routing solutions for diverse network environments and requirements.5b:T415a,## Distance Vector Routing Algorithms
 
 ### Introduction to Distance Vector Routing
 
@@ -19601,7 +19600,7 @@ ping and traceroute testing
 - Predictive routing decisions
 - Anomaly detection and response
 
-This comprehensive exploration of distance vector routing algorithms provides the theoretical foundation necessary for understanding both historical and contemporary routing protocols. The principles, mechanisms, and challenges discussed here form the basis for appreciating the evolution of routing technology and its continued relevance in modern networking environments.5d:T72a,## RIP - Routing Information Protocol
+This comprehensive exploration of distance vector routing algorithms provides the theoretical foundation necessary for understanding both historical and contemporary routing protocols. The principles, mechanisms, and challenges discussed here form the basis for appreciating the evolution of routing technology and its continued relevance in modern networking environments.5c:T72a,## RIP - Routing Information Protocol
 
 ### RIP Overview
 
@@ -19659,7 +19658,7 @@ RIP is one of the oldest and simplest distance vector routing protocols used in 
 - **Small Networks**: Simple topology requirements
 - **Educational**: Learning routing concepts
 - **Legacy Systems**: Maintaining older implementations
-- **Branch Offices**: Simple connectivity needs5e:T80c,## EIGRP - Enhanced Interior Gateway Routing Protocol
+- **Branch Offices**: Simple connectivity needs5d:T80c,## EIGRP - Enhanced Interior Gateway Routing Protocol
 
 ### EIGRP Overview
 
@@ -19737,7 +19736,7 @@ EIGRP is Cisco's advanced distance vector routing protocol with enhanced feature
 - **Bandwidth Efficiency**: Incremental updates only
 - **Scalability**: Hierarchical design support
 - **Load Balancing**: Unequal cost path utilization
-- **Authentication**: MD5 and SHA authentication5f:T8b9,## IS-IS - Intermediate System to Intermediate System
+- **Authentication**: MD5 and SHA authentication5e:T8b9,## IS-IS - Intermediate System to Intermediate System
 
 ### IS-IS Overview
 
@@ -19814,7 +19813,7 @@ IS-IS is a link-state routing protocol designed for large-scale networks and ser
 - **Service Providers**: ISP backbone networks
 - **Large Enterprises**: Campus and WAN networks
 - **Data Centers**: Modern data center fabrics
-- **Government**: Critical infrastructure networks60:T7c5,## IPv6 Routing Protocols
+- **Government**: Critical infrastructure networks5f:T7c5,## IPv6 Routing Protocols
 
 ### IPv6 Routing Overview
 
@@ -19889,7 +19888,7 @@ IPv6 routing protocols enable next-generation internet connectivity with enhance
 - **Auto-configuration**: Stateless address configuration
 - **Built-in Security**: IPsec integration
 - **Mobility Support**: Mobile IPv6 features
-- **QoS Support**: Flow labeling capabilities61:T82f,## MPLS and Label Distribution Protocol
+- **QoS Support**: Flow labeling capabilities60:T82f,## MPLS and Label Distribution Protocol
 
 ### MPLS Overview
 
@@ -19955,7 +19954,7 @@ MPLS provides efficient packet forwarding using labels instead of IP addresses f
 - **Enterprise VPNs**: Site-to-site connectivity
 - **Traffic Engineering**: Bandwidth optimization
 - **Quality of Service**: Guaranteed service levels
-- **Fast Reroute**: Sub-50ms failover protection62:T7a6,## Multicast Routing Protocols
+- **Fast Reroute**: Sub-50ms failover protection61:T7a6,## Multicast Routing Protocols
 
 ### Multicast Routing Overview
 
@@ -20022,7 +20021,7 @@ Multicast routing enables efficient one-to-many communication across networks.
 - **Video Conferencing**: Multi-party communications
 - **Software Distribution**: Efficient updates
 - **Financial Data**: Market data distribution
-- **Gaming**: Multiplayer game networks63:T821,## Routing Security and Authentication
+- **Gaming**: Multiplayer game networks62:T821,## Routing Security and Authentication
 
 ### Routing Security Overview
 
@@ -20114,7 +20113,7 @@ Protecting routing infrastructure from attacks and ensuring authentic routing in
 - **Key Management**: Regular key rotation
 - **Monitoring**: Routing anomaly detection
 - **Documentation**: Maintain security policies
-- **Updates**: Keep software current64:T96c,## Route Redistribution and Protocol Interaction
+- **Updates**: Keep software current63:T96c,## Route Redistribution and Protocol Interaction
 
 ### Route Redistribution Overview
 
@@ -20204,7 +20203,7 @@ Exchanging routing information between different routing protocols in multi-prot
 - **Default Routes**: Reduce routing table size
 - **Route Filtering**: Control redistributed routes
 - **Metric Assignment**: Consistent metric policies
-- **Documentation**: Maintain redistribution policies65:Ta87,## Policy-Based Routing and Traffic Engineering
+- **Documentation**: Maintain redistribution policies64:Ta87,## Policy-Based Routing and Traffic Engineering
 
 ### Policy-Based Routing Overview
 
@@ -20281,7 +20280,7 @@ Controlling packet forwarding based on policies rather than just destination add
 - **Enterprise Networks**: Application prioritization
 - **Data Centers**: Load balancing and optimization
 - **Branch Offices**: WAN optimization
-- **Internet Exchange Points**: Peering policy enforcement66:Tabf,## Routing Convergence and Optimization
+- **Internet Exchange Points**: Peering policy enforcement65:Tabf,## Routing Convergence and Optimization
 
 ### Convergence Overview
 
@@ -20359,7 +20358,7 @@ The process by which all routers in a network achieve consistent routing informa
 - **Debug Commands**: Protocol operation monitoring
 - **Packet Captures**: Network traffic analysis
 - **Routing Table Monitoring**: State tracking
-- **Performance Metrics**: Convergence time measurement67:Ta82,## Software-Defined Networking and Routing
+- **Performance Metrics**: Convergence time measurement66:Ta82,## Software-Defined Networking and Routing
 
 ### SDN Routing Overview
 
@@ -20439,7 +20438,7 @@ Centralized routing control through software-defined networking architecture and
 - **Campus Networks**: Educational institutions
 - **Service Provider**: Network function virtualization
 - **Enterprise WAN**: Branch office connectivity
-- **Internet Exchange**: Peering optimization68:T9ed,## VPN Routing Protocols and Implementation
+- **Internet Exchange**: Peering optimization67:T9ed,## VPN Routing Protocols and Implementation
 
 ### VPN Routing Overview
 
@@ -20520,7 +20519,7 @@ Routing protocols that enable secure connectivity across private and public netw
 - **Key Management**: Secure key distribution
 - **Authentication**: Identity verification
 - **Access Control**: Authorization policies
-- **Monitoring**: Security event detection69:Tc4f,## Quality of Service in Routing
+- **Monitoring**: Security event detection68:Tc4f,## Quality of Service in Routing
 
 ### QoS Routing Overview
 
@@ -20618,7 +20617,7 @@ Integrating quality of service considerations into routing decisions for optimiz
 - **Complexity**: Multi-metric optimization
 - **Stability**: Routing oscillation prevention
 - **Interoperability**: Vendor compatibility
-- **Performance**: Real-time computation requirements6a:Tbcc,## Mobile and Wireless Routing Protocols
+- **Performance**: Real-time computation requirements69:Tbcc,## Mobile and Wireless Routing Protocols
 
 ### Mobile Routing Overview
 
@@ -20707,7 +20706,7 @@ Routing protocols designed for wireless and mobile network environments with dyn
 - **LEACH**: Low-Energy Adaptive Clustering
 - **PEGASIS**: Power-Efficient Gathering
 - **Directed Diffusion**: Data-centric routing
-- **Geographic Routing**: Location-based forwarding6b:Tcd0,## IoT Routing Protocols and Challenges
+- **Geographic Routing**: Location-based forwarding6a:Tcd0,## IoT Routing Protocols and Challenges
 
 ### IoT Routing Overview
 
@@ -20806,7 +20805,7 @@ Specialized routing protocols designed for Internet of Things networks with uniq
 - **Address Assignment**: IPv6 addressing
 - **Routing Table Size**: Memory constraints
 - **Control Overhead**: Minimal signaling
-- **Hierarchical Design**: Clustered architecture6c:Tde4,## Future Routing Technologies and Trends
+- **Hierarchical Design**: Clustered architecture6b:Tde4,## Future Routing Technologies and Trends
 
 ### Future Routing Overview
 
@@ -20907,4 +20906,4 @@ Emerging routing technologies and trends shaping the next generation of network 
 - **Interoperability**: Multi-vendor compatibility
 - **Security**: Advanced threat protection
 - **Scalability**: Massive network growth
-- **Sustainability**: Energy-efficient operations1c:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"LearningResource\",\"@id\":\"https://learn.procoder.work/courses/computer-networks/04-network-devices/\",\"name\":\"Network Devices and Infrastructure\",\"description\":\"Comprehensive study of hubs, switches, routers, firewalls, load balancers, and modern network appliances\",\"timeRequired\":\"PT240M\",\"inLanguage\":\"en\",\"isPartOf\":{\"@type\":\"Course\",\"@id\":\"https://learn.procoder.work/courses/computer-networks/\",\"name\":\"Computer Networks\"},\"provider\":{\"@id\":\"https://learn.procoder.work/#organization\"}}"}}],["$","$L26",null,{"courses":[{"slug":"nextjs-foundations","manifest":{"title":"Next.js App Router Foundations","description":"Build reliable, server-first web applications with the Next.js App Router.","order":1,"icon":"Layers","prerequisites":["JavaScript fundamentals","Basic React components"]},"lessons":[{"slug":"01-routing","title":"Routing and Route Boundaries","summary":"Understand how folders, layouts, pages, and dynamic segments become application routes.","duration":12,"order":1},{"slug":"02-server-and-client","title":"Server and Client Boundaries","summary":"Choose where rendering, interactivity, secrets, and effects belong.","duration":15,"order":2},{"slug":"03-caching","title":"Rendering and Caching","summary":"Align static generation, dynamic rendering, and caching with the product's update needs.","duration":14,"order":3}]},{"slug":"typescript-patterns","manifest":{"title":"Practical TypeScript Patterns","description":"Model application behavior with safe interfaces, discriminated unions, and dependency boundaries.","order":2,"icon":"Braces","prerequisites":["JavaScript fundamentals"]},"lessons":[{"slug":"01-domain-models","title":"Domain Models","summary":"Represent valid application states with TypeScript types instead of scattered booleans.","duration":11,"order":1},{"slug":"02-dependency-boundaries","title":"Dependency Boundaries","summary":"Depend on stable contracts so infrastructure can change without rewriting the learner experience.","duration":13,"order":2},{"slug":"03-error-handling","title":"Explicit Error Handling","summary":"Turn malformed or missing content into observable, typed outcomes.","duration":10,"order":3}]},{"slug":"computer-networks","manifest":{"title":"Computer Networks","description":"Comprehensive course covering networking fundamentals, protocols, security, and modern technologies","order":3,"icon":"Network","prerequisites":["Basic understanding of computers and operating systems","Familiarity with internet usage","Basic mathematics and logical thinking"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Computer Networks","summary":"Comprehensive foundation of computer networking fundamentals for college students","duration":180,"order":1},{"slug":"02-osi-model","title":"OSI Reference Model","summary":"Comprehensive deep dive into the 7-layer OSI model with detailed protocols, examples, and practical applications","duration":240,"order":2},{"slug":"03-tcp-ip","title":"TCP/IP Protocol Suite","summary":"In-depth study of TCP/IP stack, addressing, routing, transport protocols, and application layer protocols","duration":300,"order":3},{"slug":"04-network-devices","title":"Network Devices and Infrastructure","summary":"Comprehensive study of hubs, switches, routers, firewalls, load balancers, and modern network appliances","duration":240,"order":4},{"slug":"05-routing-protocols","title":"Routing Protocols","summary":"Detailed coverage of RIP, OSPF, BGP, static routing, dynamic routing, and routing algorithms","duration":270,"order":5},{"slug":"06-network-security","title":"Network Security","summary":"Extensive coverage of threats, vulnerabilities, encryption, firewalls, VPNs, IDS/IPS, and security best practices","duration":300,"order":6},{"slug":"07-troubleshooting","title":"Network Troubleshooting","summary":"Comprehensive guide to diagnostic tools, methodology, common issues, performance optimization, and maintenance","duration":240,"order":7},{"slug":"08-advanced-topics","title":"Advanced Networking Topics","summary":"In-depth coverage of SDN, cloud networking, virtualization, QoS, and emerging technologies","duration":300,"order":8}]},{"slug":"linux-fundamentals","manifest":{"title":"Linux Fundamentals","description":"Comprehensive course covering Linux operating system fundamentals, command-line, system administration, and shell scripting","order":4,"icon":"Terminal","prerequisites":["Basic computer literacy","Understanding of operating system concepts","Willingness to learn command-line interface"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Linux","summary":"Comprehensive foundation of Linux, its history, distributions, and core concepts for beginners","duration":180,"order":1},{"slug":"02-linux-architecture","title":"Linux System Architecture","summary":"Deep dive into Linux kernel, system components, boot process, and system structure","duration":240,"order":2},{"slug":"03-file-system","title":"Linux File System","summary":"In-depth study of file system hierarchy, file types, permissions, and file management","duration":300,"order":3},{"slug":"04-command-line","title":"Command Line Essentials","summary":"Comprehensive guide to bash shell, essential commands, text processing, and command-line utilities","duration":300,"order":4},{"slug":"05-user-management","title":"User and Group Management","summary":"Detailed coverage of user accounts, groups, permissions, sudo, and access control","duration":240,"order":5},{"slug":"06-package-management","title":"Package Management","summary":"Extensive coverage of package managers (apt, yum, dnf), repositories, and software installation","duration":240,"order":6},{"slug":"07-shell-scripting","title":"Shell Scripting","summary":"Comprehensive guide to bash scripting, automation, variables, loops, and functions","duration":270,"order":7},{"slug":"08-system-administration","title":"System Administration","summary":"In-depth coverage of processes, services, monitoring, logging, and system maintenance","duration":300,"order":8}]},{"slug":"cloud-computing","manifest":{"title":"Cloud Computing","description":"Comprehensive course covering cloud computing fundamentals, service models, architecture, security, and major cloud platforms","order":5,"icon":"Cloud","prerequisites":["Basic understanding of computer networks","Familiarity with operating systems","Basic programming knowledge helpful but not required","Understanding of web technologies"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Cloud Computing","summary":"Comprehensive foundation of cloud computing concepts, history, characteristics, and benefits","duration":180,"order":1},{"slug":"02-cloud-service-models","title":"Cloud Service Models","summary":"In-depth study of IaaS, PaaS, SaaS, and emerging service models with real-world examples","duration":240,"order":2},{"slug":"03-cloud-deployment-models","title":"Cloud Deployment Models","summary":"Detailed coverage of public, private, hybrid, and multi-cloud deployment strategies","duration":240,"order":3},{"slug":"04-virtualization","title":"Virtualization Technologies","summary":"Comprehensive study of hypervisors, containers, virtual machines, and virtualization platforms","duration":300,"order":4},{"slug":"05-cloud-storage","title":"Cloud Storage Solutions","summary":"Extensive coverage of object storage, block storage, file storage, databases, and data management","duration":270,"order":5},{"slug":"06-cloud-security","title":"Cloud Security and Compliance","summary":"In-depth coverage of security models, encryption, identity management, compliance, and best practices","duration":300,"order":6},{"slug":"07-cloud-providers","title":"Major Cloud Providers","summary":"Comprehensive overview of AWS, Azure, GCP, and their core services and architectures","duration":360,"order":7},{"slug":"08-advanced-topics","title":"Advanced Cloud Topics","summary":"Serverless computing, cloud-native applications, microservices, DevOps, and emerging trends","duration":300,"order":8}]}],"course":{"slug":"computer-networks","manifest":{"title":"Computer Networks","description":"Comprehensive course covering networking fundamentals, protocols, security, and modern technologies","order":3,"icon":"Network","prerequisites":["Basic understanding of computers and operating systems","Familiarity with internet usage","Basic mathematics and logical thinking"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Computer Networks","summary":"Comprehensive foundation of computer networking fundamentals for college students","duration":180,"order":1},{"slug":"02-osi-model","title":"OSI Reference Model","summary":"Comprehensive deep dive into the 7-layer OSI model with detailed protocols, examples, and practical applications","duration":240,"order":2},{"slug":"03-tcp-ip","title":"TCP/IP Protocol Suite","summary":"In-depth study of TCP/IP stack, addressing, routing, transport protocols, and application layer protocols","duration":300,"order":3},{"slug":"04-network-devices","title":"Network Devices and Infrastructure","summary":"Comprehensive study of hubs, switches, routers, firewalls, load balancers, and modern network appliances","duration":240,"order":4},{"slug":"05-routing-protocols","title":"Routing Protocols","summary":"Detailed coverage of RIP, OSPF, BGP, static routing, dynamic routing, and routing algorithms","duration":270,"order":5},{"slug":"06-network-security","title":"Network Security","summary":"Extensive coverage of threats, vulnerabilities, encryption, firewalls, VPNs, IDS/IPS, and security best practices","duration":300,"order":6},{"slug":"07-troubleshooting","title":"Network Troubleshooting","summary":"Comprehensive guide to diagnostic tools, methodology, common issues, performance optimization, and maintenance","duration":240,"order":7},{"slug":"08-advanced-topics","title":"Advanced Networking Topics","summary":"In-depth coverage of SDN, cloud networking, virtualization, QoS, and emerging technologies","duration":300,"order":8}]},"lesson":{"slug":"04-network-devices","courseSlug":"computer-networks","title":"Network Devices and Infrastructure","summary":"Comprehensive study of hubs, switches, routers, firewalls, load balancers, and modern network appliances","duration":240,"order":4,"markdown":"$27","slides":[{"id":"1-network-devices-and-infrastructure","title":"Network Devices and Infrastructure","markdown":"# Network Devices and Infrastructure","type":"concept"},{"id":"2-introduction-to-network-devices","title":"Introduction to Network Devices","markdown":"$28","type":"concept"},{"id":"3-physical-layer-devices-hubs-and-repeaters","title":"Physical Layer Devices - Hubs and Repeaters","markdown":"$29","type":"comparison"},{"id":"4-network-bridges-intelligent-segmentation","title":"Network Bridges - Intelligent Segmentation","markdown":"$2a","type":"comparison"},{"id":"5-network-switches-advanced-layer-2-intelligence","title":"Network Switches - Advanced Layer 2 Intelligence","markdown":"$2b","type":"concept"},{"id":"6-network-routers-layer-3-intelligence","title":"Network Routers - Layer 3 Intelligence","markdown":"$2c","type":"concept"},{"id":"7-vlans-and-inter-vlan-routing","title":"VLANs and Inter-VLAN Routing","markdown":"$2d","type":"code-walkthrough"},{"id":"8-wireless-access-points-and-infrastructure","title":"Wireless Access Points and Infrastructure","markdown":"$2e","type":"concept"},{"id":"9-network-firewalls-and-security-devices","title":"Network Firewalls and Security Devices","markdown":"$2f","type":"architecture"},{"id":"10-load-balancers-and-application-delivery","title":"Load Balancers and Application Delivery","markdown":"$30","type":"concept"},{"id":"11-network-gateways-and-protocol-converters","title":"Network Gateways and Protocol Converters","markdown":"$31","type":"concept"},{"id":"12-network-attached-storage-nas-devices","title":"Network Attached Storage (NAS) Devices","markdown":"$32","type":"concept"},{"id":"13-modems-and-broadband-access-devices","title":"Modems and Broadband Access Devices","markdown":"$33","type":"concept"},{"id":"14-network-monitoring-and-management-devices","title":"Network Monitoring and Management Devices","markdown":"$34","type":"concept"},{"id":"15-intrusion-detection-and-prevention-systems","title":"Intrusion Detection and Prevention Systems","markdown":"$35","type":"concept"},{"id":"16-wan-optimization-and-acceleration","title":"WAN Optimization and Acceleration","markdown":"$36","type":"concept"},{"id":"17-network-time-protocol-servers","title":"Network Time Protocol Servers","markdown":"$37","type":"architecture"},{"id":"18-proxy-servers-and-web-gateways","title":"Proxy Servers and Web Gateways","markdown":"$38","type":"concept"},{"id":"19-vpn-concentrators-and-remote-access","title":"VPN Concentrators and Remote Access","markdown":"$39","type":"concept"},{"id":"20-unified-threat-management-utm-appliances","title":"Unified Threat Management (UTM) Appliances","markdown":"$3a","type":"concept"},{"id":"21-iot-gateways-and-edge-computing","title":"IoT Gateways and Edge Computing","markdown":"$3b","type":"concept"}]},"previousLesson":{"slug":"03-tcp-ip","courseSlug":"computer-networks","title":"TCP/IP Protocol Suite","summary":"In-depth study of TCP/IP stack, addressing, routing, transport protocols, and application layer protocols","duration":300,"order":3,"markdown":"$3c","slides":[{"id":"1-tcpip-protocol-suite","title":"TCP/IP Protocol Suite","markdown":"# TCP/IP Protocol Suite","type":"concept"},{"id":"2-tcpip-model-overview","title":"TCP/IP Model Overview","markdown":"## TCP/IP Model Overview\n\n### Description\n\nTCP/IP Protocol Suite - The foundation of the internet and most modern networks, developed by DARPA in the 1970s.\n\n### T C P/ I P vs  O S I  Model\n\n- **Application Layer**: Combines OSI layers 5-7\n- **Transport Layer**: Equivalent to OSI layer 4\n- **Internet Layer**: Equivalent to OSI layer 3\n- **Network Access Layer**: Combines OSI layers 1-2\n\n### Key advantages\n\n- **Proven**: Battle-tested on the internet\n- **Scalable**: Supports billions of devices\n- **Flexible**: Works over various physical networks\n- **Open Standards**: Not vendor-specific\n\n### Core protocols\n\n- **IP**: Internet Protocol (addressing and routing)\n- **TCP**: Transmission Control Protocol (reliable transport)\n- **UDP**: User Datagram Protocol (fast transport)\n- **ICMP**: Internet Control Message Protocol (error reporting)\n- **ARP**: Address Resolution Protocol (MAC address resolution)","type":"concept"},{"id":"3-internet-protocol-ip-addressing","title":"Internet Protocol (IP) Addressing","markdown":"$3d","type":"concept"},{"id":"4-subnetting-and-vlsm","title":"Subnetting and VLSM","markdown":"## Subnetting and VLSM\n\n### Subnetting fundamentals\n\nSubnetting involves dividing a network into smaller, more manageable subnetworks.\n\n### Why subnet\n\n- Efficient address utilization\n- Improved network performance\n- Enhanced security through segmentation\n- Easier network management\n\n### Subnetting process\n\n- 1. Determine number of subnets needed\n- 2. Determine hosts per subnet\n- 3. Calculate subnet mask\n- 4. Identify subnet ranges\n\n### Example: 192.168.1.0/24 into 4 subnets\n\n- Need 2 bits for 4 subnets (2² = 4)\n- **New mask**: /26 (255.255.255.192)\n- **192.168.1.0/26 (hosts**: 1-62)\n- **192.168.1.64/26 (hosts**: 65-126)\n- **192.168.1.128/26 (hosts**: 129-190)\n- **192.168.1.192/26 (hosts**: 193-254)\n\n### V L S M ( Variable  Length  Subnet  Masking)\n\n- Different subnet sizes for different needs\n- More efficient address utilization\n- **Example**: /30 for point-to-point links (2 hosts)\n- /28 for small departments (14 hosts)","type":"concept"},{"id":"5-ipv6-next-generation-ip","title":"IPv6 - Next Generation IP","markdown":"## IPv6 - Next Generation IP\n\n### I Pv6 overview\n\nIPv6 addresses the limitations of IPv4 with 128-bit addresses and enhanced features.\n\n### Why  I Pv6\n\n- IPv4 address exhaustion\n- Improved security features\n- Better quality of service\n- Simplified header structure\n- Native mobility support\n\n### Key features\n\n- **128-bit addresses**: 340 undecillion addresses\n- **Hierarchical addressing**: Efficient routing\n- **No NAT required**: End-to-end connectivity\n- **Built-in security**: IPSec mandatory\n- **Auto-configuration**: SLAAC support\n\n### Address types\n\n- **Unicast**: One-to-one communication\n- **- Global unicast (2000**: \n- **- Link-local (fe80**: \n- **- Unique local (fc00**: \n- **Multicast**: One-to-many (ff00\n- **Anycast**: One-to-nearest\n\n### Address notation\n\n- Hexadecimal separated by colons\n- **Example**: 2001\n- **Compression**: 2001\n\n### Transition mechanisms\n\n- Dual stack (IPv4 and IPv6)\n- Tunneling (6to4, Teredo)\n- Translation (NAT64)","type":"concept"},{"id":"6-tcp-reliable-transport","title":"TCP - Reliable Transport","markdown":"$3e","type":"concept"},{"id":"7-udp-and-other-transport-protocols","title":"UDP and Other Transport Protocols","markdown":"$3f","type":"concept"},{"id":"8-ipv4-addressing-fundamentals","title":"IPv4 Addressing Fundamentals","markdown":"$40","type":"concept"},{"id":"9-ipv4-address-classes","title":"IPv4 Address Classes","markdown":"$41","type":"concept"},{"id":"10-subnet-masks-and-network-identification","title":"Subnet Masks and Network Identification","markdown":"$42","type":"concept"},{"id":"11-ipv6-addressing-overview","title":"IPv6 Addressing Overview","markdown":"$43","type":"concept"},{"id":"12-arp-and-address-resolution","title":"ARP and Address Resolution","markdown":"$44","type":"concept"},{"id":"13-icmp-and-network-diagnostics","title":"ICMP and Network Diagnostics","markdown":"$45","type":"concept"},{"id":"14-introduction-to-subnetting","title":"Introduction to Subnetting","markdown":"$46","type":"concept"},{"id":"15-subnetting-calculations-step-by-step","title":"Subnetting Calculations Step-by-Step","markdown":"$47","type":"concept"},{"id":"16-subnetting-practice-examples","title":"Subnetting Practice Examples","markdown":"$48","type":"concept"},{"id":"17-binary-subnetting-and-bit-manipulation","title":"Binary Subnetting and Bit Manipulation","markdown":"$49","type":"concept"},{"id":"18-supernetting-and-route-summarization","title":"Supernetting and Route Summarization","markdown":"$4a","type":"concept"},{"id":"19-advanced-subnetting-scenarios","title":"Advanced Subnetting Scenarios","markdown":"$4b","type":"concept"},{"id":"20-subnet-design-best-practices","title":"Subnet Design Best Practices","markdown":"$4c","type":"concept"},{"id":"21-subnetting-troubleshooting","title":"Subnetting Troubleshooting","markdown":"$4d","type":"concept"},{"id":"22-cidr-classless-inter-domain-routing","title":"CIDR (Classless Inter-Domain Routing)","markdown":"$4e","type":"concept"},{"id":"23-vlsm-variable-length-subnet-masks","title":"VLSM (Variable Length Subnet Masks)","markdown":"$4f","type":"concept"},{"id":"24-route-aggregation-and-summarization","title":"Route Aggregation and Summarization","markdown":"$50","type":"concept"},{"id":"25-ipv4-address-exhaustion-and-solutions","title":"IPv4 Address Exhaustion and Solutions","markdown":"$51","type":"concept"},{"id":"26-advanced-ipv6-and-dual-stack-networks","title":"Advanced IPv6 and Dual-Stack Networks","markdown":"$52","type":"concept"},{"id":"27-nat-network-address-translation","title":"NAT (Network Address Translation)","markdown":"$53","type":"concept"},{"id":"28-dhcp-dynamic-host-configuration-protocol","title":"DHCP (Dynamic Host Configuration Protocol)","markdown":"$54","type":"concept"},{"id":"29-dns-domain-name-system","title":"DNS (Domain Name System)","markdown":"$55","type":"concept"},{"id":"30-tcpip-routing-fundamentals","title":"TCP/IP Routing Fundamentals","markdown":"$56","type":"concept"},{"id":"31-tcpip-troubleshooting-and-tools","title":"TCP/IP Troubleshooting and Tools","markdown":"$57","type":"concept"}]},"nextLesson":{"slug":"05-routing-protocols","courseSlug":"computer-networks","title":"Routing Protocols","summary":"Detailed coverage of RIP, OSPF, BGP, static routing, dynamic routing, and routing algorithms","duration":270,"order":5,"markdown":"$58","slides":[{"id":"1-routing-protocols","title":"Routing Protocols","markdown":"# Routing Protocols","type":"concept"},{"id":"2-introduction-to-routing-protocols","title":"Introduction to Routing Protocols","markdown":"$59","type":"code-walkthrough"},{"id":"3-routing-fundamentals-and-concepts","title":"Routing Fundamentals and Concepts","markdown":"$5a","type":"concept"},{"id":"4-static-vs-dynamic-routing","title":"Static vs Dynamic Routing","markdown":"$5b","type":"architecture"},{"id":"5-distance-vector-routing-algorithms","title":"Distance Vector Routing Algorithms","markdown":"$5c","type":"code-walkthrough"},{"id":"6-rip-routing-information-protocol","title":"RIP - Routing Information Protocol","markdown":"$5d","type":"concept"},{"id":"7-eigrp-enhanced-interior-gateway-routing-protocol","title":"EIGRP - Enhanced Interior Gateway Routing Protocol","markdown":"$5e","type":"concept"},{"id":"8-is-is-intermediate-system-to-intermediate-system","title":"IS-IS - Intermediate System to Intermediate System","markdown":"$5f","type":"concept"},{"id":"9-ipv6-routing-protocols","title":"IPv6 Routing Protocols","markdown":"$60","type":"concept"},{"id":"10-mpls-and-label-distribution-protocol","title":"MPLS and Label Distribution Protocol","markdown":"$61","type":"concept"},{"id":"11-multicast-routing-protocols","title":"Multicast Routing Protocols","markdown":"$62","type":"concept"},{"id":"12-routing-security-and-authentication","title":"Routing Security and Authentication","markdown":"$63","type":"concept"},{"id":"13-route-redistribution-and-protocol-interaction","title":"Route Redistribution and Protocol Interaction","markdown":"$64","type":"concept"},{"id":"14-policy-based-routing-and-traffic-engineering","title":"Policy-Based Routing and Traffic Engineering","markdown":"$65","type":"concept"},{"id":"15-routing-convergence-and-optimization","title":"Routing Convergence and Optimization","markdown":"$66","type":"concept"},{"id":"16-software-defined-networking-and-routing","title":"Software-Defined Networking and Routing","markdown":"$67","type":"concept"},{"id":"17-vpn-routing-protocols-and-implementation","title":"VPN Routing Protocols and Implementation","markdown":"$68","type":"concept"},{"id":"18-quality-of-service-in-routing","title":"Quality of Service in Routing","markdown":"$69","type":"concept"},{"id":"19-mobile-and-wireless-routing-protocols","title":"Mobile and Wireless Routing Protocols","markdown":"$6a","type":"concept"},{"id":"20-iot-routing-protocols-and-challenges","title":"IoT Routing Protocols and Challenges","markdown":"$6b","type":"concept"},{"id":"21-future-routing-technologies-and-trends","title":"Future Routing Technologies and Trends","markdown":"$6c","type":"concept"}]}}]]
+- **Sustainability**: Energy-efficient operations1d:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"LearningResource\",\"@id\":\"https://procoder.work/courses/computer-networks/04-network-devices/\",\"name\":\"Network Devices and Infrastructure\",\"description\":\"Comprehensive study of hubs, switches, routers, firewalls, load balancers, and modern network appliances\",\"timeRequired\":\"PT240M\",\"inLanguage\":\"en\",\"isPartOf\":{\"@type\":\"Course\",\"@id\":\"https://procoder.work/courses/computer-networks/\",\"name\":\"Computer Networks\"},\"provider\":{\"@id\":\"https://procoder.work/#organization\"}}"}}],["$","$L25",null,{"courses":[{"slug":"nextjs-foundations","manifest":{"title":"Next.js App Router Foundations","description":"Build reliable, server-first web applications with the Next.js App Router.","order":1,"icon":"Layers","prerequisites":["JavaScript fundamentals","Basic React components"]},"lessons":[{"slug":"01-routing","title":"Routing and Route Boundaries","summary":"Understand how folders, layouts, pages, and dynamic segments become application routes.","duration":12,"order":1},{"slug":"02-server-and-client","title":"Server and Client Boundaries","summary":"Choose where rendering, interactivity, secrets, and effects belong.","duration":15,"order":2},{"slug":"03-caching","title":"Rendering and Caching","summary":"Align static generation, dynamic rendering, and caching with the product's update needs.","duration":14,"order":3}]},{"slug":"typescript-patterns","manifest":{"title":"Practical TypeScript Patterns","description":"Model application behavior with safe interfaces, discriminated unions, and dependency boundaries.","order":2,"icon":"Braces","prerequisites":["JavaScript fundamentals"]},"lessons":[{"slug":"01-domain-models","title":"Domain Models","summary":"Represent valid application states with TypeScript types instead of scattered booleans.","duration":11,"order":1},{"slug":"02-dependency-boundaries","title":"Dependency Boundaries","summary":"Depend on stable contracts so infrastructure can change without rewriting the learner experience.","duration":13,"order":2},{"slug":"03-error-handling","title":"Explicit Error Handling","summary":"Turn malformed or missing content into observable, typed outcomes.","duration":10,"order":3}]},{"slug":"computer-networks","manifest":{"title":"Computer Networks","description":"Comprehensive course covering networking fundamentals, protocols, security, and modern technologies","order":3,"icon":"Network","prerequisites":["Basic understanding of computers and operating systems","Familiarity with internet usage","Basic mathematics and logical thinking"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Computer Networks","summary":"Comprehensive foundation of computer networking fundamentals for college students","duration":180,"order":1},{"slug":"02-osi-model","title":"OSI Reference Model","summary":"Comprehensive deep dive into the 7-layer OSI model with detailed protocols, examples, and practical applications","duration":240,"order":2},{"slug":"03-tcp-ip","title":"TCP/IP Protocol Suite","summary":"In-depth study of TCP/IP stack, addressing, routing, transport protocols, and application layer protocols","duration":300,"order":3},{"slug":"04-network-devices","title":"Network Devices and Infrastructure","summary":"Comprehensive study of hubs, switches, routers, firewalls, load balancers, and modern network appliances","duration":240,"order":4},{"slug":"05-routing-protocols","title":"Routing Protocols","summary":"Detailed coverage of RIP, OSPF, BGP, static routing, dynamic routing, and routing algorithms","duration":270,"order":5},{"slug":"06-network-security","title":"Network Security","summary":"Extensive coverage of threats, vulnerabilities, encryption, firewalls, VPNs, IDS/IPS, and security best practices","duration":300,"order":6},{"slug":"07-troubleshooting","title":"Network Troubleshooting","summary":"Comprehensive guide to diagnostic tools, methodology, common issues, performance optimization, and maintenance","duration":240,"order":7},{"slug":"08-advanced-topics","title":"Advanced Networking Topics","summary":"In-depth coverage of SDN, cloud networking, virtualization, QoS, and emerging technologies","duration":300,"order":8}]},{"slug":"linux-fundamentals","manifest":{"title":"Linux Fundamentals","description":"Comprehensive course covering Linux operating system fundamentals, command-line, system administration, and shell scripting","order":4,"icon":"Terminal","prerequisites":["Basic computer literacy","Understanding of operating system concepts","Willingness to learn command-line interface"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Linux","summary":"Comprehensive foundation of Linux, its history, distributions, and core concepts for beginners","duration":180,"order":1},{"slug":"02-linux-architecture","title":"Linux System Architecture","summary":"Deep dive into Linux kernel, system components, boot process, and system structure","duration":240,"order":2},{"slug":"03-file-system","title":"Linux File System","summary":"In-depth study of file system hierarchy, file types, permissions, and file management","duration":300,"order":3},{"slug":"04-command-line","title":"Command Line Essentials","summary":"Comprehensive guide to bash shell, essential commands, text processing, and command-line utilities","duration":300,"order":4},{"slug":"05-user-management","title":"User and Group Management","summary":"Detailed coverage of user accounts, groups, permissions, sudo, and access control","duration":240,"order":5},{"slug":"06-package-management","title":"Package Management","summary":"Extensive coverage of package managers (apt, yum, dnf), repositories, and software installation","duration":240,"order":6},{"slug":"07-shell-scripting","title":"Shell Scripting","summary":"Comprehensive guide to bash scripting, automation, variables, loops, and functions","duration":270,"order":7},{"slug":"08-system-administration","title":"System Administration","summary":"In-depth coverage of processes, services, monitoring, logging, and system maintenance","duration":300,"order":8}]},{"slug":"cloud-computing","manifest":{"title":"Cloud Computing","description":"Comprehensive course covering cloud computing fundamentals, service models, architecture, security, and major cloud platforms","order":5,"icon":"Cloud","prerequisites":["Basic understanding of computer networks","Familiarity with operating systems","Basic programming knowledge helpful but not required","Understanding of web technologies"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Cloud Computing","summary":"Comprehensive foundation of cloud computing concepts, history, characteristics, and benefits","duration":180,"order":1},{"slug":"02-cloud-service-models","title":"Cloud Service Models","summary":"In-depth study of IaaS, PaaS, SaaS, and emerging service models with real-world examples","duration":240,"order":2},{"slug":"03-cloud-deployment-models","title":"Cloud Deployment Models","summary":"Detailed coverage of public, private, hybrid, and multi-cloud deployment strategies","duration":240,"order":3},{"slug":"04-virtualization","title":"Virtualization Technologies","summary":"Comprehensive study of hypervisors, containers, virtual machines, and virtualization platforms","duration":300,"order":4},{"slug":"05-cloud-storage","title":"Cloud Storage Solutions","summary":"Extensive coverage of object storage, block storage, file storage, databases, and data management","duration":270,"order":5},{"slug":"06-cloud-security","title":"Cloud Security and Compliance","summary":"In-depth coverage of security models, encryption, identity management, compliance, and best practices","duration":300,"order":6},{"slug":"07-cloud-providers","title":"Major Cloud Providers","summary":"Comprehensive overview of AWS, Azure, GCP, and their core services and architectures","duration":360,"order":7},{"slug":"08-advanced-topics","title":"Advanced Cloud Topics","summary":"Serverless computing, cloud-native applications, microservices, DevOps, and emerging trends","duration":300,"order":8}]}],"course":{"slug":"computer-networks","manifest":{"title":"Computer Networks","description":"Comprehensive course covering networking fundamentals, protocols, security, and modern technologies","order":3,"icon":"Network","prerequisites":["Basic understanding of computers and operating systems","Familiarity with internet usage","Basic mathematics and logical thinking"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Computer Networks","summary":"Comprehensive foundation of computer networking fundamentals for college students","duration":180,"order":1},{"slug":"02-osi-model","title":"OSI Reference Model","summary":"Comprehensive deep dive into the 7-layer OSI model with detailed protocols, examples, and practical applications","duration":240,"order":2},{"slug":"03-tcp-ip","title":"TCP/IP Protocol Suite","summary":"In-depth study of TCP/IP stack, addressing, routing, transport protocols, and application layer protocols","duration":300,"order":3},{"slug":"04-network-devices","title":"Network Devices and Infrastructure","summary":"Comprehensive study of hubs, switches, routers, firewalls, load balancers, and modern network appliances","duration":240,"order":4},{"slug":"05-routing-protocols","title":"Routing Protocols","summary":"Detailed coverage of RIP, OSPF, BGP, static routing, dynamic routing, and routing algorithms","duration":270,"order":5},{"slug":"06-network-security","title":"Network Security","summary":"Extensive coverage of threats, vulnerabilities, encryption, firewalls, VPNs, IDS/IPS, and security best practices","duration":300,"order":6},{"slug":"07-troubleshooting","title":"Network Troubleshooting","summary":"Comprehensive guide to diagnostic tools, methodology, common issues, performance optimization, and maintenance","duration":240,"order":7},{"slug":"08-advanced-topics","title":"Advanced Networking Topics","summary":"In-depth coverage of SDN, cloud networking, virtualization, QoS, and emerging technologies","duration":300,"order":8}]},"lesson":{"slug":"04-network-devices","courseSlug":"computer-networks","title":"Network Devices and Infrastructure","summary":"Comprehensive study of hubs, switches, routers, firewalls, load balancers, and modern network appliances","duration":240,"order":4,"markdown":"$26","slides":[{"id":"1-network-devices-and-infrastructure","title":"Network Devices and Infrastructure","markdown":"# Network Devices and Infrastructure","type":"concept"},{"id":"2-introduction-to-network-devices","title":"Introduction to Network Devices","markdown":"$27","type":"concept"},{"id":"3-physical-layer-devices-hubs-and-repeaters","title":"Physical Layer Devices - Hubs and Repeaters","markdown":"$28","type":"comparison"},{"id":"4-network-bridges-intelligent-segmentation","title":"Network Bridges - Intelligent Segmentation","markdown":"$29","type":"comparison"},{"id":"5-network-switches-advanced-layer-2-intelligence","title":"Network Switches - Advanced Layer 2 Intelligence","markdown":"$2a","type":"concept"},{"id":"6-network-routers-layer-3-intelligence","title":"Network Routers - Layer 3 Intelligence","markdown":"$2b","type":"concept"},{"id":"7-vlans-and-inter-vlan-routing","title":"VLANs and Inter-VLAN Routing","markdown":"$2c","type":"code-walkthrough"},{"id":"8-wireless-access-points-and-infrastructure","title":"Wireless Access Points and Infrastructure","markdown":"$2d","type":"concept"},{"id":"9-network-firewalls-and-security-devices","title":"Network Firewalls and Security Devices","markdown":"$2e","type":"architecture"},{"id":"10-load-balancers-and-application-delivery","title":"Load Balancers and Application Delivery","markdown":"$2f","type":"concept"},{"id":"11-network-gateways-and-protocol-converters","title":"Network Gateways and Protocol Converters","markdown":"$30","type":"concept"},{"id":"12-network-attached-storage-nas-devices","title":"Network Attached Storage (NAS) Devices","markdown":"$31","type":"concept"},{"id":"13-modems-and-broadband-access-devices","title":"Modems and Broadband Access Devices","markdown":"$32","type":"concept"},{"id":"14-network-monitoring-and-management-devices","title":"Network Monitoring and Management Devices","markdown":"$33","type":"concept"},{"id":"15-intrusion-detection-and-prevention-systems","title":"Intrusion Detection and Prevention Systems","markdown":"$34","type":"concept"},{"id":"16-wan-optimization-and-acceleration","title":"WAN Optimization and Acceleration","markdown":"$35","type":"concept"},{"id":"17-network-time-protocol-servers","title":"Network Time Protocol Servers","markdown":"$36","type":"architecture"},{"id":"18-proxy-servers-and-web-gateways","title":"Proxy Servers and Web Gateways","markdown":"$37","type":"concept"},{"id":"19-vpn-concentrators-and-remote-access","title":"VPN Concentrators and Remote Access","markdown":"$38","type":"concept"},{"id":"20-unified-threat-management-utm-appliances","title":"Unified Threat Management (UTM) Appliances","markdown":"$39","type":"concept"},{"id":"21-iot-gateways-and-edge-computing","title":"IoT Gateways and Edge Computing","markdown":"$3a","type":"concept"}]},"previousLesson":{"slug":"03-tcp-ip","courseSlug":"computer-networks","title":"TCP/IP Protocol Suite","summary":"In-depth study of TCP/IP stack, addressing, routing, transport protocols, and application layer protocols","duration":300,"order":3,"markdown":"$3b","slides":[{"id":"1-tcpip-protocol-suite","title":"TCP/IP Protocol Suite","markdown":"# TCP/IP Protocol Suite","type":"concept"},{"id":"2-tcpip-model-overview","title":"TCP/IP Model Overview","markdown":"## TCP/IP Model Overview\n\n### Description\n\nTCP/IP Protocol Suite - The foundation of the internet and most modern networks, developed by DARPA in the 1970s.\n\n### T C P/ I P vs  O S I  Model\n\n- **Application Layer**: Combines OSI layers 5-7\n- **Transport Layer**: Equivalent to OSI layer 4\n- **Internet Layer**: Equivalent to OSI layer 3\n- **Network Access Layer**: Combines OSI layers 1-2\n\n### Key advantages\n\n- **Proven**: Battle-tested on the internet\n- **Scalable**: Supports billions of devices\n- **Flexible**: Works over various physical networks\n- **Open Standards**: Not vendor-specific\n\n### Core protocols\n\n- **IP**: Internet Protocol (addressing and routing)\n- **TCP**: Transmission Control Protocol (reliable transport)\n- **UDP**: User Datagram Protocol (fast transport)\n- **ICMP**: Internet Control Message Protocol (error reporting)\n- **ARP**: Address Resolution Protocol (MAC address resolution)","type":"concept"},{"id":"3-internet-protocol-ip-addressing","title":"Internet Protocol (IP) Addressing","markdown":"$3c","type":"concept"},{"id":"4-subnetting-and-vlsm","title":"Subnetting and VLSM","markdown":"## Subnetting and VLSM\n\n### Subnetting fundamentals\n\nSubnetting involves dividing a network into smaller, more manageable subnetworks.\n\n### Why subnet\n\n- Efficient address utilization\n- Improved network performance\n- Enhanced security through segmentation\n- Easier network management\n\n### Subnetting process\n\n- 1. Determine number of subnets needed\n- 2. Determine hosts per subnet\n- 3. Calculate subnet mask\n- 4. Identify subnet ranges\n\n### Example: 192.168.1.0/24 into 4 subnets\n\n- Need 2 bits for 4 subnets (2² = 4)\n- **New mask**: /26 (255.255.255.192)\n- **192.168.1.0/26 (hosts**: 1-62)\n- **192.168.1.64/26 (hosts**: 65-126)\n- **192.168.1.128/26 (hosts**: 129-190)\n- **192.168.1.192/26 (hosts**: 193-254)\n\n### V L S M ( Variable  Length  Subnet  Masking)\n\n- Different subnet sizes for different needs\n- More efficient address utilization\n- **Example**: /30 for point-to-point links (2 hosts)\n- /28 for small departments (14 hosts)","type":"concept"},{"id":"5-ipv6-next-generation-ip","title":"IPv6 - Next Generation IP","markdown":"## IPv6 - Next Generation IP\n\n### I Pv6 overview\n\nIPv6 addresses the limitations of IPv4 with 128-bit addresses and enhanced features.\n\n### Why  I Pv6\n\n- IPv4 address exhaustion\n- Improved security features\n- Better quality of service\n- Simplified header structure\n- Native mobility support\n\n### Key features\n\n- **128-bit addresses**: 340 undecillion addresses\n- **Hierarchical addressing**: Efficient routing\n- **No NAT required**: End-to-end connectivity\n- **Built-in security**: IPSec mandatory\n- **Auto-configuration**: SLAAC support\n\n### Address types\n\n- **Unicast**: One-to-one communication\n- **- Global unicast (2000**: \n- **- Link-local (fe80**: \n- **- Unique local (fc00**: \n- **Multicast**: One-to-many (ff00\n- **Anycast**: One-to-nearest\n\n### Address notation\n\n- Hexadecimal separated by colons\n- **Example**: 2001\n- **Compression**: 2001\n\n### Transition mechanisms\n\n- Dual stack (IPv4 and IPv6)\n- Tunneling (6to4, Teredo)\n- Translation (NAT64)","type":"concept"},{"id":"6-tcp-reliable-transport","title":"TCP - Reliable Transport","markdown":"$3d","type":"concept"},{"id":"7-udp-and-other-transport-protocols","title":"UDP and Other Transport Protocols","markdown":"$3e","type":"concept"},{"id":"8-ipv4-addressing-fundamentals","title":"IPv4 Addressing Fundamentals","markdown":"$3f","type":"concept"},{"id":"9-ipv4-address-classes","title":"IPv4 Address Classes","markdown":"$40","type":"concept"},{"id":"10-subnet-masks-and-network-identification","title":"Subnet Masks and Network Identification","markdown":"$41","type":"concept"},{"id":"11-ipv6-addressing-overview","title":"IPv6 Addressing Overview","markdown":"$42","type":"concept"},{"id":"12-arp-and-address-resolution","title":"ARP and Address Resolution","markdown":"$43","type":"concept"},{"id":"13-icmp-and-network-diagnostics","title":"ICMP and Network Diagnostics","markdown":"$44","type":"concept"},{"id":"14-introduction-to-subnetting","title":"Introduction to Subnetting","markdown":"$45","type":"concept"},{"id":"15-subnetting-calculations-step-by-step","title":"Subnetting Calculations Step-by-Step","markdown":"$46","type":"concept"},{"id":"16-subnetting-practice-examples","title":"Subnetting Practice Examples","markdown":"$47","type":"concept"},{"id":"17-binary-subnetting-and-bit-manipulation","title":"Binary Subnetting and Bit Manipulation","markdown":"$48","type":"concept"},{"id":"18-supernetting-and-route-summarization","title":"Supernetting and Route Summarization","markdown":"$49","type":"concept"},{"id":"19-advanced-subnetting-scenarios","title":"Advanced Subnetting Scenarios","markdown":"$4a","type":"concept"},{"id":"20-subnet-design-best-practices","title":"Subnet Design Best Practices","markdown":"$4b","type":"concept"},{"id":"21-subnetting-troubleshooting","title":"Subnetting Troubleshooting","markdown":"$4c","type":"concept"},{"id":"22-cidr-classless-inter-domain-routing","title":"CIDR (Classless Inter-Domain Routing)","markdown":"$4d","type":"concept"},{"id":"23-vlsm-variable-length-subnet-masks","title":"VLSM (Variable Length Subnet Masks)","markdown":"$4e","type":"concept"},{"id":"24-route-aggregation-and-summarization","title":"Route Aggregation and Summarization","markdown":"$4f","type":"concept"},{"id":"25-ipv4-address-exhaustion-and-solutions","title":"IPv4 Address Exhaustion and Solutions","markdown":"$50","type":"concept"},{"id":"26-advanced-ipv6-and-dual-stack-networks","title":"Advanced IPv6 and Dual-Stack Networks","markdown":"$51","type":"concept"},{"id":"27-nat-network-address-translation","title":"NAT (Network Address Translation)","markdown":"$52","type":"concept"},{"id":"28-dhcp-dynamic-host-configuration-protocol","title":"DHCP (Dynamic Host Configuration Protocol)","markdown":"$53","type":"concept"},{"id":"29-dns-domain-name-system","title":"DNS (Domain Name System)","markdown":"$54","type":"concept"},{"id":"30-tcpip-routing-fundamentals","title":"TCP/IP Routing Fundamentals","markdown":"$55","type":"concept"},{"id":"31-tcpip-troubleshooting-and-tools","title":"TCP/IP Troubleshooting and Tools","markdown":"$56","type":"concept"}]},"nextLesson":{"slug":"05-routing-protocols","courseSlug":"computer-networks","title":"Routing Protocols","summary":"Detailed coverage of RIP, OSPF, BGP, static routing, dynamic routing, and routing algorithms","duration":270,"order":5,"markdown":"$57","slides":[{"id":"1-routing-protocols","title":"Routing Protocols","markdown":"# Routing Protocols","type":"concept"},{"id":"2-introduction-to-routing-protocols","title":"Introduction to Routing Protocols","markdown":"$58","type":"code-walkthrough"},{"id":"3-routing-fundamentals-and-concepts","title":"Routing Fundamentals and Concepts","markdown":"$59","type":"concept"},{"id":"4-static-vs-dynamic-routing","title":"Static vs Dynamic Routing","markdown":"$5a","type":"architecture"},{"id":"5-distance-vector-routing-algorithms","title":"Distance Vector Routing Algorithms","markdown":"$5b","type":"code-walkthrough"},{"id":"6-rip-routing-information-protocol","title":"RIP - Routing Information Protocol","markdown":"$5c","type":"concept"},{"id":"7-eigrp-enhanced-interior-gateway-routing-protocol","title":"EIGRP - Enhanced Interior Gateway Routing Protocol","markdown":"$5d","type":"concept"},{"id":"8-is-is-intermediate-system-to-intermediate-system","title":"IS-IS - Intermediate System to Intermediate System","markdown":"$5e","type":"concept"},{"id":"9-ipv6-routing-protocols","title":"IPv6 Routing Protocols","markdown":"$5f","type":"concept"},{"id":"10-mpls-and-label-distribution-protocol","title":"MPLS and Label Distribution Protocol","markdown":"$60","type":"concept"},{"id":"11-multicast-routing-protocols","title":"Multicast Routing Protocols","markdown":"$61","type":"concept"},{"id":"12-routing-security-and-authentication","title":"Routing Security and Authentication","markdown":"$62","type":"concept"},{"id":"13-route-redistribution-and-protocol-interaction","title":"Route Redistribution and Protocol Interaction","markdown":"$63","type":"concept"},{"id":"14-policy-based-routing-and-traffic-engineering","title":"Policy-Based Routing and Traffic Engineering","markdown":"$64","type":"concept"},{"id":"15-routing-convergence-and-optimization","title":"Routing Convergence and Optimization","markdown":"$65","type":"concept"},{"id":"16-software-defined-networking-and-routing","title":"Software-Defined Networking and Routing","markdown":"$66","type":"concept"},{"id":"17-vpn-routing-protocols-and-implementation","title":"VPN Routing Protocols and Implementation","markdown":"$67","type":"concept"},{"id":"18-quality-of-service-in-routing","title":"Quality of Service in Routing","markdown":"$68","type":"concept"},{"id":"19-mobile-and-wireless-routing-protocols","title":"Mobile and Wireless Routing Protocols","markdown":"$69","type":"concept"},{"id":"20-iot-routing-protocols-and-challenges","title":"IoT Routing Protocols and Challenges","markdown":"$6a","type":"concept"},{"id":"21-future-routing-technologies-and-trends","title":"Future Routing Technologies and Trends","markdown":"$6b","type":"concept"}]}}]]

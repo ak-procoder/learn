@@ -8,7 +8,7 @@ Build reliable, server-first web applications with the Next.js App Router.
 
 ### Routing and Route Boundaries
 
-URL: https://learn.procoder.work/courses/nextjs-foundations/01-routing/
+URL: https://procoder.work/courses/nextjs-foundations/01-routing/
 
 # Routing and Route Boundaries
 
@@ -66,7 +66,7 @@ Which file should own navigation shared by all lessons in a course?
 
 ### Server and Client Boundaries
 
-URL: https://learn.procoder.work/courses/nextjs-foundations/02-server-and-client/
+URL: https://procoder.work/courses/nextjs-foundations/02-server-and-client/
 
 # Server and Client Boundaries
 
@@ -128,7 +128,7 @@ Where should filesystem access live in a Next.js application?
 
 ### Rendering and Caching
 
-URL: https://learn.procoder.work/courses/nextjs-foundations/03-caching/
+URL: https://procoder.work/courses/nextjs-foundations/03-caching/
 
 # Rendering and Caching
 
@@ -177,7 +177,7 @@ Model application behavior with safe interfaces, discriminated unions, and depen
 
 ### Domain Models
 
-URL: https://learn.procoder.work/courses/typescript-patterns/01-domain-models/
+URL: https://procoder.work/courses/typescript-patterns/01-domain-models/
 
 # Domain Models
 
@@ -220,7 +220,7 @@ It makes invalid states impossible or visibly exceptional in the code.
 
 ### Dependency Boundaries
 
-URL: https://learn.procoder.work/courses/typescript-patterns/02-dependency-boundaries/
+URL: https://procoder.work/courses/typescript-patterns/02-dependency-boundaries/
 
 # Dependency Boundaries
 
@@ -264,7 +264,7 @@ No. Filesystem access should remain behind a repository adapter and a server bou
 
 ### Explicit Error Handling
 
-URL: https://learn.procoder.work/courses/typescript-patterns/03-error-handling/
+URL: https://procoder.work/courses/typescript-patterns/03-error-handling/
 
 # Explicit Error Handling
 
@@ -316,7 +316,7 @@ Comprehensive course covering networking fundamentals, protocols, security, and 
 
 ### Introduction to Computer Networks
 
-URL: https://learn.procoder.work/courses/computer-networks/01-introduction/
+URL: https://procoder.work/courses/computer-networks/01-introduction/
 
 # Introduction to Computer Networks
 
@@ -1448,7 +1448,7 @@ A computer network is a collection of interconnected computing devices that can 
 
 ### OSI Reference Model
 
-URL: https://learn.procoder.work/courses/computer-networks/02-osi-model/
+URL: https://procoder.work/courses/computer-networks/02-osi-model/
 
 # OSI Reference Model
 
@@ -2726,7 +2726,7 @@ Application Layer - Provides network services directly to end-user applications 
 
 ### TCP/IP Protocol Suite
 
-URL: https://learn.procoder.work/courses/computer-networks/03-tcp-ip/
+URL: https://procoder.work/courses/computer-networks/03-tcp-ip/
 
 # TCP/IP Protocol Suite
 
@@ -4428,7 +4428,7 @@ Essential tools and methodologies for diagnosing and resolving TCP/IP network is
 
 ### Network Devices and Infrastructure
 
-URL: https://learn.procoder.work/courses/computer-networks/04-network-devices/
+URL: https://procoder.work/courses/computer-networks/04-network-devices/
 
 # Network Devices and Infrastructure
 
@@ -9291,7 +9291,7 @@ Internet of Things gateways serve as critical intermediaries between IoT devices
 
 ### Routing Protocols
 
-URL: https://learn.procoder.work/courses/computer-networks/05-routing-protocols/
+URL: https://procoder.work/courses/computer-networks/05-routing-protocols/
 
 # Routing Protocols
 
@@ -13365,7 +13365,7 @@ Emerging routing technologies and trends shaping the next generation of network 
 
 ### Network Security
 
-URL: https://learn.procoder.work/courses/computer-networks/06-network-security/
+URL: https://procoder.work/courses/computer-networks/06-network-security/
 
 # Network Security
 
@@ -22405,7 +22405,7 @@ Developing effective reporting strategies for security metrics and performance d
 
 ### Network Troubleshooting
 
-URL: https://learn.procoder.work/courses/computer-networks/07-troubleshooting/
+URL: https://procoder.work/courses/computer-networks/07-troubleshooting/
 
 # Network Troubleshooting
 
@@ -26670,7 +26670,7 @@ The future of network troubleshooting promises more intelligent, automated, and 
 
 ### Advanced Networking Topics
 
-URL: https://learn.procoder.work/courses/computer-networks/08-advanced-topics/
+URL: https://procoder.work/courses/computer-networks/08-advanced-topics/
 
 # Advanced Networking Topics
 
@@ -27599,7 +27599,7 @@ Comprehensive course covering Linux operating system fundamentals, command-line,
 
 ### Introduction to Linux
 
-URL: https://learn.procoder.work/courses/linux-fundamentals/01-introduction/
+URL: https://procoder.work/courses/linux-fundamentals/01-introduction/
 
 # Introduction to Linux
 
@@ -29041,7 +29041,7 @@ You now understand:
 
 ### Linux System Architecture
 
-URL: https://learn.procoder.work/courses/linux-fundamentals/02-linux-architecture/
+URL: https://procoder.work/courses/linux-fundamentals/02-linux-architecture/
 
 # Linux System Architecture
 
@@ -30713,7 +30713,7 @@ systemctl list-dependencies
 
 ### Linux File System
 
-URL: https://learn.procoder.work/courses/linux-fundamentals/03-file-system/
+URL: https://procoder.work/courses/linux-fundamentals/03-file-system/
 
 # Linux File System
 
@@ -33390,7 +33390,7 @@ sudo fdisk -l > ~/partition-layout.txt
 
 ### Command Line Essentials
 
-URL: https://learn.procoder.work/courses/linux-fundamentals/04-command-line/
+URL: https://procoder.work/courses/linux-fundamentals/04-command-line/
 
 # Command Line Essentials
 
@@ -35659,7 +35659,7 @@ type -a python
 
 ### User and Group Management
 
-URL: https://learn.procoder.work/courses/linux-fundamentals/05-user-management/
+URL: https://procoder.work/courses/linux-fundamentals/05-user-management/
 
 # User and Group Management
 
@@ -36283,7 +36283,7 @@ After completing this section, you will be able to:
 
 ### Package Management
 
-URL: https://learn.procoder.work/courses/linux-fundamentals/06-package-management/
+URL: https://procoder.work/courses/linux-fundamentals/06-package-management/
 
 # Package Management
 
@@ -36907,7 +36907,7 @@ After completing this section, you will be able to:
 
 ### Shell Scripting
 
-URL: https://learn.procoder.work/courses/linux-fundamentals/07-shell-scripting/
+URL: https://procoder.work/courses/linux-fundamentals/07-shell-scripting/
 
 # Shell Scripting
 
@@ -37531,7 +37531,7 @@ After completing this section, you will be able to:
 
 ### System Administration
 
-URL: https://learn.procoder.work/courses/linux-fundamentals/08-system-administration/
+URL: https://procoder.work/courses/linux-fundamentals/08-system-administration/
 
 # System Administration
 
@@ -38004,7 +38004,7 @@ Comprehensive course covering cloud computing fundamentals, service models, arch
 
 ### Introduction to Cloud Computing
 
-URL: https://learn.procoder.work/courses/cloud-computing/01-introduction/
+URL: https://procoder.work/courses/cloud-computing/01-introduction/
 
 # Introduction to Cloud Computing
 
@@ -41157,7 +41157,7 @@ Grant access to resources where:
 
 ### Cloud Service Models
 
-URL: https://learn.procoder.work/courses/cloud-computing/02-cloud-service-models/
+URL: https://procoder.work/courses/cloud-computing/02-cloud-service-models/
 
 # Cloud Service Models
 
@@ -44804,7 +44804,7 @@ Practice with each model, build projects, pursue certifications, stay current.
 
 ### Cloud Deployment Models
 
-URL: https://learn.procoder.work/courses/cloud-computing/03-cloud-deployment-models/
+URL: https://procoder.work/courses/cloud-computing/03-cloud-deployment-models/
 
 # Cloud Deployment Models
 
@@ -48770,7 +48770,7 @@ You now understand cloud deployment models and can make informed decisions about
 
 ### Virtualization Technologies
 
-URL: https://learn.procoder.work/courses/cloud-computing/04-virtualization/
+URL: https://procoder.work/courses/cloud-computing/04-virtualization/
 
 # Virtualization Technologies
 
@@ -51871,7 +51871,7 @@ Container orchestration is a fundamental skill for modern cloud computing and De
 
 ### Cloud Storage Solutions
 
-URL: https://learn.procoder.work/courses/cloud-computing/05-cloud-storage/
+URL: https://procoder.work/courses/cloud-computing/05-cloud-storage/
 
 # Cloud Storage Solutions
 
@@ -53882,7 +53882,7 @@ Cloud storage is a foundation of cloud computing. Understanding and properly imp
 
 ### Cloud Security and Compliance
 
-URL: https://learn.procoder.work/courses/cloud-computing/06-cloud-security/
+URL: https://procoder.work/courses/cloud-computing/06-cloud-security/
 
 # Cloud Security and Compliance
 
@@ -58814,7 +58814,7 @@ Security is not a destination but an ongoing process requiring continuous attent
 
 ### Major Cloud Providers
 
-URL: https://learn.procoder.work/courses/cloud-computing/07-cloud-providers/
+URL: https://procoder.work/courses/cloud-computing/07-cloud-providers/
 
 # Major Cloud Providers
 
@@ -73884,7 +73884,7 @@ The "best" provider depends on your specific context. Evaluate based on your wor
 
 ### Advanced Cloud Topics
 
-URL: https://learn.procoder.work/courses/cloud-computing/08-advanced-topics/
+URL: https://procoder.work/courses/cloud-computing/08-advanced-topics/
 
 # Advanced Cloud Topics
 

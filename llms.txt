@@ -4,19 +4,19 @@
 
 ## Primary resources
 
-- Home: https://learn.procoder.work/
-- Course catalog: https://learn.procoder.work/courses/
-- Full Markdown index: https://learn.procoder.work/llms-full.txt
-- Sitemap: https://learn.procoder.work/sitemap.xml
+- Home: https://procoder.work/
+- Course catalog: https://procoder.work/courses/
+- Full Markdown index: https://procoder.work/llms-full.txt
+- Sitemap: https://procoder.work/sitemap.xml
 - Repository: https://github.com/ak-procoder/learn
 
 ## Courses
 
-- [Next.js App Router Foundations](https://learn.procoder.work/courses/nextjs-foundations/): Build reliable, server-first web applications with the Next.js App Router.
-- [Practical TypeScript Patterns](https://learn.procoder.work/courses/typescript-patterns/): Model application behavior with safe interfaces, discriminated unions, and dependency boundaries.
-- [Computer Networks](https://learn.procoder.work/courses/computer-networks/): Comprehensive course covering networking fundamentals, protocols, security, and modern technologies
-- [Linux Fundamentals](https://learn.procoder.work/courses/linux-fundamentals/): Comprehensive course covering Linux operating system fundamentals, command-line, system administration, and shell scripting
-- [Cloud Computing](https://learn.procoder.work/courses/cloud-computing/): Comprehensive course covering cloud computing fundamentals, service models, architecture, security, and major cloud platforms
+- [Next.js App Router Foundations](https://procoder.work/courses/nextjs-foundations/): Build reliable, server-first web applications with the Next.js App Router.
+- [Practical TypeScript Patterns](https://procoder.work/courses/typescript-patterns/): Model application behavior with safe interfaces, discriminated unions, and dependency boundaries.
+- [Computer Networks](https://procoder.work/courses/computer-networks/): Comprehensive course covering networking fundamentals, protocols, security, and modern technologies
+- [Linux Fundamentals](https://procoder.work/courses/linux-fundamentals/): Comprehensive course covering Linux operating system fundamentals, command-line, system administration, and shell scripting
+- [Cloud Computing](https://procoder.work/courses/cloud-computing/): Comprehensive course covering cloud computing fundamentals, service models, architecture, security, and major cloud platforms
 
 ## Content usage
 

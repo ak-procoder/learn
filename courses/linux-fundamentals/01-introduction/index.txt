@@ -10,7 +10,8 @@
 13:I[897367,["$2","$3"],"$12"]
 15:"MetadataBoundary"
 16:I[897367,["$2","$3"],"$15"]
-1a:I[168027,["$2","$3"],"default",1]
+17:"$Sreact.suspense"
+1b:I[168027,["$2","$3"],"default",1]
 :HL["/_next/static/chunks/3sqot0dzufsyk.css","style"]
 :HL["/_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -19,28 +20,26 @@ b:X
 e:[["children",{"s":{"n":"lesson","t":"d","k":"01-introduction","s":[]},"h":512,"d":{"r":"$Lf","p":false,"v":"$b"},"c":"$Q10"}]]
 c:[["children",{"s":{"n":"course","t":"d","k":"linux-fundamentals","s":[]},"h":512,"d":{"r":"$Ld","p":false,"v":"$b"},"c":"$Qe"}]]
 9:[["children",{"s":"courses","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":"$La","templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$b"},"c":"$Qc"}]]
-0:{"P":null,"c":["","courses","linux-fundamentals","01-introduction",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3sqot0dzufsyk.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/30-bamu4stf9q.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1ssbycq58uyzm.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"className":"T19VSG_variable _8Li5zG_variable antialiased","children":["$","$L4",null,{"attribute":"class","defaultTheme":"system","enableSystem":true,"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://learn.procoder.work/#organization\",\"name\":\"ProCoder Learning\",\"url\":\"https://learn.procoder.work\",\"email\":\"info@procoder.work\",\"sameAs\":[\"https://github.com/ak-procoder\",\"https://github.com/ak-procoder/learn\",\"https://twitter.com/akprocoder\"],\"logo\":\"https://learn.procoder.work/favicon.ico\"},{\"@type\":\"WebSite\",\"@id\":\"https://learn.procoder.work/#website\",\"url\":\"https://learn.procoder.work\",\"name\":\"ProCoder Learning\",\"description\":\"Open technical courses with accessible reading mode, animated slide decks, code examples, and Mermaid diagrams.\",\"publisher\":{\"@id\":\"https://learn.procoder.work/#organization\"},\"inLanguage\":\"en\"}]}"}}],["$","$L5",null,{}],["$","main",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"site-footer","children":[["$","div",null,{"children":[["$","strong",null,{"children":"ProCoder Learning"}],["$","p",null,{"children":"Open technical learning, designed for focus."}]]}],["$","nav",null,{"aria-label":"Footer navigation","children":[["$","$L8",null,{"href":"/courses","children":"Courses"}],["$","$L8",null,{"href":"/about","children":"About"}],["$","$L8",null,{"href":"/contact","children":"Contact"}],["$","$L8",null,{"href":"/terms","children":"Terms"}],["$","a",null,{"href":"https://github.com/ak-procoder/learn","target":"_blank","rel":"noopener noreferrer","children":[["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":15,"height":15,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-github","aria-hidden":"true","children":[["$","path","tonef",{"d":"M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"}],["$","path","9comsn",{"d":"M9 18c-4.51 2-5-2-7-2"}],"$undefined"]}],"GitHub"]}]]}],["$","small",null,{"children":["© ",2026," ProCoder"]}]]}]]}]}]}]]}],"p":false,"v":null},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L13",null,{"children":"$L14"}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":"$L17"}],"$L18"]}],"$L19"]}],"p":false,"v":null}},"m":"$undefined","G":["$1a",["$L1b"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"t5Mzx1IRRb6kkHghMJgrM"}
-1d:I[897367,["$2","$3"],"OutletBoundary"]
-1e:"$Sreact.suspense"
+0:{"P":null,"c":["","courses","linux-fundamentals","01-introduction",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3sqot0dzufsyk.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/30-bamu4stf9q.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1ssbycq58uyzm.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"className":"T19VSG_variable _8Li5zG_variable antialiased","children":["$","$L4",null,{"attribute":"class","defaultTheme":"system","enableSystem":true,"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://procoder.work/#organization\",\"name\":\"ProCoder Learning\",\"url\":\"https://procoder.work\",\"email\":\"info@procoder.work\",\"sameAs\":[\"https://github.com/ak-procoder\",\"https://github.com/ak-procoder/learn\",\"https://twitter.com/akprocoder\"],\"logo\":\"https://procoder.work/favicon.ico\"},{\"@type\":\"WebSite\",\"@id\":\"https://procoder.work/#website\",\"url\":\"https://procoder.work\",\"name\":\"ProCoder Learning\",\"description\":\"Open technical courses with accessible reading mode, animated slide decks, code examples, and Mermaid diagrams.\",\"publisher\":{\"@id\":\"https://procoder.work/#organization\"},\"inLanguage\":\"en\"}]}"}}],["$","$L5",null,{}],["$","main",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"site-footer","children":[["$","div",null,{"children":[["$","strong",null,{"children":"ProCoder Learning"}],["$","p",null,{"children":"Open technical learning, designed for focus."}]]}],["$","nav",null,{"aria-label":"Footer navigation","children":[["$","$L8",null,{"href":"/courses","children":"Courses"}],["$","$L8",null,{"href":"/about","children":"About"}],["$","$L8",null,{"href":"/contact","children":"Contact"}],["$","$L8",null,{"href":"/terms","children":"Terms"}],["$","a",null,{"href":"https://github.com/ak-procoder/learn","target":"_blank","rel":"noopener noreferrer","children":[["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":15,"height":15,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-github","aria-hidden":"true","children":[["$","path","tonef",{"d":"M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"}],["$","path","9comsn",{"d":"M9 18c-4.51 2-5-2-7-2"}],"$undefined"]}],"GitHub"]}]]}],["$","small",null,{"children":["© ",2026," ProCoder"]}]]}]]}]}]}]]}],"p":false,"v":null},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L13",null,{"children":"$L14"}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":"$L18"}]}],"$L19"]}],"$L1a"]}],"p":false,"v":null}},"m":"$undefined","G":["$1b",["$L1c"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"vkeGtS2DLtnvTlw35I1mq"}
+1e:I[897367,["$2","$3"],"OutletBoundary"]
 a:["$","$L7",null,{}]
 d:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
 f:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
-11:["$","$1","c",{"children":["$L1c",[["$","script","script-0",{"src":"/_next/static/chunks/3-y0-gxjgupsp.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1eer-mvfokpjj.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3nxwyvuegl92d.js","async":true,"nonce":"$undefined"}]],["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}]
-17:["$","$1e",null,{"name":"Next.Metadata","children":"$L20"}]
-18:null
-19:["$","meta",null,{"name":"next-size-adjust","content":""}]
-1b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3sqot0dzufsyk.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+11:["$","$1","c",{"children":["$L1d",[["$","script","script-0",{"src":"/_next/static/chunks/3-y0-gxjgupsp.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1eer-mvfokpjj.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3nxwyvuegl92d.js","async":true,"nonce":"$undefined"}]],["$","$L1e",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}]
+19:null
+1a:["$","meta",null,{"name":"next-size-adjust","content":""}]
+1c:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3sqot0dzufsyk.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
 b:C
 14:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-21:I[27201,["$2","$3"],"IconMark"]
+20:I[27201,["$2","$3"],"IconMark"]
 1f:null
-20:[["$","title","0",{"children":"Introduction to Linux | ProCoder Learning"}],["$","meta","1",{"name":"description","content":"Comprehensive foundation of Linux, its history, distributions, and core concepts for beginners"}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","meta","3",{"name":"content-signal","content":"search=yes, ai-input=yes, ai-train=no"}],["$","link","4",{"rel":"canonical","href":"https://learn.procoder.work/courses/linux-fundamentals/01-introduction/"}],["$","meta","5",{"property":"og:title","content":"Introduction to Linux"}],["$","meta","6",{"property":"og:description","content":"Comprehensive foundation of Linux, its history, distributions, and core concepts for beginners"}],["$","meta","7",{"property":"og:url","content":"https://learn.procoder.work/courses/linux-fundamentals/01-introduction/"}],["$","meta","8",{"property":"og:type","content":"article"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"ProCoder Learning"}],["$","meta","11",{"name":"twitter:description","content":"Open technical courses with accessible reading mode, animated slide decks, code examples, and Mermaid diagrams."}],["$","link","12",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L21","13",{}]]
-22:"/_next/static/chunks/3-y0-gxjgupsp.js"
-23:"/_next/static/chunks/1eer-mvfokpjj.js"
-24:"/_next/static/chunks/3nxwyvuegl92d.js"
-25:"LessonExperience"
-26:I[625064,["$2","$3","$22","$23","$24"],"$25"]
-27:T80e3,# Introduction to Linux
+18:[["$","title","0",{"children":"Introduction to Linux | ProCoder Learning"}],["$","meta","1",{"name":"description","content":"Comprehensive foundation of Linux, its history, distributions, and core concepts for beginners"}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","meta","3",{"name":"content-signal","content":"search=yes, ai-input=yes, ai-train=no"}],["$","link","4",{"rel":"canonical","href":"https://procoder.work/courses/linux-fundamentals/01-introduction/"}],["$","meta","5",{"property":"og:title","content":"Introduction to Linux"}],["$","meta","6",{"property":"og:description","content":"Comprehensive foundation of Linux, its history, distributions, and core concepts for beginners"}],["$","meta","7",{"property":"og:url","content":"https://procoder.work/courses/linux-fundamentals/01-introduction/"}],["$","meta","8",{"property":"og:type","content":"article"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"ProCoder Learning"}],["$","meta","11",{"name":"twitter:description","content":"Open technical courses with accessible reading mode, animated slide decks, code examples, and Mermaid diagrams."}],["$","link","12",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L20","13",{}]]
+21:"/_next/static/chunks/3-y0-gxjgupsp.js"
+22:"/_next/static/chunks/1eer-mvfokpjj.js"
+23:"/_next/static/chunks/3nxwyvuegl92d.js"
+24:"LessonExperience"
+25:I[625064,["$2","$3","$21","$22","$23"],"$24"]
+26:T80e3,# Introduction to Linux
 
 ## What is Linux?
 
@@ -1476,7 +1475,7 @@ You now understand:
 - The community is helpful
 - Practice makes perfect
 
-**Ready for the deep dive? Let's continue!**28:T407,## What is Linux?
+**Ready for the deep dive? Let's continue!**27:T407,## What is Linux?
 
 ### Definition
 
@@ -1503,7 +1502,7 @@ Linux is a free and open-source Unix-like operating system kernel created by Lin
 - **Industry Standard**: Powers most servers and supercomputers
 - **Career Opportunities**: High demand for Linux skills
 - **Free**: No licensing costs
-- **Community Support**: Large, active community29:T44b,## Installation Methods
+- **Community Support**: Large, active community28:T44b,## Installation Methods
 
 ### Installation Options
 
@@ -1530,7 +1529,7 @@ Linux is a free and open-source Unix-like operating system kernel created by Lin
 - ### Cloud/Remote Server
   - Access Linux on cloud providers (AWS, Azure, DigitalOcean)
     - **Pros**: Professional environment, no local setup
-    - **Cons**: Requires internet, ongoing costs2a:T41d,## The Linux Philosophy
+    - **Cons**: Requires internet, ongoing costs29:T41d,## The Linux Philosophy
 
 ### Unix Philosophy Principles
 
@@ -1566,7 +1565,7 @@ cat file.txt | grep "error" | wc -l
 - **RTFM**: Read The Friendly Manual
 - **KISS**: Keep It Simple, Stupid
 - **Automation**: Script repetitive tasks
-- **Sharing**: Contribute back to community2b:T416,## Command Line Interface Basics
+- **Sharing**: Contribute back to community2a:T416,## Command Line Interface Basics
 
 ### What is the Command Line?
 
@@ -1601,7 +1600,7 @@ username@hostname:~$ command arguments
 - **~**: Current directory (home)
 - **$**: Regular user prompt (# for root)
 - **command**: Program to run
-- **arguments**: Options and parameters2c:T43a,## Linux Directory Structure
+- **arguments**: Options and parameters2b:T43a,## Linux Directory Structure
 
 ### Filesystem Hierarchy Standard (FHS)
 
@@ -1636,7 +1635,7 @@ Linux uses a hierarchical directory structure starting from root (/)
 
 ### Key Concepts
 
-Everything starts from / (no drive letters like C: or D:)2d:T41b,## Root vs Regular Users
+Everything starts from / (no drive letters like C: or D:)2c:T41b,## Root vs Regular Users
 
 ### User Types
 
@@ -1687,7 +1686,7 @@ su -
 - Don't run as root normally
 - Use sudo for administrative tasks
 - Disable root login on servers
-- Grant sudo access carefully2e:T40a,## File Permissions Introduction
+- Grant sudo access carefully2d:T40a,## File Permissions Introduction
 
 ### Permission Model
 
@@ -1723,7 +1722,7 @@ Breaking down: `-rw-r--r--`
 - **644** (`rw-r--r--`): Regular files (owner writes, others read)
 - **755** (`rwxr-xr-x`): Executable files, directories
 - **700** (`rwx------`): Private files (owner only)
-- **777** (`rwxrwxrwx`): Everyone can do everything (dangerous!)2f:T41c,## Package Management Concept
+- **777** (`rwxrwxrwx`): Everyone can do everything (dangerous!)2e:T41c,## Package Management Concept
 
 ### What is a Package?
 
@@ -1766,7 +1765,7 @@ A package is a compressed archive containing:
 ### Other Systems
 - **Arch**: pacman
 - **openSUSE**: zypper
-- **Alpine**: apk30:T41b,## Process Management Basics
+- **Alpine**: apk2f:T41b,## Process Management Basics
 
 ### What is a Process?
 
@@ -1812,7 +1811,7 @@ htop
 
 - **Foreground**: Process occupies terminal
 - **Background**: Process runs independently (append `&`)
-- **Jobs**: Manage background processes in current shell31:T412,## Text Editors Overview
+- **Jobs**: Manage background processes in current shell30:T412,## Text Editors Overview
 
 ### Why Text Editors Matter
 
@@ -1857,7 +1856,7 @@ vim filename
 - **New users**: Start with nano or GUI editor
 - **System admin**: Learn vim basics (always available remotely)
 - **Developer**: VS Code or vim with plugins
-- **Power user**: vim or emacs for maximum efficiency32:T43d,## Linux in the Real World
+- **Power user**: vim or emacs for maximum efficiency31:T43d,## Linux in the Real World
 
 ### Enterprise Usage
 
@@ -1893,7 +1892,7 @@ vim filename
 - **Docker/Kubernetes**: Container orchestration
 - **DevOps**: CI/CD pipelines, automation
 - **Web Development**: Node.js, Python, Ruby servers
-- **Version Control**: Git development platform33:T4af,## Linux Security Model
+- **Version Control**: Git development platform32:T4af,## Linux Security Model
 
 ### Security by Design
 
@@ -1938,7 +1937,7 @@ Linux inherits Unix's security-first architecture:
 - Disable root SSH login
 - Run only necessary services
 - Regular backups
-- Monitor logs for suspicious activity34:T44f,## The Linux Kernel
+- Monitor logs for suspicious activity33:T44f,## The Linux Kernel
 
 ### What is the Kernel?
 
@@ -1989,7 +1988,7 @@ The kernel is the core of the operating system that manages:
 Format: `major.minor.patch`
 - Example: 6.5.7
 - LTS (Long Term Support) versions for stability
-- Mainline for latest features35:T44d,## System Services and Daemons
+- Mainline for latest features34:T44d,## System Services and Daemons
 
 ### What are Daemons?
 
@@ -2043,7 +2042,7 @@ journalctl -u service_name
 - **cron**: Scheduled task daemon
 - **systemd-networkd**: Network configuration
 - **rsyslog**: System logging
-- **dbus**: Inter-process communication36:T455,## Logging and Troubleshooting
+- **dbus**: Inter-process communication35:T455,## Logging and Troubleshooting
 
 ### System Logging
 
@@ -2089,7 +2088,7 @@ journalctl -p err
 3. **Check disk space**: `df -h`
 4. **Check memory**: `free -h`
 5. **Review recent changes**: What was installed/configured?
-6. **Search online**: Include distribution and error message37:T4e1,## Remote Access with SSH
+6. **Search online**: Include distribution and error message36:T4e1,## Remote Access with SSH
 
 ### SSH (Secure Shell)
 
@@ -2160,7 +2159,7 @@ scp username@hostname:/path/file.txt .
 
 # Interactive file transfer
 sftp username@hostname
-```38:T5d5,## Essential Linux Commands
+```37:T5d5,## Essential Linux Commands
 
 ### File Operations
 
@@ -2217,7 +2216,7 @@ grep "pattern" file.txt         # Search in file
 grep -r "pattern" directory/    # Search recursively
 find /path -name "*.txt"        # Find files by name
 locate filename                 # Fast file search (needs database)
-```39:T46f,## Working with Archives
+```38:T46f,## Working with Archives
 
 ### Archive and Compression
 
@@ -2275,7 +2274,7 @@ gunzip file.txt.gz  # Extracts file.txt
 # zip/unzip
 zip archive.zip files*
 unzip archive.zip
-```3a:T4c4,## Environment Variables
+```39:T4c4,## Environment Variables
 
 ### What are Environment Variables?
 
@@ -2342,7 +2341,7 @@ export PATH="$HOME/scripts:$PATH"
 ```
 
 Directories are separated by colons (:)
-System searches left to right3b:T63a,## Getting System Information
+System searches left to right3a:T63a,## Getting System Information
 
 ### Hardware Information
 
@@ -2406,7 +2405,7 @@ top                      # Real-time process monitor
 htop                     # Enhanced interactive monitor
 iotop                    # Disk I/O monitor
 nethogs                  # Network bandwidth per process
-```3c:T5e4,## Next Steps in Your Linux Journey
+```3b:T5e4,## Next Steps in Your Linux Journey
 
 ### What You've Learned
 
@@ -2455,7 +2454,7 @@ You now understand:
 - The community is helpful
 - Practice makes perfect
 
-**Ready for the deep dive? Let's continue!**3d:T8f62,# Linux System Architecture
+**Ready for the deep dive? Let's continue!**3c:T8f62,# Linux System Architecture
 
 ## Introduction to Linux Architecture
 
@@ -4121,7 +4120,7 @@ systemctl --failed
 
 # Dependency tree
 systemctl list-dependencies
-```3e:T491,## Introduction to Linux Architecture
+```3d:T491,## Introduction to Linux Architecture
 
 ### What is Linux Architecture?
 
@@ -4147,7 +4146,7 @@ Linux architecture refers to the structured organization of the Linux operating 
 - **Stability**: Clear separation between kernel and user space
 - **Security**: Protected memory and privilege levels
 - **Performance**: Direct hardware access for critical operations
-- **Flexibility**: Customizable for various use cases3f:T4eb,## The Linux Kernel Overview
+- **Flexibility**: Customizable for various use cases3e:T4eb,## The Linux Kernel Overview
 
 ### What is the kernel?
 
@@ -4184,7 +4183,7 @@ uname -r
 - **Mainline**: Official kernel from kernel.org
 - **Stable**: Bug fixes for current release
 - **Long-term support (LTS)**: Extended maintenance period
-- **Distribution kernels**: Modified by distros (Ubuntu, Red Hat, etc.)40:T4e8,## Kernel Space vs User Space
+- **Distribution kernels**: Modified by distros (Ubuntu, Red Hat, etc.)3f:T4e8,## Kernel Space vs User Space
 
 ### Memory space separation
 
@@ -4222,7 +4221,7 @@ int fd = open("/etc/passwd", O_RDONLY);
 // Transitions to kernel space
 // Kernel validates and executes
 // Returns to user space with result
-```41:T499,## Loadable Kernel Modules (LKM)
+```40:T499,## Loadable Kernel Modules (LKM)
 
 ### What are kernel modules?
 
@@ -4267,7 +4266,7 @@ systool -v -m module_name
 - Modules can depend on other modules
 - `modprobe` automatically loads dependencies
 - Configuration in `/etc/modprobe.d/`
-- Module files located in `/lib/modules/$(uname -r)/`42:T4e1,## Kernel Source Code Structure
+- Module files located in `/lib/modules/$(uname -r)/`41:T4e1,## Kernel Source Code Structure
 
 ### Linux kernel source tree
 
@@ -4312,7 +4311,7 @@ apt-get source linux-image-$(uname -r)
 
 # Or from kernel.org
 wget https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.15.tar.xz
-```43:T431,## Kernel Configuration and Compilation
+```42:T431,## Kernel Configuration and Compilation
 
 ### Kernel configuration
 
@@ -4368,7 +4367,7 @@ sudo update-grub
 - **Processor type**: Optimize for specific CPU
 - **Preemption model**: Desktop, server, or real-time
 - **Timer frequency**: 100Hz, 250Hz, 1000Hz
-- **Debug options**: Enable or disable debugging44:T442,## Kernel Parameters and Tuning
+- **Debug options**: Enable or disable debugging43:T442,## Kernel Parameters and Tuning
 
 ### Kernel parameters
 
@@ -4426,7 +4425,7 @@ net.ipv4.ip_forward = 1
 # Increase network buffer sizes
 net.core.rmem_max = 134217728
 net.core.wmem_max = 134217728
-```45:T541,## System Calls Introduction
+```44:T541,## System Calls Introduction
 
 ### What are system calls?
 
@@ -4467,7 +4466,7 @@ int fd = open("/etc/passwd", O_RDONLY);
 - Context switch from user to kernel mode
 - Parameter validation and copying
 - Execution of kernel code
-- Context switch back to user mode46:T4f1,## System Call Mechanism
+- Context switch back to user mode45:T4f1,## System Call Mechanism
 
 ### System call invocation process
 
@@ -4520,7 +4519,7 @@ strace -e open,read cat file.txt
 
 # Trace running process
 strace -p <PID>
-```47:T464,## Common System Calls
+```46:T464,## Common System Calls
 
 ### File operations
 
@@ -4591,7 +4590,7 @@ kill(pid, SIGTERM);
 
 // Install signal handler
 signal(SIGINT, handler_function);
-```48:T5ea,## Virtual System Calls and Performance
+```47:T5ea,## Virtual System Calls and Performance
 
 ### Virtual Dynamic Shared Object (vDSO)
 
@@ -4655,7 +4654,7 @@ iov[0].iov_len = size1;
 iov[1].iov_base = data2;
 iov[1].iov_len = size2;
 writev(fd, iov, 2);
-```49:T46d,## Memory Management Overview
+```48:T46d,## Memory Management Overview
 
 ### Linux memory management
 
@@ -4707,7 +4706,7 @@ cat /proc/meminfo
 # Per-process memory
 ps aux --sort=-rss
 top -o %MEM
-```4a:T557,## Virtual Memory and Address Translation
+```49:T557,## Virtual Memory and Address Translation
 
 ### Virtual memory concept
 
@@ -4754,7 +4753,7 @@ void *addr = mmap(NULL, size,
                   PROT_READ | PROT_WRITE,
                   MAP_PRIVATE | MAP_ANONYMOUS,
                   -1, 0);
-```4b:T4c0,## Paging and Page Faults
+```4a:T4c0,## Paging and Page Faults
 
 ### Paging mechanism
 
@@ -4802,7 +4801,7 @@ ps -o min_flt,maj_flt,cmd -p PID
 
 # Detailed memory events
 perf stat -e page-faults command
-```4c:T458,## Swap Space and Memory Pressure
+```4b:T458,## Swap Space and Memory Pressure
 
 ### What is swap space?
 
@@ -4853,7 +4852,7 @@ When RAM is low, kernel uses page reclaim:
 
 ### OOM Killer
 
-Out-Of-Memory killer terminates processes when memory is critically low based on oom_score.4d:T518,## Memory Caching and Buffers
+Out-Of-Memory killer terminates processes when memory is critically low based on oom_score.4c:T518,## Memory Caching and Buffers
 
 ### Linux caching philosophy
 
@@ -4904,7 +4903,7 @@ echo 3 | sudo tee /proc/sys/vm/drop_caches
 Cached data can be read orders of magnitude faster:
 - RAM access: ~100ns
 - SSD access: ~100μs (1000x slower)
-- HDD access: ~10ms (100,000x slower)4e:T460,## Process Scheduling Introduction
+- HDD access: ~10ms (100,000x slower)4d:T460,## Process Scheduling Introduction
 
 ### Process scheduler role
 
@@ -4950,7 +4949,7 @@ htop
 
 # Specific process state
 cat /proc/PID/status | grep State
-```4f:T4b6,## Completely Fair Scheduler (CFS)
+```4e:T4b6,## Completely Fair Scheduler (CFS)
 
 ### What is CFS?
 
@@ -4999,7 +4998,7 @@ sudo nice -n -10 high_priority_task
 
 Weight = 1024 / (1.25 ^ nice_value)
 - Nice -20: ~88 times more CPU than nice 0
-- Nice +19: ~1/88 CPU compared to nice 050:T4c6,## Real-Time Scheduling
+- Nice +19: ~1/88 CPU compared to nice 04f:T4c6,## Real-Time Scheduling
 
 ### Real-time scheduling policies
 
@@ -5049,7 +5048,7 @@ ps -eo pid,cls,pri,comm | grep -E 'FF|RR'
 - Real-time processes can starve system
 - Use carefully, can freeze system
 - Requires CAP_SYS_NICE capability
-- Test thoroughly before production use51:T47f,## CPU Affinity and NUMA
+- Test thoroughly before production use50:T47f,## CPU Affinity and NUMA
 
 ### CPU affinity
 
@@ -5103,7 +5102,7 @@ numactl --cpunodebind=0 --membind=0 program
 
 - Keep memory and CPU on same node
 - Use local memory allocation
-- Consider NUMA when designing multi-threaded apps52:T461,## Multiprocessing and Multithreading
+- Consider NUMA when designing multi-threaded apps51:T461,## Multiprocessing and Multithreading
 
 ### Processes vs threads
 
@@ -5173,7 +5172,7 @@ ps -o nlwp PID
 
 # Detailed thread info
 top -H -p PID
-```53:T475,## Device Drivers Overview
+```52:T475,## Device Drivers Overview
 
 ### What are device drivers?
 
@@ -5219,7 +5218,7 @@ brw-rw---- 1 root disk 8, 0 Feb 16 /dev/sda
 
 # Create device file (rarely needed)
 sudo mknod /dev/mydevice c 250 0
-```54:T4aa,## Hardware Interaction and I/O
+```53:T4aa,## Hardware Interaction and I/O
 
 ### Hardware communication methods
 
@@ -5274,7 +5273,7 @@ cat /sys/block/sda/queue/scheduler
 
 # Change scheduler
 echo mq-deadline | sudo tee /sys/block/sda/queue/scheduler
-```55:T4f2,## udev and Device Management
+```54:T4f2,## udev and Device Management
 
 ### What is udev?
 
@@ -5334,7 +5333,7 @@ lsusb -v
 
 # Hardware info
 sudo lshw
-```56:T55e,## /proc and /sys Filesystems
+```55:T55e,## /proc and /sys Filesystems
 
 ### Virtual filesystems
 
@@ -5390,7 +5389,7 @@ cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor
 ### Differences
 
 - **/proc**: Process-centric, legacy sysctl interface
-- **/sys**: Structured device/driver hierarchy57:T41c,## Boot Process - BIOS to Kernel
+- **/sys**: Structured device/driver hierarchy56:T41c,## Boot Process - BIOS to Kernel
 
 ### Linux boot sequence
 
@@ -5446,7 +5445,7 @@ sudo update-grub
 
 # Common boot parameters
 quiet splash acpi=off nomodeset
-```58:T515,## Boot Process - Kernel and initramfs
+```57:T515,## Boot Process - Kernel and initramfs
 
 ### Stage 3: Kernel initialization
 
@@ -5506,7 +5505,7 @@ cat /proc/cmdline
 
 # Example parameters
 # root=/dev/sda1 ro quiet splash
-```59:T58b,## systemd - System and Service Manager
+```58:T58b,## systemd - System and Service Manager
 
 ### What is systemd?
 
@@ -5553,7 +5552,7 @@ systemctl disable service_name
 # List units
 systemctl list-units
 systemctl list-unit-files
-```5a:T4f0,## System Initialization and Services
+```59:T4f0,## System Initialization and Services
 
 ### systemd boot targets
 
@@ -5630,4 +5629,4 @@ systemctl --failed
 
 # Dependency tree
 systemctl list-dependencies
-```1c:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"LearningResource\",\"@id\":\"https://learn.procoder.work/courses/linux-fundamentals/01-introduction/\",\"name\":\"Introduction to Linux\",\"description\":\"Comprehensive foundation of Linux, its history, distributions, and core concepts for beginners\",\"timeRequired\":\"PT180M\",\"inLanguage\":\"en\",\"isPartOf\":{\"@type\":\"Course\",\"@id\":\"https://learn.procoder.work/courses/linux-fundamentals/\",\"name\":\"Linux Fundamentals\"},\"provider\":{\"@id\":\"https://learn.procoder.work/#organization\"}}"}}],["$","$L26",null,{"courses":[{"slug":"nextjs-foundations","manifest":{"title":"Next.js App Router Foundations","description":"Build reliable, server-first web applications with the Next.js App Router.","order":1,"icon":"Layers","prerequisites":["JavaScript fundamentals","Basic React components"]},"lessons":[{"slug":"01-routing","title":"Routing and Route Boundaries","summary":"Understand how folders, layouts, pages, and dynamic segments become application routes.","duration":12,"order":1},{"slug":"02-server-and-client","title":"Server and Client Boundaries","summary":"Choose where rendering, interactivity, secrets, and effects belong.","duration":15,"order":2},{"slug":"03-caching","title":"Rendering and Caching","summary":"Align static generation, dynamic rendering, and caching with the product's update needs.","duration":14,"order":3}]},{"slug":"typescript-patterns","manifest":{"title":"Practical TypeScript Patterns","description":"Model application behavior with safe interfaces, discriminated unions, and dependency boundaries.","order":2,"icon":"Braces","prerequisites":["JavaScript fundamentals"]},"lessons":[{"slug":"01-domain-models","title":"Domain Models","summary":"Represent valid application states with TypeScript types instead of scattered booleans.","duration":11,"order":1},{"slug":"02-dependency-boundaries","title":"Dependency Boundaries","summary":"Depend on stable contracts so infrastructure can change without rewriting the learner experience.","duration":13,"order":2},{"slug":"03-error-handling","title":"Explicit Error Handling","summary":"Turn malformed or missing content into observable, typed outcomes.","duration":10,"order":3}]},{"slug":"computer-networks","manifest":{"title":"Computer Networks","description":"Comprehensive course covering networking fundamentals, protocols, security, and modern technologies","order":3,"icon":"Network","prerequisites":["Basic understanding of computers and operating systems","Familiarity with internet usage","Basic mathematics and logical thinking"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Computer Networks","summary":"Comprehensive foundation of computer networking fundamentals for college students","duration":180,"order":1},{"slug":"02-osi-model","title":"OSI Reference Model","summary":"Comprehensive deep dive into the 7-layer OSI model with detailed protocols, examples, and practical applications","duration":240,"order":2},{"slug":"03-tcp-ip","title":"TCP/IP Protocol Suite","summary":"In-depth study of TCP/IP stack, addressing, routing, transport protocols, and application layer protocols","duration":300,"order":3},{"slug":"04-network-devices","title":"Network Devices and Infrastructure","summary":"Comprehensive study of hubs, switches, routers, firewalls, load balancers, and modern network appliances","duration":240,"order":4},{"slug":"05-routing-protocols","title":"Routing Protocols","summary":"Detailed coverage of RIP, OSPF, BGP, static routing, dynamic routing, and routing algorithms","duration":270,"order":5},{"slug":"06-network-security","title":"Network Security","summary":"Extensive coverage of threats, vulnerabilities, encryption, firewalls, VPNs, IDS/IPS, and security best practices","duration":300,"order":6},{"slug":"07-troubleshooting","title":"Network Troubleshooting","summary":"Comprehensive guide to diagnostic tools, methodology, common issues, performance optimization, and maintenance","duration":240,"order":7},{"slug":"08-advanced-topics","title":"Advanced Networking Topics","summary":"In-depth coverage of SDN, cloud networking, virtualization, QoS, and emerging technologies","duration":300,"order":8}]},{"slug":"linux-fundamentals","manifest":{"title":"Linux Fundamentals","description":"Comprehensive course covering Linux operating system fundamentals, command-line, system administration, and shell scripting","order":4,"icon":"Terminal","prerequisites":["Basic computer literacy","Understanding of operating system concepts","Willingness to learn command-line interface"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Linux","summary":"Comprehensive foundation of Linux, its history, distributions, and core concepts for beginners","duration":180,"order":1},{"slug":"02-linux-architecture","title":"Linux System Architecture","summary":"Deep dive into Linux kernel, system components, boot process, and system structure","duration":240,"order":2},{"slug":"03-file-system","title":"Linux File System","summary":"In-depth study of file system hierarchy, file types, permissions, and file management","duration":300,"order":3},{"slug":"04-command-line","title":"Command Line Essentials","summary":"Comprehensive guide to bash shell, essential commands, text processing, and command-line utilities","duration":300,"order":4},{"slug":"05-user-management","title":"User and Group Management","summary":"Detailed coverage of user accounts, groups, permissions, sudo, and access control","duration":240,"order":5},{"slug":"06-package-management","title":"Package Management","summary":"Extensive coverage of package managers (apt, yum, dnf), repositories, and software installation","duration":240,"order":6},{"slug":"07-shell-scripting","title":"Shell Scripting","summary":"Comprehensive guide to bash scripting, automation, variables, loops, and functions","duration":270,"order":7},{"slug":"08-system-administration","title":"System Administration","summary":"In-depth coverage of processes, services, monitoring, logging, and system maintenance","duration":300,"order":8}]},{"slug":"cloud-computing","manifest":{"title":"Cloud Computing","description":"Comprehensive course covering cloud computing fundamentals, service models, architecture, security, and major cloud platforms","order":5,"icon":"Cloud","prerequisites":["Basic understanding of computer networks","Familiarity with operating systems","Basic programming knowledge helpful but not required","Understanding of web technologies"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Cloud Computing","summary":"Comprehensive foundation of cloud computing concepts, history, characteristics, and benefits","duration":180,"order":1},{"slug":"02-cloud-service-models","title":"Cloud Service Models","summary":"In-depth study of IaaS, PaaS, SaaS, and emerging service models with real-world examples","duration":240,"order":2},{"slug":"03-cloud-deployment-models","title":"Cloud Deployment Models","summary":"Detailed coverage of public, private, hybrid, and multi-cloud deployment strategies","duration":240,"order":3},{"slug":"04-virtualization","title":"Virtualization Technologies","summary":"Comprehensive study of hypervisors, containers, virtual machines, and virtualization platforms","duration":300,"order":4},{"slug":"05-cloud-storage","title":"Cloud Storage Solutions","summary":"Extensive coverage of object storage, block storage, file storage, databases, and data management","duration":270,"order":5},{"slug":"06-cloud-security","title":"Cloud Security and Compliance","summary":"In-depth coverage of security models, encryption, identity management, compliance, and best practices","duration":300,"order":6},{"slug":"07-cloud-providers","title":"Major Cloud Providers","summary":"Comprehensive overview of AWS, Azure, GCP, and their core services and architectures","duration":360,"order":7},{"slug":"08-advanced-topics","title":"Advanced Cloud Topics","summary":"Serverless computing, cloud-native applications, microservices, DevOps, and emerging trends","duration":300,"order":8}]}],"course":{"slug":"linux-fundamentals","manifest":{"title":"Linux Fundamentals","description":"Comprehensive course covering Linux operating system fundamentals, command-line, system administration, and shell scripting","order":4,"icon":"Terminal","prerequisites":["Basic computer literacy","Understanding of operating system concepts","Willingness to learn command-line interface"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Linux","summary":"Comprehensive foundation of Linux, its history, distributions, and core concepts for beginners","duration":180,"order":1},{"slug":"02-linux-architecture","title":"Linux System Architecture","summary":"Deep dive into Linux kernel, system components, boot process, and system structure","duration":240,"order":2},{"slug":"03-file-system","title":"Linux File System","summary":"In-depth study of file system hierarchy, file types, permissions, and file management","duration":300,"order":3},{"slug":"04-command-line","title":"Command Line Essentials","summary":"Comprehensive guide to bash shell, essential commands, text processing, and command-line utilities","duration":300,"order":4},{"slug":"05-user-management","title":"User and Group Management","summary":"Detailed coverage of user accounts, groups, permissions, sudo, and access control","duration":240,"order":5},{"slug":"06-package-management","title":"Package Management","summary":"Extensive coverage of package managers (apt, yum, dnf), repositories, and software installation","duration":240,"order":6},{"slug":"07-shell-scripting","title":"Shell Scripting","summary":"Comprehensive guide to bash scripting, automation, variables, loops, and functions","duration":270,"order":7},{"slug":"08-system-administration","title":"System Administration","summary":"In-depth coverage of processes, services, monitoring, logging, and system maintenance","duration":300,"order":8}]},"lesson":{"slug":"01-introduction","courseSlug":"linux-fundamentals","title":"Introduction to Linux","summary":"Comprehensive foundation of Linux, its history, distributions, and core concepts for beginners","duration":180,"order":1,"markdown":"$27","slides":[{"id":"1-introduction-to-linux","title":"Introduction to Linux","markdown":"# Introduction to Linux","type":"concept"},{"id":"2-what-is-linux","title":"What is Linux?","markdown":"$28","type":"concept"},{"id":"3-history-of-linux","title":"History of Linux","markdown":"## History of Linux\n\n### The Beginning (1991)\n\nLinus Torvalds, a Finnish computer science student, created Linux as a hobby project to develop a free Unix-like kernel for his personal computer.\n\n### Key Milestones\n\n- **1991**: Linux 0.01 released (10,000 lines of code)\n- **1992**: Linux adopted GPL license\n- **1994**: Linux 1.0 released\n- **1996**: Tux the penguin becomes official mascot\n- **2000s**: Enterprise adoption grows rapidly\n- **Today**: Powers billions of devices worldwide\n\n### The GNU Connection\n\nLinux kernel combined with GNU Project tools created a complete free operating system:\n- **GNU**: Utilities, compilers, libraries\n- **Linux**: Kernel\n- **Result**: GNU/Linux operating system\n\n### Modern Impact\n\n- **Servers**: 90%+ of internet servers\n- **Mobile**: Android is Linux-based\n- **Cloud**: AWS, Azure, Google Cloud\n- **Embedded**: IoT devices, routers, smart TVs","type":"concept"},{"id":"4-linux-distributions","title":"Linux Distributions","markdown":"## Linux Distributions\n\n### What is a Distribution?\n\nA Linux distribution (distro) is a complete operating system built on the Linux kernel, bundled with software packages, package manager, and installation system.\n\n### Major Distribution Families\n\n### Debian-based\n- **Ubuntu**: User-friendly, popular for desktops and servers\n- **Debian**: Stable, community-driven\n- **Linux Mint**: Desktop-focused, beginner-friendly\n- **Kali Linux**: Security testing and penetration testing\n\n### Red Hat-based\n- **RHEL**: Enterprise-grade commercial distribution\n- **Fedora**: Cutting-edge, community version\n- **CentOS**: Free enterprise alternative (now CentOS Stream)\n- **Rocky Linux**: Community-driven RHEL clone\n\n### Independent\n- **Arch Linux**: Minimalist, rolling release\n- **openSUSE**: Professional and community versions\n- **Slackware**: Oldest surviving distribution\n\n### Choosing a Distribution\n\nConsider: purpose, support, package management, community, stability vs. latest features","type":"concept"},{"id":"5-open-source-philosophy","title":"Open Source Philosophy","markdown":"## Open Source Philosophy\n\n### Core Principles\n\nOpen source software grants users the freedom to:\n- **Use**: Run the program for any purpose\n- **Study**: Access and examine source code\n- **Modify**: Change the software to suit needs\n- **Share**: Distribute copies and modifications\n\n### Licensing\n\n### GPL (GNU General Public License)\n- Most common for Linux software\n- Requires derivative works to be open source\n- \"Copyleft\" licensing model\n\n### Other Common Licenses\n- **MIT**: Permissive, minimal restrictions\n- **Apache**: Permissive with patent protection\n- **BSD**: Simple, permissive license\n\n### Community Benefits\n\n- **Collaboration**: Global developers contribute\n- **Transparency**: Code is auditable for security\n- **Innovation**: Rapid development and improvement\n- **No Vendor Lock-in**: Freedom to choose and switch\n\n### Business Models\n\nOrganizations profit through: support services, training, certification, enterprise features, cloud hosting","type":"concept"},{"id":"6-linux-vs-other-operating-systems","title":"Linux vs Other Operating Systems","markdown":"## Linux vs Other Operating Systems\n\n### Linux vs Windows\n\n| Feature | Linux | Windows |\n|---------|-------|---------|\n| **Cost** | Free | Paid licensing |\n| **Source Code** | Open source | Proprietary |\n| **Security** | Generally more secure | More malware targets |\n| **Customization** | Highly customizable | Limited customization |\n| **Software** | Package managers | .exe installers |\n| **Gaming** | Improving (Proton/Steam) | Native gaming support |\n\n### Linux vs macOS\n\n| Feature | Linux | macOS |\n|---------|-------|-------|\n| **Hardware** | Runs on any hardware | Apple hardware only |\n| **Cost** | Free | Bundled with hardware |\n| **Customization** | Unlimited | Limited |\n| **Terminal** | Native strength | Unix-based, similar |\n\n### Use Cases\n\n- **Linux**: Servers, development, embedded systems, privacy-focused\n- **Windows**: Gaming, enterprise software, Office suite\n- **macOS**: Creative work, Apple ecosystem integration","type":"comparison"},{"id":"7-desktop-environments","title":"Desktop Environments","markdown":"## Desktop Environments\n\n### What is a Desktop Environment?\n\nA desktop environment (DE) is a graphical user interface that provides a complete user experience with windows, icons, panels, and applications.\n\n### Popular Desktop Environments\n\n### GNOME\n- Modern, clean design\n- Used by Ubuntu, Fedora\n- Resource-intensive\n- Extension support\n\n### KDE Plasma\n- Highly customizable\n- Feature-rich\n- Windows-like feel\n- Used by Kubuntu, openSUSE\n\n### XFCE\n- Lightweight\n- Traditional desktop\n- Good for older hardware\n- Used by Xubuntu\n\n### Other Options\n- **Cinnamon**: Linux Mint default, traditional layout\n- **MATE**: GNOME 2 fork, lightweight\n- **LXQt**: Ultra-lightweight Qt-based\n- **i3/Sway**: Tiling window managers for power users\n\n### Choosing a DE\n\nConsider: system resources, workflow preferences, aesthetics, customization needs","type":"concept"},{"id":"8-installation-methods","title":"Installation Methods","markdown":"$29","type":"concept"},{"id":"9-system-requirements","title":"System Requirements","markdown":"## System Requirements\n\n### Minimum Requirements\n\n### Ultra-Lightweight Distributions\n- **CPU**: 1 GHz single-core\n- **RAM**: 512 MB\n- **Storage**: 5 GB\n- **Examples**: Puppy Linux, Tiny Core Linux\n\n### Lightweight Distributions\n- **CPU**: 1 GHz dual-core\n- **RAM**: 1-2 GB\n- **Storage**: 10 GB\n- **Examples**: Lubuntu, Xubuntu, Linux Mint XFCE\n\n### Standard Desktop Distributions\n- **CPU**: 2 GHz dual-core or better\n- **RAM**: 4 GB (8 GB recommended)\n- **Storage**: 20-25 GB\n- **Examples**: Ubuntu, Fedora, openSUSE\n\n### Recommended Specifications\n\nFor comfortable modern usage:\n- **CPU**: Intel i5/AMD Ryzen 5 or better\n- **RAM**: 8-16 GB\n- **Storage**: 50+ GB SSD\n- **Graphics**: Integrated or dedicated GPU\n\n### Hardware Compatibility\n\nLinux supports vast hardware, but check:\n- WiFi chipsets (some require proprietary drivers)\n- Graphics cards (NVIDIA may need additional drivers)\n- Fingerprint readers and special laptop features","type":"concept"},{"id":"10-getting-help-and-documentation","title":"Getting Help and Documentation","markdown":"## Getting Help and Documentation\n\n### Built-in Documentation\n\n### Man Pages (Manual Pages)\n```bash\nman command_name\nman ls\nman mkdir\n```\n\n### Info Pages\n```bash\ninfo command_name\n```\n\n### Help Option\n```bash\ncommand_name --help\nls --help\n```\n\n### Documentation Directories\n```bash\n/usr/share/doc/\n/usr/share/man/\n```\n\n### Online Resources\n\n### Official Documentation\n- Distribution-specific docs (Ubuntu, Fedora, Arch Wiki)\n- Project websites and wikis\n\n### Community Forums\n- StackOverflow\n- Unix & Linux Stack Exchange\n- Distribution forums (Ubuntu Forums, Fedora Discussion)\n\n### Learning Platforms\n- Linux Journey\n- The Linux Documentation Project\n- DigitalOcean Tutorials\n\n### Getting Community Help\n\n- Be specific about your problem\n- Include error messages\n- Mention your distribution and version\n- Show what you've tried\n- Be patient and respectful","type":"code-walkthrough"},{"id":"11-the-linux-philosophy","title":"The Linux Philosophy","markdown":"$2a","type":"code-walkthrough"},{"id":"12-command-line-interface-basics","title":"Command Line Interface Basics","markdown":"$2b","type":"code-walkthrough"},{"id":"13-linux-directory-structure","title":"Linux Directory Structure","markdown":"$2c","type":"concept"},{"id":"14-root-vs-regular-users","title":"Root vs Regular Users","markdown":"$2d","type":"code-walkthrough"},{"id":"15-file-permissions-introduction","title":"File Permissions Introduction","markdown":"$2e","type":"code-walkthrough"},{"id":"16-package-management-concept","title":"Package Management Concept","markdown":"$2f","type":"concept"},{"id":"17-process-management-basics","title":"Process Management Basics","markdown":"$30","type":"code-walkthrough"},{"id":"18-text-editors-overview","title":"Text Editors Overview","markdown":"$31","type":"code-walkthrough"},{"id":"19-linux-in-the-real-world","title":"Linux in the Real World","markdown":"$32","type":"concept"},{"id":"20-linux-security-model","title":"Linux Security Model","markdown":"$33","type":"concept"},{"id":"21-the-linux-kernel","title":"The Linux Kernel","markdown":"$34","type":"concept"},{"id":"22-system-boot-process","title":"System Boot Process","markdown":"## System Boot Process\n\n### Boot Sequence Overview\n\nUnderstanding how Linux starts helps troubleshoot boot issues.\n\n### Boot Stages\n\n### 1. BIOS/UEFI\n- Power-on self-test (POST)\n- Initialize hardware\n- Load boot loader from disk\n\n### 2. Boot Loader (GRUB)\n- GRUB (Grand Unified Bootloader) is most common\n- Displays boot menu\n- Loads Linux kernel into memory\n- Passes kernel parameters\n\n### 3. Kernel Initialization\n- Decompresses itself\n- Initializes hardware\n- Mounts initial RAM filesystem (initramfs)\n- Starts init system\n\n### 4. Init System (systemd)\n- First process (PID 1)\n- Starts system services\n- Mounts filesystems\n- Configures network\n- Reaches target state (multi-user, graphical)\n\n### 5. Login\n- Display manager (graphical) or getty (text)\n- User authentication\n- Start user session\n\n### Boot Targets/Runlevels\n\n- **multi-user.target**: Text mode, full system\n- **graphical.target**: GUI desktop\n- **rescue.target**: Single-user maintenance mode\n- **emergency.target**: Minimal emergency shell","type":"concept"},{"id":"23-system-services-and-daemons","title":"System Services and Daemons","markdown":"$35","type":"code-walkthrough"},{"id":"24-logging-and-troubleshooting","title":"Logging and Troubleshooting","markdown":"$36","type":"code-walkthrough"},{"id":"25-networking-basics","title":"Networking Basics","markdown":"## Networking Basics\n\n### Network Configuration\n\nLinux provides various tools for network management.\n\n### Viewing Network Information\n\n### IP Address\n```bash\n# Modern command\nip addr show\nip a\n\n# Older command (still common)\nifconfig\n```\n\n### Network Interfaces\n- **lo**: Loopback (127.0.0.1)\n- **eth0/ens33**: Ethernet\n- **wlan0/wlp3s0**: WiFi\n\n### Routing Table\n```bash\nip route show\nroute -n\n```\n\n### DNS Configuration\n```bash\n# View DNS servers\ncat /etc/resolv.conf\n\n# Test DNS resolution\nnslookup example.com\ndig example.com\n```\n\n### Network Testing\n\n### Connectivity\n```bash\n# Test reachability\nping google.com\nping -c 4 8.8.8.8\n\n# Trace route\ntraceroute google.com\nmtr google.com  # Better traceroute\n```\n\n### Port Testing\n```bash\n# Check open ports\nnetstat -tulpn\nss -tulpn\n\n# Test specific port\ntelnet example.com 80\nnc -zv example.com 80\n```\n\n### Network Managers\n\n- **NetworkManager**: Desktop and laptop default\n- **systemd-networkd**: Server and minimal systems\n- **netplan**: Ubuntu configuration abstraction","type":"code-walkthrough"},{"id":"26-remote-access-with-ssh","title":"Remote Access with SSH","markdown":"$37","type":"code-walkthrough"},{"id":"27-essential-linux-commands","title":"Essential Linux Commands","markdown":"$38","type":"code-walkthrough"},{"id":"28-working-with-archives","title":"Working with Archives","markdown":"$39","type":"code-walkthrough"},{"id":"29-environment-variables","title":"Environment Variables","markdown":"$3a","type":"code-walkthrough"},{"id":"30-getting-system-information","title":"Getting System Information","markdown":"$3b","type":"code-walkthrough"},{"id":"31-next-steps-in-your-linux-journey","title":"Next Steps in Your Linux Journey","markdown":"$3c","type":"concept"}]},"previousLesson":"$undefined","nextLesson":{"slug":"02-linux-architecture","courseSlug":"linux-fundamentals","title":"Linux System Architecture","summary":"Deep dive into Linux kernel, system components, boot process, and system structure","duration":240,"order":2,"markdown":"$3d","slides":[{"id":"1-linux-system-architecture","title":"Linux System Architecture","markdown":"# Linux System Architecture","type":"concept"},{"id":"2-introduction-to-linux-architecture","title":"Introduction to Linux Architecture","markdown":"$3e","type":"concept"},{"id":"3-the-linux-kernel-overview","title":"The Linux Kernel Overview","markdown":"$3f","type":"code-walkthrough"},{"id":"4-kernel-space-vs-user-space","title":"Kernel Space vs User Space","markdown":"$40","type":"code-walkthrough"},{"id":"5-kernel-components-overview","title":"Kernel Components Overview","markdown":"## Kernel Components Overview\n\n### Major kernel subsystems\n\nThe Linux kernel consists of several interconnected subsystems, each responsible for specific functionality.\n\n### Process scheduler\n\n- Decides which process runs when\n- Implements various scheduling algorithms (CFS, real-time)\n- Manages CPU time allocation\n- Handles process priorities and nice values\n\n### Memory manager\n\n- Virtual memory management\n- Page allocation and deallocation\n- Swap space management\n- Memory mapping and protection\n\n### Virtual File System (VFS)\n\n- Abstraction layer for different file systems\n- Provides common interface for file operations\n- Supports ext4, XFS, Btrfs, FAT, NTFS, and more\n- Manages inodes, dentries, and file descriptors\n\n### Network subsystem\n\n- Protocol stack implementation (TCP/IP)\n- Socket interface\n- Network device drivers\n- Packet filtering and routing\n\n### Inter-Process Communication (IPC)\n\n- Signals, pipes, message queues\n- Shared memory\n- Semaphores\n- Unix domain sockets","type":"concept"},{"id":"6-loadable-kernel-modules-lkm","title":"Loadable Kernel Modules (LKM)","markdown":"$41","type":"architecture"},{"id":"7-kernel-source-code-structure","title":"Kernel Source Code Structure","markdown":"$42","type":"code-walkthrough"},{"id":"8-kernel-configuration-and-compilation","title":"Kernel Configuration and Compilation","markdown":"$43","type":"architecture"},{"id":"9-kernel-parameters-and-tuning","title":"Kernel Parameters and Tuning","markdown":"$44","type":"code-walkthrough"},{"id":"10-system-calls-introduction","title":"System Calls Introduction","markdown":"$45","type":"code-walkthrough"},{"id":"11-system-call-mechanism","title":"System Call Mechanism","markdown":"$46","type":"code-walkthrough"},{"id":"12-common-system-calls","title":"Common System Calls","markdown":"$47","type":"code-walkthrough"},{"id":"13-virtual-system-calls-and-performance","title":"Virtual System Calls and Performance","markdown":"$48","type":"code-walkthrough"},{"id":"14-memory-management-overview","title":"Memory Management Overview","markdown":"$49","type":"code-walkthrough"},{"id":"15-virtual-memory-and-address-translation","title":"Virtual Memory and Address Translation","markdown":"$4a","type":"code-walkthrough"},{"id":"16-paging-and-page-faults","title":"Paging and Page Faults","markdown":"$4b","type":"code-walkthrough"},{"id":"17-swap-space-and-memory-pressure","title":"Swap Space and Memory Pressure","markdown":"$4c","type":"code-walkthrough"},{"id":"18-memory-caching-and-buffers","title":"Memory Caching and Buffers","markdown":"$4d","type":"code-walkthrough"},{"id":"19-process-scheduling-introduction","title":"Process Scheduling Introduction","markdown":"$4e","type":"code-walkthrough"},{"id":"20-completely-fair-scheduler-cfs","title":"Completely Fair Scheduler (CFS)","markdown":"$4f","type":"code-walkthrough"},{"id":"21-real-time-scheduling","title":"Real-Time Scheduling","markdown":"$50","type":"code-walkthrough"},{"id":"22-cpu-affinity-and-numa","title":"CPU Affinity and NUMA","markdown":"$51","type":"code-walkthrough"},{"id":"23-multiprocessing-and-multithreading","title":"Multiprocessing and Multithreading","markdown":"$52","type":"code-walkthrough"},{"id":"24-device-drivers-overview","title":"Device Drivers Overview","markdown":"$53","type":"code-walkthrough"},{"id":"25-hardware-interaction-and-io","title":"Hardware Interaction and I/O","markdown":"$54","type":"code-walkthrough"},{"id":"26-udev-and-device-management","title":"udev and Device Management","markdown":"$55","type":"code-walkthrough"},{"id":"27-proc-and-sys-filesystems","title":"/proc and /sys Filesystems","markdown":"$56","type":"code-walkthrough"},{"id":"28-boot-process-bios-to-kernel","title":"Boot Process - BIOS to Kernel","markdown":"$57","type":"code-walkthrough"},{"id":"29-boot-process-kernel-and-initramfs","title":"Boot Process - Kernel and initramfs","markdown":"$58","type":"code-walkthrough"},{"id":"30-systemd-system-and-service-manager","title":"systemd - System and Service Manager","markdown":"$59","type":"architecture"},{"id":"31-system-initialization-and-services","title":"System Initialization and Services","markdown":"$5a","type":"architecture"}]}}]]
+```1d:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"LearningResource\",\"@id\":\"https://procoder.work/courses/linux-fundamentals/01-introduction/\",\"name\":\"Introduction to Linux\",\"description\":\"Comprehensive foundation of Linux, its history, distributions, and core concepts for beginners\",\"timeRequired\":\"PT180M\",\"inLanguage\":\"en\",\"isPartOf\":{\"@type\":\"Course\",\"@id\":\"https://procoder.work/courses/linux-fundamentals/\",\"name\":\"Linux Fundamentals\"},\"provider\":{\"@id\":\"https://procoder.work/#organization\"}}"}}],["$","$L25",null,{"courses":[{"slug":"nextjs-foundations","manifest":{"title":"Next.js App Router Foundations","description":"Build reliable, server-first web applications with the Next.js App Router.","order":1,"icon":"Layers","prerequisites":["JavaScript fundamentals","Basic React components"]},"lessons":[{"slug":"01-routing","title":"Routing and Route Boundaries","summary":"Understand how folders, layouts, pages, and dynamic segments become application routes.","duration":12,"order":1},{"slug":"02-server-and-client","title":"Server and Client Boundaries","summary":"Choose where rendering, interactivity, secrets, and effects belong.","duration":15,"order":2},{"slug":"03-caching","title":"Rendering and Caching","summary":"Align static generation, dynamic rendering, and caching with the product's update needs.","duration":14,"order":3}]},{"slug":"typescript-patterns","manifest":{"title":"Practical TypeScript Patterns","description":"Model application behavior with safe interfaces, discriminated unions, and dependency boundaries.","order":2,"icon":"Braces","prerequisites":["JavaScript fundamentals"]},"lessons":[{"slug":"01-domain-models","title":"Domain Models","summary":"Represent valid application states with TypeScript types instead of scattered booleans.","duration":11,"order":1},{"slug":"02-dependency-boundaries","title":"Dependency Boundaries","summary":"Depend on stable contracts so infrastructure can change without rewriting the learner experience.","duration":13,"order":2},{"slug":"03-error-handling","title":"Explicit Error Handling","summary":"Turn malformed or missing content into observable, typed outcomes.","duration":10,"order":3}]},{"slug":"computer-networks","manifest":{"title":"Computer Networks","description":"Comprehensive course covering networking fundamentals, protocols, security, and modern technologies","order":3,"icon":"Network","prerequisites":["Basic understanding of computers and operating systems","Familiarity with internet usage","Basic mathematics and logical thinking"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Computer Networks","summary":"Comprehensive foundation of computer networking fundamentals for college students","duration":180,"order":1},{"slug":"02-osi-model","title":"OSI Reference Model","summary":"Comprehensive deep dive into the 7-layer OSI model with detailed protocols, examples, and practical applications","duration":240,"order":2},{"slug":"03-tcp-ip","title":"TCP/IP Protocol Suite","summary":"In-depth study of TCP/IP stack, addressing, routing, transport protocols, and application layer protocols","duration":300,"order":3},{"slug":"04-network-devices","title":"Network Devices and Infrastructure","summary":"Comprehensive study of hubs, switches, routers, firewalls, load balancers, and modern network appliances","duration":240,"order":4},{"slug":"05-routing-protocols","title":"Routing Protocols","summary":"Detailed coverage of RIP, OSPF, BGP, static routing, dynamic routing, and routing algorithms","duration":270,"order":5},{"slug":"06-network-security","title":"Network Security","summary":"Extensive coverage of threats, vulnerabilities, encryption, firewalls, VPNs, IDS/IPS, and security best practices","duration":300,"order":6},{"slug":"07-troubleshooting","title":"Network Troubleshooting","summary":"Comprehensive guide to diagnostic tools, methodology, common issues, performance optimization, and maintenance","duration":240,"order":7},{"slug":"08-advanced-topics","title":"Advanced Networking Topics","summary":"In-depth coverage of SDN, cloud networking, virtualization, QoS, and emerging technologies","duration":300,"order":8}]},{"slug":"linux-fundamentals","manifest":{"title":"Linux Fundamentals","description":"Comprehensive course covering Linux operating system fundamentals, command-line, system administration, and shell scripting","order":4,"icon":"Terminal","prerequisites":["Basic computer literacy","Understanding of operating system concepts","Willingness to learn command-line interface"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Linux","summary":"Comprehensive foundation of Linux, its history, distributions, and core concepts for beginners","duration":180,"order":1},{"slug":"02-linux-architecture","title":"Linux System Architecture","summary":"Deep dive into Linux kernel, system components, boot process, and system structure","duration":240,"order":2},{"slug":"03-file-system","title":"Linux File System","summary":"In-depth study of file system hierarchy, file types, permissions, and file management","duration":300,"order":3},{"slug":"04-command-line","title":"Command Line Essentials","summary":"Comprehensive guide to bash shell, essential commands, text processing, and command-line utilities","duration":300,"order":4},{"slug":"05-user-management","title":"User and Group Management","summary":"Detailed coverage of user accounts, groups, permissions, sudo, and access control","duration":240,"order":5},{"slug":"06-package-management","title":"Package Management","summary":"Extensive coverage of package managers (apt, yum, dnf), repositories, and software installation","duration":240,"order":6},{"slug":"07-shell-scripting","title":"Shell Scripting","summary":"Comprehensive guide to bash scripting, automation, variables, loops, and functions","duration":270,"order":7},{"slug":"08-system-administration","title":"System Administration","summary":"In-depth coverage of processes, services, monitoring, logging, and system maintenance","duration":300,"order":8}]},{"slug":"cloud-computing","manifest":{"title":"Cloud Computing","description":"Comprehensive course covering cloud computing fundamentals, service models, architecture, security, and major cloud platforms","order":5,"icon":"Cloud","prerequisites":["Basic understanding of computer networks","Familiarity with operating systems","Basic programming knowledge helpful but not required","Understanding of web technologies"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Cloud Computing","summary":"Comprehensive foundation of cloud computing concepts, history, characteristics, and benefits","duration":180,"order":1},{"slug":"02-cloud-service-models","title":"Cloud Service Models","summary":"In-depth study of IaaS, PaaS, SaaS, and emerging service models with real-world examples","duration":240,"order":2},{"slug":"03-cloud-deployment-models","title":"Cloud Deployment Models","summary":"Detailed coverage of public, private, hybrid, and multi-cloud deployment strategies","duration":240,"order":3},{"slug":"04-virtualization","title":"Virtualization Technologies","summary":"Comprehensive study of hypervisors, containers, virtual machines, and virtualization platforms","duration":300,"order":4},{"slug":"05-cloud-storage","title":"Cloud Storage Solutions","summary":"Extensive coverage of object storage, block storage, file storage, databases, and data management","duration":270,"order":5},{"slug":"06-cloud-security","title":"Cloud Security and Compliance","summary":"In-depth coverage of security models, encryption, identity management, compliance, and best practices","duration":300,"order":6},{"slug":"07-cloud-providers","title":"Major Cloud Providers","summary":"Comprehensive overview of AWS, Azure, GCP, and their core services and architectures","duration":360,"order":7},{"slug":"08-advanced-topics","title":"Advanced Cloud Topics","summary":"Serverless computing, cloud-native applications, microservices, DevOps, and emerging trends","duration":300,"order":8}]}],"course":{"slug":"linux-fundamentals","manifest":{"title":"Linux Fundamentals","description":"Comprehensive course covering Linux operating system fundamentals, command-line, system administration, and shell scripting","order":4,"icon":"Terminal","prerequisites":["Basic computer literacy","Understanding of operating system concepts","Willingness to learn command-line interface"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Linux","summary":"Comprehensive foundation of Linux, its history, distributions, and core concepts for beginners","duration":180,"order":1},{"slug":"02-linux-architecture","title":"Linux System Architecture","summary":"Deep dive into Linux kernel, system components, boot process, and system structure","duration":240,"order":2},{"slug":"03-file-system","title":"Linux File System","summary":"In-depth study of file system hierarchy, file types, permissions, and file management","duration":300,"order":3},{"slug":"04-command-line","title":"Command Line Essentials","summary":"Comprehensive guide to bash shell, essential commands, text processing, and command-line utilities","duration":300,"order":4},{"slug":"05-user-management","title":"User and Group Management","summary":"Detailed coverage of user accounts, groups, permissions, sudo, and access control","duration":240,"order":5},{"slug":"06-package-management","title":"Package Management","summary":"Extensive coverage of package managers (apt, yum, dnf), repositories, and software installation","duration":240,"order":6},{"slug":"07-shell-scripting","title":"Shell Scripting","summary":"Comprehensive guide to bash scripting, automation, variables, loops, and functions","duration":270,"order":7},{"slug":"08-system-administration","title":"System Administration","summary":"In-depth coverage of processes, services, monitoring, logging, and system maintenance","duration":300,"order":8}]},"lesson":{"slug":"01-introduction","courseSlug":"linux-fundamentals","title":"Introduction to Linux","summary":"Comprehensive foundation of Linux, its history, distributions, and core concepts for beginners","duration":180,"order":1,"markdown":"$26","slides":[{"id":"1-introduction-to-linux","title":"Introduction to Linux","markdown":"# Introduction to Linux","type":"concept"},{"id":"2-what-is-linux","title":"What is Linux?","markdown":"$27","type":"concept"},{"id":"3-history-of-linux","title":"History of Linux","markdown":"## History of Linux\n\n### The Beginning (1991)\n\nLinus Torvalds, a Finnish computer science student, created Linux as a hobby project to develop a free Unix-like kernel for his personal computer.\n\n### Key Milestones\n\n- **1991**: Linux 0.01 released (10,000 lines of code)\n- **1992**: Linux adopted GPL license\n- **1994**: Linux 1.0 released\n- **1996**: Tux the penguin becomes official mascot\n- **2000s**: Enterprise adoption grows rapidly\n- **Today**: Powers billions of devices worldwide\n\n### The GNU Connection\n\nLinux kernel combined with GNU Project tools created a complete free operating system:\n- **GNU**: Utilities, compilers, libraries\n- **Linux**: Kernel\n- **Result**: GNU/Linux operating system\n\n### Modern Impact\n\n- **Servers**: 90%+ of internet servers\n- **Mobile**: Android is Linux-based\n- **Cloud**: AWS, Azure, Google Cloud\n- **Embedded**: IoT devices, routers, smart TVs","type":"concept"},{"id":"4-linux-distributions","title":"Linux Distributions","markdown":"## Linux Distributions\n\n### What is a Distribution?\n\nA Linux distribution (distro) is a complete operating system built on the Linux kernel, bundled with software packages, package manager, and installation system.\n\n### Major Distribution Families\n\n### Debian-based\n- **Ubuntu**: User-friendly, popular for desktops and servers\n- **Debian**: Stable, community-driven\n- **Linux Mint**: Desktop-focused, beginner-friendly\n- **Kali Linux**: Security testing and penetration testing\n\n### Red Hat-based\n- **RHEL**: Enterprise-grade commercial distribution\n- **Fedora**: Cutting-edge, community version\n- **CentOS**: Free enterprise alternative (now CentOS Stream)\n- **Rocky Linux**: Community-driven RHEL clone\n\n### Independent\n- **Arch Linux**: Minimalist, rolling release\n- **openSUSE**: Professional and community versions\n- **Slackware**: Oldest surviving distribution\n\n### Choosing a Distribution\n\nConsider: purpose, support, package management, community, stability vs. latest features","type":"concept"},{"id":"5-open-source-philosophy","title":"Open Source Philosophy","markdown":"## Open Source Philosophy\n\n### Core Principles\n\nOpen source software grants users the freedom to:\n- **Use**: Run the program for any purpose\n- **Study**: Access and examine source code\n- **Modify**: Change the software to suit needs\n- **Share**: Distribute copies and modifications\n\n### Licensing\n\n### GPL (GNU General Public License)\n- Most common for Linux software\n- Requires derivative works to be open source\n- \"Copyleft\" licensing model\n\n### Other Common Licenses\n- **MIT**: Permissive, minimal restrictions\n- **Apache**: Permissive with patent protection\n- **BSD**: Simple, permissive license\n\n### Community Benefits\n\n- **Collaboration**: Global developers contribute\n- **Transparency**: Code is auditable for security\n- **Innovation**: Rapid development and improvement\n- **No Vendor Lock-in**: Freedom to choose and switch\n\n### Business Models\n\nOrganizations profit through: support services, training, certification, enterprise features, cloud hosting","type":"concept"},{"id":"6-linux-vs-other-operating-systems","title":"Linux vs Other Operating Systems","markdown":"## Linux vs Other Operating Systems\n\n### Linux vs Windows\n\n| Feature | Linux | Windows |\n|---------|-------|---------|\n| **Cost** | Free | Paid licensing |\n| **Source Code** | Open source | Proprietary |\n| **Security** | Generally more secure | More malware targets |\n| **Customization** | Highly customizable | Limited customization |\n| **Software** | Package managers | .exe installers |\n| **Gaming** | Improving (Proton/Steam) | Native gaming support |\n\n### Linux vs macOS\n\n| Feature | Linux | macOS |\n|---------|-------|-------|\n| **Hardware** | Runs on any hardware | Apple hardware only |\n| **Cost** | Free | Bundled with hardware |\n| **Customization** | Unlimited | Limited |\n| **Terminal** | Native strength | Unix-based, similar |\n\n### Use Cases\n\n- **Linux**: Servers, development, embedded systems, privacy-focused\n- **Windows**: Gaming, enterprise software, Office suite\n- **macOS**: Creative work, Apple ecosystem integration","type":"comparison"},{"id":"7-desktop-environments","title":"Desktop Environments","markdown":"## Desktop Environments\n\n### What is a Desktop Environment?\n\nA desktop environment (DE) is a graphical user interface that provides a complete user experience with windows, icons, panels, and applications.\n\n### Popular Desktop Environments\n\n### GNOME\n- Modern, clean design\n- Used by Ubuntu, Fedora\n- Resource-intensive\n- Extension support\n\n### KDE Plasma\n- Highly customizable\n- Feature-rich\n- Windows-like feel\n- Used by Kubuntu, openSUSE\n\n### XFCE\n- Lightweight\n- Traditional desktop\n- Good for older hardware\n- Used by Xubuntu\n\n### Other Options\n- **Cinnamon**: Linux Mint default, traditional layout\n- **MATE**: GNOME 2 fork, lightweight\n- **LXQt**: Ultra-lightweight Qt-based\n- **i3/Sway**: Tiling window managers for power users\n\n### Choosing a DE\n\nConsider: system resources, workflow preferences, aesthetics, customization needs","type":"concept"},{"id":"8-installation-methods","title":"Installation Methods","markdown":"$28","type":"concept"},{"id":"9-system-requirements","title":"System Requirements","markdown":"## System Requirements\n\n### Minimum Requirements\n\n### Ultra-Lightweight Distributions\n- **CPU**: 1 GHz single-core\n- **RAM**: 512 MB\n- **Storage**: 5 GB\n- **Examples**: Puppy Linux, Tiny Core Linux\n\n### Lightweight Distributions\n- **CPU**: 1 GHz dual-core\n- **RAM**: 1-2 GB\n- **Storage**: 10 GB\n- **Examples**: Lubuntu, Xubuntu, Linux Mint XFCE\n\n### Standard Desktop Distributions\n- **CPU**: 2 GHz dual-core or better\n- **RAM**: 4 GB (8 GB recommended)\n- **Storage**: 20-25 GB\n- **Examples**: Ubuntu, Fedora, openSUSE\n\n### Recommended Specifications\n\nFor comfortable modern usage:\n- **CPU**: Intel i5/AMD Ryzen 5 or better\n- **RAM**: 8-16 GB\n- **Storage**: 50+ GB SSD\n- **Graphics**: Integrated or dedicated GPU\n\n### Hardware Compatibility\n\nLinux supports vast hardware, but check:\n- WiFi chipsets (some require proprietary drivers)\n- Graphics cards (NVIDIA may need additional drivers)\n- Fingerprint readers and special laptop features","type":"concept"},{"id":"10-getting-help-and-documentation","title":"Getting Help and Documentation","markdown":"## Getting Help and Documentation\n\n### Built-in Documentation\n\n### Man Pages (Manual Pages)\n```bash\nman command_name\nman ls\nman mkdir\n```\n\n### Info Pages\n```bash\ninfo command_name\n```\n\n### Help Option\n```bash\ncommand_name --help\nls --help\n```\n\n### Documentation Directories\n```bash\n/usr/share/doc/\n/usr/share/man/\n```\n\n### Online Resources\n\n### Official Documentation\n- Distribution-specific docs (Ubuntu, Fedora, Arch Wiki)\n- Project websites and wikis\n\n### Community Forums\n- StackOverflow\n- Unix & Linux Stack Exchange\n- Distribution forums (Ubuntu Forums, Fedora Discussion)\n\n### Learning Platforms\n- Linux Journey\n- The Linux Documentation Project\n- DigitalOcean Tutorials\n\n### Getting Community Help\n\n- Be specific about your problem\n- Include error messages\n- Mention your distribution and version\n- Show what you've tried\n- Be patient and respectful","type":"code-walkthrough"},{"id":"11-the-linux-philosophy","title":"The Linux Philosophy","markdown":"$29","type":"code-walkthrough"},{"id":"12-command-line-interface-basics","title":"Command Line Interface Basics","markdown":"$2a","type":"code-walkthrough"},{"id":"13-linux-directory-structure","title":"Linux Directory Structure","markdown":"$2b","type":"concept"},{"id":"14-root-vs-regular-users","title":"Root vs Regular Users","markdown":"$2c","type":"code-walkthrough"},{"id":"15-file-permissions-introduction","title":"File Permissions Introduction","markdown":"$2d","type":"code-walkthrough"},{"id":"16-package-management-concept","title":"Package Management Concept","markdown":"$2e","type":"concept"},{"id":"17-process-management-basics","title":"Process Management Basics","markdown":"$2f","type":"code-walkthrough"},{"id":"18-text-editors-overview","title":"Text Editors Overview","markdown":"$30","type":"code-walkthrough"},{"id":"19-linux-in-the-real-world","title":"Linux in the Real World","markdown":"$31","type":"concept"},{"id":"20-linux-security-model","title":"Linux Security Model","markdown":"$32","type":"concept"},{"id":"21-the-linux-kernel","title":"The Linux Kernel","markdown":"$33","type":"concept"},{"id":"22-system-boot-process","title":"System Boot Process","markdown":"## System Boot Process\n\n### Boot Sequence Overview\n\nUnderstanding how Linux starts helps troubleshoot boot issues.\n\n### Boot Stages\n\n### 1. BIOS/UEFI\n- Power-on self-test (POST)\n- Initialize hardware\n- Load boot loader from disk\n\n### 2. Boot Loader (GRUB)\n- GRUB (Grand Unified Bootloader) is most common\n- Displays boot menu\n- Loads Linux kernel into memory\n- Passes kernel parameters\n\n### 3. Kernel Initialization\n- Decompresses itself\n- Initializes hardware\n- Mounts initial RAM filesystem (initramfs)\n- Starts init system\n\n### 4. Init System (systemd)\n- First process (PID 1)\n- Starts system services\n- Mounts filesystems\n- Configures network\n- Reaches target state (multi-user, graphical)\n\n### 5. Login\n- Display manager (graphical) or getty (text)\n- User authentication\n- Start user session\n\n### Boot Targets/Runlevels\n\n- **multi-user.target**: Text mode, full system\n- **graphical.target**: GUI desktop\n- **rescue.target**: Single-user maintenance mode\n- **emergency.target**: Minimal emergency shell","type":"concept"},{"id":"23-system-services-and-daemons","title":"System Services and Daemons","markdown":"$34","type":"code-walkthrough"},{"id":"24-logging-and-troubleshooting","title":"Logging and Troubleshooting","markdown":"$35","type":"code-walkthrough"},{"id":"25-networking-basics","title":"Networking Basics","markdown":"## Networking Basics\n\n### Network Configuration\n\nLinux provides various tools for network management.\n\n### Viewing Network Information\n\n### IP Address\n```bash\n# Modern command\nip addr show\nip a\n\n# Older command (still common)\nifconfig\n```\n\n### Network Interfaces\n- **lo**: Loopback (127.0.0.1)\n- **eth0/ens33**: Ethernet\n- **wlan0/wlp3s0**: WiFi\n\n### Routing Table\n```bash\nip route show\nroute -n\n```\n\n### DNS Configuration\n```bash\n# View DNS servers\ncat /etc/resolv.conf\n\n# Test DNS resolution\nnslookup example.com\ndig example.com\n```\n\n### Network Testing\n\n### Connectivity\n```bash\n# Test reachability\nping google.com\nping -c 4 8.8.8.8\n\n# Trace route\ntraceroute google.com\nmtr google.com  # Better traceroute\n```\n\n### Port Testing\n```bash\n# Check open ports\nnetstat -tulpn\nss -tulpn\n\n# Test specific port\ntelnet example.com 80\nnc -zv example.com 80\n```\n\n### Network Managers\n\n- **NetworkManager**: Desktop and laptop default\n- **systemd-networkd**: Server and minimal systems\n- **netplan**: Ubuntu configuration abstraction","type":"code-walkthrough"},{"id":"26-remote-access-with-ssh","title":"Remote Access with SSH","markdown":"$36","type":"code-walkthrough"},{"id":"27-essential-linux-commands","title":"Essential Linux Commands","markdown":"$37","type":"code-walkthrough"},{"id":"28-working-with-archives","title":"Working with Archives","markdown":"$38","type":"code-walkthrough"},{"id":"29-environment-variables","title":"Environment Variables","markdown":"$39","type":"code-walkthrough"},{"id":"30-getting-system-information","title":"Getting System Information","markdown":"$3a","type":"code-walkthrough"},{"id":"31-next-steps-in-your-linux-journey","title":"Next Steps in Your Linux Journey","markdown":"$3b","type":"concept"}]},"previousLesson":"$undefined","nextLesson":{"slug":"02-linux-architecture","courseSlug":"linux-fundamentals","title":"Linux System Architecture","summary":"Deep dive into Linux kernel, system components, boot process, and system structure","duration":240,"order":2,"markdown":"$3c","slides":[{"id":"1-linux-system-architecture","title":"Linux System Architecture","markdown":"# Linux System Architecture","type":"concept"},{"id":"2-introduction-to-linux-architecture","title":"Introduction to Linux Architecture","markdown":"$3d","type":"concept"},{"id":"3-the-linux-kernel-overview","title":"The Linux Kernel Overview","markdown":"$3e","type":"code-walkthrough"},{"id":"4-kernel-space-vs-user-space","title":"Kernel Space vs User Space","markdown":"$3f","type":"code-walkthrough"},{"id":"5-kernel-components-overview","title":"Kernel Components Overview","markdown":"## Kernel Components Overview\n\n### Major kernel subsystems\n\nThe Linux kernel consists of several interconnected subsystems, each responsible for specific functionality.\n\n### Process scheduler\n\n- Decides which process runs when\n- Implements various scheduling algorithms (CFS, real-time)\n- Manages CPU time allocation\n- Handles process priorities and nice values\n\n### Memory manager\n\n- Virtual memory management\n- Page allocation and deallocation\n- Swap space management\n- Memory mapping and protection\n\n### Virtual File System (VFS)\n\n- Abstraction layer for different file systems\n- Provides common interface for file operations\n- Supports ext4, XFS, Btrfs, FAT, NTFS, and more\n- Manages inodes, dentries, and file descriptors\n\n### Network subsystem\n\n- Protocol stack implementation (TCP/IP)\n- Socket interface\n- Network device drivers\n- Packet filtering and routing\n\n### Inter-Process Communication (IPC)\n\n- Signals, pipes, message queues\n- Shared memory\n- Semaphores\n- Unix domain sockets","type":"concept"},{"id":"6-loadable-kernel-modules-lkm","title":"Loadable Kernel Modules (LKM)","markdown":"$40","type":"architecture"},{"id":"7-kernel-source-code-structure","title":"Kernel Source Code Structure","markdown":"$41","type":"code-walkthrough"},{"id":"8-kernel-configuration-and-compilation","title":"Kernel Configuration and Compilation","markdown":"$42","type":"architecture"},{"id":"9-kernel-parameters-and-tuning","title":"Kernel Parameters and Tuning","markdown":"$43","type":"code-walkthrough"},{"id":"10-system-calls-introduction","title":"System Calls Introduction","markdown":"$44","type":"code-walkthrough"},{"id":"11-system-call-mechanism","title":"System Call Mechanism","markdown":"$45","type":"code-walkthrough"},{"id":"12-common-system-calls","title":"Common System Calls","markdown":"$46","type":"code-walkthrough"},{"id":"13-virtual-system-calls-and-performance","title":"Virtual System Calls and Performance","markdown":"$47","type":"code-walkthrough"},{"id":"14-memory-management-overview","title":"Memory Management Overview","markdown":"$48","type":"code-walkthrough"},{"id":"15-virtual-memory-and-address-translation","title":"Virtual Memory and Address Translation","markdown":"$49","type":"code-walkthrough"},{"id":"16-paging-and-page-faults","title":"Paging and Page Faults","markdown":"$4a","type":"code-walkthrough"},{"id":"17-swap-space-and-memory-pressure","title":"Swap Space and Memory Pressure","markdown":"$4b","type":"code-walkthrough"},{"id":"18-memory-caching-and-buffers","title":"Memory Caching and Buffers","markdown":"$4c","type":"code-walkthrough"},{"id":"19-process-scheduling-introduction","title":"Process Scheduling Introduction","markdown":"$4d","type":"code-walkthrough"},{"id":"20-completely-fair-scheduler-cfs","title":"Completely Fair Scheduler (CFS)","markdown":"$4e","type":"code-walkthrough"},{"id":"21-real-time-scheduling","title":"Real-Time Scheduling","markdown":"$4f","type":"code-walkthrough"},{"id":"22-cpu-affinity-and-numa","title":"CPU Affinity and NUMA","markdown":"$50","type":"code-walkthrough"},{"id":"23-multiprocessing-and-multithreading","title":"Multiprocessing and Multithreading","markdown":"$51","type":"code-walkthrough"},{"id":"24-device-drivers-overview","title":"Device Drivers Overview","markdown":"$52","type":"code-walkthrough"},{"id":"25-hardware-interaction-and-io","title":"Hardware Interaction and I/O","markdown":"$53","type":"code-walkthrough"},{"id":"26-udev-and-device-management","title":"udev and Device Management","markdown":"$54","type":"code-walkthrough"},{"id":"27-proc-and-sys-filesystems","title":"/proc and /sys Filesystems","markdown":"$55","type":"code-walkthrough"},{"id":"28-boot-process-bios-to-kernel","title":"Boot Process - BIOS to Kernel","markdown":"$56","type":"code-walkthrough"},{"id":"29-boot-process-kernel-and-initramfs","title":"Boot Process - Kernel and initramfs","markdown":"$57","type":"code-walkthrough"},{"id":"30-systemd-system-and-service-manager","title":"systemd - System and Service Manager","markdown":"$58","type":"architecture"},{"id":"31-system-initialization-and-services","title":"System Initialization and Services","markdown":"$59","type":"architecture"}]}}]]

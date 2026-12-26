@@ -10,7 +10,8 @@
 13:I[897367,["$2","$3"],"$12"]
 15:"MetadataBoundary"
 16:I[897367,["$2","$3"],"$15"]
-1a:I[168027,["$2","$3"],"default",1]
+17:"$Sreact.suspense"
+1b:I[168027,["$2","$3"],"default",1]
 :HL["/_next/static/chunks/3sqot0dzufsyk.css","style"]
 :HL["/_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -19,28 +20,26 @@ b:X
 e:[["children",{"s":{"n":"lesson","t":"d","k":"07-cloud-providers","s":[]},"h":512,"d":{"r":"$Lf","p":false,"v":"$b"},"c":"$Q10"}]]
 c:[["children",{"s":{"n":"course","t":"d","k":"cloud-computing","s":[]},"h":512,"d":{"r":"$Ld","p":false,"v":"$b"},"c":"$Qe"}]]
 9:[["children",{"s":"courses","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":"$La","templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$b"},"c":"$Qc"}]]
-0:{"P":null,"c":["","courses","cloud-computing","07-cloud-providers",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3sqot0dzufsyk.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/30-bamu4stf9q.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1ssbycq58uyzm.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"className":"T19VSG_variable _8Li5zG_variable antialiased","children":["$","$L4",null,{"attribute":"class","defaultTheme":"system","enableSystem":true,"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://learn.procoder.work/#organization\",\"name\":\"ProCoder Learning\",\"url\":\"https://learn.procoder.work\",\"email\":\"info@procoder.work\",\"sameAs\":[\"https://github.com/ak-procoder\",\"https://github.com/ak-procoder/learn\",\"https://twitter.com/akprocoder\"],\"logo\":\"https://learn.procoder.work/favicon.ico\"},{\"@type\":\"WebSite\",\"@id\":\"https://learn.procoder.work/#website\",\"url\":\"https://learn.procoder.work\",\"name\":\"ProCoder Learning\",\"description\":\"Open technical courses with accessible reading mode, animated slide decks, code examples, and Mermaid diagrams.\",\"publisher\":{\"@id\":\"https://learn.procoder.work/#organization\"},\"inLanguage\":\"en\"}]}"}}],["$","$L5",null,{}],["$","main",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"site-footer","children":[["$","div",null,{"children":[["$","strong",null,{"children":"ProCoder Learning"}],["$","p",null,{"children":"Open technical learning, designed for focus."}]]}],["$","nav",null,{"aria-label":"Footer navigation","children":[["$","$L8",null,{"href":"/courses","children":"Courses"}],["$","$L8",null,{"href":"/about","children":"About"}],["$","$L8",null,{"href":"/contact","children":"Contact"}],["$","$L8",null,{"href":"/terms","children":"Terms"}],["$","a",null,{"href":"https://github.com/ak-procoder/learn","target":"_blank","rel":"noopener noreferrer","children":[["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":15,"height":15,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-github","aria-hidden":"true","children":[["$","path","tonef",{"d":"M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"}],["$","path","9comsn",{"d":"M9 18c-4.51 2-5-2-7-2"}],"$undefined"]}],"GitHub"]}]]}],["$","small",null,{"children":["© ",2026," ProCoder"]}]]}]]}]}]}]]}],"p":false,"v":null},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L13",null,{"children":"$L14"}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":"$L17"}],"$L18"]}],"$L19"]}],"p":false,"v":null}},"m":"$undefined","G":["$1a",["$L1b"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"t5Mzx1IRRb6kkHghMJgrM"}
-1d:I[897367,["$2","$3"],"OutletBoundary"]
-1e:"$Sreact.suspense"
+0:{"P":null,"c":["","courses","cloud-computing","07-cloud-providers",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3sqot0dzufsyk.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/30-bamu4stf9q.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1ssbycq58uyzm.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"className":"T19VSG_variable _8Li5zG_variable antialiased","children":["$","$L4",null,{"attribute":"class","defaultTheme":"system","enableSystem":true,"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://procoder.work/#organization\",\"name\":\"ProCoder Learning\",\"url\":\"https://procoder.work\",\"email\":\"info@procoder.work\",\"sameAs\":[\"https://github.com/ak-procoder\",\"https://github.com/ak-procoder/learn\",\"https://twitter.com/akprocoder\"],\"logo\":\"https://procoder.work/favicon.ico\"},{\"@type\":\"WebSite\",\"@id\":\"https://procoder.work/#website\",\"url\":\"https://procoder.work\",\"name\":\"ProCoder Learning\",\"description\":\"Open technical courses with accessible reading mode, animated slide decks, code examples, and Mermaid diagrams.\",\"publisher\":{\"@id\":\"https://procoder.work/#organization\"},\"inLanguage\":\"en\"}]}"}}],["$","$L5",null,{}],["$","main",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"site-footer","children":[["$","div",null,{"children":[["$","strong",null,{"children":"ProCoder Learning"}],["$","p",null,{"children":"Open technical learning, designed for focus."}]]}],["$","nav",null,{"aria-label":"Footer navigation","children":[["$","$L8",null,{"href":"/courses","children":"Courses"}],["$","$L8",null,{"href":"/about","children":"About"}],["$","$L8",null,{"href":"/contact","children":"Contact"}],["$","$L8",null,{"href":"/terms","children":"Terms"}],["$","a",null,{"href":"https://github.com/ak-procoder/learn","target":"_blank","rel":"noopener noreferrer","children":[["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":15,"height":15,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-github","aria-hidden":"true","children":[["$","path","tonef",{"d":"M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"}],["$","path","9comsn",{"d":"M9 18c-4.51 2-5-2-7-2"}],"$undefined"]}],"GitHub"]}]]}],["$","small",null,{"children":["© ",2026," ProCoder"]}]]}]]}]}]}]]}],"p":false,"v":null},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L13",null,{"children":"$L14"}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":"$L18"}]}],"$L19"]}],"$L1a"]}],"p":false,"v":null}},"m":"$undefined","G":["$1b",["$L1c"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"vkeGtS2DLtnvTlw35I1mq"}
+1e:I[897367,["$2","$3"],"OutletBoundary"]
 a:["$","$L7",null,{}]
 d:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
 f:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
-11:["$","$1","c",{"children":["$L1c",[["$","script","script-0",{"src":"/_next/static/chunks/3-y0-gxjgupsp.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1eer-mvfokpjj.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3nxwyvuegl92d.js","async":true,"nonce":"$undefined"}]],["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}]
-17:["$","$1e",null,{"name":"Next.Metadata","children":"$L20"}]
-18:null
-19:["$","meta",null,{"name":"next-size-adjust","content":""}]
-1b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3sqot0dzufsyk.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+11:["$","$1","c",{"children":["$L1d",[["$","script","script-0",{"src":"/_next/static/chunks/3-y0-gxjgupsp.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1eer-mvfokpjj.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3nxwyvuegl92d.js","async":true,"nonce":"$undefined"}]],["$","$L1e",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}]
+19:null
+1a:["$","meta",null,{"name":"next-size-adjust","content":""}]
+1c:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3sqot0dzufsyk.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
 b:C
 14:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-21:I[27201,["$2","$3"],"IconMark"]
+20:I[27201,["$2","$3"],"IconMark"]
 1f:null
-20:[["$","title","0",{"children":"Major Cloud Providers | ProCoder Learning"}],["$","meta","1",{"name":"description","content":"Comprehensive overview of AWS, Azure, GCP, and their core services and architectures"}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","meta","3",{"name":"content-signal","content":"search=yes, ai-input=yes, ai-train=no"}],["$","link","4",{"rel":"canonical","href":"https://learn.procoder.work/courses/cloud-computing/07-cloud-providers/"}],["$","meta","5",{"property":"og:title","content":"Major Cloud Providers"}],["$","meta","6",{"property":"og:description","content":"Comprehensive overview of AWS, Azure, GCP, and their core services and architectures"}],["$","meta","7",{"property":"og:url","content":"https://learn.procoder.work/courses/cloud-computing/07-cloud-providers/"}],["$","meta","8",{"property":"og:type","content":"article"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"ProCoder Learning"}],["$","meta","11",{"name":"twitter:description","content":"Open technical courses with accessible reading mode, animated slide decks, code examples, and Mermaid diagrams."}],["$","link","12",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L21","13",{}]]
-22:"/_next/static/chunks/3-y0-gxjgupsp.js"
-23:"/_next/static/chunks/1eer-mvfokpjj.js"
-24:"/_next/static/chunks/3nxwyvuegl92d.js"
-25:"LessonExperience"
-26:I[625064,["$2","$3","$22","$23","$24"],"$25"]
-27:T5b5e2,# Major Cloud Providers
+18:[["$","title","0",{"children":"Major Cloud Providers | ProCoder Learning"}],["$","meta","1",{"name":"description","content":"Comprehensive overview of AWS, Azure, GCP, and their core services and architectures"}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","meta","3",{"name":"content-signal","content":"search=yes, ai-input=yes, ai-train=no"}],["$","link","4",{"rel":"canonical","href":"https://procoder.work/courses/cloud-computing/07-cloud-providers/"}],["$","meta","5",{"property":"og:title","content":"Major Cloud Providers"}],["$","meta","6",{"property":"og:description","content":"Comprehensive overview of AWS, Azure, GCP, and their core services and architectures"}],["$","meta","7",{"property":"og:url","content":"https://procoder.work/courses/cloud-computing/07-cloud-providers/"}],["$","meta","8",{"property":"og:type","content":"article"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"ProCoder Learning"}],["$","meta","11",{"name":"twitter:description","content":"Open technical courses with accessible reading mode, animated slide decks, code examples, and Mermaid diagrams."}],["$","link","12",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L20","13",{}]]
+21:"/_next/static/chunks/3-y0-gxjgupsp.js"
+22:"/_next/static/chunks/1eer-mvfokpjj.js"
+23:"/_next/static/chunks/3nxwyvuegl92d.js"
+24:"LessonExperience"
+25:I[625064,["$2","$3","$21","$22","$23"],"$24"]
+26:T5b5e2,# Major Cloud Providers
 
 ## Cloud Provider Landscape
 
@@ -15104,7 +15103,7 @@ For most organizations:
 - Have specific regulatory requirements
 - Team capable of managing complexity
 
-The "best" provider depends on your specific context. Evaluate based on your workloads, team expertise, budget, and strategic goals. Many successful organizations use a hybrid approach, leveraging each provider's unique strengths.28:T6d9,## Cloud Provider Landscape
+The "best" provider depends on your specific context. Evaluate based on your workloads, team expertise, budget, and strategic goals. Many successful organizations use a hybrid approach, leveraging each provider's unique strengths.27:T6d9,## Cloud Provider Landscape
 
 # Cloud Provider Landscape
 
@@ -15174,7 +15173,7 @@ Consider:
 - Compliance requirements
 - Skills and expertise
 
-Understanding the landscape helps make informed provider selection decisions.29:Tac4,## Amazon Web Services (AWS) - Overview
+Understanding the landscape helps make informed provider selection decisions.28:Tac4,## Amazon Web Services (AWS) - Overview
 
 ### AWS Introduction
 
@@ -15322,7 +15321,7 @@ Understanding the landscape helps make informed provider selection decisions.29:
 - Solutions Architect
 - DevOps Engineer
 
-**Specialty**: Security, Networking, ML, etc.2a:T12f8,## AWS EC2 - Elastic Compute Cloud
+**Specialty**: Security, Networking, ML, etc.29:T12f8,## AWS EC2 - Elastic Compute Cloud
 
 # AWS EC2 - Elastic Compute Cloud
 
@@ -15456,7 +15455,7 @@ AMIs are pre-configured templates for EC2 instances containing:
 - **Machine Learning**: Train and deploy ML models
 - **High-Performance Computing**: Scientific simulations and research
 
-EC2 forms the backbone of many cloud architectures, providing the fundamental compute power needed for virtually any application in the cloud.2b:T1780,## AWS S3 and Storage Services
+EC2 forms the backbone of many cloud architectures, providing the fundamental compute power needed for virtually any application in the cloud.2a:T1780,## AWS S3 and Storage Services
 
 # AWS S3 and Storage Services
 
@@ -15648,7 +15647,7 @@ Bucket: my-bucket
 9. **Use S3 Transfer Acceleration**: Faster uploads from distant locations
 10. **Regular Security Audits**: Review permissions and access patterns
 
-AWS S3 and its ecosystem of storage services provide comprehensive solutions for virtually any storage need, from frequently accessed web content to long-term archival data.2c:T1e19,## AWS Networking - VPC, Route 53, CloudFront
+AWS S3 and its ecosystem of storage services provide comprehensive solutions for virtually any storage need, from frequently accessed web content to long-term archival data.2b:T1e19,## AWS Networking - VPC, Route 53, CloudFront
 
 # AWS Networking - VPC, Route 53, CloudFront
 
@@ -15916,7 +15915,7 @@ User (Faster subsequent requests)
 4. **Monitor metrics**: Use CloudWatch and CloudFront reports
 5. **Secure content**: Use HTTPS and origin access identity
 
-These networking services form the foundation of AWS's global infrastructure, enabling secure, fast, and reliable application delivery.2d:T21c8,## AWS Databases - RDS, DynamoDB, Aurora
+These networking services form the foundation of AWS's global infrastructure, enabling secure, fast, and reliable application delivery.2c:T21c8,## AWS Databases - RDS, DynamoDB, Aurora
 
 # AWS Databases - RDS, DynamoDB, Aurora
 
@@ -16215,7 +16214,7 @@ Read Replica   Read Replica   Read Replica
 9. **Cost optimization**: Use Reserved Instances for predictable workloads
 10. **Test failover**: Regularly test disaster recovery procedures
 
-AWS database services provide fully managed, scalable, and reliable solutions for virtually any database workload, from traditional relational databases to modern NoSQL and specialized databases.2e:T221e,## AWS Serverless - Lambda and API Gateway
+AWS database services provide fully managed, scalable, and reliable solutions for virtually any database workload, from traditional relational databases to modern NoSQL and specialized databases.2d:T221e,## AWS Serverless - Lambda and API Gateway
 
 # AWS Serverless - Lambda and API Gateway
 
@@ -16564,7 +16563,7 @@ def lambda_handler(event, context):
 - **Scheduled Tasks**: Cron jobs in the cloud
 - **Event-driven Applications**: Respond to AWS service events
 
-AWS Lambda and API Gateway together form a powerful serverless platform for building scalable, cost-effective applications without managing infrastructure.2f:T26f1,## AWS Containers - ECS, EKS, Fargate
+AWS Lambda and API Gateway together form a powerful serverless platform for building scalable, cost-effective applications without managing infrastructure.2e:T26f1,## AWS Containers - ECS, EKS, Fargate
 
 # AWS Containers - ECS, EKS, Fargate
 
@@ -16970,7 +16969,7 @@ If successful:
 9. **CI/CD integration**: Automate deployments
 10. **Monitor costs**: Track and optimize spending
 
-AWS container services provide flexible, scalable, and managed solutions for running containerized applications, from simple workloads on ECS to complex Kubernetes deployments on EKS, with Fargate offering serverless simplicity for both.30:T28e8,## AWS Security Services
+AWS container services provide flexible, scalable, and managed solutions for running containerized applications, from simple workloads on ECS to complex Kubernetes deployments on EKS, with Fargate offering serverless simplicity for both.2f:T28e8,## AWS Security Services
 
 # AWS Security Services
 
@@ -17414,7 +17413,7 @@ Self-service portal for compliance reports.
 9. **Security training**: Educate team members
 10. **Stay updated**: AWS security bulletins and advisories
 
-AWS security services provide comprehensive tools to protect your cloud infrastructure, from identity management to threat detection, encryption, and compliance monitoring. Proper implementation of these services is crucial for maintaining a secure cloud environment.31:T2971,## AWS Management Tools
+AWS security services provide comprehensive tools to protect your cloud infrastructure, from identity management to threat detection, encryption, and compliance monitoring. Proper implementation of these services is crucial for maintaining a secure cloud environment.30:T2971,## AWS Management Tools
 
 # AWS Management Tools
 
@@ -17908,7 +17907,7 @@ Flexible pricing model for compute usage.
 9. **Automate operations**: Systems Manager automation
 10. **Document architecture**: Keep diagrams updated
 
-AWS management tools provide comprehensive capabilities for monitoring, automating, optimizing, and governing your cloud infrastructure, enabling efficient operations at scale.32:T2b40,## AWS AI/ML Services
+AWS management tools provide comprehensive capabilities for monitoring, automating, optimizing, and governing your cloud infrastructure, enabling efficient operations at scale.31:T2b40,## AWS AI/ML Services
 
 # AWS AI/ML Services
 
@@ -18407,7 +18406,7 @@ for item in response['Blocks']:
 9. **A/B testing**: Test model performance
 10. **Responsible AI**: Use Clarify for bias detection
 
-AWS AI/ML services democratize artificial intelligence, making it accessible to developers and organizations of all sizes, from simple API calls for common tasks to sophisticated custom model development.33:T2b26,## AWS Pricing and Billing
+AWS AI/ML services democratize artificial intelligence, making it accessible to developers and organizations of all sizes, from simple API calls for common tasks to sophisticated custom model development.32:T2b26,## AWS Pricing and Billing
 
 # AWS Pricing and Billing
 
@@ -18836,7 +18835,7 @@ Most detailed billing report available.
 9. **Ignoring recommendations**: Trusted Advisor, Compute Optimizer
 10. **One-size-fits-all**: Not right-sizing resources
 
-Understanding AWS pricing and implementing cost management practices is essential for running cost-effective cloud operations. Regular monitoring, optimization, and leveraging AWS cost tools can significantly reduce your cloud expenses.34:T2ac9,## Microsoft Azure - Overview
+Understanding AWS pricing and implementing cost management practices is essential for running cost-effective cloud operations. Regular monitoring, optimization, and leveraging AWS cost tools can significantly reduce your cloud expenses.33:T2ac9,## Microsoft Azure - Overview
 
 # Microsoft Azure - Overview
 
@@ -19224,7 +19223,7 @@ New-AzVM `
 9. **High Availability**: Use Availability Zones
 10. **Monitoring**: Azure Monitor for all resources
 
-Microsoft Azure offers a comprehensive cloud platform with strong enterprise integration, hybrid capabilities, and global reach, making it an excellent choice for organizations already invested in the Microsoft ecosystem or seeking robust hybrid cloud solutions.35:T28b7,## Azure Compute Services
+Microsoft Azure offers a comprehensive cloud platform with strong enterprise integration, hybrid capabilities, and global reach, making it an excellent choice for organizations already invested in the Microsoft ecosystem or seeking robust hybrid cloud solutions.34:T28b7,## Azure Compute Services
 
 # Azure Compute Services
 
@@ -19657,7 +19656,7 @@ Distributed systems platform for microservices.
 9. **Backup**: Azure Backup for VMs
 10. **Tags**: Organize resources and track costs
 
-Azure's diverse compute offerings provide flexibility to choose the right service for your workload, from infrastructure control with VMs to serverless simplicity with Functions.36:T2da1,## Azure Storage Services
+Azure's diverse compute offerings provide flexibility to choose the right service for your workload, from infrastructure control with VMs to serverless simplicity with Functions.35:T2da1,## Azure Storage Services
 
 # Azure Storage Services
 
@@ -20123,7 +20122,7 @@ az storage account network-rule add \
 9. **Backup critical data**: Azure Backup integration
 10. **Tag resources**: Cost tracking and organization
 
-Azure Storage provides flexible, secure, and highly available storage solutions for diverse data types and access patterns, from low-cost archive storage to high-performance premium disks.37:T2f06,## Azure Networking
+Azure Storage provides flexible, secure, and highly available storage solutions for diverse data types and access patterns, from low-cost archive storage to high-performance premium disks.36:T2f06,## Azure Networking
 
 # Azure Networking
 
@@ -20640,7 +20639,7 @@ az network vnet peering create \
 9. **Use Traffic Manager**: Multi-region resilience
 10. **Tag resources**: Organization and cost tracking
 
-Azure networking services provide comprehensive connectivity, security, and performance optimization capabilities for building robust cloud architectures.38:T2dae,## Azure Databases
+Azure networking services provide comprehensive connectivity, security, and performance optimization capabilities for building robust cloud architectures.37:T2dae,## Azure Databases
 
 # Azure Databases
 
@@ -21183,7 +21182,7 @@ az dms create \
 9. **Index optimization**: Improve query performance
 10. **Scaling strategy**: Plan for growth, use elastic pools
 
-Azure database services provide robust, scalable, and fully managed solutions for diverse data storage and processing needs, from traditional relational databases to modern NoSQL and analytical platforms.39:T3130,## Azure Serverless and Containers
+Azure database services provide robust, scalable, and fully managed solutions for diverse data storage and processing needs, from traditional relational databases to modern NoSQL and analytical platforms.38:T3130,## Azure Serverless and Containers
 
 # Azure Serverless and Containers
 
@@ -21703,7 +21702,7 @@ Distributed systems platform for packaging, deploying, and managing microservice
 9. **Regular updates**: Keep images updated
 10. **Monitoring**: Container insights, logs
 
-Azure's serverless and container services provide flexible deployment options for modern applications, from simple event-driven functions to complex orchestrated microservices architectures.3a:T2cdf,## Azure Security and Identity
+Azure's serverless and container services provide flexible deployment options for modern applications, from simple event-driven functions to complex orchestrated microservices architectures.39:T2cdf,## Azure Security and Identity
 
 # Azure Security and Identity
 
@@ -22210,7 +22209,7 @@ Classify and protect documents and emails.
 9. **DDoS protection**: Enable for critical workloads
 10. **Compliance**: Use Azure Policy for enforcement
 
-Azure's comprehensive security and identity services provide the tools and capabilities needed to protect cloud resources, manage identities effectively, and maintain regulatory compliance across your organization.3b:T3ad2,## Azure DevOps and Management
+Azure's comprehensive security and identity services provide the tools and capabilities needed to protect cloud resources, manage identities effectively, and maintain regulatory compliance across your organization.3a:T3ad2,## Azure DevOps and Management
 
 # Azure DevOps and Management
 
@@ -22887,7 +22886,7 @@ Governance tool for enforcing organizational standards.
 14. **Disaster recovery**: Test DR procedures
 15. **Policy enforcement**: Use Azure Policy for compliance
 
-Azure DevOps and management tools provide end-to-end capabilities for modern software delivery, from planning and development to deployment and operations, enabling organizations to deliver value faster and more reliably.3c:T329e,## Azure AI/ML Services
+Azure DevOps and management tools provide end-to-end capabilities for modern software delivery, from planning and development to deployment and operations, enabling organizations to deliver value faster and more reliably.3b:T329e,## Azure AI/ML Services
 
 # Azure AI/ML Services
 
@@ -23410,7 +23409,7 @@ model.save("/mnt/models/sales_model")
 9. **Explainability**: Use interpretability tools
 10. **Compliance**: Meet regulatory requirements (GDPR, HIPAA)
 
-Azure AI/ML services provide comprehensive tools for building intelligent applications, from simple API calls for common AI tasks to sophisticated custom machine learning platforms for data scientists.3d:T29b8,## Azure Pricing
+Azure AI/ML services provide comprehensive tools for building intelligent applications, from simple API calls for common AI tasks to sophisticated custom machine learning platforms for data scientists.3c:T29b8,## Azure Pricing
 
 # Azure Pricing
 
@@ -23868,7 +23867,7 @@ Compare on-premises vs. Azure costs:
 14. **Monitor bandwidth**: Can be significant cost
 15. **Regular architecture reviews**: Continuous optimization
 
-Understanding Azure pricing and implementing cost optimization strategies can significantly reduce cloud expenses while maintaining performance and reliability.3e:T2970,## Google Cloud Platform - Overview
+Understanding Azure pricing and implementing cost optimization strategies can significantly reduce cloud expenses while maintaining performance and reliability.3d:T2970,## Google Cloud Platform - Overview
 
 # Google Cloud Platform - Overview
 
@@ -24273,7 +24272,7 @@ Hybrid and multi-cloud platform to modernize applications.
 
 Zero-trust security model.
 
-Google Cloud Platform offers powerful infrastructure, advanced data analytics capabilities, and leading-edge machine learning tools, making it an excellent choice for data-intensive and ML-focused applications, as well as organizations committed to open-source technologies and Kubernetes.3f:T2abb,## Google Cloud Platform - Compute Services
+Google Cloud Platform offers powerful infrastructure, advanced data analytics capabilities, and leading-edge machine learning tools, making it an excellent choice for data-intensive and ML-focused applications, as well as organizations committed to open-source technologies and Kubernetes.3e:T2abb,## Google Cloud Platform - Compute Services
 
 # Google Cloud Platform - Compute Services
 
@@ -24746,7 +24745,7 @@ CMD exec gunicorn --bind :$PORT --workers 1 --threads 8 main:app
 | **Containers** | Supported | Flex only | No | Yes | Yes |
 | **Custom runtimes** | Full control | Flexible | Limited | Full | Full |
 
-Choose based on your needs: Compute Engine for full control, App Engine for simple apps, Cloud Functions for event-driven, GKE for containers, Cloud Run for stateless containers.40:T2b95,## Google Cloud Platform - Storage Services
+Choose based on your needs: Compute Engine for full control, App Engine for simple apps, Cloud Functions for event-driven, GKE for containers, Cloud Run for stateless containers.3f:T2b95,## Google Cloud Platform - Storage Services
 
 # Google Cloud Platform - Storage Services
 
@@ -25140,7 +25139,7 @@ gcloud transfer jobs create s3://source-bucket \
 9. **Enable audit logs**: Track access and modifications
 10. **Optimize persistent disk type**: Match workload requirements
 
-GCP's storage services provide flexible, scalable, and performant options for all your data storage needs, from object storage to high-performance block and file storage.41:T30ae,## Google Cloud Platform - Networking
+GCP's storage services provide flexible, scalable, and performant options for all your data storage needs, from object storage to high-performance block and file storage.40:T30ae,## Google Cloud Platform - Networking
 
 # Google Cloud Platform - Networking
 
@@ -25625,7 +25624,7 @@ gcloud compute backend-services update web-backend \
 9. **Use Cloud CDN**: For static content delivery
 10. **Monitor with Cloud Monitoring**: Track network metrics
 
-GCP's networking services provide robust, global, and highly performant connectivity for your cloud infrastructure, with advanced features like content-based routing, Cloud CDN, and integrated security.42:T36a9,## Google Cloud Platform - Database Services
+GCP's networking services provide robust, global, and highly performant connectivity for your cloud infrastructure, with advanced features like content-based routing, Cloud CDN, and integrated security.41:T36a9,## Google Cloud Platform - Database Services
 
 # Google Cloud Platform - Database Services
 
@@ -26157,7 +26156,7 @@ for message in pubsub.listen():
 9. **Use caching**: Memorystore for frequently accessed data
 10. **Test disaster recovery**: Regular backup/restore testing
 
-GCP's database services provide flexible, scalable, and fully managed solutions for diverse data storage and processing needs.43:T36b8,## GCP - Serverless, Containers, and DevOps
+GCP's database services provide flexible, scalable, and fully managed solutions for diverse data storage and processing needs.42:T36b8,## GCP - Serverless, Containers, and DevOps
 
 # GCP - Serverless, Containers, and DevOps
 
@@ -26737,7 +26736,7 @@ gcloud container binauthz policy import policy.yaml
 4. **Monitor and alert**: Track key metrics
 5. **Practice disaster recovery**: Regular backup and restore testing
 
-GCP's serverless and container services provide powerful, flexible options for deploying modern cloud applications with robust DevOps tooling for automation and management.44:T3928,## GCP - Security, IAM, and Compliance
+GCP's serverless and container services provide powerful, flexible options for deploying modern cloud applications with robust DevOps tooling for automation and management.43:T3928,## GCP - Security, IAM, and Compliance
 
 # GCP - Security, IAM, and Compliance
 
@@ -27276,7 +27275,7 @@ gcloud assured workloads create \
 9. **Implement Cloud Armor**: Protect public-facing apps
 10. **Monitor continuously**: Security Command Center, Cloud Monitoring
 
-GCP provides comprehensive security services and features to protect your cloud resources with defense-in-depth approach, enabling you to meet stringent security and compliance requirements.45:T3823,## GCP - AI/ML and Data Analytics
+GCP provides comprehensive security services and features to protect your cloud resources with defense-in-depth approach, enabling you to meet stringent security and compliance requirements.44:T3823,## GCP - AI/ML and Data Analytics
 
 # GCP - AI/ML and Data Analytics
 
@@ -27857,7 +27856,7 @@ except TimeoutError:
 9. **Test with representative data**: Ensure model generalization
 10. **Automate ML pipelines**: Vertex AI Pipelines for reproducibility
 
-GCP's AI/ML and data analytics services provide powerful tools for building intelligent applications and deriving insights from data at scale.46:T32bd,## GCP - Management, Monitoring, and DevOps
+GCP's AI/ML and data analytics services provide powerful tools for building intelligent applications and deriving insights from data at scale.45:T32bd,## GCP - Management, Monitoring, and DevOps
 
 # GCP - Management, Monitoring, and DevOps
 
@@ -28439,7 +28438,7 @@ print(f'Created task {response.name}')
 9. **Monitor costs**: Set budgets and alerts
 10. **Implement disaster recovery**: Regular backups and testing
 
-GCP's management and monitoring tools provide comprehensive visibility and control over your cloud infrastructure and applications, enabling efficient operations and rapid troubleshooting.47:T2ac6,## GCP - Pricing and Cost Optimization
+GCP's management and monitoring tools provide comprehensive visibility and control over your cloud infrastructure and applications, enabling efficient operations and rapid troubleshooting.46:T2ac6,## GCP - Pricing and Cost Optimization
 
 # GCP - Pricing and Cost Optimization
 
@@ -28891,7 +28890,7 @@ gcloud compute instances add-labels my-vm \
 9. **Clean up unused resources** regularly
 10. **Monitor costs daily** in Cloud Console
 
-Understanding and optimizing GCP costs requires ongoing monitoring and adjustment. Use the available tools and follow best practices to maximize value from your cloud investment.48:T271d,## Provider Comparison - Compute and Storage
+Understanding and optimizing GCP costs requires ongoing monitoring and adjustment. Use the available tools and follow best practices to maximize value from your cloud investment.47:T271d,## Provider Comparison - Compute and Storage
 
 # Provider Comparison - Compute and Storage
 
@@ -29181,7 +29180,7 @@ az storage copy \
 - Google Workspace integration
 - Per-second billing important
 
-Most organizations use **multi-cloud** or **hybrid** approaches, leveraging strengths of each provider for different workloads.49:T2fb1,## Provider Comparison - Services and Ecosystem
+Most organizations use **multi-cloud** or **hybrid** approaches, leveraging strengths of each provider for different workloads.48:T2fb1,## Provider Comparison - Services and Ecosystem
 
 # Provider Comparison - Services and Ecosystem
 
@@ -29493,7 +29492,7 @@ BigQuery (on-demand):
 | **Hybrid** | ★★★☆☆ | ★★★★★ | ★★★☆☆ |
 | **Containers** | ★★★★☆ | ★★★★☆ | ★★★★★ |
 
-Each provider excels in different areas. Your choice should depend on your specific requirements, existing technology stack, team expertise, and strategic priorities.4a:T30a0,## Choosing the Right Cloud Provider
+Each provider excels in different areas. Your choice should depend on your specific requirements, existing technology stack, team expertise, and strategic priorities.49:T30a0,## Choosing the Right Cloud Provider
 
 # Choosing the Right Cloud Provider
 
@@ -30030,7 +30029,7 @@ For most organizations:
 - Have specific regulatory requirements
 - Team capable of managing complexity
 
-The "best" provider depends on your specific context. Evaluate based on your workloads, team expertise, budget, and strategic goals. Many successful organizations use a hybrid approach, leveraging each provider's unique strengths.4b:T188bc,# Cloud Security and Compliance
+The "best" provider depends on your specific context. Evaluate based on your workloads, team expertise, budget, and strategic goals. Many successful organizations use a hybrid approach, leveraging each provider's unique strengths.4a:T188bc,# Cloud Security and Compliance
 
 ## Cloud Security Fundamentals
 
@@ -34956,7 +34955,7 @@ Cloud security requires:
 
 Security is not a destination but an ongoing process requiring continuous attention, improvement, and adaptation to new threats and technologies.
 
-**Remember**: The cloud is secure, but you must use it securely!4c:T608,## Cloud Security Fundamentals
+**Remember**: The cloud is secure, but you must use it securely!4b:T608,## Cloud Security Fundamentals
 
 # Cloud Security Fundamentals
 
@@ -35009,7 +35008,7 @@ Cloud security encompasses:
 - **Automated Updates**: Security patches
 - **Scalable Security**: Grows with infrastructure
 
-Understanding cloud security fundamentals is essential for protecting cloud workloads.4d:T77c,## Shared Responsibility Model
+Understanding cloud security fundamentals is essential for protecting cloud workloads.4c:T77c,## Shared Responsibility Model
 
 # Shared Responsibility Model
 
@@ -35090,7 +35089,7 @@ Network       ☁️        ☁️        ☁️
 👤 = Customer    ☁️ = Provider
 ```
 
-Understanding this model prevents security gaps and overlaps.4e:T70d,## Identity and Access Management (IAM) Overview
+Understanding this model prevents security gaps and overlaps.4d:T70d,## Identity and Access Management (IAM) Overview
 
 # Identity and Access Management (IAM) Overview
 
@@ -35173,7 +35172,7 @@ Organization
 - Review access regularly
 - Unused credential cleanup
 
-IAM is the foundation of cloud security - get it right first!4f:T70f,## AWS Identity and Access Management
+IAM is the foundation of cloud security - get it right first!4e:T70f,## AWS Identity and Access Management
 
 # AWS Identity and Access Management
 
@@ -35261,7 +35260,7 @@ AWS IAM provides fine-grained access control for AWS resources.
 - Use IAM Access Analyzer
 - Implement permission boundaries
 
-AWS IAM provides powerful, flexible access control when properly configured.50:T8a9,## Azure Active Directory and RBAC
+AWS IAM provides powerful, flexible access control when properly configured.4f:T8a9,## Azure Active Directory and RBAC
 
 # Azure Active Directory and RBAC
 
@@ -35359,7 +35358,7 @@ Security Principal + Role Definition + Scope = Role Assignment
 - Monitor sign-ins and audit logs
 - Implement Privileged Identity Management
 
-Azure AD and RBAC provide enterprise-grade identity and access management.51:T97d,## Google Cloud IAM
+Azure AD and RBAC provide enterprise-grade identity and access management.50:T97d,## Google Cloud IAM
 
 # Google Cloud IAM
 
@@ -35470,7 +35469,7 @@ Enforce compliance across organization:
 - Use IAM Conditions for temporary access
 - Rotate service account keys
 
-GCP IAM provides fine-grained, flexible access control with advanced features like conditions and recommendations.52:T7b9,## Network Security Fundamentals
+GCP IAM provides fine-grained, flexible access control with advanced features like conditions and recommendations.51:T7b9,## Network Security Fundamentals
 
 # Network Security Fundamentals
 
@@ -35564,7 +35563,7 @@ VPC
 - No transit routing
 - Non-overlapping CIDR blocks
 
-Network security is foundational for protecting cloud resources.53:T91a,## Security Groups and Firewalls
+Network security is foundational for protecting cloud resources.52:T91a,## Security Groups and Firewalls
 
 # Security Groups and Firewalls
 
@@ -35683,7 +35682,7 @@ gcloud compute firewall-rules create allow-web \
 - Missing monitoring
 - No regular audits
 
-Properly configured security groups and firewalls are critical for network security.54:Ta97,## Web Application Firewall (WAF)
+Properly configured security groups and firewalls are critical for network security.53:Ta97,## Web Application Firewall (WAF)
 
 # Web Application Firewall (WAF)
 
@@ -35828,7 +35827,7 @@ Block: All others
 - Application-layer only
 - Can add latency
 
-WAF is an essential layer in web application security defense.55:Taf2,## DDoS Protection
+WAF is an essential layer in web application security defense.54:Taf2,## DDoS Protection
 
 # DDoS Protection
 
@@ -35980,7 +35979,7 @@ Application Servers
 - Additional resources from auto-scaling
 - Cost protection (Shield Advanced)
 
-DDoS protection is essential for internet-facing applications in the cloud.56:Tc7f,## Encryption at Rest
+DDoS protection is essential for internet-facing applications in the cloud.55:Tc7f,## Encryption at Rest
 
 # Encryption at Rest
 
@@ -36121,7 +36120,7 @@ gcloud compute disks create my-disk \
 - Consider caching for frequently accessed data
 - Test performance impact
 
-Encryption at rest is a fundamental security control that should be enabled for all sensitive data.57:Tef3,## Encryption in Transit
+Encryption at rest is a fundamental security control that should be enabled for all sensitive data.56:Tef3,## Encryption in Transit
 
 # Encryption in Transit
 
@@ -36300,7 +36299,7 @@ Server=host;Encrypt=True;TrustServerCertificate=False;
 - Missing certificate validation
 - Allowing fallback to HTTP
 
-Encryption in transit is critical for protecting data during transmission.58:T1008,## Key Management Services
+Encryption in transit is critical for protecting data during transmission.57:T1008,## Key Management Services
 
 # Key Management Services
 
@@ -36495,7 +36494,7 @@ gcloud kms encrypt \
 - Digital signatures
 - Code signing
 
-Proper key management is crucial for maintaining the security of encrypted data.59:T1015,## Security Monitoring and Logging
+Proper key management is crucial for maintaining the security of encrypted data.58:T1015,## Security Monitoring and Logging
 
 # Security Monitoring and Logging
 
@@ -36702,7 +36701,7 @@ eventName IN ["PutUserPolicy", "AttachUserPolicy", "CreateAccessKey"]
 **GDPR**: Demonstrate data processing activities
 **SOX**: Financial system access logging
 
-Security logging and monitoring are foundational for maintaining security posture.5a:T12da,## Compliance and Governance
+Security logging and monitoring are foundational for maintaining security posture.59:T12da,## Compliance and Governance
 
 # Compliance and Governance
 
@@ -36917,7 +36916,7 @@ Data Classification              ✓
 }
 ```
 
-Compliance and governance are ongoing processes requiring continuous attention and improvement.5b:T130d,## Threat Detection and Response
+Compliance and governance are ongoing processes requiring continuous attention and improvement.5a:T130d,## Threat Detection and Response
 
 # Threat Detection and Response
 
@@ -37133,7 +37132,7 @@ def lambda_handler(event, context):
 - Test incident response plan
 - Learn from each incident
 
-Effective threat detection and response capabilities are essential for modern cloud security.5c:T11a3,## Container and Kubernetes Security
+Effective threat detection and response capabilities are essential for modern cloud security.5b:T11a3,## Container and Kubernetes Security
 
 # Container and Kubernetes Security
 
@@ -37401,7 +37400,7 @@ spec:
 - Anomaly detection
 - Centralized logging
 
-Container and Kubernetes security requires a defense-in-depth approach across all layers.5d:T168c,## Data Protection and Privacy
+Container and Kubernetes security requires a defense-in-depth approach across all layers.5c:T168c,## Data Protection and Privacy
 
 # Data Protection and Privacy
 
@@ -37674,7 +37673,7 @@ Temp files         24 hours       No business need
 - Incident response plan
 - Vendor management
 
-Data protection and privacy are ongoing responsibilities requiring continuous attention and improvement.5e:T85a,## Security Best Practices
+Data protection and privacy are ongoing responsibilities requiring continuous attention and improvement.5d:T85a,## Security Best Practices
 
 # Security Best Practices
 
@@ -37756,7 +37755,7 @@ Implementing security best practices creates a strong foundation for cloud secur
 - API security
 - Input validation and sanitization
 
-Security is an ongoing process, not a one-time implementation.5f:T8eb,## Common Cloud Security Vulnerabilities
+Security is an ongoing process, not a one-time implementation.5e:T8eb,## Common Cloud Security Vulnerabilities
 
 # Common Cloud Security Vulnerabilities
 
@@ -37867,7 +37866,7 @@ AWS: Trusted Advisor, Security Hub
 Azure: Security Center, Advisor
 GCP: Security Command Center
 
-Regularly review and remediate security findings.60:T1138,## Zero Trust Architecture
+Regularly review and remediate security findings.5f:T1138,## Zero Trust Architecture
 
 # Zero Trust Architecture
 
@@ -38065,7 +38064,7 @@ Zero Trust is a security model that assumes no implicit trust and verifies every
 - Cost considerations
 - Cultural change required
 
-Zero Trust is a journey, not a destination - continuous improvement is key.61:T734,## Security Tools and Services
+Zero Trust is a journey, not a destination - continuous improvement is key.60:T734,## Security Tools and Services
 
 # Security Tools and Services
 
@@ -38133,7 +38132,7 @@ Cloud providers and third parties offer numerous security tools to enhance cloud
 - Tenable
 - Rapid7
 
-Best practice: Use a combination of native and third-party tools for comprehensive security.62:T966,## DevSecOps and Security Automation
+Best practice: Use a combination of native and third-party tools for comprehensive security.61:T966,## DevSecOps and Security Automation
 
 # DevSecOps and Security Automation
 
@@ -38263,7 +38262,7 @@ kubesec scan deploy.yaml
 - False positive rate
 - Security debt
 
-DevSecOps makes security everyone's responsibility.63:Tbe9,## Serverless Security
+DevSecOps makes security everyone's responsibility.62:Tbe9,## Serverless Security
 
 # Serverless Security
 
@@ -38429,7 +38428,7 @@ api_key = secrets.get_secret_value(SecretId='api-key')['SecretString']
 - Automated testing
 - Gradual rollouts
 
-Serverless security requires a different mindset focused on application-level security.64:T12be,## API Security
+Serverless security requires a different mindset focused on application-level security.63:T12be,## API Security
 
 # API Security
 
@@ -38669,7 +38668,7 @@ Accept: application/vnd.example.v1+json
 - API documentation
 - Deprecation policy
 
-API security is crucial as APIs become the primary attack surface in cloud applications.65:Tfa0,## Multi-Cloud Security
+API security is crucial as APIs become the primary attack surface in cloud applications.64:Tfa0,## Multi-Cloud Security
 
 # Multi-Cloud Security
 
@@ -38867,7 +38866,7 @@ GCP Cloud Logs  ─┘      ↓
 - High compliance requirements
 - Skill constraints
 
-Multi-cloud security requires careful planning, robust processes, and the right tools.66:T1405,## Cloud Incident Response
+Multi-cloud security requires careful planning, robust processes, and the right tools.65:T1405,## Cloud Incident Response
 
 # Cloud Incident Response
 
@@ -39124,7 +39123,7 @@ def quarantine_instance(instance_id):
 - Legal
 - Communications
 
-Effective cloud incident response requires preparation, practice, and cloud-specific knowledge.67:T113c,## Cloud Security Certifications
+Effective cloud incident response requires preparation, practice, and cloud-specific knowledge.66:T113c,## Cloud Security Certifications
 
 # Cloud Security Certifications
 
@@ -39334,7 +39333,7 @@ Professional certifications demonstrate cloud security expertise and knowledge.
 - Salary increase: 10-20%
 - Job opportunities increase
 
-Professional certifications demonstrate commitment and expertise in cloud security.68:T12c3,## Emerging Cloud Security Trends
+Professional certifications demonstrate commitment and expertise in cloud security.67:T12c3,## Emerging Cloud Security Trends
 
 # Emerging Cloud Security Trends
 
@@ -39574,7 +39573,7 @@ Cloud security continues to evolve with new technologies and threats.
 - Hands-on practice
 - Community engagement
 
-Staying current with emerging trends is essential for effective cloud security.69:T10a7,## Cloud Security Summary
+Staying current with emerging trends is essential for effective cloud security.68:T10a7,## Cloud Security Summary
 
 # Cloud Security Summary
 
@@ -39764,7 +39763,7 @@ Cloud security requires:
 
 Security is not a destination but an ongoing process requiring continuous attention, improvement, and adaptation to new threats and technologies.
 
-**Remember**: The cloud is secure, but you must use it securely!6a:T7ddfa,# Advanced Cloud Topics
+**Remember**: The cloud is secure, but you must use it securely!69:T7ddfa,# Advanced Cloud Topics
 
 ## Introduction to Serverless Computing
 
@@ -59290,7 +59289,7 @@ Thank you for completing this Cloud Computing course!
 
 Your journey in cloud computing has just begun. Keep learning, practicing, and building. The sky (or should we say, the cloud) is the limit!
 
-Good luck with your cloud computing career! 🚀☁️6b:Tff4,## Introduction to Serverless Computing
+Good luck with your cloud computing career! 🚀☁️6a:Tff4,## Introduction to Serverless Computing
 
 ### What is Serverless?
 
@@ -59487,7 +59486,7 @@ Good luck with your cloud computing career! 🚀☁️6b:Tff4,## Introduction to
 - Better debugging tools
 - Multi-cloud serverless
 - Serverless databases
-- Serverless machine learning6c:T12c1,## AWS Lambda - Deep Dive
+- Serverless machine learning6b:T12c1,## AWS Lambda - Deep Dive
 
 ### AWS Lambda Overview
 
@@ -59748,7 +59747,7 @@ EventBridge Rule → Lambda → Execute Task
 - 10 GB container image
 - 6 MB synchronous payload
 - 256 KB asynchronous payload
-- /tmp storage only persistent within invocation6d:T3205,## Azure Functions Deep Dive
+- /tmp storage only persistent within invocation6c:T3205,## Azure Functions Deep Dive
 
 # Azure Functions Deep Dive
 
@@ -60233,7 +60232,7 @@ public static void Run(
 9. **Use Durable Functions** for complex workflows
 10. **Test locally** with Azure Functions Core Tools
 
-Azure Functions provides powerful serverless capabilities for building event-driven applications with enterprise-grade features and extensive Azure service integration.6e:T3857,## Google Cloud Functions Deep Dive
+Azure Functions provides powerful serverless capabilities for building event-driven applications with enterprise-grade features and extensive Azure service integration.6d:T3857,## Google Cloud Functions Deep Dive
 
 # Google Cloud Functions Deep Dive
 
@@ -60782,7 +60781,7 @@ Networking: $0.12 per GB egress
 9. **Monitor with Cloud Monitoring**
 10. **Implement proper error handling**
 
-Google Cloud Functions provides a powerful serverless platform with excellent integration into the GCP ecosystem, making it ideal for event-driven architectures and microservices.6f:T31ae,## Serverless Frameworks and Tools
+Google Cloud Functions provides a powerful serverless platform with excellent integration into the GCP ecosystem, making it ideal for event-driven architectures and microservices.6e:T31ae,## Serverless Frameworks and Tools
 
 # Serverless Frameworks and Tools
 
@@ -61367,7 +61366,7 @@ exports.handler = lumigo.trace(async (event) => {
 9. **Use IAM properly**: Least privilege principle
 10. **Document your architecture**: Keep README updated
 
-Serverless frameworks eliminate boilerplate and enable rapid development of cloud-native applications with infrastructure as code, making serverless deployments consistent and repeatable.70:T3ad7,## Serverless Best Practices and Patterns
+Serverless frameworks eliminate boilerplate and enable rapid development of cloud-native applications with infrastructure as code, making serverless deployments consistent and repeatable.6f:T3ad7,## Serverless Best Practices and Patterns
 
 # Serverless Best Practices and Patterns
 
@@ -62018,7 +62017,7 @@ async function processBatch(records) {
 
 - Explore edge computing and CDN integration
 - Learn about serverless frameworks (Serverless Framework, SAM, Terraform)
-- Study event-driven architectures in depth71:T3d2e,## Edge Computing Fundamentals
+- Study event-driven architectures in depth70:T3d2e,## Edge Computing Fundamentals
 
 # Edge Computing Fundamentals
 
@@ -62589,7 +62588,7 @@ class EdgeSecurity:
 
 - Explore specific edge computing platforms and CDNs
 - Learn about edge AI and machine learning inference
-- Study edge security best practices72:T4b5d,## Edge Computing Platforms and CDN
+- Study edge security best practices71:T4b5d,## Edge Computing Platforms and CDN
 
 # Edge Computing Platforms and CDN
 
@@ -63299,7 +63298,7 @@ async function staleWhileRevalidate(request) {
 
 - Implement edge authentication and authorization
 - Explore edge databases (CloudFlare D1, Supabase)
-- Learn advanced caching patterns73:T4f00,## IoT and Cloud Integration
+- Learn advanced caching patterns72:T4f00,## IoT and Cloud Integration
 
 # IoT and Cloud Integration
 
@@ -63984,7 +63983,7 @@ class SecureDevice:
 
 - Explore cloud-specific IoT platforms (AWS IoT, Azure IoT Hub, Google Cloud IoT)
 - Learn about edge analytics and ML inference on devices
-- Study IoT security in depth74:T4ff4,## IoT Platforms - AWS IoT, Azure IoT, GCP IoT
+- Study IoT security in depth73:T4ff4,## IoT Platforms - AWS IoT, Azure IoT, GCP IoT
 
 # IoT Platforms: AWS IoT, Azure IoT, and Google Cloud IoT
 
@@ -64695,7 +64694,7 @@ if __name__ == '__main__':
 
 - Explore edge computing with AWS Greengrass, Azure IoT Edge
 - Learn about IoT analytics and machine learning
-- Study device provisioning at scale75:T4699,## AI/ML in Cloud - Overview
+- Study device provisioning at scale74:T4699,## AI/ML in Cloud - Overview
 
 # AI/ML in Cloud - Overview
 
@@ -65333,7 +65332,7 @@ estimator.fit('s3://my-bucket/training-data/')
 
 - Compare specific ML services across providers
 - Learn about ML model deployment and monitoring
-- Explore MLOps practices76:T39b5,## Machine Learning Services Comparison
+- Explore MLOps practices75:T39b5,## Machine Learning Services Comparison
 
 # Machine Learning Services Comparison
 
@@ -65863,7 +65862,7 @@ GCP:    $0.04/hour (n1-standard-1)
 
 - Explore Big Data services for ML at scale
 - Learn about ML model deployment patterns
-- Study MLOps best practices77:T11ded,## Big Data in Cloud
+- Study MLOps best practices76:T11ded,## Big Data in Cloud
 
 # Big Data in Cloud
 
@@ -68565,7 +68564,7 @@ jobs:
 ### Ansible
 
 ```yaml
-# playbook.yml78:T28ad,- name: Configure web servers
+# playbook.yml77:T28ad,- name: Configure web servers
   hosts: webservers
   become: yes
   
@@ -69009,7 +69008,7 @@ pipeline {
 ### Blue-Green Deployment
 
 ```yaml
-# Kubernetes Blue-Green Deployment79:T840,# Service initially pointing to blue
+# Kubernetes Blue-Green Deployment78:T840,# Service initially pointing to blue
 apiVersion: v1
 kind: Service
 metadata:
@@ -69088,7 +69087,7 @@ spec:
     - destination:
         host: myapp
         subset: canary
-      weight: 10  # 10% of traffic to canary7a:Tcdb0,apiVersion: networking.istio.io/v1beta1
+      weight: 10  # 10% of traffic to canary79:Tcdb0,apiVersion: networking.istio.io/v1beta1
 kind: DestinationRule
 metadata:
   name: myapp
@@ -71145,7 +71144,7 @@ graph LR
 apiVersion: v1
 kind: Namespace
 metadata:
-  name: argocd7b:T142a,apiVersion: v1
+  name: argocd7a:T142a,apiVersion: v1
 kind: Secret
 metadata:
   name: argocd-secret
@@ -71409,7 +71408,7 @@ metadata:
   namespace: flux-system
 spec:
   interval: 24h
-  url: https://charts.bitnami.com/bitnami7c:T10f7,apiVersion: helm.toolkit.fluxcd.io/v2beta1
+  url: https://charts.bitnami.com/bitnami7b:T10f7,apiVersion: helm.toolkit.fluxcd.io/v2beta1
 kind: HelmRelease
 metadata:
   name: nginx
@@ -71663,7 +71662,7 @@ spec:
       auth:
         jwt:
           serviceAccountRef:
-            name: external-secrets7d:T640,apiVersion: external-secrets.io/v1beta1
+            name: external-secrets7c:T640,apiVersion: external-secrets.io/v1beta1
 kind: ExternalSecret
 metadata:
   name: app-secrets
@@ -71752,7 +71751,7 @@ spec:
   type: slack
   channel: gitops-alerts
   secretRef:
-    name: slack-webhook7e:T10a4c,apiVersion: notification.toolkit.fluxcd.io/v1beta1
+    name: slack-webhook7d:T10a4c,apiVersion: notification.toolkit.fluxcd.io/v1beta1
 kind: Alert
 metadata:
   name: myapp-alerts
@@ -74030,7 +74029,7 @@ data:
   DATABASE_URL: "postgresql://postgres:5432/myapp"
   REDIS_URL: "redis://redis:6379/0"
   LOG_LEVEL: "INFO"
-  API_BASE_URL: "https://api.example.com"7f:T736c,# Kubernetes Secret
+  API_BASE_URL: "https://api.example.com"7e:T736c,# Kubernetes Secret
 apiVersion: v1
 kind: Secret
 metadata:
@@ -75177,7 +75176,7 @@ spec:
   ports:
     - port: 80
       targetPort: 8000
-  type: ClusterIP80:T23bb,apiVersion: apps/v1
+  type: ClusterIP7f:T23bb,apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: user-service
@@ -75500,7 +75499,7 @@ kind: Namespace
 metadata:
   name: production
   labels:
-    istio-injection: enabled81:T488,# Deploy application
+    istio-injection: enabled80:T488,# Deploy application
 apiVersion: apps/v1
 kind: Deployment
 metadata:
@@ -75560,7 +75559,7 @@ spec:
         - destination:
             host: user-service
             subset: v2
-          weight: 1082:Tb04,# Destination Rule (Define subsets)
+          weight: 1081:Tb04,# Destination Rule (Define subsets)
 apiVersion: networking.istio.io/v1beta1
 kind: DestinationRule
 metadata:
@@ -75711,7 +75710,7 @@ metadata:
   namespace: production
 spec:
   mtls:
-    mode: STRICT  # Enforce mTLS for all services83:T6ac,# Require valid JWT
+    mode: STRICT  # Enforce mTLS for all services82:T6ac,# Require valid JWT
 apiVersion: security.istio.io/v1beta1
 kind: AuthorizationPolicy
 metadata:
@@ -75801,7 +75800,7 @@ kind: Namespace
 metadata:
   name: production
   annotations:
-    linkerd.io/inject: enabled84:T42b,apiVersion: apps/v1
+    linkerd.io/inject: enabled83:T42b,apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: kong
@@ -75849,7 +75848,7 @@ metadata:
 plugin: rate-limiting
 config:
   minute: 100
-  policy: local85:T12928,# Apply plugins to ingress
+  policy: local84:T12928,# Apply plugins to ingress
 apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
@@ -78515,4 +78514,4 @@ Thank you for completing this Cloud Computing course!
 
 Your journey in cloud computing has just begun. Keep learning, practicing, and building. The sky (or should we say, the cloud) is the limit!
 
-Good luck with your cloud computing career! 🚀☁️1c:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"LearningResource\",\"@id\":\"https://learn.procoder.work/courses/cloud-computing/07-cloud-providers/\",\"name\":\"Major Cloud Providers\",\"description\":\"Comprehensive overview of AWS, Azure, GCP, and their core services and architectures\",\"timeRequired\":\"PT360M\",\"inLanguage\":\"en\",\"isPartOf\":{\"@type\":\"Course\",\"@id\":\"https://learn.procoder.work/courses/cloud-computing/\",\"name\":\"Cloud Computing\"},\"provider\":{\"@id\":\"https://learn.procoder.work/#organization\"}}"}}],["$","$L26",null,{"courses":[{"slug":"nextjs-foundations","manifest":{"title":"Next.js App Router Foundations","description":"Build reliable, server-first web applications with the Next.js App Router.","order":1,"icon":"Layers","prerequisites":["JavaScript fundamentals","Basic React components"]},"lessons":[{"slug":"01-routing","title":"Routing and Route Boundaries","summary":"Understand how folders, layouts, pages, and dynamic segments become application routes.","duration":12,"order":1},{"slug":"02-server-and-client","title":"Server and Client Boundaries","summary":"Choose where rendering, interactivity, secrets, and effects belong.","duration":15,"order":2},{"slug":"03-caching","title":"Rendering and Caching","summary":"Align static generation, dynamic rendering, and caching with the product's update needs.","duration":14,"order":3}]},{"slug":"typescript-patterns","manifest":{"title":"Practical TypeScript Patterns","description":"Model application behavior with safe interfaces, discriminated unions, and dependency boundaries.","order":2,"icon":"Braces","prerequisites":["JavaScript fundamentals"]},"lessons":[{"slug":"01-domain-models","title":"Domain Models","summary":"Represent valid application states with TypeScript types instead of scattered booleans.","duration":11,"order":1},{"slug":"02-dependency-boundaries","title":"Dependency Boundaries","summary":"Depend on stable contracts so infrastructure can change without rewriting the learner experience.","duration":13,"order":2},{"slug":"03-error-handling","title":"Explicit Error Handling","summary":"Turn malformed or missing content into observable, typed outcomes.","duration":10,"order":3}]},{"slug":"computer-networks","manifest":{"title":"Computer Networks","description":"Comprehensive course covering networking fundamentals, protocols, security, and modern technologies","order":3,"icon":"Network","prerequisites":["Basic understanding of computers and operating systems","Familiarity with internet usage","Basic mathematics and logical thinking"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Computer Networks","summary":"Comprehensive foundation of computer networking fundamentals for college students","duration":180,"order":1},{"slug":"02-osi-model","title":"OSI Reference Model","summary":"Comprehensive deep dive into the 7-layer OSI model with detailed protocols, examples, and practical applications","duration":240,"order":2},{"slug":"03-tcp-ip","title":"TCP/IP Protocol Suite","summary":"In-depth study of TCP/IP stack, addressing, routing, transport protocols, and application layer protocols","duration":300,"order":3},{"slug":"04-network-devices","title":"Network Devices and Infrastructure","summary":"Comprehensive study of hubs, switches, routers, firewalls, load balancers, and modern network appliances","duration":240,"order":4},{"slug":"05-routing-protocols","title":"Routing Protocols","summary":"Detailed coverage of RIP, OSPF, BGP, static routing, dynamic routing, and routing algorithms","duration":270,"order":5},{"slug":"06-network-security","title":"Network Security","summary":"Extensive coverage of threats, vulnerabilities, encryption, firewalls, VPNs, IDS/IPS, and security best practices","duration":300,"order":6},{"slug":"07-troubleshooting","title":"Network Troubleshooting","summary":"Comprehensive guide to diagnostic tools, methodology, common issues, performance optimization, and maintenance","duration":240,"order":7},{"slug":"08-advanced-topics","title":"Advanced Networking Topics","summary":"In-depth coverage of SDN, cloud networking, virtualization, QoS, and emerging technologies","duration":300,"order":8}]},{"slug":"linux-fundamentals","manifest":{"title":"Linux Fundamentals","description":"Comprehensive course covering Linux operating system fundamentals, command-line, system administration, and shell scripting","order":4,"icon":"Terminal","prerequisites":["Basic computer literacy","Understanding of operating system concepts","Willingness to learn command-line interface"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Linux","summary":"Comprehensive foundation of Linux, its history, distributions, and core concepts for beginners","duration":180,"order":1},{"slug":"02-linux-architecture","title":"Linux System Architecture","summary":"Deep dive into Linux kernel, system components, boot process, and system structure","duration":240,"order":2},{"slug":"03-file-system","title":"Linux File System","summary":"In-depth study of file system hierarchy, file types, permissions, and file management","duration":300,"order":3},{"slug":"04-command-line","title":"Command Line Essentials","summary":"Comprehensive guide to bash shell, essential commands, text processing, and command-line utilities","duration":300,"order":4},{"slug":"05-user-management","title":"User and Group Management","summary":"Detailed coverage of user accounts, groups, permissions, sudo, and access control","duration":240,"order":5},{"slug":"06-package-management","title":"Package Management","summary":"Extensive coverage of package managers (apt, yum, dnf), repositories, and software installation","duration":240,"order":6},{"slug":"07-shell-scripting","title":"Shell Scripting","summary":"Comprehensive guide to bash scripting, automation, variables, loops, and functions","duration":270,"order":7},{"slug":"08-system-administration","title":"System Administration","summary":"In-depth coverage of processes, services, monitoring, logging, and system maintenance","duration":300,"order":8}]},{"slug":"cloud-computing","manifest":{"title":"Cloud Computing","description":"Comprehensive course covering cloud computing fundamentals, service models, architecture, security, and major cloud platforms","order":5,"icon":"Cloud","prerequisites":["Basic understanding of computer networks","Familiarity with operating systems","Basic programming knowledge helpful but not required","Understanding of web technologies"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Cloud Computing","summary":"Comprehensive foundation of cloud computing concepts, history, characteristics, and benefits","duration":180,"order":1},{"slug":"02-cloud-service-models","title":"Cloud Service Models","summary":"In-depth study of IaaS, PaaS, SaaS, and emerging service models with real-world examples","duration":240,"order":2},{"slug":"03-cloud-deployment-models","title":"Cloud Deployment Models","summary":"Detailed coverage of public, private, hybrid, and multi-cloud deployment strategies","duration":240,"order":3},{"slug":"04-virtualization","title":"Virtualization Technologies","summary":"Comprehensive study of hypervisors, containers, virtual machines, and virtualization platforms","duration":300,"order":4},{"slug":"05-cloud-storage","title":"Cloud Storage Solutions","summary":"Extensive coverage of object storage, block storage, file storage, databases, and data management","duration":270,"order":5},{"slug":"06-cloud-security","title":"Cloud Security and Compliance","summary":"In-depth coverage of security models, encryption, identity management, compliance, and best practices","duration":300,"order":6},{"slug":"07-cloud-providers","title":"Major Cloud Providers","summary":"Comprehensive overview of AWS, Azure, GCP, and their core services and architectures","duration":360,"order":7},{"slug":"08-advanced-topics","title":"Advanced Cloud Topics","summary":"Serverless computing, cloud-native applications, microservices, DevOps, and emerging trends","duration":300,"order":8}]}],"course":{"slug":"cloud-computing","manifest":{"title":"Cloud Computing","description":"Comprehensive course covering cloud computing fundamentals, service models, architecture, security, and major cloud platforms","order":5,"icon":"Cloud","prerequisites":["Basic understanding of computer networks","Familiarity with operating systems","Basic programming knowledge helpful but not required","Understanding of web technologies"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Cloud Computing","summary":"Comprehensive foundation of cloud computing concepts, history, characteristics, and benefits","duration":180,"order":1},{"slug":"02-cloud-service-models","title":"Cloud Service Models","summary":"In-depth study of IaaS, PaaS, SaaS, and emerging service models with real-world examples","duration":240,"order":2},{"slug":"03-cloud-deployment-models","title":"Cloud Deployment Models","summary":"Detailed coverage of public, private, hybrid, and multi-cloud deployment strategies","duration":240,"order":3},{"slug":"04-virtualization","title":"Virtualization Technologies","summary":"Comprehensive study of hypervisors, containers, virtual machines, and virtualization platforms","duration":300,"order":4},{"slug":"05-cloud-storage","title":"Cloud Storage Solutions","summary":"Extensive coverage of object storage, block storage, file storage, databases, and data management","duration":270,"order":5},{"slug":"06-cloud-security","title":"Cloud Security and Compliance","summary":"In-depth coverage of security models, encryption, identity management, compliance, and best practices","duration":300,"order":6},{"slug":"07-cloud-providers","title":"Major Cloud Providers","summary":"Comprehensive overview of AWS, Azure, GCP, and their core services and architectures","duration":360,"order":7},{"slug":"08-advanced-topics","title":"Advanced Cloud Topics","summary":"Serverless computing, cloud-native applications, microservices, DevOps, and emerging trends","duration":300,"order":8}]},"lesson":{"slug":"07-cloud-providers","courseSlug":"cloud-computing","title":"Major Cloud Providers","summary":"Comprehensive overview of AWS, Azure, GCP, and their core services and architectures","duration":360,"order":7,"markdown":"$27","slides":[{"id":"1-major-cloud-providers","title":"Major Cloud Providers","markdown":"# Major Cloud Providers","type":"concept"},{"id":"2-cloud-provider-landscape","title":"Cloud Provider Landscape","markdown":"$28","type":"concept"},{"id":"3-amazon-web-services-aws-overview","title":"Amazon Web Services (AWS) - Overview","markdown":"$29","type":"concept"},{"id":"4-aws-ec2-elastic-compute-cloud","title":"AWS EC2 - Elastic Compute Cloud","markdown":"$2a","type":"architecture"},{"id":"5-aws-s3-and-storage-services","title":"AWS S3 and Storage Services","markdown":"$2b","type":"code-walkthrough"},{"id":"6-aws-networking-vpc-route-53-cloudfront","title":"AWS Networking - VPC, Route 53, CloudFront","markdown":"$2c","type":"architecture"},{"id":"7-aws-databases-rds-dynamodb-aurora","title":"AWS Databases - RDS, DynamoDB, Aurora","markdown":"$2d","type":"architecture"},{"id":"8-aws-serverless-lambda-and-api-gateway","title":"AWS Serverless - Lambda and API Gateway","markdown":"$2e","type":"code-walkthrough"},{"id":"9-aws-containers-ecs-eks-fargate","title":"AWS Containers - ECS, EKS, Fargate","markdown":"$2f","type":"code-walkthrough"},{"id":"10-aws-security-services","title":"AWS Security Services","markdown":"$30","type":"architecture"},{"id":"11-aws-management-tools","title":"AWS Management Tools","markdown":"$31","type":"code-walkthrough"},{"id":"12-aws-aiml-services","title":"AWS AI/ML Services","markdown":"$32","type":"code-walkthrough"},{"id":"13-aws-pricing-and-billing","title":"AWS Pricing and Billing","markdown":"$33","type":"code-walkthrough"},{"id":"14-microsoft-azure-overview","title":"Microsoft Azure - Overview","markdown":"$34","type":"architecture"},{"id":"15-azure-compute-services","title":"Azure Compute Services","markdown":"$35","type":"code-walkthrough"},{"id":"16-azure-storage-services","title":"Azure Storage Services","markdown":"$36","type":"code-walkthrough"},{"id":"17-azure-networking","title":"Azure Networking","markdown":"$37","type":"architecture"},{"id":"18-azure-databases","title":"Azure Databases","markdown":"$38","type":"code-walkthrough"},{"id":"19-azure-serverless-and-containers","title":"Azure Serverless and Containers","markdown":"$39","type":"code-walkthrough"},{"id":"20-azure-security-and-identity","title":"Azure Security and Identity","markdown":"$3a","type":"architecture"},{"id":"21-azure-devops-and-management","title":"Azure DevOps and Management","markdown":"$3b","type":"code-walkthrough"},{"id":"22-azure-aiml-services","title":"Azure AI/ML Services","markdown":"$3c","type":"code-walkthrough"},{"id":"23-azure-pricing","title":"Azure Pricing","markdown":"$3d","type":"code-walkthrough"},{"id":"24-google-cloud-platform-overview","title":"Google Cloud Platform - Overview","markdown":"$3e","type":"code-walkthrough"},{"id":"25-google-cloud-platform-compute-services","title":"Google Cloud Platform - Compute Services","markdown":"$3f","type":"code-walkthrough"},{"id":"26-google-cloud-platform-storage-services","title":"Google Cloud Platform - Storage Services","markdown":"$40","type":"code-walkthrough"},{"id":"27-google-cloud-platform-networking","title":"Google Cloud Platform - Networking","markdown":"$41","type":"code-walkthrough"},{"id":"28-google-cloud-platform-database-services","title":"Google Cloud Platform - Database Services","markdown":"$42","type":"code-walkthrough"},{"id":"29-gcp-serverless-containers-and-devops","title":"GCP - Serverless, Containers, and DevOps","markdown":"$43","type":"code-walkthrough"},{"id":"30-gcp-security-iam-and-compliance","title":"GCP - Security, IAM, and Compliance","markdown":"$44","type":"architecture"},{"id":"31-gcp-aiml-and-data-analytics","title":"GCP - AI/ML and Data Analytics","markdown":"$45","type":"code-walkthrough"},{"id":"32-gcp-management-monitoring-and-devops","title":"GCP - Management, Monitoring, and DevOps","markdown":"$46","type":"code-walkthrough"},{"id":"33-gcp-pricing-and-cost-optimization","title":"GCP - Pricing and Cost Optimization","markdown":"$47","type":"code-walkthrough"},{"id":"34-provider-comparison-compute-and-storage","title":"Provider Comparison - Compute and Storage","markdown":"$48","type":"architecture"},{"id":"35-provider-comparison-services-and-ecosystem","title":"Provider Comparison - Services and Ecosystem","markdown":"$49","type":"architecture"},{"id":"36-choosing-the-right-cloud-provider","title":"Choosing the Right Cloud Provider","markdown":"$4a","type":"architecture"}]},"previousLesson":{"slug":"06-cloud-security","courseSlug":"cloud-computing","title":"Cloud Security and Compliance","summary":"In-depth coverage of security models, encryption, identity management, compliance, and best practices","duration":300,"order":6,"markdown":"$4b","slides":[{"id":"1-cloud-security-and-compliance","title":"Cloud Security and Compliance","markdown":"# Cloud Security and Compliance","type":"concept"},{"id":"2-cloud-security-fundamentals","title":"Cloud Security Fundamentals","markdown":"$4c","type":"concept"},{"id":"3-shared-responsibility-model","title":"Shared Responsibility Model","markdown":"$4d","type":"code-walkthrough"},{"id":"4-identity-and-access-management-iam-overview","title":"Identity and Access Management (IAM) Overview","markdown":"$4e","type":"code-walkthrough"},{"id":"5-aws-identity-and-access-management","title":"AWS Identity and Access Management","markdown":"$4f","type":"code-walkthrough"},{"id":"6-azure-active-directory-and-rbac","title":"Azure Active Directory and RBAC","markdown":"$50","type":"code-walkthrough"},{"id":"7-google-cloud-iam","title":"Google Cloud IAM","markdown":"$51","type":"code-walkthrough"},{"id":"8-network-security-fundamentals","title":"Network Security Fundamentals","markdown":"$52","type":"code-walkthrough"},{"id":"9-security-groups-and-firewalls","title":"Security Groups and Firewalls","markdown":"$53","type":"code-walkthrough"},{"id":"10-web-application-firewall-waf","title":"Web Application Firewall (WAF)","markdown":"$54","type":"code-walkthrough"},{"id":"11-ddos-protection","title":"DDoS Protection","markdown":"$55","type":"code-walkthrough"},{"id":"12-encryption-at-rest","title":"Encryption at Rest","markdown":"$56","type":"architecture"},{"id":"13-encryption-in-transit","title":"Encryption in Transit","markdown":"$57","type":"code-walkthrough"},{"id":"14-key-management-services","title":"Key Management Services","markdown":"$58","type":"code-walkthrough"},{"id":"15-security-monitoring-and-logging","title":"Security Monitoring and Logging","markdown":"$59","type":"code-walkthrough"},{"id":"16-compliance-and-governance","title":"Compliance and Governance","markdown":"$5a","type":"code-walkthrough"},{"id":"17-threat-detection-and-response","title":"Threat Detection and Response","markdown":"$5b","type":"code-walkthrough"},{"id":"18-container-and-kubernetes-security","title":"Container and Kubernetes Security","markdown":"$5c","type":"code-walkthrough"},{"id":"19-data-protection-and-privacy","title":"Data Protection and Privacy","markdown":"$5d","type":"code-walkthrough"},{"id":"20-security-best-practices","title":"Security Best Practices","markdown":"$5e","type":"concept"},{"id":"21-common-cloud-security-vulnerabilities","title":"Common Cloud Security Vulnerabilities","markdown":"$5f","type":"concept"},{"id":"22-zero-trust-architecture","title":"Zero Trust Architecture","markdown":"$60","type":"code-walkthrough"},{"id":"23-security-tools-and-services","title":"Security Tools and Services","markdown":"$61","type":"concept"},{"id":"24-devsecops-and-security-automation","title":"DevSecOps and Security Automation","markdown":"$62","type":"code-walkthrough"},{"id":"25-serverless-security","title":"Serverless Security","markdown":"$63","type":"code-walkthrough"},{"id":"26-api-security","title":"API Security","markdown":"$64","type":"code-walkthrough"},{"id":"27-multi-cloud-security","title":"Multi-Cloud Security","markdown":"$65","type":"architecture"},{"id":"28-cloud-incident-response","title":"Cloud Incident Response","markdown":"$66","type":"architecture"},{"id":"29-cloud-security-certifications","title":"Cloud Security Certifications","markdown":"$67","type":"concept"},{"id":"30-emerging-cloud-security-trends","title":"Emerging Cloud Security Trends","markdown":"$68","type":"concept"},{"id":"31-cloud-security-summary","title":"Cloud Security Summary","markdown":"$69","type":"concept"}]},"nextLesson":{"slug":"08-advanced-topics","courseSlug":"cloud-computing","title":"Advanced Cloud Topics","summary":"Serverless computing, cloud-native applications, microservices, DevOps, and emerging trends","duration":300,"order":8,"markdown":"$6a","slides":[{"id":"1-advanced-cloud-topics","title":"Advanced Cloud Topics","markdown":"# Advanced Cloud Topics","type":"concept"},{"id":"2-introduction-to-serverless-computing","title":"Introduction to Serverless Computing","markdown":"$6b","type":"comparison"},{"id":"3-aws-lambda-deep-dive","title":"AWS Lambda - Deep Dive","markdown":"$6c","type":"code-walkthrough"},{"id":"4-azure-functions-deep-dive","title":"Azure Functions Deep Dive","markdown":"$6d","type":"code-walkthrough"},{"id":"5-google-cloud-functions-deep-dive","title":"Google Cloud Functions Deep Dive","markdown":"$6e","type":"code-walkthrough"},{"id":"6-serverless-frameworks-and-tools","title":"Serverless Frameworks and Tools","markdown":"$6f","type":"code-walkthrough"},{"id":"7-serverless-best-practices-and-patterns","title":"Serverless Best Practices and Patterns","markdown":"$70","type":"code-walkthrough"},{"id":"8-edge-computing-fundamentals","title":"Edge Computing Fundamentals","markdown":"$71","type":"architecture"},{"id":"9-edge-computing-platforms-and-cdn","title":"Edge Computing Platforms and CDN","markdown":"$72","type":"code-walkthrough"},{"id":"10-iot-and-cloud-integration","title":"IoT and Cloud Integration","markdown":"$73","type":"architecture"},{"id":"11-iot-platforms-aws-iot-azure-iot-gcp-iot","title":"IoT Platforms - AWS IoT, Azure IoT, GCP IoT","markdown":"$74","type":"code-walkthrough"},{"id":"12-aiml-in-cloud-overview","title":"AI/ML in Cloud - Overview","markdown":"$75","type":"code-walkthrough"},{"id":"13-machine-learning-services-comparison","title":"Machine Learning Services Comparison","markdown":"$76","type":"code-walkthrough"},{"id":"14-big-data-in-cloud","title":"Big Data in Cloud","markdown":"$77","type":"code-walkthrough"},{"id":"15-store-secret","title":"Store secret","markdown":"$78","type":"code-walkthrough"},{"id":"16-blue-deployment-current","title":"Blue deployment (current)","markdown":"# Blue deployment (current)\napiVersion: apps/v1\nkind: Deployment\nmetadata:\n  name: myapp-blue\nspec:\n  replicas: 3\n  selector:\n    matchLabels:\n      app: myapp\n      version: blue\n  template:\n    metadata:\n      labels:\n        app: myapp\n        version: blue\n    spec:\n      containers:\n      - name: myapp\n        image: myapp:1.0.0","type":"concept"},{"id":"17-green-deployment-new","title":"Green deployment (new)","markdown":"# Green deployment (new)\napiVersion: apps/v1\nkind: Deployment\nmetadata:\n  name: myapp-green\nspec:\n  replicas: 3\n  selector:\n    matchLabels:\n      app: myapp\n      version: green\n  template:\n    metadata:\n      labels:\n        app: myapp\n        version: green\n    spec:\n      containers:\n      - name: myapp\n        image: myapp:2.0.0","type":"concept"},{"id":"18-service-initially-pointing-to-blue","title":"Service initially pointing to blue","markdown":"$79","type":"code-walkthrough"},{"id":"19-kubernetes-rolling-update","title":"Kubernetes Rolling Update","markdown":"$7a","type":"architecture"},{"id":"20-install-argocd","title":"Install ArgoCD","markdown":"$7b","type":"code-walkthrough"},{"id":"21-basedeploymentyaml","title":"base/deployment.yaml","markdown":"$7c","type":"code-walkthrough"},{"id":"22-canaryyaml","title":"canary.yaml","markdown":"$7d","type":"code-walkthrough"},{"id":"23-site-reliability-engineering-sre","title":"Site Reliability Engineering (SRE)","markdown":"$7e","type":"architecture"},{"id":"24-kubernetes-secret","title":"Kubernetes Secret","markdown":"$7f","type":"code-walkthrough"},{"id":"25-using-kubernetes-dns-for-service-discovery","title":"Using Kubernetes DNS for service discovery","markdown":"$80","type":"code-walkthrough"},{"id":"26-deploy-application","title":"Deploy application","markdown":"$81","type":"code-walkthrough"},{"id":"27-destination-rule-define-subsets","title":"Destination Rule (Define subsets)","markdown":"$82","type":"code-walkthrough"},{"id":"28-destination-rule-for-mtls","title":"Destination rule for mTLS","markdown":"# Destination rule for mTLS\napiVersion: networking.istio.io/v1beta1\nkind: DestinationRule\nmetadata:\n  name: mtls-default\n  namespace: production\nspec:\n  host: \"*.production.svc.cluster.local\"\n  trafficPolicy:\n    tls:\n      mode: ISTIO_MUTUAL  # Use Istio's mTLS\n```\n\n**Authorization Policies**\n\n```yaml\n# authorization-policy.yaml\napiVersion: security.istio.io/v1beta1\nkind: AuthorizationPolicy\nmetadata:\n  name: user-service-authz\n  namespace: production\nspec:\n  selector:\n    matchLabels:\n      app: user-service\n  \n  action: ALLOW\n  \n  rules:\n    # Allow GET from any service\n    - from:\n        - source:\n            principals: [\"cluster.local/ns/production/sa/*\"]\n      to:\n        - operation:\n            methods: [\"GET\"]\n    \n    # Allow POST only from API gateway\n    - from:\n        - source:\n            principals: [\"cluster.local/ns/production/sa/api-gateway\"]\n      to:\n        - operation:\n            methods: [\"POST\", \"PUT\", \"DELETE\"]","type":"code-walkthrough"},{"id":"29-deny-all-by-default","title":"Deny all by default","markdown":"# Deny all by default\napiVersion: security.istio.io/v1beta1\nkind: AuthorizationPolicy\nmetadata:\n  name: deny-all\n  namespace: production\nspec:\n  {}  # Empty spec = deny all\n```\n\n**JWT Authentication**\n\n```yaml\n# jwt-auth.yaml\napiVersion: security.istio.io/v1beta1\nkind: RequestAuthentication\nmetadata:\n  name: jwt-auth\n  namespace: production\nspec:\n  selector:\n    matchLabels:\n      app: api-gateway\n  jwtRules:\n    - issuer: \"https://auth.example.com\"\n      jwksUri: \"https://auth.example.com/.well-known/jwks.json\"\n      audiences:\n        - \"api.example.com\"","type":"code-walkthrough"},{"id":"30-require-valid-jwt","title":"Require valid JWT","markdown":"$83","type":"code-walkthrough"},{"id":"31-manual-injection-via-annotation","title":"Manual injection via annotation","markdown":"# Manual injection via annotation\napiVersion: apps/v1\nkind: Deployment\nmetadata:\n  name: user-service\n  annotations:\n    linkerd.io/inject: enabled\nspec:\n  replicas: 3\n  template:\n    spec:\n      containers:\n        - name: user-service\n          image: user-service:latest\n```\n\n### Traffic Split (Canary)\n\n```yaml\n# traffic-split.yaml\napiVersion: split.smi-spec.io/v1alpha1\nkind: TrafficSplit\nmetadata:\n  name: user-service-split\nspec:\n  service: user-service\n  backends:\n    - service: user-service-v1\n      weight: 900  # 90%\n    - service: user-service-v2\n      weight: 100  # 10%","type":"code-walkthrough"},{"id":"32-services-for-each-version","title":"Services for each version","markdown":"# Services for each version\napiVersion: v1\nkind: Service\nmetadata:\n  name: user-service-v1\nspec:\n  selector:\n    app: user-service\n    version: v1\n  ports:\n    - port: 80","type":"concept"},{"id":"33-kong-deploymentyaml","title":"kong-deployment.yaml","markdown":"apiVersion: v1\nkind: Service\nmetadata:\n  name: user-service-v2\nspec:\n  selector:\n    app: user-service\n    version: v2\n  ports:\n    - port: 80\n```\n\n### API Gateway Patterns\n\n### Kong API Gateway\n\n**Installation**\n\n```yaml\n# kong-deployment.yaml\napiVersion: v1\nkind: Service\nmetadata:\n  name: kong-proxy\nspec:\n  type: LoadBalancer\n  ports:\n    - name: proxy\n      port: 80\n      targetPort: 8000\n    - name: proxy-ssl\n      port: 443\n      targetPort: 8443\n  selector:\n    app: kong","type":"code-walkthrough"},{"id":"34-kong-ingressyaml","title":"kong-ingress.yaml","markdown":"$84","type":"code-walkthrough"},{"id":"35-section-35","title":"Section 35","markdown":"apiVersion: configuration.konghq.com/v1\nkind: KongPlugin\nmetadata:\n  name: jwt-auth\nplugin: jwt","type":"concept"},{"id":"36-section-36","title":"Section 36","markdown":"apiVersion: configuration.konghq.com/v1\nkind: KongPlugin\nmetadata:\n  name: cors\nplugin: cors\nconfig:\n  origins:\n    - \"*\"\n  methods:\n    - GET\n    - POST\n    - PUT\n    - DELETE\n  headers:\n    - Accept\n    - Authorization\n    - Content-Type\n  credentials: true\n  max_age: 3600","type":"concept"},{"id":"37-apply-plugins-to-ingress","title":"Apply plugins to ingress","markdown":"$85","type":"architecture"}]}}]]
+Good luck with your cloud computing career! 🚀☁️1d:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"LearningResource\",\"@id\":\"https://procoder.work/courses/cloud-computing/07-cloud-providers/\",\"name\":\"Major Cloud Providers\",\"description\":\"Comprehensive overview of AWS, Azure, GCP, and their core services and architectures\",\"timeRequired\":\"PT360M\",\"inLanguage\":\"en\",\"isPartOf\":{\"@type\":\"Course\",\"@id\":\"https://procoder.work/courses/cloud-computing/\",\"name\":\"Cloud Computing\"},\"provider\":{\"@id\":\"https://procoder.work/#organization\"}}"}}],["$","$L25",null,{"courses":[{"slug":"nextjs-foundations","manifest":{"title":"Next.js App Router Foundations","description":"Build reliable, server-first web applications with the Next.js App Router.","order":1,"icon":"Layers","prerequisites":["JavaScript fundamentals","Basic React components"]},"lessons":[{"slug":"01-routing","title":"Routing and Route Boundaries","summary":"Understand how folders, layouts, pages, and dynamic segments become application routes.","duration":12,"order":1},{"slug":"02-server-and-client","title":"Server and Client Boundaries","summary":"Choose where rendering, interactivity, secrets, and effects belong.","duration":15,"order":2},{"slug":"03-caching","title":"Rendering and Caching","summary":"Align static generation, dynamic rendering, and caching with the product's update needs.","duration":14,"order":3}]},{"slug":"typescript-patterns","manifest":{"title":"Practical TypeScript Patterns","description":"Model application behavior with safe interfaces, discriminated unions, and dependency boundaries.","order":2,"icon":"Braces","prerequisites":["JavaScript fundamentals"]},"lessons":[{"slug":"01-domain-models","title":"Domain Models","summary":"Represent valid application states with TypeScript types instead of scattered booleans.","duration":11,"order":1},{"slug":"02-dependency-boundaries","title":"Dependency Boundaries","summary":"Depend on stable contracts so infrastructure can change without rewriting the learner experience.","duration":13,"order":2},{"slug":"03-error-handling","title":"Explicit Error Handling","summary":"Turn malformed or missing content into observable, typed outcomes.","duration":10,"order":3}]},{"slug":"computer-networks","manifest":{"title":"Computer Networks","description":"Comprehensive course covering networking fundamentals, protocols, security, and modern technologies","order":3,"icon":"Network","prerequisites":["Basic understanding of computers and operating systems","Familiarity with internet usage","Basic mathematics and logical thinking"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Computer Networks","summary":"Comprehensive foundation of computer networking fundamentals for college students","duration":180,"order":1},{"slug":"02-osi-model","title":"OSI Reference Model","summary":"Comprehensive deep dive into the 7-layer OSI model with detailed protocols, examples, and practical applications","duration":240,"order":2},{"slug":"03-tcp-ip","title":"TCP/IP Protocol Suite","summary":"In-depth study of TCP/IP stack, addressing, routing, transport protocols, and application layer protocols","duration":300,"order":3},{"slug":"04-network-devices","title":"Network Devices and Infrastructure","summary":"Comprehensive study of hubs, switches, routers, firewalls, load balancers, and modern network appliances","duration":240,"order":4},{"slug":"05-routing-protocols","title":"Routing Protocols","summary":"Detailed coverage of RIP, OSPF, BGP, static routing, dynamic routing, and routing algorithms","duration":270,"order":5},{"slug":"06-network-security","title":"Network Security","summary":"Extensive coverage of threats, vulnerabilities, encryption, firewalls, VPNs, IDS/IPS, and security best practices","duration":300,"order":6},{"slug":"07-troubleshooting","title":"Network Troubleshooting","summary":"Comprehensive guide to diagnostic tools, methodology, common issues, performance optimization, and maintenance","duration":240,"order":7},{"slug":"08-advanced-topics","title":"Advanced Networking Topics","summary":"In-depth coverage of SDN, cloud networking, virtualization, QoS, and emerging technologies","duration":300,"order":8}]},{"slug":"linux-fundamentals","manifest":{"title":"Linux Fundamentals","description":"Comprehensive course covering Linux operating system fundamentals, command-line, system administration, and shell scripting","order":4,"icon":"Terminal","prerequisites":["Basic computer literacy","Understanding of operating system concepts","Willingness to learn command-line interface"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Linux","summary":"Comprehensive foundation of Linux, its history, distributions, and core concepts for beginners","duration":180,"order":1},{"slug":"02-linux-architecture","title":"Linux System Architecture","summary":"Deep dive into Linux kernel, system components, boot process, and system structure","duration":240,"order":2},{"slug":"03-file-system","title":"Linux File System","summary":"In-depth study of file system hierarchy, file types, permissions, and file management","duration":300,"order":3},{"slug":"04-command-line","title":"Command Line Essentials","summary":"Comprehensive guide to bash shell, essential commands, text processing, and command-line utilities","duration":300,"order":4},{"slug":"05-user-management","title":"User and Group Management","summary":"Detailed coverage of user accounts, groups, permissions, sudo, and access control","duration":240,"order":5},{"slug":"06-package-management","title":"Package Management","summary":"Extensive coverage of package managers (apt, yum, dnf), repositories, and software installation","duration":240,"order":6},{"slug":"07-shell-scripting","title":"Shell Scripting","summary":"Comprehensive guide to bash scripting, automation, variables, loops, and functions","duration":270,"order":7},{"slug":"08-system-administration","title":"System Administration","summary":"In-depth coverage of processes, services, monitoring, logging, and system maintenance","duration":300,"order":8}]},{"slug":"cloud-computing","manifest":{"title":"Cloud Computing","description":"Comprehensive course covering cloud computing fundamentals, service models, architecture, security, and major cloud platforms","order":5,"icon":"Cloud","prerequisites":["Basic understanding of computer networks","Familiarity with operating systems","Basic programming knowledge helpful but not required","Understanding of web technologies"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Cloud Computing","summary":"Comprehensive foundation of cloud computing concepts, history, characteristics, and benefits","duration":180,"order":1},{"slug":"02-cloud-service-models","title":"Cloud Service Models","summary":"In-depth study of IaaS, PaaS, SaaS, and emerging service models with real-world examples","duration":240,"order":2},{"slug":"03-cloud-deployment-models","title":"Cloud Deployment Models","summary":"Detailed coverage of public, private, hybrid, and multi-cloud deployment strategies","duration":240,"order":3},{"slug":"04-virtualization","title":"Virtualization Technologies","summary":"Comprehensive study of hypervisors, containers, virtual machines, and virtualization platforms","duration":300,"order":4},{"slug":"05-cloud-storage","title":"Cloud Storage Solutions","summary":"Extensive coverage of object storage, block storage, file storage, databases, and data management","duration":270,"order":5},{"slug":"06-cloud-security","title":"Cloud Security and Compliance","summary":"In-depth coverage of security models, encryption, identity management, compliance, and best practices","duration":300,"order":6},{"slug":"07-cloud-providers","title":"Major Cloud Providers","summary":"Comprehensive overview of AWS, Azure, GCP, and their core services and architectures","duration":360,"order":7},{"slug":"08-advanced-topics","title":"Advanced Cloud Topics","summary":"Serverless computing, cloud-native applications, microservices, DevOps, and emerging trends","duration":300,"order":8}]}],"course":{"slug":"cloud-computing","manifest":{"title":"Cloud Computing","description":"Comprehensive course covering cloud computing fundamentals, service models, architecture, security, and major cloud platforms","order":5,"icon":"Cloud","prerequisites":["Basic understanding of computer networks","Familiarity with operating systems","Basic programming knowledge helpful but not required","Understanding of web technologies"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Cloud Computing","summary":"Comprehensive foundation of cloud computing concepts, history, characteristics, and benefits","duration":180,"order":1},{"slug":"02-cloud-service-models","title":"Cloud Service Models","summary":"In-depth study of IaaS, PaaS, SaaS, and emerging service models with real-world examples","duration":240,"order":2},{"slug":"03-cloud-deployment-models","title":"Cloud Deployment Models","summary":"Detailed coverage of public, private, hybrid, and multi-cloud deployment strategies","duration":240,"order":3},{"slug":"04-virtualization","title":"Virtualization Technologies","summary":"Comprehensive study of hypervisors, containers, virtual machines, and virtualization platforms","duration":300,"order":4},{"slug":"05-cloud-storage","title":"Cloud Storage Solutions","summary":"Extensive coverage of object storage, block storage, file storage, databases, and data management","duration":270,"order":5},{"slug":"06-cloud-security","title":"Cloud Security and Compliance","summary":"In-depth coverage of security models, encryption, identity management, compliance, and best practices","duration":300,"order":6},{"slug":"07-cloud-providers","title":"Major Cloud Providers","summary":"Comprehensive overview of AWS, Azure, GCP, and their core services and architectures","duration":360,"order":7},{"slug":"08-advanced-topics","title":"Advanced Cloud Topics","summary":"Serverless computing, cloud-native applications, microservices, DevOps, and emerging trends","duration":300,"order":8}]},"lesson":{"slug":"07-cloud-providers","courseSlug":"cloud-computing","title":"Major Cloud Providers","summary":"Comprehensive overview of AWS, Azure, GCP, and their core services and architectures","duration":360,"order":7,"markdown":"$26","slides":[{"id":"1-major-cloud-providers","title":"Major Cloud Providers","markdown":"# Major Cloud Providers","type":"concept"},{"id":"2-cloud-provider-landscape","title":"Cloud Provider Landscape","markdown":"$27","type":"concept"},{"id":"3-amazon-web-services-aws-overview","title":"Amazon Web Services (AWS) - Overview","markdown":"$28","type":"concept"},{"id":"4-aws-ec2-elastic-compute-cloud","title":"AWS EC2 - Elastic Compute Cloud","markdown":"$29","type":"architecture"},{"id":"5-aws-s3-and-storage-services","title":"AWS S3 and Storage Services","markdown":"$2a","type":"code-walkthrough"},{"id":"6-aws-networking-vpc-route-53-cloudfront","title":"AWS Networking - VPC, Route 53, CloudFront","markdown":"$2b","type":"architecture"},{"id":"7-aws-databases-rds-dynamodb-aurora","title":"AWS Databases - RDS, DynamoDB, Aurora","markdown":"$2c","type":"architecture"},{"id":"8-aws-serverless-lambda-and-api-gateway","title":"AWS Serverless - Lambda and API Gateway","markdown":"$2d","type":"code-walkthrough"},{"id":"9-aws-containers-ecs-eks-fargate","title":"AWS Containers - ECS, EKS, Fargate","markdown":"$2e","type":"code-walkthrough"},{"id":"10-aws-security-services","title":"AWS Security Services","markdown":"$2f","type":"architecture"},{"id":"11-aws-management-tools","title":"AWS Management Tools","markdown":"$30","type":"code-walkthrough"},{"id":"12-aws-aiml-services","title":"AWS AI/ML Services","markdown":"$31","type":"code-walkthrough"},{"id":"13-aws-pricing-and-billing","title":"AWS Pricing and Billing","markdown":"$32","type":"code-walkthrough"},{"id":"14-microsoft-azure-overview","title":"Microsoft Azure - Overview","markdown":"$33","type":"architecture"},{"id":"15-azure-compute-services","title":"Azure Compute Services","markdown":"$34","type":"code-walkthrough"},{"id":"16-azure-storage-services","title":"Azure Storage Services","markdown":"$35","type":"code-walkthrough"},{"id":"17-azure-networking","title":"Azure Networking","markdown":"$36","type":"architecture"},{"id":"18-azure-databases","title":"Azure Databases","markdown":"$37","type":"code-walkthrough"},{"id":"19-azure-serverless-and-containers","title":"Azure Serverless and Containers","markdown":"$38","type":"code-walkthrough"},{"id":"20-azure-security-and-identity","title":"Azure Security and Identity","markdown":"$39","type":"architecture"},{"id":"21-azure-devops-and-management","title":"Azure DevOps and Management","markdown":"$3a","type":"code-walkthrough"},{"id":"22-azure-aiml-services","title":"Azure AI/ML Services","markdown":"$3b","type":"code-walkthrough"},{"id":"23-azure-pricing","title":"Azure Pricing","markdown":"$3c","type":"code-walkthrough"},{"id":"24-google-cloud-platform-overview","title":"Google Cloud Platform - Overview","markdown":"$3d","type":"code-walkthrough"},{"id":"25-google-cloud-platform-compute-services","title":"Google Cloud Platform - Compute Services","markdown":"$3e","type":"code-walkthrough"},{"id":"26-google-cloud-platform-storage-services","title":"Google Cloud Platform - Storage Services","markdown":"$3f","type":"code-walkthrough"},{"id":"27-google-cloud-platform-networking","title":"Google Cloud Platform - Networking","markdown":"$40","type":"code-walkthrough"},{"id":"28-google-cloud-platform-database-services","title":"Google Cloud Platform - Database Services","markdown":"$41","type":"code-walkthrough"},{"id":"29-gcp-serverless-containers-and-devops","title":"GCP - Serverless, Containers, and DevOps","markdown":"$42","type":"code-walkthrough"},{"id":"30-gcp-security-iam-and-compliance","title":"GCP - Security, IAM, and Compliance","markdown":"$43","type":"architecture"},{"id":"31-gcp-aiml-and-data-analytics","title":"GCP - AI/ML and Data Analytics","markdown":"$44","type":"code-walkthrough"},{"id":"32-gcp-management-monitoring-and-devops","title":"GCP - Management, Monitoring, and DevOps","markdown":"$45","type":"code-walkthrough"},{"id":"33-gcp-pricing-and-cost-optimization","title":"GCP - Pricing and Cost Optimization","markdown":"$46","type":"code-walkthrough"},{"id":"34-provider-comparison-compute-and-storage","title":"Provider Comparison - Compute and Storage","markdown":"$47","type":"architecture"},{"id":"35-provider-comparison-services-and-ecosystem","title":"Provider Comparison - Services and Ecosystem","markdown":"$48","type":"architecture"},{"id":"36-choosing-the-right-cloud-provider","title":"Choosing the Right Cloud Provider","markdown":"$49","type":"architecture"}]},"previousLesson":{"slug":"06-cloud-security","courseSlug":"cloud-computing","title":"Cloud Security and Compliance","summary":"In-depth coverage of security models, encryption, identity management, compliance, and best practices","duration":300,"order":6,"markdown":"$4a","slides":[{"id":"1-cloud-security-and-compliance","title":"Cloud Security and Compliance","markdown":"# Cloud Security and Compliance","type":"concept"},{"id":"2-cloud-security-fundamentals","title":"Cloud Security Fundamentals","markdown":"$4b","type":"concept"},{"id":"3-shared-responsibility-model","title":"Shared Responsibility Model","markdown":"$4c","type":"code-walkthrough"},{"id":"4-identity-and-access-management-iam-overview","title":"Identity and Access Management (IAM) Overview","markdown":"$4d","type":"code-walkthrough"},{"id":"5-aws-identity-and-access-management","title":"AWS Identity and Access Management","markdown":"$4e","type":"code-walkthrough"},{"id":"6-azure-active-directory-and-rbac","title":"Azure Active Directory and RBAC","markdown":"$4f","type":"code-walkthrough"},{"id":"7-google-cloud-iam","title":"Google Cloud IAM","markdown":"$50","type":"code-walkthrough"},{"id":"8-network-security-fundamentals","title":"Network Security Fundamentals","markdown":"$51","type":"code-walkthrough"},{"id":"9-security-groups-and-firewalls","title":"Security Groups and Firewalls","markdown":"$52","type":"code-walkthrough"},{"id":"10-web-application-firewall-waf","title":"Web Application Firewall (WAF)","markdown":"$53","type":"code-walkthrough"},{"id":"11-ddos-protection","title":"DDoS Protection","markdown":"$54","type":"code-walkthrough"},{"id":"12-encryption-at-rest","title":"Encryption at Rest","markdown":"$55","type":"architecture"},{"id":"13-encryption-in-transit","title":"Encryption in Transit","markdown":"$56","type":"code-walkthrough"},{"id":"14-key-management-services","title":"Key Management Services","markdown":"$57","type":"code-walkthrough"},{"id":"15-security-monitoring-and-logging","title":"Security Monitoring and Logging","markdown":"$58","type":"code-walkthrough"},{"id":"16-compliance-and-governance","title":"Compliance and Governance","markdown":"$59","type":"code-walkthrough"},{"id":"17-threat-detection-and-response","title":"Threat Detection and Response","markdown":"$5a","type":"code-walkthrough"},{"id":"18-container-and-kubernetes-security","title":"Container and Kubernetes Security","markdown":"$5b","type":"code-walkthrough"},{"id":"19-data-protection-and-privacy","title":"Data Protection and Privacy","markdown":"$5c","type":"code-walkthrough"},{"id":"20-security-best-practices","title":"Security Best Practices","markdown":"$5d","type":"concept"},{"id":"21-common-cloud-security-vulnerabilities","title":"Common Cloud Security Vulnerabilities","markdown":"$5e","type":"concept"},{"id":"22-zero-trust-architecture","title":"Zero Trust Architecture","markdown":"$5f","type":"code-walkthrough"},{"id":"23-security-tools-and-services","title":"Security Tools and Services","markdown":"$60","type":"concept"},{"id":"24-devsecops-and-security-automation","title":"DevSecOps and Security Automation","markdown":"$61","type":"code-walkthrough"},{"id":"25-serverless-security","title":"Serverless Security","markdown":"$62","type":"code-walkthrough"},{"id":"26-api-security","title":"API Security","markdown":"$63","type":"code-walkthrough"},{"id":"27-multi-cloud-security","title":"Multi-Cloud Security","markdown":"$64","type":"architecture"},{"id":"28-cloud-incident-response","title":"Cloud Incident Response","markdown":"$65","type":"architecture"},{"id":"29-cloud-security-certifications","title":"Cloud Security Certifications","markdown":"$66","type":"concept"},{"id":"30-emerging-cloud-security-trends","title":"Emerging Cloud Security Trends","markdown":"$67","type":"concept"},{"id":"31-cloud-security-summary","title":"Cloud Security Summary","markdown":"$68","type":"concept"}]},"nextLesson":{"slug":"08-advanced-topics","courseSlug":"cloud-computing","title":"Advanced Cloud Topics","summary":"Serverless computing, cloud-native applications, microservices, DevOps, and emerging trends","duration":300,"order":8,"markdown":"$69","slides":[{"id":"1-advanced-cloud-topics","title":"Advanced Cloud Topics","markdown":"# Advanced Cloud Topics","type":"concept"},{"id":"2-introduction-to-serverless-computing","title":"Introduction to Serverless Computing","markdown":"$6a","type":"comparison"},{"id":"3-aws-lambda-deep-dive","title":"AWS Lambda - Deep Dive","markdown":"$6b","type":"code-walkthrough"},{"id":"4-azure-functions-deep-dive","title":"Azure Functions Deep Dive","markdown":"$6c","type":"code-walkthrough"},{"id":"5-google-cloud-functions-deep-dive","title":"Google Cloud Functions Deep Dive","markdown":"$6d","type":"code-walkthrough"},{"id":"6-serverless-frameworks-and-tools","title":"Serverless Frameworks and Tools","markdown":"$6e","type":"code-walkthrough"},{"id":"7-serverless-best-practices-and-patterns","title":"Serverless Best Practices and Patterns","markdown":"$6f","type":"code-walkthrough"},{"id":"8-edge-computing-fundamentals","title":"Edge Computing Fundamentals","markdown":"$70","type":"architecture"},{"id":"9-edge-computing-platforms-and-cdn","title":"Edge Computing Platforms and CDN","markdown":"$71","type":"code-walkthrough"},{"id":"10-iot-and-cloud-integration","title":"IoT and Cloud Integration","markdown":"$72","type":"architecture"},{"id":"11-iot-platforms-aws-iot-azure-iot-gcp-iot","title":"IoT Platforms - AWS IoT, Azure IoT, GCP IoT","markdown":"$73","type":"code-walkthrough"},{"id":"12-aiml-in-cloud-overview","title":"AI/ML in Cloud - Overview","markdown":"$74","type":"code-walkthrough"},{"id":"13-machine-learning-services-comparison","title":"Machine Learning Services Comparison","markdown":"$75","type":"code-walkthrough"},{"id":"14-big-data-in-cloud","title":"Big Data in Cloud","markdown":"$76","type":"code-walkthrough"},{"id":"15-store-secret","title":"Store secret","markdown":"$77","type":"code-walkthrough"},{"id":"16-blue-deployment-current","title":"Blue deployment (current)","markdown":"# Blue deployment (current)\napiVersion: apps/v1\nkind: Deployment\nmetadata:\n  name: myapp-blue\nspec:\n  replicas: 3\n  selector:\n    matchLabels:\n      app: myapp\n      version: blue\n  template:\n    metadata:\n      labels:\n        app: myapp\n        version: blue\n    spec:\n      containers:\n      - name: myapp\n        image: myapp:1.0.0","type":"concept"},{"id":"17-green-deployment-new","title":"Green deployment (new)","markdown":"# Green deployment (new)\napiVersion: apps/v1\nkind: Deployment\nmetadata:\n  name: myapp-green\nspec:\n  replicas: 3\n  selector:\n    matchLabels:\n      app: myapp\n      version: green\n  template:\n    metadata:\n      labels:\n        app: myapp\n        version: green\n    spec:\n      containers:\n      - name: myapp\n        image: myapp:2.0.0","type":"concept"},{"id":"18-service-initially-pointing-to-blue","title":"Service initially pointing to blue","markdown":"$78","type":"code-walkthrough"},{"id":"19-kubernetes-rolling-update","title":"Kubernetes Rolling Update","markdown":"$79","type":"architecture"},{"id":"20-install-argocd","title":"Install ArgoCD","markdown":"$7a","type":"code-walkthrough"},{"id":"21-basedeploymentyaml","title":"base/deployment.yaml","markdown":"$7b","type":"code-walkthrough"},{"id":"22-canaryyaml","title":"canary.yaml","markdown":"$7c","type":"code-walkthrough"},{"id":"23-site-reliability-engineering-sre","title":"Site Reliability Engineering (SRE)","markdown":"$7d","type":"architecture"},{"id":"24-kubernetes-secret","title":"Kubernetes Secret","markdown":"$7e","type":"code-walkthrough"},{"id":"25-using-kubernetes-dns-for-service-discovery","title":"Using Kubernetes DNS for service discovery","markdown":"$7f","type":"code-walkthrough"},{"id":"26-deploy-application","title":"Deploy application","markdown":"$80","type":"code-walkthrough"},{"id":"27-destination-rule-define-subsets","title":"Destination Rule (Define subsets)","markdown":"$81","type":"code-walkthrough"},{"id":"28-destination-rule-for-mtls","title":"Destination rule for mTLS","markdown":"# Destination rule for mTLS\napiVersion: networking.istio.io/v1beta1\nkind: DestinationRule\nmetadata:\n  name: mtls-default\n  namespace: production\nspec:\n  host: \"*.production.svc.cluster.local\"\n  trafficPolicy:\n    tls:\n      mode: ISTIO_MUTUAL  # Use Istio's mTLS\n```\n\n**Authorization Policies**\n\n```yaml\n# authorization-policy.yaml\napiVersion: security.istio.io/v1beta1\nkind: AuthorizationPolicy\nmetadata:\n  name: user-service-authz\n  namespace: production\nspec:\n  selector:\n    matchLabels:\n      app: user-service\n  \n  action: ALLOW\n  \n  rules:\n    # Allow GET from any service\n    - from:\n        - source:\n            principals: [\"cluster.local/ns/production/sa/*\"]\n      to:\n        - operation:\n            methods: [\"GET\"]\n    \n    # Allow POST only from API gateway\n    - from:\n        - source:\n            principals: [\"cluster.local/ns/production/sa/api-gateway\"]\n      to:\n        - operation:\n            methods: [\"POST\", \"PUT\", \"DELETE\"]","type":"code-walkthrough"},{"id":"29-deny-all-by-default","title":"Deny all by default","markdown":"# Deny all by default\napiVersion: security.istio.io/v1beta1\nkind: AuthorizationPolicy\nmetadata:\n  name: deny-all\n  namespace: production\nspec:\n  {}  # Empty spec = deny all\n```\n\n**JWT Authentication**\n\n```yaml\n# jwt-auth.yaml\napiVersion: security.istio.io/v1beta1\nkind: RequestAuthentication\nmetadata:\n  name: jwt-auth\n  namespace: production\nspec:\n  selector:\n    matchLabels:\n      app: api-gateway\n  jwtRules:\n    - issuer: \"https://auth.example.com\"\n      jwksUri: \"https://auth.example.com/.well-known/jwks.json\"\n      audiences:\n        - \"api.example.com\"","type":"code-walkthrough"},{"id":"30-require-valid-jwt","title":"Require valid JWT","markdown":"$82","type":"code-walkthrough"},{"id":"31-manual-injection-via-annotation","title":"Manual injection via annotation","markdown":"# Manual injection via annotation\napiVersion: apps/v1\nkind: Deployment\nmetadata:\n  name: user-service\n  annotations:\n    linkerd.io/inject: enabled\nspec:\n  replicas: 3\n  template:\n    spec:\n      containers:\n        - name: user-service\n          image: user-service:latest\n```\n\n### Traffic Split (Canary)\n\n```yaml\n# traffic-split.yaml\napiVersion: split.smi-spec.io/v1alpha1\nkind: TrafficSplit\nmetadata:\n  name: user-service-split\nspec:\n  service: user-service\n  backends:\n    - service: user-service-v1\n      weight: 900  # 90%\n    - service: user-service-v2\n      weight: 100  # 10%","type":"code-walkthrough"},{"id":"32-services-for-each-version","title":"Services for each version","markdown":"# Services for each version\napiVersion: v1\nkind: Service\nmetadata:\n  name: user-service-v1\nspec:\n  selector:\n    app: user-service\n    version: v1\n  ports:\n    - port: 80","type":"concept"},{"id":"33-kong-deploymentyaml","title":"kong-deployment.yaml","markdown":"apiVersion: v1\nkind: Service\nmetadata:\n  name: user-service-v2\nspec:\n  selector:\n    app: user-service\n    version: v2\n  ports:\n    - port: 80\n```\n\n### API Gateway Patterns\n\n### Kong API Gateway\n\n**Installation**\n\n```yaml\n# kong-deployment.yaml\napiVersion: v1\nkind: Service\nmetadata:\n  name: kong-proxy\nspec:\n  type: LoadBalancer\n  ports:\n    - name: proxy\n      port: 80\n      targetPort: 8000\n    - name: proxy-ssl\n      port: 443\n      targetPort: 8443\n  selector:\n    app: kong","type":"code-walkthrough"},{"id":"34-kong-ingressyaml","title":"kong-ingress.yaml","markdown":"$83","type":"code-walkthrough"},{"id":"35-section-35","title":"Section 35","markdown":"apiVersion: configuration.konghq.com/v1\nkind: KongPlugin\nmetadata:\n  name: jwt-auth\nplugin: jwt","type":"concept"},{"id":"36-section-36","title":"Section 36","markdown":"apiVersion: configuration.konghq.com/v1\nkind: KongPlugin\nmetadata:\n  name: cors\nplugin: cors\nconfig:\n  origins:\n    - \"*\"\n  methods:\n    - GET\n    - POST\n    - PUT\n    - DELETE\n  headers:\n    - Accept\n    - Authorization\n    - Content-Type\n  credentials: true\n  max_age: 3600","type":"concept"},{"id":"37-apply-plugins-to-ingress","title":"Apply plugins to ingress","markdown":"$84","type":"architecture"}]}}]]

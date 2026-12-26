@@ -16,18 +16,18 @@ a:X
 d:X
 d:C
 13:[["children",{"s":"__PAGE__","h":160,"d":{"r":"$L14","p":"$@15","v":null,"s":"$a"}}]]
-10:[["children",{"s":{"n":"lesson","t":"d","k":"05-routing-protocols","s":[]},"h":96,"d":{"r":"$L11","p":"$@12","v":"$d","s":"$a"},"c":"$Q13"}]]
+10:[["children",{"s":{"n":"lesson","t":"d","k":"05-routing-protocols","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,"$L11"]}],"p":"$@12","v":"$d","s":"$a"},"c":"$Q13"}]]
 e:[["children",{"s":{"n":"course","t":"d","k":"computer-networks","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@f","v":"$d","s":"$a"},"c":"$Q10"}]]
 b:[["children",{"s":"courses","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@c","v":"$d","s":"$a"},"c":"$Qe"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3sqot0dzufsyk.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/30-bamu4stf9q.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/1ssbycq58uyzm.js","async":true}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"className":"T19VSG_variable _8Li5zG_variable antialiased","children":["$","$L4",null,{"attribute":"class","defaultTheme":"system","enableSystem":true,"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://learn.procoder.work/#organization\",\"name\":\"ProCoder Learning\",\"url\":\"https://learn.procoder.work\",\"email\":\"info@procoder.work\",\"sameAs\":[\"https://github.com/ak-procoder\",\"https://github.com/ak-procoder/learn\",\"https://twitter.com/akprocoder\"],\"logo\":\"https://learn.procoder.work/favicon.ico\"},{\"@type\":\"WebSite\",\"@id\":\"https://learn.procoder.work/#website\",\"url\":\"https://learn.procoder.work\",\"name\":\"ProCoder Learning\",\"description\":\"Open technical courses with accessible reading mode, animated slide decks, code examples, and Mermaid diagrams.\",\"publisher\":{\"@id\":\"https://learn.procoder.work/#organization\"},\"inLanguage\":\"en\"}]}"}}],["$","$L5",null,{}],["$","main",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}],["$","footer",null,{"className":"site-footer","children":[["$","div",null,{"children":[["$","strong",null,{"children":"ProCoder Learning"}],["$","p",null,{"children":"Open technical learning, designed for focus."}]]}],["$","nav",null,{"aria-label":"Footer navigation","children":[["$","$L8",null,{"href":"/courses","children":"Courses"}],["$","$L8",null,{"href":"/about","children":"About"}],["$","$L8",null,{"href":"/contact","children":"Contact"}],["$","$L8",null,{"href":"/terms","children":"Terms"}],["$","a",null,{"href":"https://github.com/ak-procoder/learn","target":"_blank","rel":"noopener noreferrer","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":15,"height":15,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-github","aria-hidden":"true","children":[["$","path","tonef",{"d":"M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"}],["$","path","9comsn",{"d":"M9 18c-4.51 2-5-2-7-2"}],"$undefined"]}],"GitHub"]}]]}],["$","small",null,{"children":["© ",2026," ProCoder"]}]]}]]}]}]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Routing Protocols | ProCoder Learning"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27"]}]}],"$L28"]}],"$L29"]}],"p":"$@2a","v":null,"s":"$a"}},"u":"$@2b","b":"t5Mzx1IRRb6kkHghMJgrM"}
-2c:"/_next/static/chunks/3-y0-gxjgupsp.js"
-2d:"/_next/static/chunks/1eer-mvfokpjj.js"
-2e:"/_next/static/chunks/3nxwyvuegl92d.js"
-2f:"LessonExperience"
-30:I[625064,["$2","$3","$2c","$2d","$2e"],"$2f"]
-73:I[27201,["$2","$3"],"IconMark"]
-11:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}]
-31:T1f5d0,# Routing Protocols
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3sqot0dzufsyk.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/30-bamu4stf9q.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/1ssbycq58uyzm.js","async":true}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"className":"T19VSG_variable _8Li5zG_variable antialiased","children":["$","$L4",null,{"attribute":"class","defaultTheme":"system","enableSystem":true,"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://procoder.work/#organization\",\"name\":\"ProCoder Learning\",\"url\":\"https://procoder.work\",\"email\":\"info@procoder.work\",\"sameAs\":[\"https://github.com/ak-procoder\",\"https://github.com/ak-procoder/learn\",\"https://twitter.com/akprocoder\"],\"logo\":\"https://procoder.work/favicon.ico\"},{\"@type\":\"WebSite\",\"@id\":\"https://procoder.work/#website\",\"url\":\"https://procoder.work\",\"name\":\"ProCoder Learning\",\"description\":\"Open technical courses with accessible reading mode, animated slide decks, code examples, and Mermaid diagrams.\",\"publisher\":{\"@id\":\"https://procoder.work/#organization\"},\"inLanguage\":\"en\"}]}"}}],["$","$L5",null,{}],["$","main",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}],["$","footer",null,{"className":"site-footer","children":[["$","div",null,{"children":[["$","strong",null,{"children":"ProCoder Learning"}],["$","p",null,{"children":"Open technical learning, designed for focus."}]]}],["$","nav",null,{"aria-label":"Footer navigation","children":[["$","$L8",null,{"href":"/courses","children":"Courses"}],["$","$L8",null,{"href":"/about","children":"About"}],["$","$L8",null,{"href":"/contact","children":"Contact"}],["$","$L8",null,{"href":"/terms","children":"Terms"}],["$","a",null,{"href":"https://github.com/ak-procoder/learn","target":"_blank","rel":"noopener noreferrer","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":15,"height":15,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-github","aria-hidden":"true","children":[["$","path","tonef",{"d":"M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"}],["$","path","9comsn",{"d":"M9 18c-4.51 2-5-2-7-2"}],"$undefined"]}],"GitHub"]}]]}],["$","small",null,{"children":["© ",2026," ProCoder"]}]]}]]}]}]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Routing Protocols | ProCoder Learning"}],["$","meta","1",{"name":"description","content":"Detailed coverage of RIP, OSPF, BGP, static routing, dynamic routing, and routing algorithms"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26"]}]}],"$L27"]}],"$L28"]}],"p":"$@29","v":null,"s":"$a"}},"u":"$@2a","b":"vkeGtS2DLtnvTlw35I1mq"}
+2b:"/_next/static/chunks/3-y0-gxjgupsp.js"
+2c:"/_next/static/chunks/1eer-mvfokpjj.js"
+2d:"/_next/static/chunks/3nxwyvuegl92d.js"
+2e:"LessonExperience"
+2f:I[625064,["$2","$3","$2b","$2c","$2d"],"$2e"]
+72:I[27201,["$2","$3"],"IconMark"]
+11:["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]
+30:T1f5d0,# Routing Protocols
 
 ## Introduction to Routing Protocols
 
@@ -4095,7 +4095,7 @@ Emerging routing technologies and trends shaping the next generation of network 
 - **Interoperability**: Multi-vendor compatibility
 - **Security**: Advanced threat protection
 - **Scalability**: Massive network growth
-- **Sustainability**: Energy-efficient operations32:T637b,## Introduction to Routing Protocols
+- **Sustainability**: Energy-efficient operations31:T637b,## Introduction to Routing Protocols
 
 ### Overview of Routing Protocols
 
@@ -4792,7 +4792,7 @@ Administrative distance (AD) is a rating of trustworthiness for routing informat
 - Hybrid cloud connectivity
 - Micro-segmentation and security
 
-This comprehensive introduction establishes the foundation for understanding routing protocols, their classification, basic operations, and the challenges they address in modern networks. The subsequent modules will dive deeper into specific protocols, their detailed operations, configuration, and advanced features.33:T543d,## Routing Fundamentals and Concepts
+This comprehensive introduction establishes the foundation for understanding routing protocols, their classification, basic operations, and the challenges they address in modern networks. The subsequent modules will dive deeper into specific protocols, their detailed operations, configuration, and advanced features.32:T543d,## Routing Fundamentals and Concepts
 
 ### Core Routing Principles
 
@@ -5463,7 +5463,7 @@ Routing is the process of selecting optimal paths through a network to forward d
 - Dynamic topology changes
 - Service mobility support
 
-This comprehensive coverage of routing fundamentals provides the theoretical foundation necessary for understanding specific routing protocols, their implementations, and their applications in modern networks. The concepts presented here form the basis for all subsequent routing protocol discussions and practical implementations.34:T5e8a,## Static vs Dynamic Routing
+This comprehensive coverage of routing fundamentals provides the theoretical foundation necessary for understanding specific routing protocols, their implementations, and their applications in modern networks. The concepts presented here form the basis for all subsequent routing protocol discussions and practical implementations.33:T5e8a,## Static vs Dynamic Routing
 
 ### Introduction to Routing Methods
 
@@ -6278,7 +6278,7 @@ debug ip rip
 - Performance analysis tools
 - Automated alerting systems
 
-This comprehensive exploration of static versus dynamic routing provides the foundation for making informed decisions about routing implementation strategies. Understanding the characteristics, advantages, and limitations of each approach enables network professionals to design and implement optimal routing solutions for diverse network environments and requirements.35:T415a,## Distance Vector Routing Algorithms
+This comprehensive exploration of static versus dynamic routing provides the foundation for making informed decisions about routing implementation strategies. Understanding the characteristics, advantages, and limitations of each approach enables network professionals to design and implement optimal routing solutions for diverse network environments and requirements.34:T415a,## Distance Vector Routing Algorithms
 
 ### Introduction to Distance Vector Routing
 
@@ -6779,7 +6779,7 @@ ping and traceroute testing
 - Predictive routing decisions
 - Anomaly detection and response
 
-This comprehensive exploration of distance vector routing algorithms provides the theoretical foundation necessary for understanding both historical and contemporary routing protocols. The principles, mechanisms, and challenges discussed here form the basis for appreciating the evolution of routing technology and its continued relevance in modern networking environments.36:T72a,## RIP - Routing Information Protocol
+This comprehensive exploration of distance vector routing algorithms provides the theoretical foundation necessary for understanding both historical and contemporary routing protocols. The principles, mechanisms, and challenges discussed here form the basis for appreciating the evolution of routing technology and its continued relevance in modern networking environments.35:T72a,## RIP - Routing Information Protocol
 
 ### RIP Overview
 
@@ -6837,7 +6837,7 @@ RIP is one of the oldest and simplest distance vector routing protocols used in 
 - **Small Networks**: Simple topology requirements
 - **Educational**: Learning routing concepts
 - **Legacy Systems**: Maintaining older implementations
-- **Branch Offices**: Simple connectivity needs37:T80c,## EIGRP - Enhanced Interior Gateway Routing Protocol
+- **Branch Offices**: Simple connectivity needs36:T80c,## EIGRP - Enhanced Interior Gateway Routing Protocol
 
 ### EIGRP Overview
 
@@ -6915,7 +6915,7 @@ EIGRP is Cisco's advanced distance vector routing protocol with enhanced feature
 - **Bandwidth Efficiency**: Incremental updates only
 - **Scalability**: Hierarchical design support
 - **Load Balancing**: Unequal cost path utilization
-- **Authentication**: MD5 and SHA authentication38:T8b9,## IS-IS - Intermediate System to Intermediate System
+- **Authentication**: MD5 and SHA authentication37:T8b9,## IS-IS - Intermediate System to Intermediate System
 
 ### IS-IS Overview
 
@@ -6992,7 +6992,7 @@ IS-IS is a link-state routing protocol designed for large-scale networks and ser
 - **Service Providers**: ISP backbone networks
 - **Large Enterprises**: Campus and WAN networks
 - **Data Centers**: Modern data center fabrics
-- **Government**: Critical infrastructure networks39:T7c5,## IPv6 Routing Protocols
+- **Government**: Critical infrastructure networks38:T7c5,## IPv6 Routing Protocols
 
 ### IPv6 Routing Overview
 
@@ -7067,7 +7067,7 @@ IPv6 routing protocols enable next-generation internet connectivity with enhance
 - **Auto-configuration**: Stateless address configuration
 - **Built-in Security**: IPsec integration
 - **Mobility Support**: Mobile IPv6 features
-- **QoS Support**: Flow labeling capabilities3a:T82f,## MPLS and Label Distribution Protocol
+- **QoS Support**: Flow labeling capabilities39:T82f,## MPLS and Label Distribution Protocol
 
 ### MPLS Overview
 
@@ -7133,7 +7133,7 @@ MPLS provides efficient packet forwarding using labels instead of IP addresses f
 - **Enterprise VPNs**: Site-to-site connectivity
 - **Traffic Engineering**: Bandwidth optimization
 - **Quality of Service**: Guaranteed service levels
-- **Fast Reroute**: Sub-50ms failover protection3b:T7a6,## Multicast Routing Protocols
+- **Fast Reroute**: Sub-50ms failover protection3a:T7a6,## Multicast Routing Protocols
 
 ### Multicast Routing Overview
 
@@ -7200,7 +7200,7 @@ Multicast routing enables efficient one-to-many communication across networks.
 - **Video Conferencing**: Multi-party communications
 - **Software Distribution**: Efficient updates
 - **Financial Data**: Market data distribution
-- **Gaming**: Multiplayer game networks3c:T821,## Routing Security and Authentication
+- **Gaming**: Multiplayer game networks3b:T821,## Routing Security and Authentication
 
 ### Routing Security Overview
 
@@ -7292,7 +7292,7 @@ Protecting routing infrastructure from attacks and ensuring authentic routing in
 - **Key Management**: Regular key rotation
 - **Monitoring**: Routing anomaly detection
 - **Documentation**: Maintain security policies
-- **Updates**: Keep software current3d:T96c,## Route Redistribution and Protocol Interaction
+- **Updates**: Keep software current3c:T96c,## Route Redistribution and Protocol Interaction
 
 ### Route Redistribution Overview
 
@@ -7382,7 +7382,7 @@ Exchanging routing information between different routing protocols in multi-prot
 - **Default Routes**: Reduce routing table size
 - **Route Filtering**: Control redistributed routes
 - **Metric Assignment**: Consistent metric policies
-- **Documentation**: Maintain redistribution policies3e:Ta87,## Policy-Based Routing and Traffic Engineering
+- **Documentation**: Maintain redistribution policies3d:Ta87,## Policy-Based Routing and Traffic Engineering
 
 ### Policy-Based Routing Overview
 
@@ -7459,7 +7459,7 @@ Controlling packet forwarding based on policies rather than just destination add
 - **Enterprise Networks**: Application prioritization
 - **Data Centers**: Load balancing and optimization
 - **Branch Offices**: WAN optimization
-- **Internet Exchange Points**: Peering policy enforcement3f:Tabf,## Routing Convergence and Optimization
+- **Internet Exchange Points**: Peering policy enforcement3e:Tabf,## Routing Convergence and Optimization
 
 ### Convergence Overview
 
@@ -7537,7 +7537,7 @@ The process by which all routers in a network achieve consistent routing informa
 - **Debug Commands**: Protocol operation monitoring
 - **Packet Captures**: Network traffic analysis
 - **Routing Table Monitoring**: State tracking
-- **Performance Metrics**: Convergence time measurement40:Ta82,## Software-Defined Networking and Routing
+- **Performance Metrics**: Convergence time measurement3f:Ta82,## Software-Defined Networking and Routing
 
 ### SDN Routing Overview
 
@@ -7617,7 +7617,7 @@ Centralized routing control through software-defined networking architecture and
 - **Campus Networks**: Educational institutions
 - **Service Provider**: Network function virtualization
 - **Enterprise WAN**: Branch office connectivity
-- **Internet Exchange**: Peering optimization41:T9ed,## VPN Routing Protocols and Implementation
+- **Internet Exchange**: Peering optimization40:T9ed,## VPN Routing Protocols and Implementation
 
 ### VPN Routing Overview
 
@@ -7698,7 +7698,7 @@ Routing protocols that enable secure connectivity across private and public netw
 - **Key Management**: Secure key distribution
 - **Authentication**: Identity verification
 - **Access Control**: Authorization policies
-- **Monitoring**: Security event detection42:Tc4f,## Quality of Service in Routing
+- **Monitoring**: Security event detection41:Tc4f,## Quality of Service in Routing
 
 ### QoS Routing Overview
 
@@ -7796,7 +7796,7 @@ Integrating quality of service considerations into routing decisions for optimiz
 - **Complexity**: Multi-metric optimization
 - **Stability**: Routing oscillation prevention
 - **Interoperability**: Vendor compatibility
-- **Performance**: Real-time computation requirements43:Tbcc,## Mobile and Wireless Routing Protocols
+- **Performance**: Real-time computation requirements42:Tbcc,## Mobile and Wireless Routing Protocols
 
 ### Mobile Routing Overview
 
@@ -7885,7 +7885,7 @@ Routing protocols designed for wireless and mobile network environments with dyn
 - **LEACH**: Low-Energy Adaptive Clustering
 - **PEGASIS**: Power-Efficient Gathering
 - **Directed Diffusion**: Data-centric routing
-- **Geographic Routing**: Location-based forwarding44:Tcd0,## IoT Routing Protocols and Challenges
+- **Geographic Routing**: Location-based forwarding43:Tcd0,## IoT Routing Protocols and Challenges
 
 ### IoT Routing Overview
 
@@ -7984,7 +7984,7 @@ Specialized routing protocols designed for Internet of Things networks with uniq
 - **Address Assignment**: IPv6 addressing
 - **Routing Table Size**: Memory constraints
 - **Control Overhead**: Minimal signaling
-- **Hierarchical Design**: Clustered architecture45:Tde4,## Future Routing Technologies and Trends
+- **Hierarchical Design**: Clustered architecture44:Tde4,## Future Routing Technologies and Trends
 
 ### Future Routing Overview
 
@@ -8085,7 +8085,7 @@ Emerging routing technologies and trends shaping the next generation of network 
 - **Interoperability**: Multi-vendor compatibility
 - **Security**: Advanced threat protection
 - **Scalability**: Massive network growth
-- **Sustainability**: Energy-efficient operations46:T2da1c,# Network Devices and Infrastructure
+- **Sustainability**: Energy-efficient operations45:T2da1c,# Network Devices and Infrastructure
 
 ## Introduction to Network Devices
 
@@ -12942,7 +12942,7 @@ Internet of Things gateways serve as critical intermediaries between IoT devices
 - **Software optimization**: Improved algorithm efficiency
 - **Resource consolidation**: Efficient resource utilization
 - **Performance monitoring**: Continuous optimization
-- **Capacity expansion**: Future growth planning47:T42d7,## Introduction to Network Devices
+- **Capacity expansion**: Future growth planning46:T42d7,## Introduction to Network Devices
 
 ### What are Network Devices?
 
@@ -13302,7 +13302,7 @@ Network devices have evolved from simple signal repeaters to intelligent, softwa
 - **Modular Architecture**: Component-based growth
 - **Standards Compliance**: Interoperability assurance
 - **Future-Proofing**: Technology evolution accommodation
-- **Resource Planning**: Capacity management48:T1365,## Physical Layer Devices - Hubs and Repeaters
+- **Resource Planning**: Capacity management47:T1365,## Physical Layer Devices - Hubs and Repeaters
 
 ### Network Hubs
 
@@ -13428,7 +13428,7 @@ While largely obsolete in modern networks, understanding hubs and repeaters is c
 
 - **Switching Capacity**: Total throughput
 - **Forwarding Rate**: Packets per second
-- **MAC Address Table Size**: Learning capacity49:T14f3,## Network Bridges - Intelligent Segmentation
+- **MAC Address Table Size**: Learning capacity48:T14f3,## Network Bridges - Intelligent Segmentation
 
 ### What is a Network Bridge?
 
@@ -13562,7 +13562,7 @@ Understanding port states is crucial for network troubleshooting:
 
 - **Disabled**: Port administratively shut down| MAC Learning | No | Yes | Yes |
 | Port Density | Low | Low | High |
-| Performance | Shared | Improved | Dedicated |4a:T15f8,## Network Switches - Advanced Layer 2 Intelligence
+| Performance | Shared | Improved | Dedicated |49:T15f8,## Network Switches - Advanced Layer 2 Intelligence
 
 ### What is a Network Switch?
 
@@ -13699,7 +13699,7 @@ The router selects the route with the most specific (longest) subnet mask:
 - **Traffic Filtering**: Permit or deny specific traffic
 - **Security Implementation**: Enforce network policies
 - **Standard ACLs**: Source IP address filtering
-- **Extended ACLs**: Detailed traffic criteria4b:T1860,## Network Routers - Layer 3 Intelligence
+- **Extended ACLs**: Detailed traffic criteria4a:T1860,## Network Routers - Layer 3 Intelligence
 
 ### What is a Network Router?
 
@@ -13857,7 +13857,7 @@ Access Points bridge wireless and wired networks, enabling wireless devices to c
 - **Non-overlapping Channels**: Prevent co-channel interference
 - **Channel Reuse**: Strategic placement for frequency reuse
 - **Dynamic Channel Assignment**: Automatic optimization based on conditions
-- **Power Management**: Adjust transmit power for optimal coverage4c:T18cd,## VLANs and Inter-VLAN Routing
+- **Power Management**: Adjust transmit power for optimal coverage4b:T18cd,## VLANs and Inter-VLAN Routing
 
 ### Virtual Local Area Networks (VLANs)
 
@@ -14062,7 +14062,7 @@ interface GigabitEthernet0/1
 - **Service provider networks**: Customer isolation
 - **DMZ implementations**: Security zone separation
 - **Guest networks**: Limited access environments
-- **Compliance requirements**: Regulatory separation needs4d:T2085,## Wireless Access Points and Infrastructure
+- **Compliance requirements**: Regulatory separation needs4c:T2085,## Wireless Access Points and Infrastructure
 
 ### Wireless Networking Fundamentals
 
@@ -14274,7 +14274,7 @@ Wireless access points (APs) provide wireless connectivity to network infrastruc
 - **Harsh environment tolerance**: Dust and vibration resistance
 - **Explosion-proof ratings**: Hazardous location certification
 - **DIN rail mounting**: Industrial installation compatibility
-- **Redundant power**: High availability requirements4e:T2113,## Network Firewalls and Security Devices
+- **Redundant power**: High availability requirements4d:T2113,## Network Firewalls and Security Devices
 
 ### Network Security Device Overview
 
@@ -14495,7 +14495,7 @@ Traditional Firewall + Application Control + IPS + User ID + Threat Intelligence
 - **Least privilege access**: Minimal required permissions
 - **Micro-segmentation**: Granular network isolation
 - **Encryption everywhere**: Data protection at all times
-- **Continuous monitoring**: Real-time security assessment4f:T2402,## Load Balancers and Application Delivery
+- **Continuous monitoring**: Real-time security assessment4e:T2402,## Load Balancers and Application Delivery
 
 ### Load Balancing Fundamentals
 
@@ -14723,7 +14723,7 @@ Load balancers distribute network traffic across multiple servers to ensure high
 - **Capacity planning**: Adequate resources for peak loads
 - **Security integration**: WAF and DDoS protection
 - **Monitoring strategy**: Comprehensive visibility and alerting
-- **Documentation**: Configuration and procedure documentation50:T2062,## Network Gateways and Protocol Converters
+- **Documentation**: Configuration and procedure documentation4f:T2062,## Network Gateways and Protocol Converters
 
 ### Gateway Fundamentals
 
@@ -14924,7 +14924,7 @@ Network gateways serve as intermediary devices that enable communication between
 - **Protocol bridging**: Different messaging protocols
 - **Transformation**: Message format conversion
 - **Delivery guarantee**: Reliable message delivery
-- **Scalability**: High-throughput message processing51:T22a4,## Network Attached Storage (NAS) Devices
+- **Scalability**: High-throughput message processing50:T22a4,## Network Attached Storage (NAS) Devices
 
 ### NAS Fundamentals
 
@@ -15164,7 +15164,7 @@ Network Attached Storage devices provide centralized file storage and sharing ca
 - **QoS requirements**: Traffic prioritization needs
 - **Redundancy**: Network failure tolerance
 - **Security**: Network security integration
-- **Management**: Monitoring and maintenance access52:T2009,## Modems and Broadband Access Devices
+- **Management**: Monitoring and maintenance access51:T2009,## Modems and Broadband Access Devices
 
 ### Modem Technology Evolution
 
@@ -15385,7 +15385,7 @@ Modems (modulator-demodulator) convert digital signals to analog and vice versa,
 - **Speed testing**: Throughput measurement
 - **Connection logs**: Event and error logging
 - **Remote management**: ISP diagnostic capabilities
-- **Firmware updates**: Software maintenance and features53:T218e,## Network Monitoring and Management Devices
+- **Firmware updates**: Software maintenance and features52:T218e,## Network Monitoring and Management Devices
 
 ### Network Monitoring Infrastructure
 
@@ -15593,7 +15593,7 @@ Network monitoring devices provide visibility into network performance, security
 - **Change detection**: Unauthorized modification alerts
 - **Compliance monitoring**: Regulatory requirement adherence
 - **Incident response**: Coordinated security response
-- **Business continuity**: Service availability assurance54:T24ec,## Intrusion Detection and Prevention Systems
+- **Business continuity**: Service availability assurance53:T24ec,## Intrusion Detection and Prevention Systems
 
 ### IDS/IPS Fundamentals
 
@@ -15835,7 +15835,7 @@ Intrusion Detection Systems (IDS) and Intrusion Prevention Systems (IPS) are cri
 - **Testing procedures**: Update validation processes
 - **Rollback capabilities**: Change reversal mechanisms
 - **Performance impact**: Update effect assessment
-- **Custom signature development**: Organization-specific rules55:T2a2e,## WAN Optimization and Acceleration
+- **Custom signature development**: Organization-specific rules54:T2a2e,## WAN Optimization and Acceleration
 
 ### WAN Challenges and Solutions
 
@@ -16111,7 +16111,7 @@ Wide Area Network optimization addresses bandwidth limitations, latency issues, 
 - **Alert mechanisms**: Performance threshold notifications
 - **Proactive monitoring**: Predictive performance analysis
 - **Automated response**: Self-healing optimization
-- **Integration platforms**: SIEM and monitoring tool integration56:T2eb5,## Network Time Protocol Servers
+- **Integration platforms**: SIEM and monitoring tool integration55:T2eb5,## Network Time Protocol Servers
 
 ### NTP Architecture and Fundamentals
 
@@ -16453,7 +16453,7 @@ ntpq -c "rv 0"
 - **Statistics files**: Performance data collection
 - **Network traces**: Packet-level analysis
 - **Performance graphs**: Historical trend analysis
-- **Alert systems**: Automated problem detection57:T2de6,## Proxy Servers and Web Gateways
+- **Alert systems**: Automated problem detection56:T2de6,## Proxy Servers and Web Gateways
 
 ### Proxy Server Fundamentals
 
@@ -16763,7 +16763,7 @@ Proxy servers act as intermediaries between clients and servers, providing secur
 - **Security events**: Incident documentation
 - **Compliance reports**: Regulatory requirement reporting
 - **Forensic analysis**: Incident investigation support
-- **Real-time alerts**: Immediate threat notification58:T2ef9,## VPN Concentrators and Remote Access
+- **Real-time alerts**: Immediate threat notification57:T2ef9,## VPN Concentrators and Remote Access
 
 ### VPN Technology Overview
 
@@ -17069,7 +17069,7 @@ Virtual Private Network (VPN) concentrators enable secure remote access and site
 - **Group-based policies**: Role-based access control
 - **Usage reporting**: Individual user activity tracking
 - **License management**: Concurrent user limitations
-- **Self-service portals**: User-initiated password reset59:T31e4,## Unified Threat Management (UTM) Appliances
+- **Self-service portals**: User-initiated password reset58:T31e4,## Unified Threat Management (UTM) Appliances
 
 ### UTM Architecture and Concepts
 
@@ -17411,7 +17411,7 @@ Unified Threat Management appliances integrate multiple security functions into 
 - **Vulnerability management**: Security gap identification
 - **Risk mitigation**: Threat reduction strategies
 - **Security metrics**: Risk quantification
-- **Continuous improvement**: Ongoing security enhancement5a:T3054,## IoT Gateways and Edge Computing
+- **Continuous improvement**: Ongoing security enhancement59:T3054,## IoT Gateways and Edge Computing
 
 ### IoT Gateway Architecture
 
@@ -17721,7 +17721,7 @@ Internet of Things gateways serve as critical intermediaries between IoT devices
 - **Software optimization**: Improved algorithm efficiency
 - **Resource consolidation**: Efficient resource utilization
 - **Performance monitoring**: Continuous optimization
-- **Capacity expansion**: Future growth planning5b:T64071,# Network Security
+- **Capacity expansion**: Future growth planning5a:T64071,# Network Security
 
 ## Network Security Fundamentals
 
@@ -26755,7 +26755,7 @@ Developing effective reporting strategies for security metrics and performance d
 - **Advanced Analytics**: Leveraging artificial intelligence and machine learning for metrics analysis
 - **Real-Time Metrics**: Moving toward real-time metrics and continuous monitoring
 - **Predictive Metrics**: Developing predictive metrics for proactive security management
-- **Integration**: Integrating security metrics with broader business intelligence systems5c:T426,## VPNs and Secure Communications
+- **Integration**: Integrating security metrics with broader business intelligence systems5b:T426,## VPNs and Secure Communications
 
 ### Virtual Private Networks (VPNs):
 
@@ -26797,7 +26797,7 @@ Developing effective reporting strategies for security metrics and performance d
 - Secure remote access
 - Cost-effective WAN connectivity
 - Data confidentiality and integrity
-- Flexible network topologies5d:T2d7f,## Social Engineering and Human Factors
+- Flexible network topologies5c:T2d7f,## Social Engineering and Human Factors
 
 ### Understanding Social Engineering
 
@@ -27070,7 +27070,7 @@ Measuring the effectiveness of social engineering defenses.
 - **Phishing Simulation Results**: Click rates and reporting rates
 - **Training Completion**: Participation and comprehension scores
 - **Incident Reporting**: Volume and quality of security reports
-- **Policy Compliance**: Adherence to security procedures and protocols5e:T4090,## Cryptography and Encryption Methods
+- **Policy Compliance**: Adherence to security procedures and protocols5d:T4090,## Cryptography and Encryption Methods
 
 ### Introduction to Cryptography
 
@@ -27452,7 +27452,7 @@ Preparing for the threat of quantum computers to current cryptographic systems.
 - **Homomorphic Encryption**: Computation on encrypted data without decryption
 - **Zero-Knowledge Proofs**: Proving knowledge without revealing the information
 - **Secure Multi-Party Computation**: Collaborative computation without revealing inputs
-- **Blockchain Cryptography**: Distributed ledger security mechanisms5f:T4083,## Authentication and Authorization Systems
+- **Blockchain Cryptography**: Distributed ledger security mechanisms5e:T4083,## Authentication and Authorization Systems
 
 ### Introduction to Authentication and Authorization
 
@@ -27838,7 +27838,7 @@ Eliminating passwords in favor of more secure authentication methods.
 - **Balanced Security**: Balance security with usability
 - **Clear Error Messages**: Help users understand authentication failures
 - **Self-Service Options**: Password reset and account management
-- **Training and Support**: Educate users on security practices60:T25ed,## Access Control Models and Policies
+- **Training and Support**: Educate users on security practices5f:T25ed,## Access Control Models and Policies
 
 ### Introduction to Access Control Models
 
@@ -28047,7 +28047,7 @@ Access control models provide the foundation for implementing comprehensive secu
 - **Policy Integration**: Combine multiple models for comprehensive security
 - **Implementation Challenges**: Plan for complexity and user acceptance
 - **Continuous Improvement**: Regular review and policy updates
-- **Technology Alignment**: Ensure access control technology supports chosen models61:T3a60,## Intrusion Detection and Prevention Systems
+- **Technology Alignment**: Ensure access control technology supports chosen models60:T3a60,## Intrusion Detection and Prevention Systems
 
 ### Introduction to Intrusion Detection and Prevention
 
@@ -28414,7 +28414,7 @@ Adapting IDS/IPS for modern cloud and hybrid infrastructures.
 - **Regulatory Requirements**: Meeting industry-specific compliance needs
 - **Audit Support**: Providing evidence for security audits
 - **Metrics and KPIs**: Measuring and reporting security effectiveness
-- **Documentation**: Maintaining comprehensive system documentation62:T3e3a,## Virtual Private Networks (VPNs)
+- **Documentation**: Maintaining comprehensive system documentation61:T3e3a,## Virtual Private Networks (VPNs)
 
 ### Introduction to Virtual Private Networks
 
@@ -28904,7 +28904,7 @@ Preparing VPN technologies for quantum computing threats.
 - **Bandwidth Management**: Quality of service and traffic shaping
 - **Server Placement**: Strategic placement of VPN gateways
 - **Protocol Selection**: Choosing optimal VPN protocols
-- **Monitoring**: Continuous performance monitoring and optimization63:T4a53,## Network Monitoring and Analysis
+- **Monitoring**: Continuous performance monitoring and optimization62:T4a53,## Network Monitoring and Analysis
 
 ### Introduction to Network Monitoring
 
@@ -29485,7 +29485,7 @@ Modern approaches to network data collection and analysis.
 - **Regular Review**: Periodic assessment of monitoring effectiveness
 - **Continuous Improvement**: Ongoing optimization of monitoring processes
 - **Automation**: Leveraging automation for efficiency and consistency
-- **Collaboration**: Coordination between network, security, and operations teams64:T604b,## Wireless Network Security
+- **Collaboration**: Coordination between network, security, and operations teams63:T604b,## Wireless Network Security
 
 ### Introduction to Wireless Security
 
@@ -30037,7 +30037,7 @@ Preparing wireless security for quantum computing threats.
 - **Regulatory Requirements**: Meeting industry-specific regulations
 - **Privacy Protection**: Protecting user privacy in wireless communications
 - **Audit and Documentation**: Comprehensive documentation and audit trails
-- **Risk Management**: Ongoing assessment and mitigation of wireless risks65:T6351,## Cloud Security
+- **Risk Management**: Ongoing assessment and mitigation of wireless risks64:T6351,## Cloud Security
 
 ### Introduction to Cloud Security
 
@@ -30594,7 +30594,7 @@ Preparing cloud security for quantum computing threats.
 - **Vendor Management**: Ongoing relationship management with cloud providers
 - **Skills Development**: Building cloud security expertise
 - **Technology Evolution**: Staying current with cloud security technologies
-- **Business Alignment**: Aligning cloud security with business objectives66:T64bc,## Security Incident Response
+- **Business Alignment**: Aligning cloud security with business objectives65:T64bc,## Security Incident Response
 
 ### Introduction to Incident Response
 
@@ -31182,7 +31182,7 @@ Tools and technologies for digital forensic investigation.
 - **Lessons Learned**: Systematic capture and application of lessons learned
 - **Metrics and Measurement**: Quantitative assessment of response effectiveness
 - **Process Evolution**: Continuous refinement of response procedures
-- **Technology Advancement**: Adoption of new incident response technologies67:T681a,## Risk Assessment and Management
+- **Technology Advancement**: Adoption of new incident response technologies66:T681a,## Risk Assessment and Management
 
 ### Introduction to Information Security Risk Management
 
@@ -31735,7 +31735,7 @@ Managing risks related to regulatory compliance and legal requirements.
 - **Business Alignment**: Aligning risk management with business objectives
 - **Resource Optimization**: Efficiently allocating risk management resources
 - **Stakeholder Engagement**: Involving all relevant stakeholders in risk management
-- **Long-term Perspective**: Considering long-term risk implications and trends68:T7b18,## Security Awareness and Training
+- **Long-term Perspective**: Considering long-term risk implications and trends67:T7b18,## Security Awareness and Training
 
 ### Introduction to Security Awareness and Training
 
@@ -32348,7 +32348,7 @@ Meeting regulatory requirements and maintaining appropriate documentation.
 - **Positive Approach**: Focusing on empowerment rather than fear
 - **Integration**: Embedding security awareness into organizational culture
 - **Recognition**: Acknowledging and rewarding security-conscious behaviors
-- **Continuous Learning**: Creating a culture of ongoing security learning and improvement69:T7a5d,## Penetration Testing and Vulnerability Assessment
+- **Continuous Learning**: Creating a culture of ongoing security learning and improvement68:T7a5d,## Penetration Testing and Vulnerability Assessment
 
 ### Introduction to Security Testing
 
@@ -32994,7 +32994,7 @@ Ensuring high-quality security testing practices.
 - **Lessons Learned**: Systematic capture and application of lessons learned
 - **Methodology Enhancement**: Regular improvement of testing approaches
 - **Tool Evolution**: Adoption of new tools and techniques
-- **Skills Development**: Continuous enhancement of testing capabilities6a:T75ae,## Security Governance and Compliance
+- **Skills Development**: Continuous enhancement of testing capabilities69:T75ae,## Security Governance and Compliance
 
 ### Introduction to Security Governance
 
@@ -33559,7 +33559,7 @@ Integrating privacy and data protection into security governance.
 - **Business Alignment**: Ensuring governance supports business objectives
 - **Risk-Based Approach**: Focusing on highest-risk areas and activities
 - **Regulatory Awareness**: Staying current with regulatory developments
-- **Industry Engagement**: Participating in industry governance initiatives6b:T60bb,## Emerging Threats and Technologies
+- **Industry Engagement**: Participating in industry governance initiatives6a:T60bb,## Emerging Threats and Technologies
 
 ### Introduction to Emerging Cyber Threats
 
@@ -34056,7 +34056,7 @@ Understanding potential future developments in cybersecurity threats.
 - **Risk Assessment**: Regular assessment of emerging threat risks
 - **Investment Planning**: Strategic investment in emerging threat capabilities
 - **Partnership Development**: Building partnerships for threat intelligence and response
-- **Regulatory Engagement**: Active engagement with regulatory developments6c:T67fe,## Security Architecture and Design
+- **Regulatory Engagement**: Active engagement with regulatory developments6b:T67fe,## Security Architecture and Design
 
 ### Introduction to Security Architecture
 
@@ -34576,7 +34576,7 @@ Understanding governance frameworks for security architecture.
 - **Technology Flexibility**: Designing architecture that can adapt to new technologies
 - **Scalability Planning**: Ensuring architecture can scale with organizational growth
 - **Threat Evolution**: Preparing for evolving threat landscape
-- **Regulatory Changes**: Anticipating changes in regulatory requirements6d:T6789,## Business Continuity and Disaster Recovery
+- **Regulatory Changes**: Anticipating changes in regulatory requirements6c:T6789,## Business Continuity and Disaster Recovery
 
 ### Introduction to Business Continuity and Disaster Recovery
 
@@ -35087,7 +35087,7 @@ Maintaining and continuously improving business continuity and disaster recovery
 - **Emerging Threats**: Preparing for new and evolving threats
 - **Technology Evolution**: Adapting to new technologies and capabilities
 - **Remote Work**: Addressing challenges of distributed workforce
-- **Digital Transformation**: Incorporating digital transformation initiatives6e:T6cd6,## Security Metrics and Continuous Improvement
+- **Digital Transformation**: Incorporating digital transformation initiatives6d:T6cd6,## Security Metrics and Continuous Improvement
 
 ### Introduction to Security Metrics and Measurement
 
@@ -35589,34 +35589,33 @@ Developing effective reporting strategies for security metrics and performance d
 - **Advanced Analytics**: Leveraging artificial intelligence and machine learning for metrics analysis
 - **Real-Time Metrics**: Moving toward real-time metrics and continuous monitoring
 - **Predictive Metrics**: Developing predictive metrics for proactive security management
-- **Integration**: Integrating security metrics with broader business intelligence systems14:["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"LearningResource\",\"@id\":\"https://learn.procoder.work/courses/computer-networks/05-routing-protocols/\",\"name\":\"Routing Protocols\",\"description\":\"Detailed coverage of RIP, OSPF, BGP, static routing, dynamic routing, and routing algorithms\",\"timeRequired\":\"PT270M\",\"inLanguage\":\"en\",\"isPartOf\":{\"@type\":\"Course\",\"@id\":\"https://learn.procoder.work/courses/computer-networks/\",\"name\":\"Computer Networks\"},\"provider\":{\"@id\":\"https://learn.procoder.work/#organization\"}}"}}],["$","$L30",null,{"courses":[{"slug":"nextjs-foundations","manifest":{"title":"Next.js App Router Foundations","description":"Build reliable, server-first web applications with the Next.js App Router.","order":1,"icon":"Layers","prerequisites":["JavaScript fundamentals","Basic React components"]},"lessons":[{"slug":"01-routing","title":"Routing and Route Boundaries","summary":"Understand how folders, layouts, pages, and dynamic segments become application routes.","duration":12,"order":1},{"slug":"02-server-and-client","title":"Server and Client Boundaries","summary":"Choose where rendering, interactivity, secrets, and effects belong.","duration":15,"order":2},{"slug":"03-caching","title":"Rendering and Caching","summary":"Align static generation, dynamic rendering, and caching with the product's update needs.","duration":14,"order":3}]},{"slug":"typescript-patterns","manifest":{"title":"Practical TypeScript Patterns","description":"Model application behavior with safe interfaces, discriminated unions, and dependency boundaries.","order":2,"icon":"Braces","prerequisites":["JavaScript fundamentals"]},"lessons":[{"slug":"01-domain-models","title":"Domain Models","summary":"Represent valid application states with TypeScript types instead of scattered booleans.","duration":11,"order":1},{"slug":"02-dependency-boundaries","title":"Dependency Boundaries","summary":"Depend on stable contracts so infrastructure can change without rewriting the learner experience.","duration":13,"order":2},{"slug":"03-error-handling","title":"Explicit Error Handling","summary":"Turn malformed or missing content into observable, typed outcomes.","duration":10,"order":3}]},{"slug":"computer-networks","manifest":{"title":"Computer Networks","description":"Comprehensive course covering networking fundamentals, protocols, security, and modern technologies","order":3,"icon":"Network","prerequisites":["Basic understanding of computers and operating systems","Familiarity with internet usage","Basic mathematics and logical thinking"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Computer Networks","summary":"Comprehensive foundation of computer networking fundamentals for college students","duration":180,"order":1},{"slug":"02-osi-model","title":"OSI Reference Model","summary":"Comprehensive deep dive into the 7-layer OSI model with detailed protocols, examples, and practical applications","duration":240,"order":2},{"slug":"03-tcp-ip","title":"TCP/IP Protocol Suite","summary":"In-depth study of TCP/IP stack, addressing, routing, transport protocols, and application layer protocols","duration":300,"order":3},{"slug":"04-network-devices","title":"Network Devices and Infrastructure","summary":"Comprehensive study of hubs, switches, routers, firewalls, load balancers, and modern network appliances","duration":240,"order":4},{"slug":"05-routing-protocols","title":"Routing Protocols","summary":"Detailed coverage of RIP, OSPF, BGP, static routing, dynamic routing, and routing algorithms","duration":270,"order":5},{"slug":"06-network-security","title":"Network Security","summary":"Extensive coverage of threats, vulnerabilities, encryption, firewalls, VPNs, IDS/IPS, and security best practices","duration":300,"order":6},{"slug":"07-troubleshooting","title":"Network Troubleshooting","summary":"Comprehensive guide to diagnostic tools, methodology, common issues, performance optimization, and maintenance","duration":240,"order":7},{"slug":"08-advanced-topics","title":"Advanced Networking Topics","summary":"In-depth coverage of SDN, cloud networking, virtualization, QoS, and emerging technologies","duration":300,"order":8}]},{"slug":"linux-fundamentals","manifest":{"title":"Linux Fundamentals","description":"Comprehensive course covering Linux operating system fundamentals, command-line, system administration, and shell scripting","order":4,"icon":"Terminal","prerequisites":["Basic computer literacy","Understanding of operating system concepts","Willingness to learn command-line interface"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Linux","summary":"Comprehensive foundation of Linux, its history, distributions, and core concepts for beginners","duration":180,"order":1},{"slug":"02-linux-architecture","title":"Linux System Architecture","summary":"Deep dive into Linux kernel, system components, boot process, and system structure","duration":240,"order":2},{"slug":"03-file-system","title":"Linux File System","summary":"In-depth study of file system hierarchy, file types, permissions, and file management","duration":300,"order":3},{"slug":"04-command-line","title":"Command Line Essentials","summary":"Comprehensive guide to bash shell, essential commands, text processing, and command-line utilities","duration":300,"order":4},{"slug":"05-user-management","title":"User and Group Management","summary":"Detailed coverage of user accounts, groups, permissions, sudo, and access control","duration":240,"order":5},{"slug":"06-package-management","title":"Package Management","summary":"Extensive coverage of package managers (apt, yum, dnf), repositories, and software installation","duration":240,"order":6},{"slug":"07-shell-scripting","title":"Shell Scripting","summary":"Comprehensive guide to bash scripting, automation, variables, loops, and functions","duration":270,"order":7},{"slug":"08-system-administration","title":"System Administration","summary":"In-depth coverage of processes, services, monitoring, logging, and system maintenance","duration":300,"order":8}]},{"slug":"cloud-computing","manifest":{"title":"Cloud Computing","description":"Comprehensive course covering cloud computing fundamentals, service models, architecture, security, and major cloud platforms","order":5,"icon":"Cloud","prerequisites":["Basic understanding of computer networks","Familiarity with operating systems","Basic programming knowledge helpful but not required","Understanding of web technologies"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Cloud Computing","summary":"Comprehensive foundation of cloud computing concepts, history, characteristics, and benefits","duration":180,"order":1},{"slug":"02-cloud-service-models","title":"Cloud Service Models","summary":"In-depth study of IaaS, PaaS, SaaS, and emerging service models with real-world examples","duration":240,"order":2},{"slug":"03-cloud-deployment-models","title":"Cloud Deployment Models","summary":"Detailed coverage of public, private, hybrid, and multi-cloud deployment strategies","duration":240,"order":3},{"slug":"04-virtualization","title":"Virtualization Technologies","summary":"Comprehensive study of hypervisors, containers, virtual machines, and virtualization platforms","duration":300,"order":4},{"slug":"05-cloud-storage","title":"Cloud Storage Solutions","summary":"Extensive coverage of object storage, block storage, file storage, databases, and data management","duration":270,"order":5},{"slug":"06-cloud-security","title":"Cloud Security and Compliance","summary":"In-depth coverage of security models, encryption, identity management, compliance, and best practices","duration":300,"order":6},{"slug":"07-cloud-providers","title":"Major Cloud Providers","summary":"Comprehensive overview of AWS, Azure, GCP, and their core services and architectures","duration":360,"order":7},{"slug":"08-advanced-topics","title":"Advanced Cloud Topics","summary":"Serverless computing, cloud-native applications, microservices, DevOps, and emerging trends","duration":300,"order":8}]}],"course":{"slug":"computer-networks","manifest":{"title":"Computer Networks","description":"Comprehensive course covering networking fundamentals, protocols, security, and modern technologies","order":3,"icon":"Network","prerequisites":["Basic understanding of computers and operating systems","Familiarity with internet usage","Basic mathematics and logical thinking"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Computer Networks","summary":"Comprehensive foundation of computer networking fundamentals for college students","duration":180,"order":1},{"slug":"02-osi-model","title":"OSI Reference Model","summary":"Comprehensive deep dive into the 7-layer OSI model with detailed protocols, examples, and practical applications","duration":240,"order":2},{"slug":"03-tcp-ip","title":"TCP/IP Protocol Suite","summary":"In-depth study of TCP/IP stack, addressing, routing, transport protocols, and application layer protocols","duration":300,"order":3},{"slug":"04-network-devices","title":"Network Devices and Infrastructure","summary":"Comprehensive study of hubs, switches, routers, firewalls, load balancers, and modern network appliances","duration":240,"order":4},{"slug":"05-routing-protocols","title":"Routing Protocols","summary":"Detailed coverage of RIP, OSPF, BGP, static routing, dynamic routing, and routing algorithms","duration":270,"order":5},{"slug":"06-network-security","title":"Network Security","summary":"Extensive coverage of threats, vulnerabilities, encryption, firewalls, VPNs, IDS/IPS, and security best practices","duration":300,"order":6},{"slug":"07-troubleshooting","title":"Network Troubleshooting","summary":"Comprehensive guide to diagnostic tools, methodology, common issues, performance optimization, and maintenance","duration":240,"order":7},{"slug":"08-advanced-topics","title":"Advanced Networking Topics","summary":"In-depth coverage of SDN, cloud networking, virtualization, QoS, and emerging technologies","duration":300,"order":8}]},"lesson":{"slug":"05-routing-protocols","courseSlug":"computer-networks","title":"Routing Protocols","summary":"Detailed coverage of RIP, OSPF, BGP, static routing, dynamic routing, and routing algorithms","duration":270,"order":5,"markdown":"$31","slides":[{"id":"1-routing-protocols","title":"Routing Protocols","markdown":"# Routing Protocols","type":"concept"},{"id":"2-introduction-to-routing-protocols","title":"Introduction to Routing Protocols","markdown":"$32","type":"code-walkthrough"},{"id":"3-routing-fundamentals-and-concepts","title":"Routing Fundamentals and Concepts","markdown":"$33","type":"concept"},{"id":"4-static-vs-dynamic-routing","title":"Static vs Dynamic Routing","markdown":"$34","type":"architecture"},{"id":"5-distance-vector-routing-algorithms","title":"Distance Vector Routing Algorithms","markdown":"$35","type":"code-walkthrough"},{"id":"6-rip-routing-information-protocol","title":"RIP - Routing Information Protocol","markdown":"$36","type":"concept"},{"id":"7-eigrp-enhanced-interior-gateway-routing-protocol","title":"EIGRP - Enhanced Interior Gateway Routing Protocol","markdown":"$37","type":"concept"},{"id":"8-is-is-intermediate-system-to-intermediate-system","title":"IS-IS - Intermediate System to Intermediate System","markdown":"$38","type":"concept"},{"id":"9-ipv6-routing-protocols","title":"IPv6 Routing Protocols","markdown":"$39","type":"concept"},{"id":"10-mpls-and-label-distribution-protocol","title":"MPLS and Label Distribution Protocol","markdown":"$3a","type":"concept"},{"id":"11-multicast-routing-protocols","title":"Multicast Routing Protocols","markdown":"$3b","type":"concept"},{"id":"12-routing-security-and-authentication","title":"Routing Security and Authentication","markdown":"$3c","type":"concept"},{"id":"13-route-redistribution-and-protocol-interaction","title":"Route Redistribution and Protocol Interaction","markdown":"$3d","type":"concept"},{"id":"14-policy-based-routing-and-traffic-engineering","title":"Policy-Based Routing and Traffic Engineering","markdown":"$3e","type":"concept"},{"id":"15-routing-convergence-and-optimization","title":"Routing Convergence and Optimization","markdown":"$3f","type":"concept"},{"id":"16-software-defined-networking-and-routing","title":"Software-Defined Networking and Routing","markdown":"$40","type":"concept"},{"id":"17-vpn-routing-protocols-and-implementation","title":"VPN Routing Protocols and Implementation","markdown":"$41","type":"concept"},{"id":"18-quality-of-service-in-routing","title":"Quality of Service in Routing","markdown":"$42","type":"concept"},{"id":"19-mobile-and-wireless-routing-protocols","title":"Mobile and Wireless Routing Protocols","markdown":"$43","type":"concept"},{"id":"20-iot-routing-protocols-and-challenges","title":"IoT Routing Protocols and Challenges","markdown":"$44","type":"concept"},{"id":"21-future-routing-technologies-and-trends","title":"Future Routing Technologies and Trends","markdown":"$45","type":"concept"}]},"previousLesson":{"slug":"04-network-devices","courseSlug":"computer-networks","title":"Network Devices and Infrastructure","summary":"Comprehensive study of hubs, switches, routers, firewalls, load balancers, and modern network appliances","duration":240,"order":4,"markdown":"$46","slides":[{"id":"1-network-devices-and-infrastructure","title":"Network Devices and Infrastructure","markdown":"# Network Devices and Infrastructure","type":"concept"},{"id":"2-introduction-to-network-devices","title":"Introduction to Network Devices","markdown":"$47","type":"concept"},{"id":"3-physical-layer-devices-hubs-and-repeaters","title":"Physical Layer Devices - Hubs and Repeaters","markdown":"$48","type":"comparison"},{"id":"4-network-bridges-intelligent-segmentation","title":"Network Bridges - Intelligent Segmentation","markdown":"$49","type":"comparison"},{"id":"5-network-switches-advanced-layer-2-intelligence","title":"Network Switches - Advanced Layer 2 Intelligence","markdown":"$4a","type":"concept"},{"id":"6-network-routers-layer-3-intelligence","title":"Network Routers - Layer 3 Intelligence","markdown":"$4b","type":"concept"},{"id":"7-vlans-and-inter-vlan-routing","title":"VLANs and Inter-VLAN Routing","markdown":"$4c","type":"code-walkthrough"},{"id":"8-wireless-access-points-and-infrastructure","title":"Wireless Access Points and Infrastructure","markdown":"$4d","type":"concept"},{"id":"9-network-firewalls-and-security-devices","title":"Network Firewalls and Security Devices","markdown":"$4e","type":"architecture"},{"id":"10-load-balancers-and-application-delivery","title":"Load Balancers and Application Delivery","markdown":"$4f","type":"concept"},{"id":"11-network-gateways-and-protocol-converters","title":"Network Gateways and Protocol Converters","markdown":"$50","type":"concept"},{"id":"12-network-attached-storage-nas-devices","title":"Network Attached Storage (NAS) Devices","markdown":"$51","type":"concept"},{"id":"13-modems-and-broadband-access-devices","title":"Modems and Broadband Access Devices","markdown":"$52","type":"concept"},{"id":"14-network-monitoring-and-management-devices","title":"Network Monitoring and Management Devices","markdown":"$53","type":"concept"},{"id":"15-intrusion-detection-and-prevention-systems","title":"Intrusion Detection and Prevention Systems","markdown":"$54","type":"concept"},{"id":"16-wan-optimization-and-acceleration","title":"WAN Optimization and Acceleration","markdown":"$55","type":"concept"},{"id":"17-network-time-protocol-servers","title":"Network Time Protocol Servers","markdown":"$56","type":"architecture"},{"id":"18-proxy-servers-and-web-gateways","title":"Proxy Servers and Web Gateways","markdown":"$57","type":"concept"},{"id":"19-vpn-concentrators-and-remote-access","title":"VPN Concentrators and Remote Access","markdown":"$58","type":"concept"},{"id":"20-unified-threat-management-utm-appliances","title":"Unified Threat Management (UTM) Appliances","markdown":"$59","type":"concept"},{"id":"21-iot-gateways-and-edge-computing","title":"IoT Gateways and Edge Computing","markdown":"$5a","type":"concept"}]},"nextLesson":{"slug":"06-network-security","courseSlug":"computer-networks","title":"Network Security","summary":"Extensive coverage of threats, vulnerabilities, encryption, firewalls, VPNs, IDS/IPS, and security best practices","duration":300,"order":6,"markdown":"$5b","slides":[{"id":"1-network-security","title":"Network Security","markdown":"# Network Security","type":"concept"},{"id":"2-network-security-fundamentals","title":"Network Security Fundamentals","markdown":"## Network Security Fundamentals\n\n### C I A triad\n\nThe foundation of information security consisting of Confidentiality, Integrity, and Availability.\n\n### Confidentiality\n\n- Information accessible only to authorized users\n- Encryption, access controls, authentication\n\n### Integrity\n\n- Data remains accurate and unmodified\n- Digital signatures, checksums, hashing\n\n### Availability\n\n- Systems and data accessible when needed\n- Redundancy, backups, DDoS protection\n\n### Additional principles\n\n- **Authentication**: Verify user identity\n- **Authorization**: Grant appropriate permissions\n- **Accounting**: Log and monitor activities\n- **Non-repudiation**: Prevent denial of actions\n\n### Defense in depth\n\n- Multiple layers of security controls\n- Physical, network, host, application, data layers\n- Redundant protection mechanisms\n- Fail-safe design principles\n\n### Risk management\n\n- Risk = Threat × Vulnerability × Impact\n- Risk assessment and analysis\n- Risk mitigation strategies\n- Residual risk acceptance","type":"concept"},{"id":"3-common-network-threats","title":"Common Network Threats","markdown":"## Common Network Threats\n\n### Passive Attacks:\n\n### Eavesdropping/Sniffing:\n- Capture and analyze network traffic\n- Tools: Wireshark, tcpdump\n- Mitigation: Encryption, switched networks\n\n### Traffic Analysis:\n- Study communication patterns\n- Infer sensitive information\n- Mitigation: VPNs, traffic padding\n\n### Active Attacks:\n\n### Man-in-the-Middle (MITM):\n- Intercept and modify communications\n- ARP spoofing, DNS hijacking\n- Mitigation: Certificate validation, encrypted channels\n\n### Denial of Service (DoS):\n- Volumetric: Bandwidth exhaustion\n- Protocol: TCP SYN flood, ping of death\n- Application: Slowloris, HTTP flood\n- Distributed (DDoS): Botnet-based attacks\n\n### Spoofing Attacks:\n- IP Spoofing: Fake source addresses\n- MAC Spoofing: Duplicate MAC addresses\n- DNS Spoofing: Redirect domain queries\n- Email Spoofing: Fake sender addresses\n\n### Injection Attacks:\n- SQL injection\n- Command injection\n- Cross-site scripting (XSS)","type":"concept"},{"id":"4-firewalls-and-access-control","title":"Firewalls and Access Control","markdown":"## Firewalls and Access Control\n\n### Firewall Types:\n\n### Packet Filtering Firewalls:\n- Examine packet headers\n- Filter based on source/destination IP, ports\n- Stateless operation\n- Fast but limited inspection\n\n### Stateful Inspection Firewalls:\n- Track connection states\n- Maintain session tables\n- More secure than packet filtering\n- Moderate performance impact\n\n### Application Layer Firewalls:\n- Deep packet inspection\n- Application-aware filtering\n- Protocol validation\n- Higher security, lower performance\n\n### Next-Generation Firewalls (NGFW):\n- Integrated IPS/IDS\n- Application identification\n- User awareness\n- SSL inspection\n\n### Firewall Deployment:\n- Perimeter: Network edge protection\n- Internal: Network segmentation\n- Host-based: Individual system protection\n- Distributed: Multiple enforcement points\n\n### Access Control Lists (ACLs):\n- Standard ACLs: Source IP only\n- Extended ACLs: Source, destination, protocol, ports\n- Named ACLs: Descriptive names\n- Time-based ACLs: Schedule-based rules","type":"concept"},{"id":"5-vpns-and-secure-communications","title":"VPNs and Secure Communications","markdown":"$5c","type":"concept"},{"id":"6-social-engineering-and-human-factors","title":"Social Engineering and Human Factors","markdown":"$5d","type":"concept"},{"id":"7-cryptography-and-encryption-methods","title":"Cryptography and Encryption Methods","markdown":"$5e","type":"architecture"},{"id":"8-authentication-and-authorization-systems","title":"Authentication and Authorization Systems","markdown":"$5f","type":"concept"},{"id":"9-access-control-models-and-policies","title":"Access Control Models and Policies","markdown":"$60","type":"concept"},{"id":"10-intrusion-detection-and-prevention-systems","title":"Intrusion Detection and Prevention Systems","markdown":"$61","type":"concept"},{"id":"11-virtual-private-networks-vpns","title":"Virtual Private Networks (VPNs)","markdown":"$62","type":"concept"},{"id":"12-network-monitoring-and-analysis","title":"Network Monitoring and Analysis","markdown":"$63","type":"concept"},{"id":"13-wireless-network-security","title":"Wireless Network Security","markdown":"$64","type":"concept"},{"id":"14-cloud-security","title":"Cloud Security","markdown":"$65","type":"concept"},{"id":"15-security-incident-response","title":"Security Incident Response","markdown":"$66","type":"concept"},{"id":"16-risk-assessment-and-management","title":"Risk Assessment and Management","markdown":"$67","type":"concept"},{"id":"17-security-awareness-and-training","title":"Security Awareness and Training","markdown":"$68","type":"concept"},{"id":"18-penetration-testing-and-vulnerability-assessment","title":"Penetration Testing and Vulnerability Assessment","markdown":"$69","type":"concept"},{"id":"19-security-governance-and-compliance","title":"Security Governance and Compliance","markdown":"$6a","type":"concept"},{"id":"20-emerging-threats-and-technologies","title":"Emerging Threats and Technologies","markdown":"$6b","type":"concept"},{"id":"21-security-architecture-and-design","title":"Security Architecture and Design","markdown":"$6c","type":"concept"},{"id":"22-business-continuity-and-disaster-recovery","title":"Business Continuity and Disaster Recovery","markdown":"$6d","type":"concept"},{"id":"23-security-metrics-and-continuous-improvement","title":"Security Metrics and Continuous Improvement","markdown":"$6e","type":"concept"}]}}]],["$L6f","$L70","$L71"],"$L72"]}]
-1b:["$","meta","1",{"name":"description","content":"Detailed coverage of RIP, OSPF, BGP, static routing, dynamic routing, and routing algorithms"}]
-1c:["$","meta","2",{"name":"robots","content":"index, follow"}]
-1d:["$","meta","3",{"name":"content-signal","content":"search=yes, ai-input=yes, ai-train=no"}]
-1e:["$","link","4",{"rel":"canonical","href":"https://learn.procoder.work/courses/computer-networks/05-routing-protocols/"}]
-1f:["$","meta","5",{"property":"og:title","content":"Routing Protocols"}]
-20:["$","meta","6",{"property":"og:description","content":"Detailed coverage of RIP, OSPF, BGP, static routing, dynamic routing, and routing algorithms"}]
-21:["$","meta","7",{"property":"og:url","content":"https://learn.procoder.work/courses/computer-networks/05-routing-protocols/"}]
-22:["$","meta","8",{"property":"og:type","content":"article"}]
-23:["$","meta","9",{"name":"twitter:card","content":"summary"}]
-24:["$","meta","10",{"name":"twitter:title","content":"ProCoder Learning"}]
-25:["$","meta","11",{"name":"twitter:description","content":"Open technical courses with accessible reading mode, animated slide decks, code examples, and Mermaid diagrams."}]
-26:["$","link","12",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}]
-27:["$","$L73","13",{}]
-28:null
-29:["$","meta",null,{"name":"next-size-adjust","content":""}]
-74:I[897367,["$2","$3"],"OutletBoundary"]
+- **Integration**: Integrating security metrics with broader business intelligence systems14:["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"LearningResource\",\"@id\":\"https://procoder.work/courses/computer-networks/05-routing-protocols/\",\"name\":\"Routing Protocols\",\"description\":\"Detailed coverage of RIP, OSPF, BGP, static routing, dynamic routing, and routing algorithms\",\"timeRequired\":\"PT270M\",\"inLanguage\":\"en\",\"isPartOf\":{\"@type\":\"Course\",\"@id\":\"https://procoder.work/courses/computer-networks/\",\"name\":\"Computer Networks\"},\"provider\":{\"@id\":\"https://procoder.work/#organization\"}}"}}],["$","$L2f",null,{"courses":[{"slug":"nextjs-foundations","manifest":{"title":"Next.js App Router Foundations","description":"Build reliable, server-first web applications with the Next.js App Router.","order":1,"icon":"Layers","prerequisites":["JavaScript fundamentals","Basic React components"]},"lessons":[{"slug":"01-routing","title":"Routing and Route Boundaries","summary":"Understand how folders, layouts, pages, and dynamic segments become application routes.","duration":12,"order":1},{"slug":"02-server-and-client","title":"Server and Client Boundaries","summary":"Choose where rendering, interactivity, secrets, and effects belong.","duration":15,"order":2},{"slug":"03-caching","title":"Rendering and Caching","summary":"Align static generation, dynamic rendering, and caching with the product's update needs.","duration":14,"order":3}]},{"slug":"typescript-patterns","manifest":{"title":"Practical TypeScript Patterns","description":"Model application behavior with safe interfaces, discriminated unions, and dependency boundaries.","order":2,"icon":"Braces","prerequisites":["JavaScript fundamentals"]},"lessons":[{"slug":"01-domain-models","title":"Domain Models","summary":"Represent valid application states with TypeScript types instead of scattered booleans.","duration":11,"order":1},{"slug":"02-dependency-boundaries","title":"Dependency Boundaries","summary":"Depend on stable contracts so infrastructure can change without rewriting the learner experience.","duration":13,"order":2},{"slug":"03-error-handling","title":"Explicit Error Handling","summary":"Turn malformed or missing content into observable, typed outcomes.","duration":10,"order":3}]},{"slug":"computer-networks","manifest":{"title":"Computer Networks","description":"Comprehensive course covering networking fundamentals, protocols, security, and modern technologies","order":3,"icon":"Network","prerequisites":["Basic understanding of computers and operating systems","Familiarity with internet usage","Basic mathematics and logical thinking"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Computer Networks","summary":"Comprehensive foundation of computer networking fundamentals for college students","duration":180,"order":1},{"slug":"02-osi-model","title":"OSI Reference Model","summary":"Comprehensive deep dive into the 7-layer OSI model with detailed protocols, examples, and practical applications","duration":240,"order":2},{"slug":"03-tcp-ip","title":"TCP/IP Protocol Suite","summary":"In-depth study of TCP/IP stack, addressing, routing, transport protocols, and application layer protocols","duration":300,"order":3},{"slug":"04-network-devices","title":"Network Devices and Infrastructure","summary":"Comprehensive study of hubs, switches, routers, firewalls, load balancers, and modern network appliances","duration":240,"order":4},{"slug":"05-routing-protocols","title":"Routing Protocols","summary":"Detailed coverage of RIP, OSPF, BGP, static routing, dynamic routing, and routing algorithms","duration":270,"order":5},{"slug":"06-network-security","title":"Network Security","summary":"Extensive coverage of threats, vulnerabilities, encryption, firewalls, VPNs, IDS/IPS, and security best practices","duration":300,"order":6},{"slug":"07-troubleshooting","title":"Network Troubleshooting","summary":"Comprehensive guide to diagnostic tools, methodology, common issues, performance optimization, and maintenance","duration":240,"order":7},{"slug":"08-advanced-topics","title":"Advanced Networking Topics","summary":"In-depth coverage of SDN, cloud networking, virtualization, QoS, and emerging technologies","duration":300,"order":8}]},{"slug":"linux-fundamentals","manifest":{"title":"Linux Fundamentals","description":"Comprehensive course covering Linux operating system fundamentals, command-line, system administration, and shell scripting","order":4,"icon":"Terminal","prerequisites":["Basic computer literacy","Understanding of operating system concepts","Willingness to learn command-line interface"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Linux","summary":"Comprehensive foundation of Linux, its history, distributions, and core concepts for beginners","duration":180,"order":1},{"slug":"02-linux-architecture","title":"Linux System Architecture","summary":"Deep dive into Linux kernel, system components, boot process, and system structure","duration":240,"order":2},{"slug":"03-file-system","title":"Linux File System","summary":"In-depth study of file system hierarchy, file types, permissions, and file management","duration":300,"order":3},{"slug":"04-command-line","title":"Command Line Essentials","summary":"Comprehensive guide to bash shell, essential commands, text processing, and command-line utilities","duration":300,"order":4},{"slug":"05-user-management","title":"User and Group Management","summary":"Detailed coverage of user accounts, groups, permissions, sudo, and access control","duration":240,"order":5},{"slug":"06-package-management","title":"Package Management","summary":"Extensive coverage of package managers (apt, yum, dnf), repositories, and software installation","duration":240,"order":6},{"slug":"07-shell-scripting","title":"Shell Scripting","summary":"Comprehensive guide to bash scripting, automation, variables, loops, and functions","duration":270,"order":7},{"slug":"08-system-administration","title":"System Administration","summary":"In-depth coverage of processes, services, monitoring, logging, and system maintenance","duration":300,"order":8}]},{"slug":"cloud-computing","manifest":{"title":"Cloud Computing","description":"Comprehensive course covering cloud computing fundamentals, service models, architecture, security, and major cloud platforms","order":5,"icon":"Cloud","prerequisites":["Basic understanding of computer networks","Familiarity with operating systems","Basic programming knowledge helpful but not required","Understanding of web technologies"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Cloud Computing","summary":"Comprehensive foundation of cloud computing concepts, history, characteristics, and benefits","duration":180,"order":1},{"slug":"02-cloud-service-models","title":"Cloud Service Models","summary":"In-depth study of IaaS, PaaS, SaaS, and emerging service models with real-world examples","duration":240,"order":2},{"slug":"03-cloud-deployment-models","title":"Cloud Deployment Models","summary":"Detailed coverage of public, private, hybrid, and multi-cloud deployment strategies","duration":240,"order":3},{"slug":"04-virtualization","title":"Virtualization Technologies","summary":"Comprehensive study of hypervisors, containers, virtual machines, and virtualization platforms","duration":300,"order":4},{"slug":"05-cloud-storage","title":"Cloud Storage Solutions","summary":"Extensive coverage of object storage, block storage, file storage, databases, and data management","duration":270,"order":5},{"slug":"06-cloud-security","title":"Cloud Security and Compliance","summary":"In-depth coverage of security models, encryption, identity management, compliance, and best practices","duration":300,"order":6},{"slug":"07-cloud-providers","title":"Major Cloud Providers","summary":"Comprehensive overview of AWS, Azure, GCP, and their core services and architectures","duration":360,"order":7},{"slug":"08-advanced-topics","title":"Advanced Cloud Topics","summary":"Serverless computing, cloud-native applications, microservices, DevOps, and emerging trends","duration":300,"order":8}]}],"course":{"slug":"computer-networks","manifest":{"title":"Computer Networks","description":"Comprehensive course covering networking fundamentals, protocols, security, and modern technologies","order":3,"icon":"Network","prerequisites":["Basic understanding of computers and operating systems","Familiarity with internet usage","Basic mathematics and logical thinking"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Computer Networks","summary":"Comprehensive foundation of computer networking fundamentals for college students","duration":180,"order":1},{"slug":"02-osi-model","title":"OSI Reference Model","summary":"Comprehensive deep dive into the 7-layer OSI model with detailed protocols, examples, and practical applications","duration":240,"order":2},{"slug":"03-tcp-ip","title":"TCP/IP Protocol Suite","summary":"In-depth study of TCP/IP stack, addressing, routing, transport protocols, and application layer protocols","duration":300,"order":3},{"slug":"04-network-devices","title":"Network Devices and Infrastructure","summary":"Comprehensive study of hubs, switches, routers, firewalls, load balancers, and modern network appliances","duration":240,"order":4},{"slug":"05-routing-protocols","title":"Routing Protocols","summary":"Detailed coverage of RIP, OSPF, BGP, static routing, dynamic routing, and routing algorithms","duration":270,"order":5},{"slug":"06-network-security","title":"Network Security","summary":"Extensive coverage of threats, vulnerabilities, encryption, firewalls, VPNs, IDS/IPS, and security best practices","duration":300,"order":6},{"slug":"07-troubleshooting","title":"Network Troubleshooting","summary":"Comprehensive guide to diagnostic tools, methodology, common issues, performance optimization, and maintenance","duration":240,"order":7},{"slug":"08-advanced-topics","title":"Advanced Networking Topics","summary":"In-depth coverage of SDN, cloud networking, virtualization, QoS, and emerging technologies","duration":300,"order":8}]},"lesson":{"slug":"05-routing-protocols","courseSlug":"computer-networks","title":"Routing Protocols","summary":"Detailed coverage of RIP, OSPF, BGP, static routing, dynamic routing, and routing algorithms","duration":270,"order":5,"markdown":"$30","slides":[{"id":"1-routing-protocols","title":"Routing Protocols","markdown":"# Routing Protocols","type":"concept"},{"id":"2-introduction-to-routing-protocols","title":"Introduction to Routing Protocols","markdown":"$31","type":"code-walkthrough"},{"id":"3-routing-fundamentals-and-concepts","title":"Routing Fundamentals and Concepts","markdown":"$32","type":"concept"},{"id":"4-static-vs-dynamic-routing","title":"Static vs Dynamic Routing","markdown":"$33","type":"architecture"},{"id":"5-distance-vector-routing-algorithms","title":"Distance Vector Routing Algorithms","markdown":"$34","type":"code-walkthrough"},{"id":"6-rip-routing-information-protocol","title":"RIP - Routing Information Protocol","markdown":"$35","type":"concept"},{"id":"7-eigrp-enhanced-interior-gateway-routing-protocol","title":"EIGRP - Enhanced Interior Gateway Routing Protocol","markdown":"$36","type":"concept"},{"id":"8-is-is-intermediate-system-to-intermediate-system","title":"IS-IS - Intermediate System to Intermediate System","markdown":"$37","type":"concept"},{"id":"9-ipv6-routing-protocols","title":"IPv6 Routing Protocols","markdown":"$38","type":"concept"},{"id":"10-mpls-and-label-distribution-protocol","title":"MPLS and Label Distribution Protocol","markdown":"$39","type":"concept"},{"id":"11-multicast-routing-protocols","title":"Multicast Routing Protocols","markdown":"$3a","type":"concept"},{"id":"12-routing-security-and-authentication","title":"Routing Security and Authentication","markdown":"$3b","type":"concept"},{"id":"13-route-redistribution-and-protocol-interaction","title":"Route Redistribution and Protocol Interaction","markdown":"$3c","type":"concept"},{"id":"14-policy-based-routing-and-traffic-engineering","title":"Policy-Based Routing and Traffic Engineering","markdown":"$3d","type":"concept"},{"id":"15-routing-convergence-and-optimization","title":"Routing Convergence and Optimization","markdown":"$3e","type":"concept"},{"id":"16-software-defined-networking-and-routing","title":"Software-Defined Networking and Routing","markdown":"$3f","type":"concept"},{"id":"17-vpn-routing-protocols-and-implementation","title":"VPN Routing Protocols and Implementation","markdown":"$40","type":"concept"},{"id":"18-quality-of-service-in-routing","title":"Quality of Service in Routing","markdown":"$41","type":"concept"},{"id":"19-mobile-and-wireless-routing-protocols","title":"Mobile and Wireless Routing Protocols","markdown":"$42","type":"concept"},{"id":"20-iot-routing-protocols-and-challenges","title":"IoT Routing Protocols and Challenges","markdown":"$43","type":"concept"},{"id":"21-future-routing-technologies-and-trends","title":"Future Routing Technologies and Trends","markdown":"$44","type":"concept"}]},"previousLesson":{"slug":"04-network-devices","courseSlug":"computer-networks","title":"Network Devices and Infrastructure","summary":"Comprehensive study of hubs, switches, routers, firewalls, load balancers, and modern network appliances","duration":240,"order":4,"markdown":"$45","slides":[{"id":"1-network-devices-and-infrastructure","title":"Network Devices and Infrastructure","markdown":"# Network Devices and Infrastructure","type":"concept"},{"id":"2-introduction-to-network-devices","title":"Introduction to Network Devices","markdown":"$46","type":"concept"},{"id":"3-physical-layer-devices-hubs-and-repeaters","title":"Physical Layer Devices - Hubs and Repeaters","markdown":"$47","type":"comparison"},{"id":"4-network-bridges-intelligent-segmentation","title":"Network Bridges - Intelligent Segmentation","markdown":"$48","type":"comparison"},{"id":"5-network-switches-advanced-layer-2-intelligence","title":"Network Switches - Advanced Layer 2 Intelligence","markdown":"$49","type":"concept"},{"id":"6-network-routers-layer-3-intelligence","title":"Network Routers - Layer 3 Intelligence","markdown":"$4a","type":"concept"},{"id":"7-vlans-and-inter-vlan-routing","title":"VLANs and Inter-VLAN Routing","markdown":"$4b","type":"code-walkthrough"},{"id":"8-wireless-access-points-and-infrastructure","title":"Wireless Access Points and Infrastructure","markdown":"$4c","type":"concept"},{"id":"9-network-firewalls-and-security-devices","title":"Network Firewalls and Security Devices","markdown":"$4d","type":"architecture"},{"id":"10-load-balancers-and-application-delivery","title":"Load Balancers and Application Delivery","markdown":"$4e","type":"concept"},{"id":"11-network-gateways-and-protocol-converters","title":"Network Gateways and Protocol Converters","markdown":"$4f","type":"concept"},{"id":"12-network-attached-storage-nas-devices","title":"Network Attached Storage (NAS) Devices","markdown":"$50","type":"concept"},{"id":"13-modems-and-broadband-access-devices","title":"Modems and Broadband Access Devices","markdown":"$51","type":"concept"},{"id":"14-network-monitoring-and-management-devices","title":"Network Monitoring and Management Devices","markdown":"$52","type":"concept"},{"id":"15-intrusion-detection-and-prevention-systems","title":"Intrusion Detection and Prevention Systems","markdown":"$53","type":"concept"},{"id":"16-wan-optimization-and-acceleration","title":"WAN Optimization and Acceleration","markdown":"$54","type":"concept"},{"id":"17-network-time-protocol-servers","title":"Network Time Protocol Servers","markdown":"$55","type":"architecture"},{"id":"18-proxy-servers-and-web-gateways","title":"Proxy Servers and Web Gateways","markdown":"$56","type":"concept"},{"id":"19-vpn-concentrators-and-remote-access","title":"VPN Concentrators and Remote Access","markdown":"$57","type":"concept"},{"id":"20-unified-threat-management-utm-appliances","title":"Unified Threat Management (UTM) Appliances","markdown":"$58","type":"concept"},{"id":"21-iot-gateways-and-edge-computing","title":"IoT Gateways and Edge Computing","markdown":"$59","type":"concept"}]},"nextLesson":{"slug":"06-network-security","courseSlug":"computer-networks","title":"Network Security","summary":"Extensive coverage of threats, vulnerabilities, encryption, firewalls, VPNs, IDS/IPS, and security best practices","duration":300,"order":6,"markdown":"$5a","slides":[{"id":"1-network-security","title":"Network Security","markdown":"# Network Security","type":"concept"},{"id":"2-network-security-fundamentals","title":"Network Security Fundamentals","markdown":"## Network Security Fundamentals\n\n### C I A triad\n\nThe foundation of information security consisting of Confidentiality, Integrity, and Availability.\n\n### Confidentiality\n\n- Information accessible only to authorized users\n- Encryption, access controls, authentication\n\n### Integrity\n\n- Data remains accurate and unmodified\n- Digital signatures, checksums, hashing\n\n### Availability\n\n- Systems and data accessible when needed\n- Redundancy, backups, DDoS protection\n\n### Additional principles\n\n- **Authentication**: Verify user identity\n- **Authorization**: Grant appropriate permissions\n- **Accounting**: Log and monitor activities\n- **Non-repudiation**: Prevent denial of actions\n\n### Defense in depth\n\n- Multiple layers of security controls\n- Physical, network, host, application, data layers\n- Redundant protection mechanisms\n- Fail-safe design principles\n\n### Risk management\n\n- Risk = Threat × Vulnerability × Impact\n- Risk assessment and analysis\n- Risk mitigation strategies\n- Residual risk acceptance","type":"concept"},{"id":"3-common-network-threats","title":"Common Network Threats","markdown":"## Common Network Threats\n\n### Passive Attacks:\n\n### Eavesdropping/Sniffing:\n- Capture and analyze network traffic\n- Tools: Wireshark, tcpdump\n- Mitigation: Encryption, switched networks\n\n### Traffic Analysis:\n- Study communication patterns\n- Infer sensitive information\n- Mitigation: VPNs, traffic padding\n\n### Active Attacks:\n\n### Man-in-the-Middle (MITM):\n- Intercept and modify communications\n- ARP spoofing, DNS hijacking\n- Mitigation: Certificate validation, encrypted channels\n\n### Denial of Service (DoS):\n- Volumetric: Bandwidth exhaustion\n- Protocol: TCP SYN flood, ping of death\n- Application: Slowloris, HTTP flood\n- Distributed (DDoS): Botnet-based attacks\n\n### Spoofing Attacks:\n- IP Spoofing: Fake source addresses\n- MAC Spoofing: Duplicate MAC addresses\n- DNS Spoofing: Redirect domain queries\n- Email Spoofing: Fake sender addresses\n\n### Injection Attacks:\n- SQL injection\n- Command injection\n- Cross-site scripting (XSS)","type":"concept"},{"id":"4-firewalls-and-access-control","title":"Firewalls and Access Control","markdown":"## Firewalls and Access Control\n\n### Firewall Types:\n\n### Packet Filtering Firewalls:\n- Examine packet headers\n- Filter based on source/destination IP, ports\n- Stateless operation\n- Fast but limited inspection\n\n### Stateful Inspection Firewalls:\n- Track connection states\n- Maintain session tables\n- More secure than packet filtering\n- Moderate performance impact\n\n### Application Layer Firewalls:\n- Deep packet inspection\n- Application-aware filtering\n- Protocol validation\n- Higher security, lower performance\n\n### Next-Generation Firewalls (NGFW):\n- Integrated IPS/IDS\n- Application identification\n- User awareness\n- SSL inspection\n\n### Firewall Deployment:\n- Perimeter: Network edge protection\n- Internal: Network segmentation\n- Host-based: Individual system protection\n- Distributed: Multiple enforcement points\n\n### Access Control Lists (ACLs):\n- Standard ACLs: Source IP only\n- Extended ACLs: Source, destination, protocol, ports\n- Named ACLs: Descriptive names\n- Time-based ACLs: Schedule-based rules","type":"concept"},{"id":"5-vpns-and-secure-communications","title":"VPNs and Secure Communications","markdown":"$5b","type":"concept"},{"id":"6-social-engineering-and-human-factors","title":"Social Engineering and Human Factors","markdown":"$5c","type":"concept"},{"id":"7-cryptography-and-encryption-methods","title":"Cryptography and Encryption Methods","markdown":"$5d","type":"architecture"},{"id":"8-authentication-and-authorization-systems","title":"Authentication and Authorization Systems","markdown":"$5e","type":"concept"},{"id":"9-access-control-models-and-policies","title":"Access Control Models and Policies","markdown":"$5f","type":"concept"},{"id":"10-intrusion-detection-and-prevention-systems","title":"Intrusion Detection and Prevention Systems","markdown":"$60","type":"concept"},{"id":"11-virtual-private-networks-vpns","title":"Virtual Private Networks (VPNs)","markdown":"$61","type":"concept"},{"id":"12-network-monitoring-and-analysis","title":"Network Monitoring and Analysis","markdown":"$62","type":"concept"},{"id":"13-wireless-network-security","title":"Wireless Network Security","markdown":"$63","type":"concept"},{"id":"14-cloud-security","title":"Cloud Security","markdown":"$64","type":"concept"},{"id":"15-security-incident-response","title":"Security Incident Response","markdown":"$65","type":"concept"},{"id":"16-risk-assessment-and-management","title":"Risk Assessment and Management","markdown":"$66","type":"concept"},{"id":"17-security-awareness-and-training","title":"Security Awareness and Training","markdown":"$67","type":"concept"},{"id":"18-penetration-testing-and-vulnerability-assessment","title":"Penetration Testing and Vulnerability Assessment","markdown":"$68","type":"concept"},{"id":"19-security-governance-and-compliance","title":"Security Governance and Compliance","markdown":"$69","type":"concept"},{"id":"20-emerging-threats-and-technologies","title":"Emerging Threats and Technologies","markdown":"$6a","type":"concept"},{"id":"21-security-architecture-and-design","title":"Security Architecture and Design","markdown":"$6b","type":"concept"},{"id":"22-business-continuity-and-disaster-recovery","title":"Business Continuity and Disaster Recovery","markdown":"$6c","type":"concept"},{"id":"23-security-metrics-and-continuous-improvement","title":"Security Metrics and Continuous Improvement","markdown":"$6d","type":"concept"}]}}]],["$L6e","$L6f","$L70"],"$L71"]}]
+1b:["$","meta","2",{"name":"robots","content":"index, follow"}]
+1c:["$","meta","3",{"name":"content-signal","content":"search=yes, ai-input=yes, ai-train=no"}]
+1d:["$","link","4",{"rel":"canonical","href":"https://procoder.work/courses/computer-networks/05-routing-protocols/"}]
+1e:["$","meta","5",{"property":"og:title","content":"Routing Protocols"}]
+1f:["$","meta","6",{"property":"og:description","content":"Detailed coverage of RIP, OSPF, BGP, static routing, dynamic routing, and routing algorithms"}]
+20:["$","meta","7",{"property":"og:url","content":"https://procoder.work/courses/computer-networks/05-routing-protocols/"}]
+21:["$","meta","8",{"property":"og:type","content":"article"}]
+22:["$","meta","9",{"name":"twitter:card","content":"summary"}]
+23:["$","meta","10",{"name":"twitter:title","content":"ProCoder Learning"}]
+24:["$","meta","11",{"name":"twitter:description","content":"Open technical courses with accessible reading mode, animated slide decks, code examples, and Mermaid diagrams."}]
+25:["$","link","12",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}]
+26:["$","$L72","13",{}]
+27:null
+28:["$","meta",null,{"name":"next-size-adjust","content":""}]
+73:I[897367,["$2","$3"],"OutletBoundary"]
 a:300
-6f:["$","script","script-0",{"src":"/_next/static/chunks/3-y0-gxjgupsp.js","async":true}]
-70:["$","script","script-1",{"src":"/_next/static/chunks/1eer-mvfokpjj.js","async":true}]
-71:["$","script","script-2",{"src":"/_next/static/chunks/3nxwyvuegl92d.js","async":true}]
-72:["$","$L74",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@75"}]}]
-2b:true
+6e:["$","script","script-0",{"src":"/_next/static/chunks/3-y0-gxjgupsp.js","async":true}]
+6f:["$","script","script-1",{"src":"/_next/static/chunks/1eer-mvfokpjj.js","async":true}]
+70:["$","script","script-2",{"src":"/_next/static/chunks/3nxwyvuegl92d.js","async":true}]
+71:["$","$L73",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@74"}]}]
+2a:true
 a:C
-75:null
+74:null
 12:"$undefined"
 f:"$undefined"
 c:"$undefined"
 9:"$undefined"
-2a:"$undefined"
+29:"$undefined"
 15:"$undefined"

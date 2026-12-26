@@ -10,7 +10,8 @@
 13:I[897367,["$2","$3"],"$12"]
 15:"MetadataBoundary"
 16:I[897367,["$2","$3"],"$15"]
-1a:I[168027,["$2","$3"],"default",1]
+17:"$Sreact.suspense"
+1b:I[168027,["$2","$3"],"default",1]
 :HL["/_next/static/chunks/3sqot0dzufsyk.css","style"]
 :HL["/_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -19,28 +20,26 @@ b:X
 e:[["children",{"s":{"n":"lesson","t":"d","k":"01-introduction","s":[]},"h":512,"d":{"r":"$Lf","p":false,"v":"$b"},"c":"$Q10"}]]
 c:[["children",{"s":{"n":"course","t":"d","k":"cloud-computing","s":[]},"h":512,"d":{"r":"$Ld","p":false,"v":"$b"},"c":"$Qe"}]]
 9:[["children",{"s":"courses","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":"$La","templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$b"},"c":"$Qc"}]]
-0:{"P":null,"c":["","courses","cloud-computing","01-introduction",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3sqot0dzufsyk.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/30-bamu4stf9q.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1ssbycq58uyzm.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"className":"T19VSG_variable _8Li5zG_variable antialiased","children":["$","$L4",null,{"attribute":"class","defaultTheme":"system","enableSystem":true,"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://learn.procoder.work/#organization\",\"name\":\"ProCoder Learning\",\"url\":\"https://learn.procoder.work\",\"email\":\"info@procoder.work\",\"sameAs\":[\"https://github.com/ak-procoder\",\"https://github.com/ak-procoder/learn\",\"https://twitter.com/akprocoder\"],\"logo\":\"https://learn.procoder.work/favicon.ico\"},{\"@type\":\"WebSite\",\"@id\":\"https://learn.procoder.work/#website\",\"url\":\"https://learn.procoder.work\",\"name\":\"ProCoder Learning\",\"description\":\"Open technical courses with accessible reading mode, animated slide decks, code examples, and Mermaid diagrams.\",\"publisher\":{\"@id\":\"https://learn.procoder.work/#organization\"},\"inLanguage\":\"en\"}]}"}}],["$","$L5",null,{}],["$","main",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"site-footer","children":[["$","div",null,{"children":[["$","strong",null,{"children":"ProCoder Learning"}],["$","p",null,{"children":"Open technical learning, designed for focus."}]]}],["$","nav",null,{"aria-label":"Footer navigation","children":[["$","$L8",null,{"href":"/courses","children":"Courses"}],["$","$L8",null,{"href":"/about","children":"About"}],["$","$L8",null,{"href":"/contact","children":"Contact"}],["$","$L8",null,{"href":"/terms","children":"Terms"}],["$","a",null,{"href":"https://github.com/ak-procoder/learn","target":"_blank","rel":"noopener noreferrer","children":[["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":15,"height":15,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-github","aria-hidden":"true","children":[["$","path","tonef",{"d":"M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"}],["$","path","9comsn",{"d":"M9 18c-4.51 2-5-2-7-2"}],"$undefined"]}],"GitHub"]}]]}],["$","small",null,{"children":["© ",2026," ProCoder"]}]]}]]}]}]}]]}],"p":false,"v":null},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L13",null,{"children":"$L14"}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":"$L17"}],"$L18"]}],"$L19"]}],"p":false,"v":null}},"m":"$undefined","G":["$1a",["$L1b"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"t5Mzx1IRRb6kkHghMJgrM"}
-1d:I[897367,["$2","$3"],"OutletBoundary"]
-1e:"$Sreact.suspense"
+0:{"P":null,"c":["","courses","cloud-computing","01-introduction",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3sqot0dzufsyk.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/30-bamu4stf9q.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1ssbycq58uyzm.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"className":"T19VSG_variable _8Li5zG_variable antialiased","children":["$","$L4",null,{"attribute":"class","defaultTheme":"system","enableSystem":true,"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://procoder.work/#organization\",\"name\":\"ProCoder Learning\",\"url\":\"https://procoder.work\",\"email\":\"info@procoder.work\",\"sameAs\":[\"https://github.com/ak-procoder\",\"https://github.com/ak-procoder/learn\",\"https://twitter.com/akprocoder\"],\"logo\":\"https://procoder.work/favicon.ico\"},{\"@type\":\"WebSite\",\"@id\":\"https://procoder.work/#website\",\"url\":\"https://procoder.work\",\"name\":\"ProCoder Learning\",\"description\":\"Open technical courses with accessible reading mode, animated slide decks, code examples, and Mermaid diagrams.\",\"publisher\":{\"@id\":\"https://procoder.work/#organization\"},\"inLanguage\":\"en\"}]}"}}],["$","$L5",null,{}],["$","main",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"site-footer","children":[["$","div",null,{"children":[["$","strong",null,{"children":"ProCoder Learning"}],["$","p",null,{"children":"Open technical learning, designed for focus."}]]}],["$","nav",null,{"aria-label":"Footer navigation","children":[["$","$L8",null,{"href":"/courses","children":"Courses"}],["$","$L8",null,{"href":"/about","children":"About"}],["$","$L8",null,{"href":"/contact","children":"Contact"}],["$","$L8",null,{"href":"/terms","children":"Terms"}],["$","a",null,{"href":"https://github.com/ak-procoder/learn","target":"_blank","rel":"noopener noreferrer","children":[["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":15,"height":15,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-github","aria-hidden":"true","children":[["$","path","tonef",{"d":"M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"}],["$","path","9comsn",{"d":"M9 18c-4.51 2-5-2-7-2"}],"$undefined"]}],"GitHub"]}]]}],["$","small",null,{"children":["© ",2026," ProCoder"]}]]}]]}]}]}]]}],"p":false,"v":null},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L13",null,{"children":"$L14"}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":"$L18"}]}],"$L19"]}],"$L1a"]}],"p":false,"v":null}},"m":"$undefined","G":["$1b",["$L1c"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"vkeGtS2DLtnvTlw35I1mq"}
+1e:I[897367,["$2","$3"],"OutletBoundary"]
 a:["$","$L7",null,{}]
 d:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
 f:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
-11:["$","$1","c",{"children":["$L1c",[["$","script","script-0",{"src":"/_next/static/chunks/3-y0-gxjgupsp.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1eer-mvfokpjj.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3nxwyvuegl92d.js","async":true,"nonce":"$undefined"}]],["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}]
-17:["$","$1e",null,{"name":"Next.Metadata","children":"$L20"}]
-18:null
-19:["$","meta",null,{"name":"next-size-adjust","content":""}]
-1b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3sqot0dzufsyk.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+11:["$","$1","c",{"children":["$L1d",[["$","script","script-0",{"src":"/_next/static/chunks/3-y0-gxjgupsp.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1eer-mvfokpjj.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3nxwyvuegl92d.js","async":true,"nonce":"$undefined"}]],["$","$L1e",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}]
+19:null
+1a:["$","meta",null,{"name":"next-size-adjust","content":""}]
+1c:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3sqot0dzufsyk.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
 b:C
 14:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-21:I[27201,["$2","$3"],"IconMark"]
+20:I[27201,["$2","$3"],"IconMark"]
 1f:null
-20:[["$","title","0",{"children":"Introduction to Cloud Computing | ProCoder Learning"}],["$","meta","1",{"name":"description","content":"Comprehensive foundation of cloud computing concepts, history, characteristics, and benefits"}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","meta","3",{"name":"content-signal","content":"search=yes, ai-input=yes, ai-train=no"}],["$","link","4",{"rel":"canonical","href":"https://learn.procoder.work/courses/cloud-computing/01-introduction/"}],["$","meta","5",{"property":"og:title","content":"Introduction to Cloud Computing"}],["$","meta","6",{"property":"og:description","content":"Comprehensive foundation of cloud computing concepts, history, characteristics, and benefits"}],["$","meta","7",{"property":"og:url","content":"https://learn.procoder.work/courses/cloud-computing/01-introduction/"}],["$","meta","8",{"property":"og:type","content":"article"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"ProCoder Learning"}],["$","meta","11",{"name":"twitter:description","content":"Open technical courses with accessible reading mode, animated slide decks, code examples, and Mermaid diagrams."}],["$","link","12",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L21","13",{}]]
-22:"/_next/static/chunks/3-y0-gxjgupsp.js"
-23:"/_next/static/chunks/1eer-mvfokpjj.js"
-24:"/_next/static/chunks/3nxwyvuegl92d.js"
-25:"LessonExperience"
-26:I[625064,["$2","$3","$22","$23","$24"],"$25"]
-27:T10fc7,# Introduction to Cloud Computing
+18:[["$","title","0",{"children":"Introduction to Cloud Computing | ProCoder Learning"}],["$","meta","1",{"name":"description","content":"Comprehensive foundation of cloud computing concepts, history, characteristics, and benefits"}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","meta","3",{"name":"content-signal","content":"search=yes, ai-input=yes, ai-train=no"}],["$","link","4",{"rel":"canonical","href":"https://procoder.work/courses/cloud-computing/01-introduction/"}],["$","meta","5",{"property":"og:title","content":"Introduction to Cloud Computing"}],["$","meta","6",{"property":"og:description","content":"Comprehensive foundation of cloud computing concepts, history, characteristics, and benefits"}],["$","meta","7",{"property":"og:url","content":"https://procoder.work/courses/cloud-computing/01-introduction/"}],["$","meta","8",{"property":"og:type","content":"article"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"ProCoder Learning"}],["$","meta","11",{"name":"twitter:description","content":"Open technical courses with accessible reading mode, animated slide decks, code examples, and Mermaid diagrams."}],["$","link","12",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L20","13",{}]]
+21:"/_next/static/chunks/3-y0-gxjgupsp.js"
+22:"/_next/static/chunks/1eer-mvfokpjj.js"
+23:"/_next/static/chunks/3nxwyvuegl92d.js"
+24:"LessonExperience"
+25:I[625064,["$2","$3","$21","$22","$23"],"$24"]
+26:T10fc7,# Introduction to Cloud Computing
 
 ## What is Cloud Computing?
 
@@ -3187,7 +3186,7 @@ Grant access to resources where:
 5. Stay updated with new services and features
 6. Consider contributing to open-source cloud tools
 
-**Remember**: Cloud computing is vast and constantly evolving. Focus on fundamentals, learn by doing, and continuously update your skills.28:T539,## What is Cloud Computing?
+**Remember**: Cloud computing is vast and constantly evolving. Focus on fundamentals, learn by doing, and continuously update your skills.27:T539,## What is Cloud Computing?
 
 ### Definition
 
@@ -3213,9 +3212,9 @@ Cloud computing is the on-demand delivery of IT resources over the Internet with
 
 **Traditional Computing** → **Virtualization** → **Cloud Computing** → **Edge Computing**
 
-From on-premises servers to globally distributed cloud services.29:T590,- Capacity planning- Performance monitoring- Resource allocation- Billing**Applications**:**Description**: Cloud systems automatically control and optimize resource use through metering capabilities.## 5. Measured Service**Key Point**: Resources appear unlimited and can be purchased in any quantity at any time.**Description**: Capabilities can be elastically provisioned and released to scale rapidly with demand.## 4. Rapid Elasticity- Higher resource utilization- Location independence- Physical and virtual resources dynamically assigned**Benefits**:**Description**: Provider's computing resources are pooled to serve multiple consumers using a multi-tenant model.## 3. Resource Pooling- APIs- Command-line tools- Mobile applications- Access via web browsers**Examples**:**Description**: Capabilities are available over the network and accessed through standard mechanisms.## 2. Broad Network Access**Example**: Launching a virtual machine or creating a database instance through a web portal.**Description**: Users can provision computing capabilities automatically without requiring human interaction with service providers.## 1. On-Demand Self-ServiceThe National Institute of Standards and Technology (NIST) defines five essential characteristics of cloud computing:## NIST Definition---type: texttitle: Essential Characteristics of Cloud Computingid: intro-2id: intro-2
+From on-premises servers to globally distributed cloud services.28:T590,- Capacity planning- Performance monitoring- Resource allocation- Billing**Applications**:**Description**: Cloud systems automatically control and optimize resource use through metering capabilities.## 5. Measured Service**Key Point**: Resources appear unlimited and can be purchased in any quantity at any time.**Description**: Capabilities can be elastically provisioned and released to scale rapidly with demand.## 4. Rapid Elasticity- Higher resource utilization- Location independence- Physical and virtual resources dynamically assigned**Benefits**:**Description**: Provider's computing resources are pooled to serve multiple consumers using a multi-tenant model.## 3. Resource Pooling- APIs- Command-line tools- Mobile applications- Access via web browsers**Examples**:**Description**: Capabilities are available over the network and accessed through standard mechanisms.## 2. Broad Network Access**Example**: Launching a virtual machine or creating a database instance through a web portal.**Description**: Users can provision computing capabilities automatically without requiring human interaction with service providers.## 1. On-Demand Self-ServiceThe National Institute of Standards and Technology (NIST) defines five essential characteristics of cloud computing:## NIST Definition---type: texttitle: Essential Characteristics of Cloud Computingid: intro-2id: intro-2
 title: History of Cloud Computing
-type: text2a:T51e,### Timeline of Cloud Computing
+type: text29:T51e,### Timeline of Cloud Computing
 
 ### 1960s - The Concept
 - J.C.R. Licklider's vision of "Intergalactic Computer Network"
@@ -3254,7 +3253,7 @@ type: text2a:T51e,### Timeline of Cloud Computing
 **Salesforce (1999)**: First major SaaS application
 **AWS EC2 (2006)**: Democratized cloud infrastructure
 **Docker (2013)**: Revolutionized application deployment
-**Kubernetes (2014)**: Standardized container orchestration2b:T592,## Benefits of Cloud Computing
+**Kubernetes (2014)**: Standardized container orchestration2a:T592,## Benefits of Cloud Computing
 
 ### Cost Savings
 
@@ -3306,7 +3305,7 @@ type: text2a:T51e,### Timeline of Cloud Computing
 - Advanced threat detection
 - Encryption at rest and in transit
 - Compliance certifications
-- Identity and access management2c:T502,## Cloud Computing Use Cases
+- Identity and access management2b:T502,## Cloud Computing Use Cases
 
 ### Web and Mobile Applications
 
@@ -3365,7 +3364,7 @@ type: text2a:T51e,### Timeline of Cloud Computing
 - Handle millions of device connections
 - Real-time data processing
 - Edge computing capabilities
-- Scalable data storage2d:T5c7,## Cloud Computing Challenges
+- Scalable data storage2c:T5c7,## Cloud Computing Challenges
 
 ### Security and Privacy Concerns
 
@@ -3425,7 +3424,7 @@ type: text2a:T51e,### Timeline of Cloud Computing
 - Data residency requirements
 - Industry certifications
 - Audit and governance
-- Legal jurisdiction complexities2e:T523,## Traditional IT vs Cloud Computing
+- Legal jurisdiction complexities2d:T523,## Traditional IT vs Cloud Computing
 
 ### Infrastructure Comparison
 
@@ -3480,7 +3479,7 @@ type: text2a:T51e,### Timeline of Cloud Computing
 **Traditional**: Weeks or months to deploy new infrastructure
 **Cloud**: Minutes to hours for new resources
 
-This speed enables rapid innovation and experimentation.2f:T498,## Cloud Computing Architecture Overview
+This speed enables rapid innovation and experimentation.2e:T498,## Cloud Computing Architecture Overview
 
 ### Layered Architecture
 
@@ -3540,7 +3539,7 @@ Cloud computing architecture consists of multiple layers working together:
 - Virtual machines
 - Cloud services
 
-**Connection**: Internet serves as the communication medium between front-end and back-end.30:T627,## Cloud Computing Terminology
+**Connection**: Internet serves as the communication medium between front-end and back-end.2f:T627,## Cloud Computing Terminology
 
 ### Essential Terms
 
@@ -3595,7 +3594,7 @@ Cloud computing architecture consists of multiple layers working together:
 
 **Definition**: Set of protocols allowing different software components to communicate.
 
-**Usage in Cloud**: Accessing and managing cloud services programmatically31:T5d1,## Cloud Service Categories
+**Usage in Cloud**: Accessing and managing cloud services programmatically30:T5d1,## Cloud Service Categories
 
 ### Compute Services
 
@@ -3667,7 +3666,7 @@ Cloud computing architecture consists of multiple layers working together:
 - Business intelligence
 - ETL (Extract, Transform, Load) tools
 
-**Use Cases**: Real-time analytics, data warehousing, log analysis32:T601,## Cloud Economics and Pricing Models
+**Use Cases**: Real-time analytics, data warehousing, log analysis31:T601,## Cloud Economics and Pricing Models
 
 ### Pay-As-You-Go
 
@@ -3721,7 +3720,7 @@ Cloud computing architecture consists of multiple layers working together:
 
 **Storage Tiering**: Use appropriate storage class for data access patterns
 
-**Monitoring**: Track and analyze spending regularly33:T5c2,## Cloud Migration Strategies
+**Monitoring**: Track and analyze spending regularly32:T5c2,## Cloud Migration Strategies
 
 ### The 6 R's of Cloud Migration
 
@@ -3778,7 +3777,7 @@ Cloud computing architecture consists of multiple layers working together:
 **Execution Phase**:
 - Implement migrations in waves
 - Test and validate
-- Monitor and optimize34:T6ea,## Cloud Service Level Agreements (SLAs)
+- Monitor and optimize33:T6ea,## Cloud Service Level Agreements (SLAs)
 
 ### What is an SLA?
 
@@ -3843,7 +3842,7 @@ Cloud computing architecture consists of multiple layers working together:
 - Design for failure, don't rely solely on SLAs
 - Architect for higher availability than SLA guarantees
 - Monitor services to verify SLA compliance
-- Understand compensation process for SLA breaches35:T6e0,## Cloud Computing and Green IT
+- Understand compensation process for SLA breaches34:T6e0,## Cloud Computing and Green IT
 
 ### Environmental Impact
 
@@ -3916,7 +3915,7 @@ Cloud computing architecture consists of multiple layers working together:
 - Carbon-aware computing (scheduling workloads when renewable energy is available)
 - Localization to reduce data transfer
 - Circular economy for hardware
-- AI-driven optimization36:T8aa,## Cloud Computing Careers and Skills
+- AI-driven optimization35:T8aa,## Cloud Computing Careers and Skills
 
 ### In-Demand Cloud Roles
 
@@ -4006,7 +4005,7 @@ Cloud computing architecture consists of multiple layers working together:
 
 **Vendor-Neutral**:
 - CompTIA Cloud+
-- Cloud Security Alliance (CCSK)37:T837,## Cloud Computing Standards and Organizations
+- Cloud Security Alliance (CCSK)36:T837,## Cloud Computing Standards and Organizations
 
 ### Key Standards Organizations
 
@@ -4084,7 +4083,7 @@ Cloud computing architecture consists of multiple layers working together:
 - **Portability**: Easier migration between providers
 - **Security**: Consistent security practices
 - **Compliance**: Meet regulatory requirements
-- **Best Practices**: Industry-proven approaches38:T68c,## Cloud Computing Market Overview
+- **Best Practices**: Industry-proven approaches37:T68c,## Cloud Computing Market Overview
 
 ### Global Cloud Market
 
@@ -4155,7 +4154,7 @@ Cloud computing architecture consists of multiple layers working together:
 - **Europe**: Growing adoption, strong focus on data privacy
 - **Asia-Pacific**: Fastest growing region
 - **Latin America**: Emerging market with high potential
-- **Middle East & Africa**: Increasing investments in cloud infrastructure39:T7ac,## Cloud Computing Future Trends
+- **Middle East & Africa**: Increasing investments in cloud infrastructure38:T7ac,## Cloud Computing Future Trends
 
 ### Emerging Technologies
 
@@ -4243,7 +4242,7 @@ Cloud computing architecture consists of multiple layers working together:
 - Zero trust architecture
 - Cloud-native security tools
 - DevSecOps practices
-- Automated compliance3a:T9cd,## Cloud Computing Best Practices
+- Automated compliance39:T9cd,## Cloud Computing Best Practices
 
 ### Design Principles
 
@@ -4363,7 +4362,7 @@ Cloud computing architecture consists of multiple layers working together:
 - Backups
 - Scaling
 - Security patching
-- Compliance checks3b:T933,## Cloud Computing Case Studies
+- Compliance checks3a:T933,## Cloud Computing Case Studies
 
 ### Netflix - Streaming Entertainment
 
@@ -4460,7 +4459,7 @@ Cloud computing architecture consists of multiple layers working together:
 - Executive support
 - Skills development
 - Embrace cloud-native approaches
-- Continuous optimization3c:Ta0f,## Cloud Computing Decision Framework
+- Continuous optimization3b:Ta0f,## Cloud Computing Decision Framework
 
 ### When to Use Cloud Computing
 
@@ -4567,7 +4566,7 @@ Cloud computing architecture consists of multiple layers working together:
 **5. Make Informed Decision**:
 - Weigh pros and cons
 - Consider short and long-term
-- Plan implementation strategy3d:T912,## Cloud Computing Shared Responsibility Model
+- Plan implementation strategy3c:T912,## Cloud Computing Shared Responsibility Model
 
 ### Understanding Shared Responsibility
 
@@ -4672,7 +4671,7 @@ Cloud computing architecture consists of multiple layers working together:
 - **Implement Defense in Depth**: Don't rely solely on provider's security
 - **Regular Audits**: Verify both parties are meeting responsibilities
 - **Documentation**: Maintain clear records of security implementations
-- **Communication**: Establish clear channels with provider for security issues3e:T9b7,## Cloud Computing APIs and Automation
+- **Communication**: Establish clear channels with provider for security issues3d:T9b7,## Cloud Computing APIs and Automation
 
 ### Understanding Cloud APIs
 
@@ -4802,7 +4801,7 @@ aws ec2 run-instances \
 - **Error Handling**: Implement retry logic with exponential backoff
 - **Security**: Secure API credentials, never commit to source control
 - **Monitoring**: Track API usage and errors
-- **Versioning**: Use specific API versions for stability3f:Tbfa,## Cloud Computing Governance
+- **Versioning**: Use specific API versions for stability3e:Tbfa,## Cloud Computing Governance
 
 ### What is Cloud Governance?
 
@@ -4948,7 +4947,7 @@ aws ec2 run-instances \
 - **Automate Enforcement**: Use guardrails, not gates
 - **Enable, Don't Block**: Focus on enabling safe innovation
 - **Continuous Improvement**: Regularly review and update governance
-- **Clear Communication**: Ensure everyone understands policies40:Tcf2,## Cloud Computing Performance Optimization
+- **Clear Communication**: Ensure everyone understands policies3f:Tcf2,## Cloud Computing Performance Optimization
 
 ### Understanding Cloud Performance
 
@@ -5097,7 +5096,7 @@ Scale-down policy: Remove 1 instance when <40% for 10 min
 4. Identify bottlenecks
 5. Implement optimizations
 6. Measure impact
-7. Repeat41:Tcce,## Cloud-Native Application Development
+7. Repeat40:Tcce,## Cloud-Native Application Development
 
 ### What is Cloud-Native?
 
@@ -5249,7 +5248,7 @@ Instead of monolithic e-commerce application:
 - Distributed tracing
 - Application performance monitoring
 - Real-time dashboards
-- Automated alerting42:Tc83,## Cloud Computing Disaster Recovery and Business Continuity
+- Automated alerting41:Tc83,## Cloud Computing Disaster Recovery and Business Continuity
 
 ### Disaster Recovery (DR) Basics
 
@@ -5405,7 +5404,7 @@ Instead of monolithic e-commerce application:
 - Data retention policies
 - Backup frequency
 - Testing requirements
-- Documentation standards43:Td01,## Cloud Computing Networking Fundamentals
+- Documentation standards42:Td01,## Cloud Computing Networking Fundamentals
 
 ### Cloud Network Architecture
 
@@ -5576,7 +5575,7 @@ Outbound Rules:
 - Flow logs
 - Network packet capture
 - Performance monitoring
-- DDoS protection services44:Tebd,## Cloud Computing Identity and Access Management
+- DDoS protection services43:Tebd,## Cloud Computing Identity and Access Management
 
 ### What is IAM?
 
@@ -5758,7 +5757,7 @@ Grant access to resources where:
 **Tools**:
 - Cloud audit logs
 - Security information and event management (SIEM)
-- Alerting on suspicious activity45:T110f,## Cloud Computing Data Management
+- Alerting on suspicious activity44:T110f,## Cloud Computing Data Management
 
 ### Data Types in Cloud
 
@@ -5971,7 +5970,7 @@ Grant access to resources where:
 4. **Execution**: Migrate data in phases
 5. **Validation**: Verify data integrity
 6. **Cutover**: Switch to cloud systems
-7. **Decommission**: Shutdown old systems46:T1111,## Getting Started with Cloud Computing
+7. **Decommission**: Shutdown old systems45:T1111,## Getting Started with Cloud Computing
 
 ### First Steps in Cloud Journey
 
@@ -6160,7 +6159,7 @@ Grant access to resources where:
 5. Stay updated with new services and features
 6. Consider contributing to open-source cloud tools
 
-**Remember**: Cloud computing is vast and constantly evolving. Focus on fundamentals, learn by doing, and continuously update your skills.47:T12aba,# Cloud Service Models
+**Remember**: Cloud computing is vast and constantly evolving. Focus on fundamentals, learn by doing, and continuously update your skills.46:T12aba,# Cloud Service Models
 
 ## Overview of Cloud Service Models
 
@@ -9801,7 +9800,7 @@ Choose based on:
 
 Practice with each model, build projects, pursue certifications, stay current.
 
-**Preparation**: Next module covers Cloud Deployment Models (Public, Private, Hybrid, Multi-Cloud)48:T8c0,## Overview of Cloud Service Models
+**Preparation**: Next module covers Cloud Deployment Models (Public, Private, Hybrid, Multi-Cloud)47:T8c0,## Overview of Cloud Service Models
 
 ### The Service Model Stack
 
@@ -9876,7 +9875,7 @@ Cloud computing offers different levels of abstraction and management responsibi
 - Standard functionality meets needs
 - Want minimal IT involvement
 - Need quick deployment
-- Predictable subscription costs49:T785,## Infrastructure as a Service (IaaS) - Part 1
+- Predictable subscription costs48:T785,## Infrastructure as a Service (IaaS) - Part 1
 
 ### What is IaaS?
 
@@ -9967,7 +9966,7 @@ Cloud computing offers different levels of abstraction and management responsibi
 - Built-in redundancy
 - Snapshot and backup capabilities
 - Disaster recovery options
-- Geographic distribution4a:Tb02,## Infrastructure as a Service (IaaS) - Part 2
+- Geographic distribution49:Tb02,## Infrastructure as a Service (IaaS) - Part 2
 
 ### IaaS Use Cases
 
@@ -10100,7 +10099,7 @@ Cloud computing offers different levels of abstraction and management responsibi
 **Automation**:
 - Automate repetitive tasks
 - Use scripts for common operations
-- Implement IaC practices4b:T7ec,## Platform as a Service (PaaS) - Part 1
+- Implement IaC practices4a:T7ec,## Platform as a Service (PaaS) - Part 1
 
 ### What is PaaS?
 
@@ -10197,7 +10196,7 @@ Cloud computing offers different levels of abstraction and management responsibi
 - Shared development environments
 - Easy collaboration
 - Consistent environments across team
-- Integrated DevOps tools4c:Tbdb,## Platform as a Service (PaaS) - Part 2
+- Integrated DevOps tools4b:Tbdb,## Platform as a Service (PaaS) - Part 2
 
 ### PaaS Use Cases
 
@@ -10363,7 +10362,7 @@ Cloud computing offers different levels of abstraction and management responsibi
 **Issues**:
 - Supported languages only
 - Version restrictions
-- Configuration constraints4d:T93f,## Software as a Service (SaaS) - Part 1
+- Configuration constraints4c:T93f,## Software as a Service (SaaS) - Part 1
 
 ### What is SaaS?
 
@@ -10493,7 +10492,7 @@ Cloud computing offers different levels of abstraction and management responsibi
 - QuickBooks Online
 - Xero
 - FreshBooks
-- Sage Intacct4e:Tb8f,## Software as a Service (SaaS) - Part 2
+- Sage Intacct4d:Tb8f,## Software as a Service (SaaS) - Part 2
 
 ### SaaS Benefits
 
@@ -10654,7 +10653,7 @@ Cloud computing offers different levels of abstraction and management responsibi
 - Gather user feedback
 - Optimize configurations
 - Review and reduce licenses
-- Leverage new features4f:Te20,## Function as a Service (FaaS) and Serverless
+- Leverage new features4e:Te20,## Function as a Service (FaaS) and Serverless
 
 ### What is FaaS?
 
@@ -10840,7 +10839,7 @@ AWS Lambda: ~$0.40/month
 2. Function resizes image
 3. Function generates thumbnails
 4. Function updates database
-5. Function sends notification50:T11c9,## Container as a Service (CaaS)
+5. Function sends notification4f:T11c9,## Container as a Service (CaaS)
 
 ### What is CaaS?
 
@@ -11072,7 +11071,7 @@ CMD ["node", "server.js"]
 - Container-level monitoring
 - Log aggregation
 - Distributed tracing
-- Health checks and probes51:T110b,## Emerging Cloud Service Models
+- Health checks and probes50:T110b,## Emerging Cloud Service Models
 
 ### Beyond IaaS, PaaS, and SaaS
 
@@ -11289,7 +11288,7 @@ The cloud computing landscape continues to evolve with specialized service model
 **Cost-Effective**:
 - No infrastructure for ML training
 - Pay per use
-- Access to expensive GPU resources52:Tf57,## Comparing Service Models - Decision Framework
+- Access to expensive GPU resources51:Tf57,## Comparing Service Models - Decision Framework
 
 ### Choosing the Right Service Model
 
@@ -11444,7 +11443,7 @@ Selecting the appropriate cloud service model depends on your specific needs, re
 - [ ] Do we want to minimize IT overhead? → PaaS or SaaS
 - [ ] How quickly do we need to deploy? → SaaS fastest
 - [ ] What's our budget for management? → SaaS lowest ongoing cost
-- [ ] Do we need specific compliance controls? → Might need IaaS53:T4b6,## Service Model Pricing and Economics
+- [ ] Do we need specific compliance controls? → Might need IaaS52:T4b6,## Service Model Pricing and Economics
 
 ### Understanding Cloud Pricing Models
 
@@ -11500,7 +11499,7 @@ Selecting the appropriate cloud service model depends on your specific needs, re
 **Use Reserved Capacity**: Long-term commitment savings
 **Implement Auto-Scaling**: Pay only for what you use
 **Monitor and Optimize**: Regular cost reviews
-**Choose Appropriate Tier**: Don't overpay for unused features54:T46d,## Service Model Security Considerations
+**Choose Appropriate Tier**: Don't overpay for unused features53:T46d,## Service Model Security Considerations
 
 ### Security Responsibilities by Model
 
@@ -11560,7 +11559,7 @@ Selecting the appropriate cloud service model depends on your specific needs, re
 - Regular access reviews
 - Security monitoring and alerting
 - Incident response planning
-- Data backup and recovery55:T536,## Service Model Performance and Scalability
+- Data backup and recovery54:T536,## Service Model Performance and Scalability
 
 ### Scalability Characteristics
 
@@ -11624,7 +11623,7 @@ Selecting the appropriate cloud service model depends on your specific needs, re
 - Limited optimization options
 - Choose appropriate tier/plan
 - Optimize usage patterns
-- Work within platform constraints56:T95c,## Service Model Vendor Lock-in and Portability
+- Work within platform constraints55:T95c,## Service Model Vendor Lock-in and Portability
 
 ### Understanding Vendor Lock-in
 
@@ -11737,7 +11736,7 @@ Selecting the appropriate cloud service model depends on your specific needs, re
 - Evaluate alternatives
 - Monitor market changes
 - Update migration plans
-- Maintain flexibility57:T79b,## XaaS - Everything as a Service
+- Maintain flexibility56:T79b,## XaaS - Everything as a Service
 
 ### The "as-a-Service" Explosion
 
@@ -11831,7 +11830,7 @@ All "XaaS" models share:
 - Industry-specific XaaS
 - AI-enhanced services
 - Composable architectures
-- Service meshes and integration58:Tb1a,## Real-World Service Model Examples
+- Service meshes and integration57:Tb1a,## Real-World Service Model Examples
 
 ### Startup Scenario
 
@@ -11922,7 +11921,7 @@ All "XaaS" models share:
 - Consider compliance and security
 - Balance control vs. convenience
 - Plan for integration between services
-- Evaluate total cost of ownership59:T57c,## Service Model Integration Patterns
+- Evaluate total cost of ownership58:T57c,## Service Model Integration Patterns
 
 ### Integrating Cloud Services
 
@@ -11976,7 +11975,7 @@ Modern applications often use multiple service models and providers.
 - Monitor integrations continuously
 - Plan for authentication across services
 - Document integration architecture
-- Test failure scenarios5a:T7e1,## Service Model Governance and Management
+- Test failure scenarios59:T7e1,## Service Model Governance and Management
 
 ### Managing Multi-Model Cloud Environments
 
@@ -12075,7 +12074,7 @@ Effective governance is crucial when using multiple service models.
 - Regular compliance audits
 - Clear ownership and accountability
 - Continuous cost optimization
-- Security training for all models5b:T7f2,## Service Model Migration Strategies
+- Security training for all models5a:T7f2,## Service Model Migration Strategies
 
 ### Migrating to Cloud Service Models
 
@@ -12170,7 +12169,7 @@ Different approaches for moving workloads to cloud service models.
 - Plan for rollback
 - Maintain good documentation
 - Celebrate milestones
-- Learn and iterate5c:T6c6,## Service Model Performance Monitoring
+- Learn and iterate5b:T6c6,## Service Model Performance Monitoring
 
 ### Monitoring Across Service Models
 
@@ -12251,7 +12250,7 @@ Each service model requires different monitoring approaches.
 - **Metrics**: Numerical measurements
 - **Traces**: Request paths through distributed systems
 
-**Modern Approach**: Correlate all three for complete picture5d:T8ee,## Service Model Disaster Recovery
+**Modern Approach**: Correlate all three for complete picture5c:T8ee,## Service Model Disaster Recovery
 
 ### DR Strategies Across Service Models
 
@@ -12350,7 +12349,7 @@ Beyond technical DR:
 - Key contact lists
 - Decision-making authority
 - Vendor contact information
-- Service dependencies documented5e:T838,## Service Model Compliance and Regulations
+- Service dependencies documented5d:T838,## Service Model Compliance and Regulations
 
 ### Compliance Requirements by Service Model
 
@@ -12436,7 +12435,7 @@ Understanding compliance responsibilities for each model.
 - Document all compliance measures
 - Employee training
 - Third-party assessments
-- Continuous monitoring5f:T819,## Service Model Future Trends
+- Continuous monitoring5e:T819,## Service Model Future Trends
 
 ### Evolution of Cloud Service Models
 
@@ -12527,7 +12526,7 @@ The service model landscape continues to evolve.
 - Increased automation and AI
 - Greater interoperability standards
 - Quantum computing as a service
-- Better multi-cloud management60:T963,## Service Model Cost-Benefit Analysis
+- Better multi-cloud management5f:T963,## Service Model Cost-Benefit Analysis
 
 ### Evaluating Service Model ROI
 
@@ -12645,7 +12644,7 @@ Comparing total cost of ownership across models.
 - Use commitment-based discounts
 - Monitor and eliminate waste
 - Automate where possible
-- Regular cost reviews61:Tb7a,## Service Model Skills and Training
+- Regular cost reviews60:Tb7a,## Service Model Skills and Training
 
 ### Required Skills by Service Model
 
@@ -12784,7 +12783,7 @@ Each service model requires different skill sets.
 - Security specialists
 - Cost optimization experts
 - DevOps engineers
-- Training programs for existing staff62:Tf34,## Service Model Common Pitfalls
+- Training programs for existing staff61:Tf34,## Service Model Common Pitfalls
 
 ### Avoiding Common Mistakes
 
@@ -12958,7 +12957,7 @@ Learn from common service model implementation pitfalls.
 - Regular architecture reviews
 - Continuous optimization
 - Learn from cloud community
-- Invest in expertise63:Td6c,## Service Model Selection Checklist
+- Invest in expertise62:Td6c,## Service Model Selection Checklist
 
 ### Practical Decision-Making Tool
 
@@ -13088,7 +13087,7 @@ Use this checklist when selecting a cloud service model.
 - [ ] Plan for training
 - [ ] Establish governance
 - [ ] Set up monitoring
-- [ ] Schedule reviews64:Te4a,## Service Model Best Practices Summary
+- [ ] Schedule reviews63:Te4a,## Service Model Best Practices Summary
 
 ### Comprehensive Best Practices Guide
 
@@ -13255,7 +13254,7 @@ Key recommendations for working with cloud service models.
 - [ ] Implement monitoring and cost controls
 - [ ] Plan for ongoing optimization
 - [ ] Build cloud center of excellence
-- [ ] Celebrate and communicate successes65:T62b,## Cloud Service Models - Summary and Key Takeaways
+- [ ] Celebrate and communicate successes64:T62b,## Cloud Service Models - Summary and Key Takeaways
 
 ### Course Module Summary
 
@@ -13324,4 +13323,4 @@ Choose based on:
 
 Practice with each model, build projects, pursue certifications, stay current.
 
-**Preparation**: Next module covers Cloud Deployment Models (Public, Private, Hybrid, Multi-Cloud)1c:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"LearningResource\",\"@id\":\"https://learn.procoder.work/courses/cloud-computing/01-introduction/\",\"name\":\"Introduction to Cloud Computing\",\"description\":\"Comprehensive foundation of cloud computing concepts, history, characteristics, and benefits\",\"timeRequired\":\"PT180M\",\"inLanguage\":\"en\",\"isPartOf\":{\"@type\":\"Course\",\"@id\":\"https://learn.procoder.work/courses/cloud-computing/\",\"name\":\"Cloud Computing\"},\"provider\":{\"@id\":\"https://learn.procoder.work/#organization\"}}"}}],["$","$L26",null,{"courses":[{"slug":"nextjs-foundations","manifest":{"title":"Next.js App Router Foundations","description":"Build reliable, server-first web applications with the Next.js App Router.","order":1,"icon":"Layers","prerequisites":["JavaScript fundamentals","Basic React components"]},"lessons":[{"slug":"01-routing","title":"Routing and Route Boundaries","summary":"Understand how folders, layouts, pages, and dynamic segments become application routes.","duration":12,"order":1},{"slug":"02-server-and-client","title":"Server and Client Boundaries","summary":"Choose where rendering, interactivity, secrets, and effects belong.","duration":15,"order":2},{"slug":"03-caching","title":"Rendering and Caching","summary":"Align static generation, dynamic rendering, and caching with the product's update needs.","duration":14,"order":3}]},{"slug":"typescript-patterns","manifest":{"title":"Practical TypeScript Patterns","description":"Model application behavior with safe interfaces, discriminated unions, and dependency boundaries.","order":2,"icon":"Braces","prerequisites":["JavaScript fundamentals"]},"lessons":[{"slug":"01-domain-models","title":"Domain Models","summary":"Represent valid application states with TypeScript types instead of scattered booleans.","duration":11,"order":1},{"slug":"02-dependency-boundaries","title":"Dependency Boundaries","summary":"Depend on stable contracts so infrastructure can change without rewriting the learner experience.","duration":13,"order":2},{"slug":"03-error-handling","title":"Explicit Error Handling","summary":"Turn malformed or missing content into observable, typed outcomes.","duration":10,"order":3}]},{"slug":"computer-networks","manifest":{"title":"Computer Networks","description":"Comprehensive course covering networking fundamentals, protocols, security, and modern technologies","order":3,"icon":"Network","prerequisites":["Basic understanding of computers and operating systems","Familiarity with internet usage","Basic mathematics and logical thinking"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Computer Networks","summary":"Comprehensive foundation of computer networking fundamentals for college students","duration":180,"order":1},{"slug":"02-osi-model","title":"OSI Reference Model","summary":"Comprehensive deep dive into the 7-layer OSI model with detailed protocols, examples, and practical applications","duration":240,"order":2},{"slug":"03-tcp-ip","title":"TCP/IP Protocol Suite","summary":"In-depth study of TCP/IP stack, addressing, routing, transport protocols, and application layer protocols","duration":300,"order":3},{"slug":"04-network-devices","title":"Network Devices and Infrastructure","summary":"Comprehensive study of hubs, switches, routers, firewalls, load balancers, and modern network appliances","duration":240,"order":4},{"slug":"05-routing-protocols","title":"Routing Protocols","summary":"Detailed coverage of RIP, OSPF, BGP, static routing, dynamic routing, and routing algorithms","duration":270,"order":5},{"slug":"06-network-security","title":"Network Security","summary":"Extensive coverage of threats, vulnerabilities, encryption, firewalls, VPNs, IDS/IPS, and security best practices","duration":300,"order":6},{"slug":"07-troubleshooting","title":"Network Troubleshooting","summary":"Comprehensive guide to diagnostic tools, methodology, common issues, performance optimization, and maintenance","duration":240,"order":7},{"slug":"08-advanced-topics","title":"Advanced Networking Topics","summary":"In-depth coverage of SDN, cloud networking, virtualization, QoS, and emerging technologies","duration":300,"order":8}]},{"slug":"linux-fundamentals","manifest":{"title":"Linux Fundamentals","description":"Comprehensive course covering Linux operating system fundamentals, command-line, system administration, and shell scripting","order":4,"icon":"Terminal","prerequisites":["Basic computer literacy","Understanding of operating system concepts","Willingness to learn command-line interface"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Linux","summary":"Comprehensive foundation of Linux, its history, distributions, and core concepts for beginners","duration":180,"order":1},{"slug":"02-linux-architecture","title":"Linux System Architecture","summary":"Deep dive into Linux kernel, system components, boot process, and system structure","duration":240,"order":2},{"slug":"03-file-system","title":"Linux File System","summary":"In-depth study of file system hierarchy, file types, permissions, and file management","duration":300,"order":3},{"slug":"04-command-line","title":"Command Line Essentials","summary":"Comprehensive guide to bash shell, essential commands, text processing, and command-line utilities","duration":300,"order":4},{"slug":"05-user-management","title":"User and Group Management","summary":"Detailed coverage of user accounts, groups, permissions, sudo, and access control","duration":240,"order":5},{"slug":"06-package-management","title":"Package Management","summary":"Extensive coverage of package managers (apt, yum, dnf), repositories, and software installation","duration":240,"order":6},{"slug":"07-shell-scripting","title":"Shell Scripting","summary":"Comprehensive guide to bash scripting, automation, variables, loops, and functions","duration":270,"order":7},{"slug":"08-system-administration","title":"System Administration","summary":"In-depth coverage of processes, services, monitoring, logging, and system maintenance","duration":300,"order":8}]},{"slug":"cloud-computing","manifest":{"title":"Cloud Computing","description":"Comprehensive course covering cloud computing fundamentals, service models, architecture, security, and major cloud platforms","order":5,"icon":"Cloud","prerequisites":["Basic understanding of computer networks","Familiarity with operating systems","Basic programming knowledge helpful but not required","Understanding of web technologies"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Cloud Computing","summary":"Comprehensive foundation of cloud computing concepts, history, characteristics, and benefits","duration":180,"order":1},{"slug":"02-cloud-service-models","title":"Cloud Service Models","summary":"In-depth study of IaaS, PaaS, SaaS, and emerging service models with real-world examples","duration":240,"order":2},{"slug":"03-cloud-deployment-models","title":"Cloud Deployment Models","summary":"Detailed coverage of public, private, hybrid, and multi-cloud deployment strategies","duration":240,"order":3},{"slug":"04-virtualization","title":"Virtualization Technologies","summary":"Comprehensive study of hypervisors, containers, virtual machines, and virtualization platforms","duration":300,"order":4},{"slug":"05-cloud-storage","title":"Cloud Storage Solutions","summary":"Extensive coverage of object storage, block storage, file storage, databases, and data management","duration":270,"order":5},{"slug":"06-cloud-security","title":"Cloud Security and Compliance","summary":"In-depth coverage of security models, encryption, identity management, compliance, and best practices","duration":300,"order":6},{"slug":"07-cloud-providers","title":"Major Cloud Providers","summary":"Comprehensive overview of AWS, Azure, GCP, and their core services and architectures","duration":360,"order":7},{"slug":"08-advanced-topics","title":"Advanced Cloud Topics","summary":"Serverless computing, cloud-native applications, microservices, DevOps, and emerging trends","duration":300,"order":8}]}],"course":{"slug":"cloud-computing","manifest":{"title":"Cloud Computing","description":"Comprehensive course covering cloud computing fundamentals, service models, architecture, security, and major cloud platforms","order":5,"icon":"Cloud","prerequisites":["Basic understanding of computer networks","Familiarity with operating systems","Basic programming knowledge helpful but not required","Understanding of web technologies"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Cloud Computing","summary":"Comprehensive foundation of cloud computing concepts, history, characteristics, and benefits","duration":180,"order":1},{"slug":"02-cloud-service-models","title":"Cloud Service Models","summary":"In-depth study of IaaS, PaaS, SaaS, and emerging service models with real-world examples","duration":240,"order":2},{"slug":"03-cloud-deployment-models","title":"Cloud Deployment Models","summary":"Detailed coverage of public, private, hybrid, and multi-cloud deployment strategies","duration":240,"order":3},{"slug":"04-virtualization","title":"Virtualization Technologies","summary":"Comprehensive study of hypervisors, containers, virtual machines, and virtualization platforms","duration":300,"order":4},{"slug":"05-cloud-storage","title":"Cloud Storage Solutions","summary":"Extensive coverage of object storage, block storage, file storage, databases, and data management","duration":270,"order":5},{"slug":"06-cloud-security","title":"Cloud Security and Compliance","summary":"In-depth coverage of security models, encryption, identity management, compliance, and best practices","duration":300,"order":6},{"slug":"07-cloud-providers","title":"Major Cloud Providers","summary":"Comprehensive overview of AWS, Azure, GCP, and their core services and architectures","duration":360,"order":7},{"slug":"08-advanced-topics","title":"Advanced Cloud Topics","summary":"Serverless computing, cloud-native applications, microservices, DevOps, and emerging trends","duration":300,"order":8}]},"lesson":{"slug":"01-introduction","courseSlug":"cloud-computing","title":"Introduction to Cloud Computing","summary":"Comprehensive foundation of cloud computing concepts, history, characteristics, and benefits","duration":180,"order":1,"markdown":"$27","slides":[{"id":"1-introduction-to-cloud-computing","title":"Introduction to Cloud Computing","markdown":"# Introduction to Cloud Computing","type":"concept"},{"id":"2-what-is-cloud-computing","title":"What is Cloud Computing?","markdown":"$28","type":"concept"},{"id":"3-slide-2","title":"Slide 2","markdown":"## Slide 2","type":"concept"},{"id":"4-section-4","title":"Section 4","markdown":"$29","type":"concept"},{"id":"5-section-5","title":"Section 5","markdown":"$2a","type":"concept"},{"id":"6-benefits-of-cloud-computing","title":"Benefits of Cloud Computing","markdown":"$2b","type":"concept"},{"id":"7-cloud-computing-use-cases","title":"Cloud Computing Use Cases","markdown":"$2c","type":"concept"},{"id":"8-cloud-computing-challenges","title":"Cloud Computing Challenges","markdown":"$2d","type":"concept"},{"id":"9-traditional-it-vs-cloud-computing","title":"Traditional IT vs Cloud Computing","markdown":"$2e","type":"concept"},{"id":"10-cloud-computing-architecture-overview","title":"Cloud Computing Architecture Overview","markdown":"$2f","type":"concept"},{"id":"11-cloud-computing-terminology","title":"Cloud Computing Terminology","markdown":"$30","type":"concept"},{"id":"12-cloud-service-categories","title":"Cloud Service Categories","markdown":"$31","type":"concept"},{"id":"13-cloud-economics-and-pricing-models","title":"Cloud Economics and Pricing Models","markdown":"$32","type":"concept"},{"id":"14-cloud-migration-strategies","title":"Cloud Migration Strategies","markdown":"$33","type":"concept"},{"id":"15-cloud-service-level-agreements-slas","title":"Cloud Service Level Agreements (SLAs)","markdown":"$34","type":"concept"},{"id":"16-cloud-computing-and-green-it","title":"Cloud Computing and Green IT","markdown":"$35","type":"concept"},{"id":"17-cloud-computing-careers-and-skills","title":"Cloud Computing Careers and Skills","markdown":"$36","type":"concept"},{"id":"18-cloud-computing-standards-and-organizations","title":"Cloud Computing Standards and Organizations","markdown":"$37","type":"concept"},{"id":"19-cloud-computing-market-overview","title":"Cloud Computing Market Overview","markdown":"$38","type":"concept"},{"id":"20-cloud-computing-future-trends","title":"Cloud Computing Future Trends","markdown":"$39","type":"concept"},{"id":"21-cloud-computing-best-practices","title":"Cloud Computing Best Practices","markdown":"$3a","type":"concept"},{"id":"22-cloud-computing-case-studies","title":"Cloud Computing Case Studies","markdown":"$3b","type":"concept"},{"id":"23-cloud-computing-decision-framework","title":"Cloud Computing Decision Framework","markdown":"$3c","type":"concept"},{"id":"24-cloud-computing-shared-responsibility-model","title":"Cloud Computing Shared Responsibility Model","markdown":"$3d","type":"concept"},{"id":"25-cloud-computing-apis-and-automation","title":"Cloud Computing APIs and Automation","markdown":"$3e","type":"code-walkthrough"},{"id":"26-cloud-computing-governance","title":"Cloud Computing Governance","markdown":"$3f","type":"concept"},{"id":"27-cloud-computing-performance-optimization","title":"Cloud Computing Performance Optimization","markdown":"$40","type":"architecture"},{"id":"28-cloud-native-application-development","title":"Cloud-Native Application Development","markdown":"$41","type":"concept"},{"id":"29-cloud-computing-disaster-recovery-and-business-continuity","title":"Cloud Computing Disaster Recovery and Business Continuity","markdown":"$42","type":"concept"},{"id":"30-cloud-computing-networking-fundamentals","title":"Cloud Computing Networking Fundamentals","markdown":"$43","type":"architecture"},{"id":"31-cloud-computing-identity-and-access-management","title":"Cloud Computing Identity and Access Management","markdown":"$44","type":"code-walkthrough"},{"id":"32-cloud-computing-data-management","title":"Cloud Computing Data Management","markdown":"$45","type":"concept"},{"id":"33-getting-started-with-cloud-computing","title":"Getting Started with Cloud Computing","markdown":"$46","type":"concept"}]},"previousLesson":"$undefined","nextLesson":{"slug":"02-cloud-service-models","courseSlug":"cloud-computing","title":"Cloud Service Models","summary":"In-depth study of IaaS, PaaS, SaaS, and emerging service models with real-world examples","duration":240,"order":2,"markdown":"$47","slides":[{"id":"1-cloud-service-models","title":"Cloud Service Models","markdown":"# Cloud Service Models","type":"concept"},{"id":"2-overview-of-cloud-service-models","title":"Overview of Cloud Service Models","markdown":"$48","type":"concept"},{"id":"3-infrastructure-as-a-service-iaas-part-1","title":"Infrastructure as a Service (IaaS) - Part 1","markdown":"$49","type":"concept"},{"id":"4-infrastructure-as-a-service-iaas-part-2","title":"Infrastructure as a Service (IaaS) - Part 2","markdown":"$4a","type":"concept"},{"id":"5-platform-as-a-service-paas-part-1","title":"Platform as a Service (PaaS) - Part 1","markdown":"$4b","type":"concept"},{"id":"6-platform-as-a-service-paas-part-2","title":"Platform as a Service (PaaS) - Part 2","markdown":"$4c","type":"concept"},{"id":"7-software-as-a-service-saas-part-1","title":"Software as a Service (SaaS) - Part 1","markdown":"$4d","type":"concept"},{"id":"8-software-as-a-service-saas-part-2","title":"Software as a Service (SaaS) - Part 2","markdown":"$4e","type":"concept"},{"id":"9-function-as-a-service-faas-and-serverless","title":"Function as a Service (FaaS) and Serverless","markdown":"$4f","type":"code-walkthrough"},{"id":"10-container-as-a-service-caas","title":"Container as a Service (CaaS)","markdown":"$50","type":"code-walkthrough"},{"id":"11-emerging-cloud-service-models","title":"Emerging Cloud Service Models","markdown":"$51","type":"concept"},{"id":"12-comparing-service-models-decision-framework","title":"Comparing Service Models - Decision Framework","markdown":"$52","type":"concept"},{"id":"13-service-model-pricing-and-economics","title":"Service Model Pricing and Economics","markdown":"$53","type":"concept"},{"id":"14-service-model-security-considerations","title":"Service Model Security Considerations","markdown":"$54","type":"concept"},{"id":"15-service-model-performance-and-scalability","title":"Service Model Performance and Scalability","markdown":"$55","type":"concept"},{"id":"16-service-model-vendor-lock-in-and-portability","title":"Service Model Vendor Lock-in and Portability","markdown":"$56","type":"concept"},{"id":"17-xaas-everything-as-a-service","title":"XaaS - Everything as a Service","markdown":"$57","type":"concept"},{"id":"18-real-world-service-model-examples","title":"Real-World Service Model Examples","markdown":"$58","type":"concept"},{"id":"19-service-model-integration-patterns","title":"Service Model Integration Patterns","markdown":"$59","type":"concept"},{"id":"20-service-model-governance-and-management","title":"Service Model Governance and Management","markdown":"$5a","type":"concept"},{"id":"21-service-model-migration-strategies","title":"Service Model Migration Strategies","markdown":"$5b","type":"concept"},{"id":"22-service-model-performance-monitoring","title":"Service Model Performance Monitoring","markdown":"$5c","type":"concept"},{"id":"23-service-model-disaster-recovery","title":"Service Model Disaster Recovery","markdown":"$5d","type":"concept"},{"id":"24-service-model-compliance-and-regulations","title":"Service Model Compliance and Regulations","markdown":"$5e","type":"concept"},{"id":"25-service-model-future-trends","title":"Service Model Future Trends","markdown":"$5f","type":"concept"},{"id":"26-service-model-cost-benefit-analysis","title":"Service Model Cost-Benefit Analysis","markdown":"$60","type":"concept"},{"id":"27-service-model-skills-and-training","title":"Service Model Skills and Training","markdown":"$61","type":"concept"},{"id":"28-service-model-common-pitfalls","title":"Service Model Common Pitfalls","markdown":"$62","type":"concept"},{"id":"29-service-model-selection-checklist","title":"Service Model Selection Checklist","markdown":"$63","type":"concept"},{"id":"30-service-model-best-practices-summary","title":"Service Model Best Practices Summary","markdown":"$64","type":"concept"},{"id":"31-cloud-service-models-summary-and-key-takeaways","title":"Cloud Service Models - Summary and Key Takeaways","markdown":"$65","type":"concept"}]}}]]
+**Preparation**: Next module covers Cloud Deployment Models (Public, Private, Hybrid, Multi-Cloud)1d:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"LearningResource\",\"@id\":\"https://procoder.work/courses/cloud-computing/01-introduction/\",\"name\":\"Introduction to Cloud Computing\",\"description\":\"Comprehensive foundation of cloud computing concepts, history, characteristics, and benefits\",\"timeRequired\":\"PT180M\",\"inLanguage\":\"en\",\"isPartOf\":{\"@type\":\"Course\",\"@id\":\"https://procoder.work/courses/cloud-computing/\",\"name\":\"Cloud Computing\"},\"provider\":{\"@id\":\"https://procoder.work/#organization\"}}"}}],["$","$L25",null,{"courses":[{"slug":"nextjs-foundations","manifest":{"title":"Next.js App Router Foundations","description":"Build reliable, server-first web applications with the Next.js App Router.","order":1,"icon":"Layers","prerequisites":["JavaScript fundamentals","Basic React components"]},"lessons":[{"slug":"01-routing","title":"Routing and Route Boundaries","summary":"Understand how folders, layouts, pages, and dynamic segments become application routes.","duration":12,"order":1},{"slug":"02-server-and-client","title":"Server and Client Boundaries","summary":"Choose where rendering, interactivity, secrets, and effects belong.","duration":15,"order":2},{"slug":"03-caching","title":"Rendering and Caching","summary":"Align static generation, dynamic rendering, and caching with the product's update needs.","duration":14,"order":3}]},{"slug":"typescript-patterns","manifest":{"title":"Practical TypeScript Patterns","description":"Model application behavior with safe interfaces, discriminated unions, and dependency boundaries.","order":2,"icon":"Braces","prerequisites":["JavaScript fundamentals"]},"lessons":[{"slug":"01-domain-models","title":"Domain Models","summary":"Represent valid application states with TypeScript types instead of scattered booleans.","duration":11,"order":1},{"slug":"02-dependency-boundaries","title":"Dependency Boundaries","summary":"Depend on stable contracts so infrastructure can change without rewriting the learner experience.","duration":13,"order":2},{"slug":"03-error-handling","title":"Explicit Error Handling","summary":"Turn malformed or missing content into observable, typed outcomes.","duration":10,"order":3}]},{"slug":"computer-networks","manifest":{"title":"Computer Networks","description":"Comprehensive course covering networking fundamentals, protocols, security, and modern technologies","order":3,"icon":"Network","prerequisites":["Basic understanding of computers and operating systems","Familiarity with internet usage","Basic mathematics and logical thinking"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Computer Networks","summary":"Comprehensive foundation of computer networking fundamentals for college students","duration":180,"order":1},{"slug":"02-osi-model","title":"OSI Reference Model","summary":"Comprehensive deep dive into the 7-layer OSI model with detailed protocols, examples, and practical applications","duration":240,"order":2},{"slug":"03-tcp-ip","title":"TCP/IP Protocol Suite","summary":"In-depth study of TCP/IP stack, addressing, routing, transport protocols, and application layer protocols","duration":300,"order":3},{"slug":"04-network-devices","title":"Network Devices and Infrastructure","summary":"Comprehensive study of hubs, switches, routers, firewalls, load balancers, and modern network appliances","duration":240,"order":4},{"slug":"05-routing-protocols","title":"Routing Protocols","summary":"Detailed coverage of RIP, OSPF, BGP, static routing, dynamic routing, and routing algorithms","duration":270,"order":5},{"slug":"06-network-security","title":"Network Security","summary":"Extensive coverage of threats, vulnerabilities, encryption, firewalls, VPNs, IDS/IPS, and security best practices","duration":300,"order":6},{"slug":"07-troubleshooting","title":"Network Troubleshooting","summary":"Comprehensive guide to diagnostic tools, methodology, common issues, performance optimization, and maintenance","duration":240,"order":7},{"slug":"08-advanced-topics","title":"Advanced Networking Topics","summary":"In-depth coverage of SDN, cloud networking, virtualization, QoS, and emerging technologies","duration":300,"order":8}]},{"slug":"linux-fundamentals","manifest":{"title":"Linux Fundamentals","description":"Comprehensive course covering Linux operating system fundamentals, command-line, system administration, and shell scripting","order":4,"icon":"Terminal","prerequisites":["Basic computer literacy","Understanding of operating system concepts","Willingness to learn command-line interface"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Linux","summary":"Comprehensive foundation of Linux, its history, distributions, and core concepts for beginners","duration":180,"order":1},{"slug":"02-linux-architecture","title":"Linux System Architecture","summary":"Deep dive into Linux kernel, system components, boot process, and system structure","duration":240,"order":2},{"slug":"03-file-system","title":"Linux File System","summary":"In-depth study of file system hierarchy, file types, permissions, and file management","duration":300,"order":3},{"slug":"04-command-line","title":"Command Line Essentials","summary":"Comprehensive guide to bash shell, essential commands, text processing, and command-line utilities","duration":300,"order":4},{"slug":"05-user-management","title":"User and Group Management","summary":"Detailed coverage of user accounts, groups, permissions, sudo, and access control","duration":240,"order":5},{"slug":"06-package-management","title":"Package Management","summary":"Extensive coverage of package managers (apt, yum, dnf), repositories, and software installation","duration":240,"order":6},{"slug":"07-shell-scripting","title":"Shell Scripting","summary":"Comprehensive guide to bash scripting, automation, variables, loops, and functions","duration":270,"order":7},{"slug":"08-system-administration","title":"System Administration","summary":"In-depth coverage of processes, services, monitoring, logging, and system maintenance","duration":300,"order":8}]},{"slug":"cloud-computing","manifest":{"title":"Cloud Computing","description":"Comprehensive course covering cloud computing fundamentals, service models, architecture, security, and major cloud platforms","order":5,"icon":"Cloud","prerequisites":["Basic understanding of computer networks","Familiarity with operating systems","Basic programming knowledge helpful but not required","Understanding of web technologies"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Cloud Computing","summary":"Comprehensive foundation of cloud computing concepts, history, characteristics, and benefits","duration":180,"order":1},{"slug":"02-cloud-service-models","title":"Cloud Service Models","summary":"In-depth study of IaaS, PaaS, SaaS, and emerging service models with real-world examples","duration":240,"order":2},{"slug":"03-cloud-deployment-models","title":"Cloud Deployment Models","summary":"Detailed coverage of public, private, hybrid, and multi-cloud deployment strategies","duration":240,"order":3},{"slug":"04-virtualization","title":"Virtualization Technologies","summary":"Comprehensive study of hypervisors, containers, virtual machines, and virtualization platforms","duration":300,"order":4},{"slug":"05-cloud-storage","title":"Cloud Storage Solutions","summary":"Extensive coverage of object storage, block storage, file storage, databases, and data management","duration":270,"order":5},{"slug":"06-cloud-security","title":"Cloud Security and Compliance","summary":"In-depth coverage of security models, encryption, identity management, compliance, and best practices","duration":300,"order":6},{"slug":"07-cloud-providers","title":"Major Cloud Providers","summary":"Comprehensive overview of AWS, Azure, GCP, and their core services and architectures","duration":360,"order":7},{"slug":"08-advanced-topics","title":"Advanced Cloud Topics","summary":"Serverless computing, cloud-native applications, microservices, DevOps, and emerging trends","duration":300,"order":8}]}],"course":{"slug":"cloud-computing","manifest":{"title":"Cloud Computing","description":"Comprehensive course covering cloud computing fundamentals, service models, architecture, security, and major cloud platforms","order":5,"icon":"Cloud","prerequisites":["Basic understanding of computer networks","Familiarity with operating systems","Basic programming knowledge helpful but not required","Understanding of web technologies"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Cloud Computing","summary":"Comprehensive foundation of cloud computing concepts, history, characteristics, and benefits","duration":180,"order":1},{"slug":"02-cloud-service-models","title":"Cloud Service Models","summary":"In-depth study of IaaS, PaaS, SaaS, and emerging service models with real-world examples","duration":240,"order":2},{"slug":"03-cloud-deployment-models","title":"Cloud Deployment Models","summary":"Detailed coverage of public, private, hybrid, and multi-cloud deployment strategies","duration":240,"order":3},{"slug":"04-virtualization","title":"Virtualization Technologies","summary":"Comprehensive study of hypervisors, containers, virtual machines, and virtualization platforms","duration":300,"order":4},{"slug":"05-cloud-storage","title":"Cloud Storage Solutions","summary":"Extensive coverage of object storage, block storage, file storage, databases, and data management","duration":270,"order":5},{"slug":"06-cloud-security","title":"Cloud Security and Compliance","summary":"In-depth coverage of security models, encryption, identity management, compliance, and best practices","duration":300,"order":6},{"slug":"07-cloud-providers","title":"Major Cloud Providers","summary":"Comprehensive overview of AWS, Azure, GCP, and their core services and architectures","duration":360,"order":7},{"slug":"08-advanced-topics","title":"Advanced Cloud Topics","summary":"Serverless computing, cloud-native applications, microservices, DevOps, and emerging trends","duration":300,"order":8}]},"lesson":{"slug":"01-introduction","courseSlug":"cloud-computing","title":"Introduction to Cloud Computing","summary":"Comprehensive foundation of cloud computing concepts, history, characteristics, and benefits","duration":180,"order":1,"markdown":"$26","slides":[{"id":"1-introduction-to-cloud-computing","title":"Introduction to Cloud Computing","markdown":"# Introduction to Cloud Computing","type":"concept"},{"id":"2-what-is-cloud-computing","title":"What is Cloud Computing?","markdown":"$27","type":"concept"},{"id":"3-slide-2","title":"Slide 2","markdown":"## Slide 2","type":"concept"},{"id":"4-section-4","title":"Section 4","markdown":"$28","type":"concept"},{"id":"5-section-5","title":"Section 5","markdown":"$29","type":"concept"},{"id":"6-benefits-of-cloud-computing","title":"Benefits of Cloud Computing","markdown":"$2a","type":"concept"},{"id":"7-cloud-computing-use-cases","title":"Cloud Computing Use Cases","markdown":"$2b","type":"concept"},{"id":"8-cloud-computing-challenges","title":"Cloud Computing Challenges","markdown":"$2c","type":"concept"},{"id":"9-traditional-it-vs-cloud-computing","title":"Traditional IT vs Cloud Computing","markdown":"$2d","type":"concept"},{"id":"10-cloud-computing-architecture-overview","title":"Cloud Computing Architecture Overview","markdown":"$2e","type":"concept"},{"id":"11-cloud-computing-terminology","title":"Cloud Computing Terminology","markdown":"$2f","type":"concept"},{"id":"12-cloud-service-categories","title":"Cloud Service Categories","markdown":"$30","type":"concept"},{"id":"13-cloud-economics-and-pricing-models","title":"Cloud Economics and Pricing Models","markdown":"$31","type":"concept"},{"id":"14-cloud-migration-strategies","title":"Cloud Migration Strategies","markdown":"$32","type":"concept"},{"id":"15-cloud-service-level-agreements-slas","title":"Cloud Service Level Agreements (SLAs)","markdown":"$33","type":"concept"},{"id":"16-cloud-computing-and-green-it","title":"Cloud Computing and Green IT","markdown":"$34","type":"concept"},{"id":"17-cloud-computing-careers-and-skills","title":"Cloud Computing Careers and Skills","markdown":"$35","type":"concept"},{"id":"18-cloud-computing-standards-and-organizations","title":"Cloud Computing Standards and Organizations","markdown":"$36","type":"concept"},{"id":"19-cloud-computing-market-overview","title":"Cloud Computing Market Overview","markdown":"$37","type":"concept"},{"id":"20-cloud-computing-future-trends","title":"Cloud Computing Future Trends","markdown":"$38","type":"concept"},{"id":"21-cloud-computing-best-practices","title":"Cloud Computing Best Practices","markdown":"$39","type":"concept"},{"id":"22-cloud-computing-case-studies","title":"Cloud Computing Case Studies","markdown":"$3a","type":"concept"},{"id":"23-cloud-computing-decision-framework","title":"Cloud Computing Decision Framework","markdown":"$3b","type":"concept"},{"id":"24-cloud-computing-shared-responsibility-model","title":"Cloud Computing Shared Responsibility Model","markdown":"$3c","type":"concept"},{"id":"25-cloud-computing-apis-and-automation","title":"Cloud Computing APIs and Automation","markdown":"$3d","type":"code-walkthrough"},{"id":"26-cloud-computing-governance","title":"Cloud Computing Governance","markdown":"$3e","type":"concept"},{"id":"27-cloud-computing-performance-optimization","title":"Cloud Computing Performance Optimization","markdown":"$3f","type":"architecture"},{"id":"28-cloud-native-application-development","title":"Cloud-Native Application Development","markdown":"$40","type":"concept"},{"id":"29-cloud-computing-disaster-recovery-and-business-continuity","title":"Cloud Computing Disaster Recovery and Business Continuity","markdown":"$41","type":"concept"},{"id":"30-cloud-computing-networking-fundamentals","title":"Cloud Computing Networking Fundamentals","markdown":"$42","type":"architecture"},{"id":"31-cloud-computing-identity-and-access-management","title":"Cloud Computing Identity and Access Management","markdown":"$43","type":"code-walkthrough"},{"id":"32-cloud-computing-data-management","title":"Cloud Computing Data Management","markdown":"$44","type":"concept"},{"id":"33-getting-started-with-cloud-computing","title":"Getting Started with Cloud Computing","markdown":"$45","type":"concept"}]},"previousLesson":"$undefined","nextLesson":{"slug":"02-cloud-service-models","courseSlug":"cloud-computing","title":"Cloud Service Models","summary":"In-depth study of IaaS, PaaS, SaaS, and emerging service models with real-world examples","duration":240,"order":2,"markdown":"$46","slides":[{"id":"1-cloud-service-models","title":"Cloud Service Models","markdown":"# Cloud Service Models","type":"concept"},{"id":"2-overview-of-cloud-service-models","title":"Overview of Cloud Service Models","markdown":"$47","type":"concept"},{"id":"3-infrastructure-as-a-service-iaas-part-1","title":"Infrastructure as a Service (IaaS) - Part 1","markdown":"$48","type":"concept"},{"id":"4-infrastructure-as-a-service-iaas-part-2","title":"Infrastructure as a Service (IaaS) - Part 2","markdown":"$49","type":"concept"},{"id":"5-platform-as-a-service-paas-part-1","title":"Platform as a Service (PaaS) - Part 1","markdown":"$4a","type":"concept"},{"id":"6-platform-as-a-service-paas-part-2","title":"Platform as a Service (PaaS) - Part 2","markdown":"$4b","type":"concept"},{"id":"7-software-as-a-service-saas-part-1","title":"Software as a Service (SaaS) - Part 1","markdown":"$4c","type":"concept"},{"id":"8-software-as-a-service-saas-part-2","title":"Software as a Service (SaaS) - Part 2","markdown":"$4d","type":"concept"},{"id":"9-function-as-a-service-faas-and-serverless","title":"Function as a Service (FaaS) and Serverless","markdown":"$4e","type":"code-walkthrough"},{"id":"10-container-as-a-service-caas","title":"Container as a Service (CaaS)","markdown":"$4f","type":"code-walkthrough"},{"id":"11-emerging-cloud-service-models","title":"Emerging Cloud Service Models","markdown":"$50","type":"concept"},{"id":"12-comparing-service-models-decision-framework","title":"Comparing Service Models - Decision Framework","markdown":"$51","type":"concept"},{"id":"13-service-model-pricing-and-economics","title":"Service Model Pricing and Economics","markdown":"$52","type":"concept"},{"id":"14-service-model-security-considerations","title":"Service Model Security Considerations","markdown":"$53","type":"concept"},{"id":"15-service-model-performance-and-scalability","title":"Service Model Performance and Scalability","markdown":"$54","type":"concept"},{"id":"16-service-model-vendor-lock-in-and-portability","title":"Service Model Vendor Lock-in and Portability","markdown":"$55","type":"concept"},{"id":"17-xaas-everything-as-a-service","title":"XaaS - Everything as a Service","markdown":"$56","type":"concept"},{"id":"18-real-world-service-model-examples","title":"Real-World Service Model Examples","markdown":"$57","type":"concept"},{"id":"19-service-model-integration-patterns","title":"Service Model Integration Patterns","markdown":"$58","type":"concept"},{"id":"20-service-model-governance-and-management","title":"Service Model Governance and Management","markdown":"$59","type":"concept"},{"id":"21-service-model-migration-strategies","title":"Service Model Migration Strategies","markdown":"$5a","type":"concept"},{"id":"22-service-model-performance-monitoring","title":"Service Model Performance Monitoring","markdown":"$5b","type":"concept"},{"id":"23-service-model-disaster-recovery","title":"Service Model Disaster Recovery","markdown":"$5c","type":"concept"},{"id":"24-service-model-compliance-and-regulations","title":"Service Model Compliance and Regulations","markdown":"$5d","type":"concept"},{"id":"25-service-model-future-trends","title":"Service Model Future Trends","markdown":"$5e","type":"concept"},{"id":"26-service-model-cost-benefit-analysis","title":"Service Model Cost-Benefit Analysis","markdown":"$5f","type":"concept"},{"id":"27-service-model-skills-and-training","title":"Service Model Skills and Training","markdown":"$60","type":"concept"},{"id":"28-service-model-common-pitfalls","title":"Service Model Common Pitfalls","markdown":"$61","type":"concept"},{"id":"29-service-model-selection-checklist","title":"Service Model Selection Checklist","markdown":"$62","type":"concept"},{"id":"30-service-model-best-practices-summary","title":"Service Model Best Practices Summary","markdown":"$63","type":"concept"},{"id":"31-cloud-service-models-summary-and-key-takeaways","title":"Cloud Service Models - Summary and Key Takeaways","markdown":"$64","type":"concept"}]}}]]

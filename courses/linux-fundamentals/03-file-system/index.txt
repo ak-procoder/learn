@@ -10,7 +10,8 @@
 13:I[897367,["$2","$3"],"$12"]
 15:"MetadataBoundary"
 16:I[897367,["$2","$3"],"$15"]
-1a:I[168027,["$2","$3"],"default",1]
+17:"$Sreact.suspense"
+1b:I[168027,["$2","$3"],"default",1]
 :HL["/_next/static/chunks/3sqot0dzufsyk.css","style"]
 :HL["/_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -19,28 +20,26 @@ b:X
 e:[["children",{"s":{"n":"lesson","t":"d","k":"03-file-system","s":[]},"h":512,"d":{"r":"$Lf","p":false,"v":"$b"},"c":"$Q10"}]]
 c:[["children",{"s":{"n":"course","t":"d","k":"linux-fundamentals","s":[]},"h":512,"d":{"r":"$Ld","p":false,"v":"$b"},"c":"$Qe"}]]
 9:[["children",{"s":"courses","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":"$La","templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$b"},"c":"$Qc"}]]
-0:{"P":null,"c":["","courses","linux-fundamentals","03-file-system",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3sqot0dzufsyk.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/30-bamu4stf9q.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1ssbycq58uyzm.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"className":"T19VSG_variable _8Li5zG_variable antialiased","children":["$","$L4",null,{"attribute":"class","defaultTheme":"system","enableSystem":true,"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://learn.procoder.work/#organization\",\"name\":\"ProCoder Learning\",\"url\":\"https://learn.procoder.work\",\"email\":\"info@procoder.work\",\"sameAs\":[\"https://github.com/ak-procoder\",\"https://github.com/ak-procoder/learn\",\"https://twitter.com/akprocoder\"],\"logo\":\"https://learn.procoder.work/favicon.ico\"},{\"@type\":\"WebSite\",\"@id\":\"https://learn.procoder.work/#website\",\"url\":\"https://learn.procoder.work\",\"name\":\"ProCoder Learning\",\"description\":\"Open technical courses with accessible reading mode, animated slide decks, code examples, and Mermaid diagrams.\",\"publisher\":{\"@id\":\"https://learn.procoder.work/#organization\"},\"inLanguage\":\"en\"}]}"}}],["$","$L5",null,{}],["$","main",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"site-footer","children":[["$","div",null,{"children":[["$","strong",null,{"children":"ProCoder Learning"}],["$","p",null,{"children":"Open technical learning, designed for focus."}]]}],["$","nav",null,{"aria-label":"Footer navigation","children":[["$","$L8",null,{"href":"/courses","children":"Courses"}],["$","$L8",null,{"href":"/about","children":"About"}],["$","$L8",null,{"href":"/contact","children":"Contact"}],["$","$L8",null,{"href":"/terms","children":"Terms"}],["$","a",null,{"href":"https://github.com/ak-procoder/learn","target":"_blank","rel":"noopener noreferrer","children":[["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":15,"height":15,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-github","aria-hidden":"true","children":[["$","path","tonef",{"d":"M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"}],["$","path","9comsn",{"d":"M9 18c-4.51 2-5-2-7-2"}],"$undefined"]}],"GitHub"]}]]}],["$","small",null,{"children":["© ",2026," ProCoder"]}]]}]]}]}]}]]}],"p":false,"v":null},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L13",null,{"children":"$L14"}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":"$L17"}],"$L18"]}],"$L19"]}],"p":false,"v":null}},"m":"$undefined","G":["$1a",["$L1b"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"t5Mzx1IRRb6kkHghMJgrM"}
-1d:I[897367,["$2","$3"],"OutletBoundary"]
-1e:"$Sreact.suspense"
+0:{"P":null,"c":["","courses","linux-fundamentals","03-file-system",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3sqot0dzufsyk.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/30-bamu4stf9q.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1ssbycq58uyzm.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"className":"T19VSG_variable _8Li5zG_variable antialiased","children":["$","$L4",null,{"attribute":"class","defaultTheme":"system","enableSystem":true,"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://procoder.work/#organization\",\"name\":\"ProCoder Learning\",\"url\":\"https://procoder.work\",\"email\":\"info@procoder.work\",\"sameAs\":[\"https://github.com/ak-procoder\",\"https://github.com/ak-procoder/learn\",\"https://twitter.com/akprocoder\"],\"logo\":\"https://procoder.work/favicon.ico\"},{\"@type\":\"WebSite\",\"@id\":\"https://procoder.work/#website\",\"url\":\"https://procoder.work\",\"name\":\"ProCoder Learning\",\"description\":\"Open technical courses with accessible reading mode, animated slide decks, code examples, and Mermaid diagrams.\",\"publisher\":{\"@id\":\"https://procoder.work/#organization\"},\"inLanguage\":\"en\"}]}"}}],["$","$L5",null,{}],["$","main",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"site-footer","children":[["$","div",null,{"children":[["$","strong",null,{"children":"ProCoder Learning"}],["$","p",null,{"children":"Open technical learning, designed for focus."}]]}],["$","nav",null,{"aria-label":"Footer navigation","children":[["$","$L8",null,{"href":"/courses","children":"Courses"}],["$","$L8",null,{"href":"/about","children":"About"}],["$","$L8",null,{"href":"/contact","children":"Contact"}],["$","$L8",null,{"href":"/terms","children":"Terms"}],["$","a",null,{"href":"https://github.com/ak-procoder/learn","target":"_blank","rel":"noopener noreferrer","children":[["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":15,"height":15,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-github","aria-hidden":"true","children":[["$","path","tonef",{"d":"M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"}],["$","path","9comsn",{"d":"M9 18c-4.51 2-5-2-7-2"}],"$undefined"]}],"GitHub"]}]]}],["$","small",null,{"children":["© ",2026," ProCoder"]}]]}]]}]}]}]]}],"p":false,"v":null},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L13",null,{"children":"$L14"}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":"$L18"}]}],"$L19"]}],"$L1a"]}],"p":false,"v":null}},"m":"$undefined","G":["$1b",["$L1c"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"vkeGtS2DLtnvTlw35I1mq"}
+1e:I[897367,["$2","$3"],"OutletBoundary"]
 a:["$","$L7",null,{}]
 d:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
 f:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
-11:["$","$1","c",{"children":["$L1c",[["$","script","script-0",{"src":"/_next/static/chunks/3-y0-gxjgupsp.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1eer-mvfokpjj.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3nxwyvuegl92d.js","async":true,"nonce":"$undefined"}]],["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}]
-17:["$","$1e",null,{"name":"Next.Metadata","children":"$L20"}]
-18:null
-19:["$","meta",null,{"name":"next-size-adjust","content":""}]
-1b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3sqot0dzufsyk.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+11:["$","$1","c",{"children":["$L1d",[["$","script","script-0",{"src":"/_next/static/chunks/3-y0-gxjgupsp.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1eer-mvfokpjj.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3nxwyvuegl92d.js","async":true,"nonce":"$undefined"}]],["$","$L1e",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}]
+19:null
+1a:["$","meta",null,{"name":"next-size-adjust","content":""}]
+1c:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3sqot0dzufsyk.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
 b:C
 14:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-21:I[27201,["$2","$3"],"IconMark"]
+20:I[27201,["$2","$3"],"IconMark"]
 1f:null
-20:[["$","title","0",{"children":"Linux File System | ProCoder Learning"}],["$","meta","1",{"name":"description","content":"In-depth study of file system hierarchy, file types, permissions, and file management"}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","meta","3",{"name":"content-signal","content":"search=yes, ai-input=yes, ai-train=no"}],["$","link","4",{"rel":"canonical","href":"https://learn.procoder.work/courses/linux-fundamentals/03-file-system/"}],["$","meta","5",{"property":"og:title","content":"Linux File System"}],["$","meta","6",{"property":"og:description","content":"In-depth study of file system hierarchy, file types, permissions, and file management"}],["$","meta","7",{"property":"og:url","content":"https://learn.procoder.work/courses/linux-fundamentals/03-file-system/"}],["$","meta","8",{"property":"og:type","content":"article"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"ProCoder Learning"}],["$","meta","11",{"name":"twitter:description","content":"Open technical courses with accessible reading mode, animated slide decks, code examples, and Mermaid diagrams."}],["$","link","12",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L21","13",{}]]
-22:"/_next/static/chunks/3-y0-gxjgupsp.js"
-23:"/_next/static/chunks/1eer-mvfokpjj.js"
-24:"/_next/static/chunks/3nxwyvuegl92d.js"
-25:"LessonExperience"
-26:I[625064,["$2","$3","$22","$23","$24"],"$25"]
-27:Td6bb,# Linux File System
+18:[["$","title","0",{"children":"Linux File System | ProCoder Learning"}],["$","meta","1",{"name":"description","content":"In-depth study of file system hierarchy, file types, permissions, and file management"}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","meta","3",{"name":"content-signal","content":"search=yes, ai-input=yes, ai-train=no"}],["$","link","4",{"rel":"canonical","href":"https://procoder.work/courses/linux-fundamentals/03-file-system/"}],["$","meta","5",{"property":"og:title","content":"Linux File System"}],["$","meta","6",{"property":"og:description","content":"In-depth study of file system hierarchy, file types, permissions, and file management"}],["$","meta","7",{"property":"og:url","content":"https://procoder.work/courses/linux-fundamentals/03-file-system/"}],["$","meta","8",{"property":"og:type","content":"article"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"ProCoder Learning"}],["$","meta","11",{"name":"twitter:description","content":"Open technical courses with accessible reading mode, animated slide decks, code examples, and Mermaid diagrams."}],["$","link","12",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L20","13",{}]]
+21:"/_next/static/chunks/3-y0-gxjgupsp.js"
+22:"/_next/static/chunks/1eer-mvfokpjj.js"
+23:"/_next/static/chunks/3nxwyvuegl92d.js"
+24:"LessonExperience"
+25:I[625064,["$2","$3","$21","$22","$23"],"$24"]
+26:Td6bb,# Linux File System
 
 ## Linux File System Overview
 
@@ -2711,7 +2710,7 @@ sudo fdisk -l > ~/partition-layout.txt
 7. **Stay updated** with system and security patches
 8. **Monitor disk health** proactively
 9. **Clean regularly** to prevent disk full issues
-10. **Learn from mistakes** and improve procedures28:T4a2,## The Root Directory (/)
+10. **Learn from mistakes** and improve procedures27:T4a2,## The Root Directory (/)
 
 ### The Root of Everything
 
@@ -2746,7 +2745,7 @@ The `/` (root) directory is the top-level directory in Linux. All other director
 ### Navigation
 
 - Use `cd /` to go to root directory
-- Use `ls /` to list root contents29:T4ca,## /home - User Home Directories
+- Use `ls /` to list root contents28:T4ca,## /home - User Home Directories
 
 ### /home - User Space
 
@@ -2800,7 +2799,7 @@ Each user has their own directory: `/home/username`
 cd ~        # Go to your home
 cd          # Also goes to home (shortcut)
 cd ~bob     # Go to bob's home (if permitted)
-```2a:T492,## /var - Variable Data
+```29:T492,## /var - Variable Data
 
 ### /var - Variable Files
 
@@ -2847,7 +2846,7 @@ tail -f /var/log/syslog
 
 # Check web server logs
 ls /var/log/apache2/
-```2b:T4ba,## /usr - User Programs
+```2a:T4ba,## /usr - User Programs
 
 ### /usr - Unix System Resources
 
@@ -2891,7 +2890,7 @@ Software compiled from source or installed manually typically goes here:
 
 ### Size Consideration
 
-`/usr` is typically the largest directory, containing most programs and shared files.2c:T479,## /tmp - Temporary Files
+`/usr` is typically the largest directory, containing most programs and shared files.2b:T479,## /tmp - Temporary Files
 
 ### /tmp - Temporary Storage
 
@@ -2947,7 +2946,7 @@ ls -la
 
 # Manual cleanup
 rm /tmp/myfile*
-```2d:T4bc,## /dev - Device Files
+```2c:T4bc,## /dev - Device Files
 
 ### /dev - Device Files
 
@@ -2999,7 +2998,7 @@ command 2> /dev/null
 - `sd*` - SCSI/SATA disks
 - `nvme*` - NVMe SSDs
 - `hd*` - IDE disks (legacy)
-- Numbers indicate partitions: `sda1`, `sda2`2e:T524,## /proc - Process Information
+- Numbers indicate partitions: `sda1`, `sda2`2d:T524,## /proc - Process Information
 
 ### /proc - Process and System Info
 
@@ -3055,7 +3054,7 @@ cat /proc/version
 
 ### Why /proc Matters
 
-Essential for system monitoring, debugging, and understanding system state.2f:T506,## /boot - Boot Files
+Essential for system monitoring, debugging, and understanding system state.2e:T506,## /boot - Boot Files
 
 ### /boot - Boot Loader Files
 
@@ -3111,7 +3110,7 @@ cat /boot/grub/grub.cfg
 
 ### Boot Partition
 
-Often on separate, small partition (~500MB-1GB) for compatibility and safety.30:T526,## /lib - System Libraries
+Often on separate, small partition (~500MB-1GB) for compatibility and safety.2f:T526,## /lib - System Libraries
 
 ### /lib - Essential Libraries
 
@@ -3167,7 +3166,7 @@ In many distributions, `/lib` is a symbolic link to `/usr/lib` for consistency.
 
 ### Library Path
 
-`LD_LIBRARY_PATH` environment variable specifies where system looks for libraries.31:T4a2,## /mnt and /media - Mount Points
+`LD_LIBRARY_PATH` environment variable specifies where system looks for libraries.30:T4a2,## /mnt and /media - Mount Points
 
 ### /mnt - Temporary Mount Point
 
@@ -3234,7 +3233,7 @@ df -h
 
 # See what's mounted
 lsblk
-```32:T5d6,## /opt - Optional Software
+```31:T5d6,## /opt - Optional Software
 
 ### /opt - Optional/Add-on Software
 
@@ -3305,7 +3304,7 @@ ls /opt/google/chrome/
 
 ### Alternative
 
-Some distributions prefer `/usr/local/` instead of `/opt/` for similar purposes.33:T57b,## /srv - Service Data
+Some distributions prefer `/usr/local/` instead of `/opt/` for similar purposes.32:T57b,## /srv - Service Data
 
 ### /srv - Service Data
 
@@ -3381,7 +3380,7 @@ Note: Many systems use other locations instead:
 Use `/srv` when:
 - Hosting multiple services
 - Need clear organization
-- Following Filesystem Hierarchy Standard (FHS)34:T5ff,## /sys - System Information
+- Following Filesystem Hierarchy Standard (FHS)33:T5ff,## /sys - System Information
 
 ### /sys - System Devices and Drivers
 
@@ -3444,7 +3443,7 @@ cat /sys/class/net/eth0/address
 
 ### Why sysfs Matters
 
-Provides structured access to kernel and hardware information, essential for system configuration and monitoring.35:T60a,## /run - Runtime Data
+Provides structured access to kernel and hardware information, essential for system configuration and monitoring.34:T60a,## /run - Runtime Data
 
 ### /run - Runtime System Data
 
@@ -3513,7 +3512,7 @@ ls /run/user/$UID/
 Using tmpfs (RAM) for `/run`:
 - Fast access
 - Automatically cleared on boot
-- Available early in boot process36:T4e9,## File Types in Linux
+- Available early in boot process35:T4e9,## File Types in Linux
 
 ### Linux File Types
 
@@ -3570,7 +3569,7 @@ drwxr-xr-x  2 root root  4096 bin/
 crw-rw-rw-  1 root tty   5, 0 dev/tty
 lrwxrwxrwx  1 root root     7 lib -> usr/lib
 -rw-r--r--  1 root root   123 file.txt
-```37:T597,## Absolute vs Relative Paths
+```36:T597,## Absolute vs Relative Paths
 
 ### Understanding Paths
 
@@ -3647,7 +3646,7 @@ cat ~/Documents/file.txt    # Goes to home directory
 **Relative:**
 - Interactive shell work
 - When in same directory tree
-- For convenience38:T64a,## Hidden Files and Directories
+- For convenience37:T64a,## Hidden Files and Directories
 
 ### Hidden Files in Linux
 
@@ -3729,7 +3728,7 @@ ls -A | wc -l
 
 # Find all hidden files
 find ~ -name ".*" -maxdepth 1
-```39:T680,## Symbolic Links (Symlinks)
+```38:T680,## Symbolic Links (Symlinks)
 
 ### What are Symbolic Links?
 
@@ -3816,7 +3815,7 @@ rm -rf $(readlink mylink)
 
 # RIGHT: Removes only the link
 rm mylink
-```3a:T7bf,## Hard Links
+```39:T7bf,## Hard Links
 
 ### What are Hard Links?
 
@@ -3919,7 +3918,7 @@ Hard links don't work across different:
 - File systems
 - Devices
 
-Use symbolic links for these cases.3b:Ta9c,## File System Hierarchy Standard (FHS)
+Use symbolic links for these cases.3a:Ta9c,## File System Hierarchy Standard (FHS)
 
 ### What is FHS?
 
@@ -4013,7 +4012,7 @@ The Filesystem Hierarchy Standard (FHS) defines the directory structure and dire
 
 Current FHS version: 3.0 (June 2015)
 
-Maintained by the Linux Foundation.3c:Ta00,## File System Navigation Commands
+Maintained by the Linux Foundation.3b:Ta00,## File System Navigation Commands
 
 ### Essential Navigation Commands
 
@@ -4117,7 +4116,7 @@ cd /var/log && ls -lh *.log
 
 **History:**
 - Use ↑/↓ arrows for command history
-- `!$` - Last argument of previous command3d:Ta36,## Finding Files - locate and find
+- `!$` - Last argument of previous command3c:Ta36,## Finding Files - locate and find
 
 ### locate - Fast File Search
 
@@ -4274,7 +4273,7 @@ find /var/log -name "*.log" -size +10M -mtime -7
 | Database-based | Real-time search |
 | Name only | Many search criteria |
 | May be outdated | Always current |
-| Entire system | Specific path |3e:Td32,## File Globbing and Wildcards
+| Entire system | Specific path |3d:Td32,## File Globbing and Wildcards
 
 ### What is Globbing?
 
@@ -4396,7 +4395,7 @@ find . -name "*.tmp" -delete
 ```bash
 ls * .txt                # Space = two arguments: * and .txt
 ls *.txt                 # One pattern: all .txt files
-```3f:Ta69,## Working with Disk Space
+```3e:Ta69,## Working with Disk Space
 
 ### df - Disk Free Space
 
@@ -4559,7 +4558,7 @@ watch -n 60 df -h
 
 # Alert if over 90%
 df -h | awk '$5+0 > 90 {print $0}'
-```40:Te1e,## File System Mounting
+```3f:Te1e,## File System Mounting
 
 ### What is Mounting?
 
@@ -4742,7 +4741,7 @@ sudo mount -t cifs //server/share /mnt/windows -o username=user
 ```bash
 # Remount as read-only
 sudo mount -o remount,ro /mount/point
-```41:Tec7,## File System Maintenance
+```40:Tec7,## File System Maintenance
 
 ### fsck - File System Check
 
@@ -4955,7 +4954,7 @@ sudo crontab -e
 
 # Run weekly on Sunday at 2 AM
 0 2 * * 0 /usr/local/bin/disk-maintenance.sh
-```42:T112f,## File System Best Practices
+```41:T112f,## File System Best Practices
 
 ### Organization Best Practices
 
@@ -5154,7 +5153,7 @@ sudo fdisk -l > ~/partition-layout.txt
 7. **Stay updated** with system and security patches
 8. **Monitor disk health** proactively
 9. **Clean regularly** to prevent disk full issues
-10. **Learn from mistakes** and improve procedures43:T8f62,# Linux System Architecture
+10. **Learn from mistakes** and improve procedures42:T8f62,# Linux System Architecture
 
 ## Introduction to Linux Architecture
 
@@ -6820,7 +6819,7 @@ systemctl --failed
 
 # Dependency tree
 systemctl list-dependencies
-```44:T491,## Introduction to Linux Architecture
+```43:T491,## Introduction to Linux Architecture
 
 ### What is Linux Architecture?
 
@@ -6846,7 +6845,7 @@ Linux architecture refers to the structured organization of the Linux operating 
 - **Stability**: Clear separation between kernel and user space
 - **Security**: Protected memory and privilege levels
 - **Performance**: Direct hardware access for critical operations
-- **Flexibility**: Customizable for various use cases45:T4eb,## The Linux Kernel Overview
+- **Flexibility**: Customizable for various use cases44:T4eb,## The Linux Kernel Overview
 
 ### What is the kernel?
 
@@ -6883,7 +6882,7 @@ uname -r
 - **Mainline**: Official kernel from kernel.org
 - **Stable**: Bug fixes for current release
 - **Long-term support (LTS)**: Extended maintenance period
-- **Distribution kernels**: Modified by distros (Ubuntu, Red Hat, etc.)46:T4e8,## Kernel Space vs User Space
+- **Distribution kernels**: Modified by distros (Ubuntu, Red Hat, etc.)45:T4e8,## Kernel Space vs User Space
 
 ### Memory space separation
 
@@ -6921,7 +6920,7 @@ int fd = open("/etc/passwd", O_RDONLY);
 // Transitions to kernel space
 // Kernel validates and executes
 // Returns to user space with result
-```47:T499,## Loadable Kernel Modules (LKM)
+```46:T499,## Loadable Kernel Modules (LKM)
 
 ### What are kernel modules?
 
@@ -6966,7 +6965,7 @@ systool -v -m module_name
 - Modules can depend on other modules
 - `modprobe` automatically loads dependencies
 - Configuration in `/etc/modprobe.d/`
-- Module files located in `/lib/modules/$(uname -r)/`48:T4e1,## Kernel Source Code Structure
+- Module files located in `/lib/modules/$(uname -r)/`47:T4e1,## Kernel Source Code Structure
 
 ### Linux kernel source tree
 
@@ -7011,7 +7010,7 @@ apt-get source linux-image-$(uname -r)
 
 # Or from kernel.org
 wget https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.15.tar.xz
-```49:T431,## Kernel Configuration and Compilation
+```48:T431,## Kernel Configuration and Compilation
 
 ### Kernel configuration
 
@@ -7067,7 +7066,7 @@ sudo update-grub
 - **Processor type**: Optimize for specific CPU
 - **Preemption model**: Desktop, server, or real-time
 - **Timer frequency**: 100Hz, 250Hz, 1000Hz
-- **Debug options**: Enable or disable debugging4a:T442,## Kernel Parameters and Tuning
+- **Debug options**: Enable or disable debugging49:T442,## Kernel Parameters and Tuning
 
 ### Kernel parameters
 
@@ -7125,7 +7124,7 @@ net.ipv4.ip_forward = 1
 # Increase network buffer sizes
 net.core.rmem_max = 134217728
 net.core.wmem_max = 134217728
-```4b:T541,## System Calls Introduction
+```4a:T541,## System Calls Introduction
 
 ### What are system calls?
 
@@ -7166,7 +7165,7 @@ int fd = open("/etc/passwd", O_RDONLY);
 - Context switch from user to kernel mode
 - Parameter validation and copying
 - Execution of kernel code
-- Context switch back to user mode4c:T4f1,## System Call Mechanism
+- Context switch back to user mode4b:T4f1,## System Call Mechanism
 
 ### System call invocation process
 
@@ -7219,7 +7218,7 @@ strace -e open,read cat file.txt
 
 # Trace running process
 strace -p <PID>
-```4d:T464,## Common System Calls
+```4c:T464,## Common System Calls
 
 ### File operations
 
@@ -7290,7 +7289,7 @@ kill(pid, SIGTERM);
 
 // Install signal handler
 signal(SIGINT, handler_function);
-```4e:T5ea,## Virtual System Calls and Performance
+```4d:T5ea,## Virtual System Calls and Performance
 
 ### Virtual Dynamic Shared Object (vDSO)
 
@@ -7354,7 +7353,7 @@ iov[0].iov_len = size1;
 iov[1].iov_base = data2;
 iov[1].iov_len = size2;
 writev(fd, iov, 2);
-```4f:T46d,## Memory Management Overview
+```4e:T46d,## Memory Management Overview
 
 ### Linux memory management
 
@@ -7406,7 +7405,7 @@ cat /proc/meminfo
 # Per-process memory
 ps aux --sort=-rss
 top -o %MEM
-```50:T557,## Virtual Memory and Address Translation
+```4f:T557,## Virtual Memory and Address Translation
 
 ### Virtual memory concept
 
@@ -7453,7 +7452,7 @@ void *addr = mmap(NULL, size,
                   PROT_READ | PROT_WRITE,
                   MAP_PRIVATE | MAP_ANONYMOUS,
                   -1, 0);
-```51:T4c0,## Paging and Page Faults
+```50:T4c0,## Paging and Page Faults
 
 ### Paging mechanism
 
@@ -7501,7 +7500,7 @@ ps -o min_flt,maj_flt,cmd -p PID
 
 # Detailed memory events
 perf stat -e page-faults command
-```52:T458,## Swap Space and Memory Pressure
+```51:T458,## Swap Space and Memory Pressure
 
 ### What is swap space?
 
@@ -7552,7 +7551,7 @@ When RAM is low, kernel uses page reclaim:
 
 ### OOM Killer
 
-Out-Of-Memory killer terminates processes when memory is critically low based on oom_score.53:T518,## Memory Caching and Buffers
+Out-Of-Memory killer terminates processes when memory is critically low based on oom_score.52:T518,## Memory Caching and Buffers
 
 ### Linux caching philosophy
 
@@ -7603,7 +7602,7 @@ echo 3 | sudo tee /proc/sys/vm/drop_caches
 Cached data can be read orders of magnitude faster:
 - RAM access: ~100ns
 - SSD access: ~100μs (1000x slower)
-- HDD access: ~10ms (100,000x slower)54:T460,## Process Scheduling Introduction
+- HDD access: ~10ms (100,000x slower)53:T460,## Process Scheduling Introduction
 
 ### Process scheduler role
 
@@ -7649,7 +7648,7 @@ htop
 
 # Specific process state
 cat /proc/PID/status | grep State
-```55:T4b6,## Completely Fair Scheduler (CFS)
+```54:T4b6,## Completely Fair Scheduler (CFS)
 
 ### What is CFS?
 
@@ -7698,7 +7697,7 @@ sudo nice -n -10 high_priority_task
 
 Weight = 1024 / (1.25 ^ nice_value)
 - Nice -20: ~88 times more CPU than nice 0
-- Nice +19: ~1/88 CPU compared to nice 056:T4c6,## Real-Time Scheduling
+- Nice +19: ~1/88 CPU compared to nice 055:T4c6,## Real-Time Scheduling
 
 ### Real-time scheduling policies
 
@@ -7748,7 +7747,7 @@ ps -eo pid,cls,pri,comm | grep -E 'FF|RR'
 - Real-time processes can starve system
 - Use carefully, can freeze system
 - Requires CAP_SYS_NICE capability
-- Test thoroughly before production use57:T47f,## CPU Affinity and NUMA
+- Test thoroughly before production use56:T47f,## CPU Affinity and NUMA
 
 ### CPU affinity
 
@@ -7802,7 +7801,7 @@ numactl --cpunodebind=0 --membind=0 program
 
 - Keep memory and CPU on same node
 - Use local memory allocation
-- Consider NUMA when designing multi-threaded apps58:T461,## Multiprocessing and Multithreading
+- Consider NUMA when designing multi-threaded apps57:T461,## Multiprocessing and Multithreading
 
 ### Processes vs threads
 
@@ -7872,7 +7871,7 @@ ps -o nlwp PID
 
 # Detailed thread info
 top -H -p PID
-```59:T475,## Device Drivers Overview
+```58:T475,## Device Drivers Overview
 
 ### What are device drivers?
 
@@ -7918,7 +7917,7 @@ brw-rw---- 1 root disk 8, 0 Feb 16 /dev/sda
 
 # Create device file (rarely needed)
 sudo mknod /dev/mydevice c 250 0
-```5a:T4aa,## Hardware Interaction and I/O
+```59:T4aa,## Hardware Interaction and I/O
 
 ### Hardware communication methods
 
@@ -7973,7 +7972,7 @@ cat /sys/block/sda/queue/scheduler
 
 # Change scheduler
 echo mq-deadline | sudo tee /sys/block/sda/queue/scheduler
-```5b:T4f2,## udev and Device Management
+```5a:T4f2,## udev and Device Management
 
 ### What is udev?
 
@@ -8033,7 +8032,7 @@ lsusb -v
 
 # Hardware info
 sudo lshw
-```5c:T55e,## /proc and /sys Filesystems
+```5b:T55e,## /proc and /sys Filesystems
 
 ### Virtual filesystems
 
@@ -8089,7 +8088,7 @@ cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor
 ### Differences
 
 - **/proc**: Process-centric, legacy sysctl interface
-- **/sys**: Structured device/driver hierarchy5d:T41c,## Boot Process - BIOS to Kernel
+- **/sys**: Structured device/driver hierarchy5c:T41c,## Boot Process - BIOS to Kernel
 
 ### Linux boot sequence
 
@@ -8145,7 +8144,7 @@ sudo update-grub
 
 # Common boot parameters
 quiet splash acpi=off nomodeset
-```5e:T515,## Boot Process - Kernel and initramfs
+```5d:T515,## Boot Process - Kernel and initramfs
 
 ### Stage 3: Kernel initialization
 
@@ -8205,7 +8204,7 @@ cat /proc/cmdline
 
 # Example parameters
 # root=/dev/sda1 ro quiet splash
-```5f:T58b,## systemd - System and Service Manager
+```5e:T58b,## systemd - System and Service Manager
 
 ### What is systemd?
 
@@ -8252,7 +8251,7 @@ systemctl disable service_name
 # List units
 systemctl list-units
 systemctl list-unit-files
-```60:T4f0,## System Initialization and Services
+```5f:T4f0,## System Initialization and Services
 
 ### systemd boot targets
 
@@ -8329,7 +8328,7 @@ systemctl --failed
 
 # Dependency tree
 systemctl list-dependencies
-```61:T8d83,# Command Line Essentials
+```60:T8d83,# Command Line Essentials
 
 ## Introduction to the Command Line
 
@@ -10592,7 +10591,7 @@ type -a python
 5. Make scripts executable: `chmod +x script.sh`
 6. Start scripts with shebang: `#!/bin/bash`
 7. Enable error handling: `set -e` (exit on error)
-8. Practice in safe environments first!62:T408,## Introduction to the Command Line
+8. Practice in safe environments first!61:T408,## Introduction to the Command Line
 
 ### What is the Command Line?
 
@@ -10642,7 +10641,7 @@ echo "Hello, Linux!"
 
 # Get help
 man ls
-```63:T451,## Command Structure and Syntax
+```62:T451,## Command Structure and Syntax
 
 ### Basic Command Structure
 
@@ -10721,7 +10720,7 @@ whatis command
 
 # Search man pages
 apropos keyword
-```64:T679,## The Bash Shell
+```63:T679,## The Bash Shell
 
 ### What is Bash?
 
@@ -10803,7 +10802,7 @@ echo 'export PATH=$PATH:/new/directory' >> ~/.bashrc
 - `Ctrl+D` - Exit shell
 - `Ctrl+L` - Clear screen
 - `Ctrl+A` - Move to line start
-- `Ctrl+E` - Move to line end65:T5952,## Viewing File Contents - cat
+- `Ctrl+E` - Move to line end64:T5952,## Viewing File Contents - cat
 
 ### cat - Concatenate and Display Files
 
@@ -12285,7 +12284,7 @@ Ctrl+K  # Cut selection
 1. `Ctrl+O`
 2. Type new filename
 3. Press Enter
-```66:T510,## Text Editors - vim Basics
+```65:T510,## Text Editors - vim Basics
 
 Powerful modal text editor.
 
@@ -12355,7 +12354,7 @@ vim -R file.txt
 - `/pattern` - Search forward
 - `n` - Next search result
 
-**Remember**: Press `Esc` to return to normal mode!67:T5a7,## Command History
+**Remember**: Press `Esc` to return to normal mode!66:T5a7,## Command History
 
 Managing command history in bash.
 
@@ -12455,7 +12454,7 @@ sudo !!         # Run last command with sudo
 
 # Search and run
 Ctrl+R          # Then type search term
-```68:T60b,## Aliases and Functions
+```67:T60b,## Aliases and Functions
 
 Create shortcuts for commands.
 
@@ -12552,7 +12551,7 @@ fgrep() {
 note() {
     echo "$(date): $*" >> ~/notes.txt
 }
-```69:T584,## Input/Output Redirection
+```68:T584,## Input/Output Redirection
 
 Redirect command input and output.
 
@@ -12635,7 +12634,7 @@ grep "ERROR" log.txt | wc -l
 
 # Sort unique IPs from log
 awk '{print $1}' access.log | sort | uniq
-```6a:T5aa,## Command Chaining and Substitution
+```69:T5aa,## Command Chaining and Substitution
 
 Combine and nest commands.
 
@@ -12709,7 +12708,7 @@ diff <(ls dir1) <(ls dir2)
 
 # Multiple commands with status check
 cd /var/log && grep ERROR *.log > /tmp/errors.txt &&     echo "Found $(wc -l < /tmp/errors.txt) errors"
-```6b:T915,## Command Line Tips and Tricks
+```6a:T915,## Command Line Tips and Tricks
 
 Productivity boosters for the command line.
 
@@ -12817,4 +12816,4 @@ type -a python
 5. Make scripts executable: `chmod +x script.sh`
 6. Start scripts with shebang: `#!/bin/bash`
 7. Enable error handling: `set -e` (exit on error)
-8. Practice in safe environments first!1c:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"LearningResource\",\"@id\":\"https://learn.procoder.work/courses/linux-fundamentals/03-file-system/\",\"name\":\"Linux File System\",\"description\":\"In-depth study of file system hierarchy, file types, permissions, and file management\",\"timeRequired\":\"PT300M\",\"inLanguage\":\"en\",\"isPartOf\":{\"@type\":\"Course\",\"@id\":\"https://learn.procoder.work/courses/linux-fundamentals/\",\"name\":\"Linux Fundamentals\"},\"provider\":{\"@id\":\"https://learn.procoder.work/#organization\"}}"}}],["$","$L26",null,{"courses":[{"slug":"nextjs-foundations","manifest":{"title":"Next.js App Router Foundations","description":"Build reliable, server-first web applications with the Next.js App Router.","order":1,"icon":"Layers","prerequisites":["JavaScript fundamentals","Basic React components"]},"lessons":[{"slug":"01-routing","title":"Routing and Route Boundaries","summary":"Understand how folders, layouts, pages, and dynamic segments become application routes.","duration":12,"order":1},{"slug":"02-server-and-client","title":"Server and Client Boundaries","summary":"Choose where rendering, interactivity, secrets, and effects belong.","duration":15,"order":2},{"slug":"03-caching","title":"Rendering and Caching","summary":"Align static generation, dynamic rendering, and caching with the product's update needs.","duration":14,"order":3}]},{"slug":"typescript-patterns","manifest":{"title":"Practical TypeScript Patterns","description":"Model application behavior with safe interfaces, discriminated unions, and dependency boundaries.","order":2,"icon":"Braces","prerequisites":["JavaScript fundamentals"]},"lessons":[{"slug":"01-domain-models","title":"Domain Models","summary":"Represent valid application states with TypeScript types instead of scattered booleans.","duration":11,"order":1},{"slug":"02-dependency-boundaries","title":"Dependency Boundaries","summary":"Depend on stable contracts so infrastructure can change without rewriting the learner experience.","duration":13,"order":2},{"slug":"03-error-handling","title":"Explicit Error Handling","summary":"Turn malformed or missing content into observable, typed outcomes.","duration":10,"order":3}]},{"slug":"computer-networks","manifest":{"title":"Computer Networks","description":"Comprehensive course covering networking fundamentals, protocols, security, and modern technologies","order":3,"icon":"Network","prerequisites":["Basic understanding of computers and operating systems","Familiarity with internet usage","Basic mathematics and logical thinking"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Computer Networks","summary":"Comprehensive foundation of computer networking fundamentals for college students","duration":180,"order":1},{"slug":"02-osi-model","title":"OSI Reference Model","summary":"Comprehensive deep dive into the 7-layer OSI model with detailed protocols, examples, and practical applications","duration":240,"order":2},{"slug":"03-tcp-ip","title":"TCP/IP Protocol Suite","summary":"In-depth study of TCP/IP stack, addressing, routing, transport protocols, and application layer protocols","duration":300,"order":3},{"slug":"04-network-devices","title":"Network Devices and Infrastructure","summary":"Comprehensive study of hubs, switches, routers, firewalls, load balancers, and modern network appliances","duration":240,"order":4},{"slug":"05-routing-protocols","title":"Routing Protocols","summary":"Detailed coverage of RIP, OSPF, BGP, static routing, dynamic routing, and routing algorithms","duration":270,"order":5},{"slug":"06-network-security","title":"Network Security","summary":"Extensive coverage of threats, vulnerabilities, encryption, firewalls, VPNs, IDS/IPS, and security best practices","duration":300,"order":6},{"slug":"07-troubleshooting","title":"Network Troubleshooting","summary":"Comprehensive guide to diagnostic tools, methodology, common issues, performance optimization, and maintenance","duration":240,"order":7},{"slug":"08-advanced-topics","title":"Advanced Networking Topics","summary":"In-depth coverage of SDN, cloud networking, virtualization, QoS, and emerging technologies","duration":300,"order":8}]},{"slug":"linux-fundamentals","manifest":{"title":"Linux Fundamentals","description":"Comprehensive course covering Linux operating system fundamentals, command-line, system administration, and shell scripting","order":4,"icon":"Terminal","prerequisites":["Basic computer literacy","Understanding of operating system concepts","Willingness to learn command-line interface"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Linux","summary":"Comprehensive foundation of Linux, its history, distributions, and core concepts for beginners","duration":180,"order":1},{"slug":"02-linux-architecture","title":"Linux System Architecture","summary":"Deep dive into Linux kernel, system components, boot process, and system structure","duration":240,"order":2},{"slug":"03-file-system","title":"Linux File System","summary":"In-depth study of file system hierarchy, file types, permissions, and file management","duration":300,"order":3},{"slug":"04-command-line","title":"Command Line Essentials","summary":"Comprehensive guide to bash shell, essential commands, text processing, and command-line utilities","duration":300,"order":4},{"slug":"05-user-management","title":"User and Group Management","summary":"Detailed coverage of user accounts, groups, permissions, sudo, and access control","duration":240,"order":5},{"slug":"06-package-management","title":"Package Management","summary":"Extensive coverage of package managers (apt, yum, dnf), repositories, and software installation","duration":240,"order":6},{"slug":"07-shell-scripting","title":"Shell Scripting","summary":"Comprehensive guide to bash scripting, automation, variables, loops, and functions","duration":270,"order":7},{"slug":"08-system-administration","title":"System Administration","summary":"In-depth coverage of processes, services, monitoring, logging, and system maintenance","duration":300,"order":8}]},{"slug":"cloud-computing","manifest":{"title":"Cloud Computing","description":"Comprehensive course covering cloud computing fundamentals, service models, architecture, security, and major cloud platforms","order":5,"icon":"Cloud","prerequisites":["Basic understanding of computer networks","Familiarity with operating systems","Basic programming knowledge helpful but not required","Understanding of web technologies"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Cloud Computing","summary":"Comprehensive foundation of cloud computing concepts, history, characteristics, and benefits","duration":180,"order":1},{"slug":"02-cloud-service-models","title":"Cloud Service Models","summary":"In-depth study of IaaS, PaaS, SaaS, and emerging service models with real-world examples","duration":240,"order":2},{"slug":"03-cloud-deployment-models","title":"Cloud Deployment Models","summary":"Detailed coverage of public, private, hybrid, and multi-cloud deployment strategies","duration":240,"order":3},{"slug":"04-virtualization","title":"Virtualization Technologies","summary":"Comprehensive study of hypervisors, containers, virtual machines, and virtualization platforms","duration":300,"order":4},{"slug":"05-cloud-storage","title":"Cloud Storage Solutions","summary":"Extensive coverage of object storage, block storage, file storage, databases, and data management","duration":270,"order":5},{"slug":"06-cloud-security","title":"Cloud Security and Compliance","summary":"In-depth coverage of security models, encryption, identity management, compliance, and best practices","duration":300,"order":6},{"slug":"07-cloud-providers","title":"Major Cloud Providers","summary":"Comprehensive overview of AWS, Azure, GCP, and their core services and architectures","duration":360,"order":7},{"slug":"08-advanced-topics","title":"Advanced Cloud Topics","summary":"Serverless computing, cloud-native applications, microservices, DevOps, and emerging trends","duration":300,"order":8}]}],"course":{"slug":"linux-fundamentals","manifest":{"title":"Linux Fundamentals","description":"Comprehensive course covering Linux operating system fundamentals, command-line, system administration, and shell scripting","order":4,"icon":"Terminal","prerequisites":["Basic computer literacy","Understanding of operating system concepts","Willingness to learn command-line interface"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Linux","summary":"Comprehensive foundation of Linux, its history, distributions, and core concepts for beginners","duration":180,"order":1},{"slug":"02-linux-architecture","title":"Linux System Architecture","summary":"Deep dive into Linux kernel, system components, boot process, and system structure","duration":240,"order":2},{"slug":"03-file-system","title":"Linux File System","summary":"In-depth study of file system hierarchy, file types, permissions, and file management","duration":300,"order":3},{"slug":"04-command-line","title":"Command Line Essentials","summary":"Comprehensive guide to bash shell, essential commands, text processing, and command-line utilities","duration":300,"order":4},{"slug":"05-user-management","title":"User and Group Management","summary":"Detailed coverage of user accounts, groups, permissions, sudo, and access control","duration":240,"order":5},{"slug":"06-package-management","title":"Package Management","summary":"Extensive coverage of package managers (apt, yum, dnf), repositories, and software installation","duration":240,"order":6},{"slug":"07-shell-scripting","title":"Shell Scripting","summary":"Comprehensive guide to bash scripting, automation, variables, loops, and functions","duration":270,"order":7},{"slug":"08-system-administration","title":"System Administration","summary":"In-depth coverage of processes, services, monitoring, logging, and system maintenance","duration":300,"order":8}]},"lesson":{"slug":"03-file-system","courseSlug":"linux-fundamentals","title":"Linux File System","summary":"In-depth study of file system hierarchy, file types, permissions, and file management","duration":300,"order":3,"markdown":"$27","slides":[{"id":"1-linux-file-system","title":"Linux File System","markdown":"# Linux File System","type":"concept"},{"id":"2-linux-file-system-overview","title":"Linux File System Overview","markdown":"## Linux File System Overview\n\n### What is a File System?\n\nA file system is a method of organizing and storing files on storage devices. Linux uses a hierarchical file system structure.\n\n### Key Characteristics\n\n- **Everything is a file**: Devices, directories, processes appear as files\n- **Single root directory**: All files branch from `/` (root)\n- **Case-sensitive**: `File.txt` and `file.txt` are different\n- **No drive letters**: Unlike Windows (C:, D:), Linux has one unified tree\n\n### File System Types\n\n- **ext4**: Most common Linux file system\n- **XFS**: High-performance file system\n- **Btrfs**: Modern copy-on-write file system\n- **FAT32/NTFS**: For compatibility with Windows\n- **tmpfs**: Temporary file system in RAM\n\n### Hierarchical Structure\n\n```\n/\n├── bin/\n├── etc/\n├── home/\n├── usr/\n└── var/\n```","type":"code-walkthrough"},{"id":"3-the-root-directory-","title":"The Root Directory (/)","markdown":"$28","type":"code-walkthrough"},{"id":"4-bin-and-sbin-directories","title":"/bin and /sbin Directories","markdown":"## /bin and /sbin Directories\n\n### /bin - Essential User Binaries\n\nContains essential command-line programs needed for basic system operations.\n\n**Common files:**\n- `ls` - List directory contents\n- `cp` - Copy files\n- `mv` - Move/rename files\n- `rm` - Remove files\n- `cat` - Display file contents\n- `bash` - Bash shell\n- `pwd` - Print working directory\n\n### /sbin - System Binaries\n\nContains essential system administration commands, typically used by root user.\n\n**Common files:**\n- `fsck` - File system check/repair\n- `ifconfig` - Network configuration\n- `iptables` - Firewall configuration\n- `reboot` - Reboot system\n- `shutdown` - Shutdown system\n- `fdisk` - Disk partitioning\n\n### Key Differences\n\n| /bin | /sbin |\n|------|-------|\n| For all users | For system admins |\n| Basic commands | System commands |\n| e.g., ls, cat | e.g., reboot, fdisk |\n\n### Modern Linux Note\n\nIn many modern distributions, `/bin` and `/sbin` are symbolic links to `/usr/bin` and `/usr/sbin`.","type":"comparison"},{"id":"5-etc-configuration-files","title":"/etc - Configuration Files","markdown":"## /etc - Configuration Files\n\n### /etc - System Configuration\n\nThe `/etc` directory contains system-wide configuration files and shell scripts.\n\n### Important Files\n\n**User/Group Management:**\n- `/etc/passwd` - User account information\n- `/etc/shadow` - Encrypted passwords\n- `/etc/group` - Group information\n\n**System Configuration:**\n- `/etc/hostname` - System hostname\n- `/etc/hosts` - Static hostname-to-IP mappings\n- `/etc/fstab` - File system mount information\n- `/etc/resolv.conf` - DNS resolver configuration\n\n**Network:**\n- `/etc/network/` - Network configuration\n- `/etc/ssh/` - SSH server configuration\n\n**Services:**\n- `/etc/cron.d/` - Scheduled tasks\n- `/etc/init.d/` - System V init scripts\n- `/etc/systemd/` - Systemd configuration\n\n### Key Principles\n\n- Text-based configuration (human-readable)\n- Requires root privileges to modify\n- Always backup before editing!\n- Many files have `.conf` extension\n\n### Example Usage\n\n```bash\n# View hostname\ncat /etc/hostname\n\n# View user accounts\ncat /etc/passwd\n```","type":"code-walkthrough"},{"id":"6-home-user-home-directories","title":"/home - User Home Directories","markdown":"$29","type":"code-walkthrough"},{"id":"7-var-variable-data","title":"/var - Variable Data","markdown":"$2a","type":"code-walkthrough"},{"id":"8-usr-user-programs","title":"/usr - User Programs","markdown":"$2b","type":"code-walkthrough"},{"id":"9-tmp-temporary-files","title":"/tmp - Temporary Files","markdown":"$2c","type":"code-walkthrough"},{"id":"10-dev-device-files","title":"/dev - Device Files","markdown":"$2d","type":"code-walkthrough"},{"id":"11-proc-process-information","title":"/proc - Process Information","markdown":"$2e","type":"code-walkthrough"},{"id":"12-boot-boot-files","title":"/boot - Boot Files","markdown":"$2f","type":"code-walkthrough"},{"id":"13-lib-system-libraries","title":"/lib - System Libraries","markdown":"$30","type":"code-walkthrough"},{"id":"14-mnt-and-media-mount-points","title":"/mnt and /media - Mount Points","markdown":"$31","type":"code-walkthrough"},{"id":"15-opt-optional-software","title":"/opt - Optional Software","markdown":"$32","type":"code-walkthrough"},{"id":"16-srv-service-data","title":"/srv - Service Data","markdown":"$33","type":"code-walkthrough"},{"id":"17-sys-system-information","title":"/sys - System Information","markdown":"$34","type":"code-walkthrough"},{"id":"18-run-runtime-data","title":"/run - Runtime Data","markdown":"$35","type":"code-walkthrough"},{"id":"19-file-types-in-linux","title":"File Types in Linux","markdown":"$36","type":"code-walkthrough"},{"id":"20-absolute-vs-relative-paths","title":"Absolute vs Relative Paths","markdown":"$37","type":"code-walkthrough"},{"id":"21-hidden-files-and-directories","title":"Hidden Files and Directories","markdown":"$38","type":"code-walkthrough"},{"id":"22-symbolic-links-symlinks","title":"Symbolic Links (Symlinks)","markdown":"$39","type":"code-walkthrough"},{"id":"23-hard-links","title":"Hard Links","markdown":"$3a","type":"code-walkthrough"},{"id":"24-file-system-hierarchy-standard-fhs","title":"File System Hierarchy Standard (FHS)","markdown":"$3b","type":"code-walkthrough"},{"id":"25-file-system-navigation-commands","title":"File System Navigation Commands","markdown":"$3c","type":"code-walkthrough"},{"id":"26-finding-files-locate-and-find","title":"Finding Files - locate and find","markdown":"$3d","type":"code-walkthrough"},{"id":"27-file-globbing-and-wildcards","title":"File Globbing and Wildcards","markdown":"$3e","type":"code-walkthrough"},{"id":"28-working-with-disk-space","title":"Working with Disk Space","markdown":"$3f","type":"code-walkthrough"},{"id":"29-file-system-mounting","title":"File System Mounting","markdown":"$40","type":"code-walkthrough"},{"id":"30-file-system-maintenance","title":"File System Maintenance","markdown":"$41","type":"code-walkthrough"},{"id":"31-file-system-best-practices","title":"File System Best Practices","markdown":"$42","type":"code-walkthrough"}]},"previousLesson":{"slug":"02-linux-architecture","courseSlug":"linux-fundamentals","title":"Linux System Architecture","summary":"Deep dive into Linux kernel, system components, boot process, and system structure","duration":240,"order":2,"markdown":"$43","slides":[{"id":"1-linux-system-architecture","title":"Linux System Architecture","markdown":"# Linux System Architecture","type":"concept"},{"id":"2-introduction-to-linux-architecture","title":"Introduction to Linux Architecture","markdown":"$44","type":"concept"},{"id":"3-the-linux-kernel-overview","title":"The Linux Kernel Overview","markdown":"$45","type":"code-walkthrough"},{"id":"4-kernel-space-vs-user-space","title":"Kernel Space vs User Space","markdown":"$46","type":"code-walkthrough"},{"id":"5-kernel-components-overview","title":"Kernel Components Overview","markdown":"## Kernel Components Overview\n\n### Major kernel subsystems\n\nThe Linux kernel consists of several interconnected subsystems, each responsible for specific functionality.\n\n### Process scheduler\n\n- Decides which process runs when\n- Implements various scheduling algorithms (CFS, real-time)\n- Manages CPU time allocation\n- Handles process priorities and nice values\n\n### Memory manager\n\n- Virtual memory management\n- Page allocation and deallocation\n- Swap space management\n- Memory mapping and protection\n\n### Virtual File System (VFS)\n\n- Abstraction layer for different file systems\n- Provides common interface for file operations\n- Supports ext4, XFS, Btrfs, FAT, NTFS, and more\n- Manages inodes, dentries, and file descriptors\n\n### Network subsystem\n\n- Protocol stack implementation (TCP/IP)\n- Socket interface\n- Network device drivers\n- Packet filtering and routing\n\n### Inter-Process Communication (IPC)\n\n- Signals, pipes, message queues\n- Shared memory\n- Semaphores\n- Unix domain sockets","type":"concept"},{"id":"6-loadable-kernel-modules-lkm","title":"Loadable Kernel Modules (LKM)","markdown":"$47","type":"architecture"},{"id":"7-kernel-source-code-structure","title":"Kernel Source Code Structure","markdown":"$48","type":"code-walkthrough"},{"id":"8-kernel-configuration-and-compilation","title":"Kernel Configuration and Compilation","markdown":"$49","type":"architecture"},{"id":"9-kernel-parameters-and-tuning","title":"Kernel Parameters and Tuning","markdown":"$4a","type":"code-walkthrough"},{"id":"10-system-calls-introduction","title":"System Calls Introduction","markdown":"$4b","type":"code-walkthrough"},{"id":"11-system-call-mechanism","title":"System Call Mechanism","markdown":"$4c","type":"code-walkthrough"},{"id":"12-common-system-calls","title":"Common System Calls","markdown":"$4d","type":"code-walkthrough"},{"id":"13-virtual-system-calls-and-performance","title":"Virtual System Calls and Performance","markdown":"$4e","type":"code-walkthrough"},{"id":"14-memory-management-overview","title":"Memory Management Overview","markdown":"$4f","type":"code-walkthrough"},{"id":"15-virtual-memory-and-address-translation","title":"Virtual Memory and Address Translation","markdown":"$50","type":"code-walkthrough"},{"id":"16-paging-and-page-faults","title":"Paging and Page Faults","markdown":"$51","type":"code-walkthrough"},{"id":"17-swap-space-and-memory-pressure","title":"Swap Space and Memory Pressure","markdown":"$52","type":"code-walkthrough"},{"id":"18-memory-caching-and-buffers","title":"Memory Caching and Buffers","markdown":"$53","type":"code-walkthrough"},{"id":"19-process-scheduling-introduction","title":"Process Scheduling Introduction","markdown":"$54","type":"code-walkthrough"},{"id":"20-completely-fair-scheduler-cfs","title":"Completely Fair Scheduler (CFS)","markdown":"$55","type":"code-walkthrough"},{"id":"21-real-time-scheduling","title":"Real-Time Scheduling","markdown":"$56","type":"code-walkthrough"},{"id":"22-cpu-affinity-and-numa","title":"CPU Affinity and NUMA","markdown":"$57","type":"code-walkthrough"},{"id":"23-multiprocessing-and-multithreading","title":"Multiprocessing and Multithreading","markdown":"$58","type":"code-walkthrough"},{"id":"24-device-drivers-overview","title":"Device Drivers Overview","markdown":"$59","type":"code-walkthrough"},{"id":"25-hardware-interaction-and-io","title":"Hardware Interaction and I/O","markdown":"$5a","type":"code-walkthrough"},{"id":"26-udev-and-device-management","title":"udev and Device Management","markdown":"$5b","type":"code-walkthrough"},{"id":"27-proc-and-sys-filesystems","title":"/proc and /sys Filesystems","markdown":"$5c","type":"code-walkthrough"},{"id":"28-boot-process-bios-to-kernel","title":"Boot Process - BIOS to Kernel","markdown":"$5d","type":"code-walkthrough"},{"id":"29-boot-process-kernel-and-initramfs","title":"Boot Process - Kernel and initramfs","markdown":"$5e","type":"code-walkthrough"},{"id":"30-systemd-system-and-service-manager","title":"systemd - System and Service Manager","markdown":"$5f","type":"architecture"},{"id":"31-system-initialization-and-services","title":"System Initialization and Services","markdown":"$60","type":"architecture"}]},"nextLesson":{"slug":"04-command-line","courseSlug":"linux-fundamentals","title":"Command Line Essentials","summary":"Comprehensive guide to bash shell, essential commands, text processing, and command-line utilities","duration":300,"order":4,"markdown":"$61","slides":[{"id":"1-command-line-essentials","title":"Command Line Essentials","markdown":"# Command Line Essentials","type":"concept"},{"id":"2-introduction-to-the-command-line","title":"Introduction to the Command Line","markdown":"$62","type":"code-walkthrough"},{"id":"3-command-structure-and-syntax","title":"Command Structure and Syntax","markdown":"$63","type":"code-walkthrough"},{"id":"4-the-bash-shell","title":"The Bash Shell","markdown":"$64","type":"code-walkthrough"},{"id":"5-viewing-file-contents-cat","title":"Viewing File Contents - cat","markdown":"$65","type":"code-walkthrough"},{"id":"6-text-editors-vim-basics","title":"Text Editors - vim Basics","markdown":"$66","type":"code-walkthrough"},{"id":"7-command-history","title":"Command History","markdown":"$67","type":"code-walkthrough"},{"id":"8-aliases-and-functions","title":"Aliases and Functions","markdown":"$68","type":"code-walkthrough"},{"id":"9-inputoutput-redirection","title":"Input/Output Redirection","markdown":"$69","type":"code-walkthrough"},{"id":"10-command-chaining-and-substitution","title":"Command Chaining and Substitution","markdown":"$6a","type":"code-walkthrough"},{"id":"11-command-line-tips-and-tricks","title":"Command Line Tips and Tricks","markdown":"$6b","type":"code-walkthrough"}]}}]]
+8. Practice in safe environments first!1d:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"LearningResource\",\"@id\":\"https://procoder.work/courses/linux-fundamentals/03-file-system/\",\"name\":\"Linux File System\",\"description\":\"In-depth study of file system hierarchy, file types, permissions, and file management\",\"timeRequired\":\"PT300M\",\"inLanguage\":\"en\",\"isPartOf\":{\"@type\":\"Course\",\"@id\":\"https://procoder.work/courses/linux-fundamentals/\",\"name\":\"Linux Fundamentals\"},\"provider\":{\"@id\":\"https://procoder.work/#organization\"}}"}}],["$","$L25",null,{"courses":[{"slug":"nextjs-foundations","manifest":{"title":"Next.js App Router Foundations","description":"Build reliable, server-first web applications with the Next.js App Router.","order":1,"icon":"Layers","prerequisites":["JavaScript fundamentals","Basic React components"]},"lessons":[{"slug":"01-routing","title":"Routing and Route Boundaries","summary":"Understand how folders, layouts, pages, and dynamic segments become application routes.","duration":12,"order":1},{"slug":"02-server-and-client","title":"Server and Client Boundaries","summary":"Choose where rendering, interactivity, secrets, and effects belong.","duration":15,"order":2},{"slug":"03-caching","title":"Rendering and Caching","summary":"Align static generation, dynamic rendering, and caching with the product's update needs.","duration":14,"order":3}]},{"slug":"typescript-patterns","manifest":{"title":"Practical TypeScript Patterns","description":"Model application behavior with safe interfaces, discriminated unions, and dependency boundaries.","order":2,"icon":"Braces","prerequisites":["JavaScript fundamentals"]},"lessons":[{"slug":"01-domain-models","title":"Domain Models","summary":"Represent valid application states with TypeScript types instead of scattered booleans.","duration":11,"order":1},{"slug":"02-dependency-boundaries","title":"Dependency Boundaries","summary":"Depend on stable contracts so infrastructure can change without rewriting the learner experience.","duration":13,"order":2},{"slug":"03-error-handling","title":"Explicit Error Handling","summary":"Turn malformed or missing content into observable, typed outcomes.","duration":10,"order":3}]},{"slug":"computer-networks","manifest":{"title":"Computer Networks","description":"Comprehensive course covering networking fundamentals, protocols, security, and modern technologies","order":3,"icon":"Network","prerequisites":["Basic understanding of computers and operating systems","Familiarity with internet usage","Basic mathematics and logical thinking"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Computer Networks","summary":"Comprehensive foundation of computer networking fundamentals for college students","duration":180,"order":1},{"slug":"02-osi-model","title":"OSI Reference Model","summary":"Comprehensive deep dive into the 7-layer OSI model with detailed protocols, examples, and practical applications","duration":240,"order":2},{"slug":"03-tcp-ip","title":"TCP/IP Protocol Suite","summary":"In-depth study of TCP/IP stack, addressing, routing, transport protocols, and application layer protocols","duration":300,"order":3},{"slug":"04-network-devices","title":"Network Devices and Infrastructure","summary":"Comprehensive study of hubs, switches, routers, firewalls, load balancers, and modern network appliances","duration":240,"order":4},{"slug":"05-routing-protocols","title":"Routing Protocols","summary":"Detailed coverage of RIP, OSPF, BGP, static routing, dynamic routing, and routing algorithms","duration":270,"order":5},{"slug":"06-network-security","title":"Network Security","summary":"Extensive coverage of threats, vulnerabilities, encryption, firewalls, VPNs, IDS/IPS, and security best practices","duration":300,"order":6},{"slug":"07-troubleshooting","title":"Network Troubleshooting","summary":"Comprehensive guide to diagnostic tools, methodology, common issues, performance optimization, and maintenance","duration":240,"order":7},{"slug":"08-advanced-topics","title":"Advanced Networking Topics","summary":"In-depth coverage of SDN, cloud networking, virtualization, QoS, and emerging technologies","duration":300,"order":8}]},{"slug":"linux-fundamentals","manifest":{"title":"Linux Fundamentals","description":"Comprehensive course covering Linux operating system fundamentals, command-line, system administration, and shell scripting","order":4,"icon":"Terminal","prerequisites":["Basic computer literacy","Understanding of operating system concepts","Willingness to learn command-line interface"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Linux","summary":"Comprehensive foundation of Linux, its history, distributions, and core concepts for beginners","duration":180,"order":1},{"slug":"02-linux-architecture","title":"Linux System Architecture","summary":"Deep dive into Linux kernel, system components, boot process, and system structure","duration":240,"order":2},{"slug":"03-file-system","title":"Linux File System","summary":"In-depth study of file system hierarchy, file types, permissions, and file management","duration":300,"order":3},{"slug":"04-command-line","title":"Command Line Essentials","summary":"Comprehensive guide to bash shell, essential commands, text processing, and command-line utilities","duration":300,"order":4},{"slug":"05-user-management","title":"User and Group Management","summary":"Detailed coverage of user accounts, groups, permissions, sudo, and access control","duration":240,"order":5},{"slug":"06-package-management","title":"Package Management","summary":"Extensive coverage of package managers (apt, yum, dnf), repositories, and software installation","duration":240,"order":6},{"slug":"07-shell-scripting","title":"Shell Scripting","summary":"Comprehensive guide to bash scripting, automation, variables, loops, and functions","duration":270,"order":7},{"slug":"08-system-administration","title":"System Administration","summary":"In-depth coverage of processes, services, monitoring, logging, and system maintenance","duration":300,"order":8}]},{"slug":"cloud-computing","manifest":{"title":"Cloud Computing","description":"Comprehensive course covering cloud computing fundamentals, service models, architecture, security, and major cloud platforms","order":5,"icon":"Cloud","prerequisites":["Basic understanding of computer networks","Familiarity with operating systems","Basic programming knowledge helpful but not required","Understanding of web technologies"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Cloud Computing","summary":"Comprehensive foundation of cloud computing concepts, history, characteristics, and benefits","duration":180,"order":1},{"slug":"02-cloud-service-models","title":"Cloud Service Models","summary":"In-depth study of IaaS, PaaS, SaaS, and emerging service models with real-world examples","duration":240,"order":2},{"slug":"03-cloud-deployment-models","title":"Cloud Deployment Models","summary":"Detailed coverage of public, private, hybrid, and multi-cloud deployment strategies","duration":240,"order":3},{"slug":"04-virtualization","title":"Virtualization Technologies","summary":"Comprehensive study of hypervisors, containers, virtual machines, and virtualization platforms","duration":300,"order":4},{"slug":"05-cloud-storage","title":"Cloud Storage Solutions","summary":"Extensive coverage of object storage, block storage, file storage, databases, and data management","duration":270,"order":5},{"slug":"06-cloud-security","title":"Cloud Security and Compliance","summary":"In-depth coverage of security models, encryption, identity management, compliance, and best practices","duration":300,"order":6},{"slug":"07-cloud-providers","title":"Major Cloud Providers","summary":"Comprehensive overview of AWS, Azure, GCP, and their core services and architectures","duration":360,"order":7},{"slug":"08-advanced-topics","title":"Advanced Cloud Topics","summary":"Serverless computing, cloud-native applications, microservices, DevOps, and emerging trends","duration":300,"order":8}]}],"course":{"slug":"linux-fundamentals","manifest":{"title":"Linux Fundamentals","description":"Comprehensive course covering Linux operating system fundamentals, command-line, system administration, and shell scripting","order":4,"icon":"Terminal","prerequisites":["Basic computer literacy","Understanding of operating system concepts","Willingness to learn command-line interface"]},"lessons":[{"slug":"01-introduction","title":"Introduction to Linux","summary":"Comprehensive foundation of Linux, its history, distributions, and core concepts for beginners","duration":180,"order":1},{"slug":"02-linux-architecture","title":"Linux System Architecture","summary":"Deep dive into Linux kernel, system components, boot process, and system structure","duration":240,"order":2},{"slug":"03-file-system","title":"Linux File System","summary":"In-depth study of file system hierarchy, file types, permissions, and file management","duration":300,"order":3},{"slug":"04-command-line","title":"Command Line Essentials","summary":"Comprehensive guide to bash shell, essential commands, text processing, and command-line utilities","duration":300,"order":4},{"slug":"05-user-management","title":"User and Group Management","summary":"Detailed coverage of user accounts, groups, permissions, sudo, and access control","duration":240,"order":5},{"slug":"06-package-management","title":"Package Management","summary":"Extensive coverage of package managers (apt, yum, dnf), repositories, and software installation","duration":240,"order":6},{"slug":"07-shell-scripting","title":"Shell Scripting","summary":"Comprehensive guide to bash scripting, automation, variables, loops, and functions","duration":270,"order":7},{"slug":"08-system-administration","title":"System Administration","summary":"In-depth coverage of processes, services, monitoring, logging, and system maintenance","duration":300,"order":8}]},"lesson":{"slug":"03-file-system","courseSlug":"linux-fundamentals","title":"Linux File System","summary":"In-depth study of file system hierarchy, file types, permissions, and file management","duration":300,"order":3,"markdown":"$26","slides":[{"id":"1-linux-file-system","title":"Linux File System","markdown":"# Linux File System","type":"concept"},{"id":"2-linux-file-system-overview","title":"Linux File System Overview","markdown":"## Linux File System Overview\n\n### What is a File System?\n\nA file system is a method of organizing and storing files on storage devices. Linux uses a hierarchical file system structure.\n\n### Key Characteristics\n\n- **Everything is a file**: Devices, directories, processes appear as files\n- **Single root directory**: All files branch from `/` (root)\n- **Case-sensitive**: `File.txt` and `file.txt` are different\n- **No drive letters**: Unlike Windows (C:, D:), Linux has one unified tree\n\n### File System Types\n\n- **ext4**: Most common Linux file system\n- **XFS**: High-performance file system\n- **Btrfs**: Modern copy-on-write file system\n- **FAT32/NTFS**: For compatibility with Windows\n- **tmpfs**: Temporary file system in RAM\n\n### Hierarchical Structure\n\n```\n/\n├── bin/\n├── etc/\n├── home/\n├── usr/\n└── var/\n```","type":"code-walkthrough"},{"id":"3-the-root-directory-","title":"The Root Directory (/)","markdown":"$27","type":"code-walkthrough"},{"id":"4-bin-and-sbin-directories","title":"/bin and /sbin Directories","markdown":"## /bin and /sbin Directories\n\n### /bin - Essential User Binaries\n\nContains essential command-line programs needed for basic system operations.\n\n**Common files:**\n- `ls` - List directory contents\n- `cp` - Copy files\n- `mv` - Move/rename files\n- `rm` - Remove files\n- `cat` - Display file contents\n- `bash` - Bash shell\n- `pwd` - Print working directory\n\n### /sbin - System Binaries\n\nContains essential system administration commands, typically used by root user.\n\n**Common files:**\n- `fsck` - File system check/repair\n- `ifconfig` - Network configuration\n- `iptables` - Firewall configuration\n- `reboot` - Reboot system\n- `shutdown` - Shutdown system\n- `fdisk` - Disk partitioning\n\n### Key Differences\n\n| /bin | /sbin |\n|------|-------|\n| For all users | For system admins |\n| Basic commands | System commands |\n| e.g., ls, cat | e.g., reboot, fdisk |\n\n### Modern Linux Note\n\nIn many modern distributions, `/bin` and `/sbin` are symbolic links to `/usr/bin` and `/usr/sbin`.","type":"comparison"},{"id":"5-etc-configuration-files","title":"/etc - Configuration Files","markdown":"## /etc - Configuration Files\n\n### /etc - System Configuration\n\nThe `/etc` directory contains system-wide configuration files and shell scripts.\n\n### Important Files\n\n**User/Group Management:**\n- `/etc/passwd` - User account information\n- `/etc/shadow` - Encrypted passwords\n- `/etc/group` - Group information\n\n**System Configuration:**\n- `/etc/hostname` - System hostname\n- `/etc/hosts` - Static hostname-to-IP mappings\n- `/etc/fstab` - File system mount information\n- `/etc/resolv.conf` - DNS resolver configuration\n\n**Network:**\n- `/etc/network/` - Network configuration\n- `/etc/ssh/` - SSH server configuration\n\n**Services:**\n- `/etc/cron.d/` - Scheduled tasks\n- `/etc/init.d/` - System V init scripts\n- `/etc/systemd/` - Systemd configuration\n\n### Key Principles\n\n- Text-based configuration (human-readable)\n- Requires root privileges to modify\n- Always backup before editing!\n- Many files have `.conf` extension\n\n### Example Usage\n\n```bash\n# View hostname\ncat /etc/hostname\n\n# View user accounts\ncat /etc/passwd\n```","type":"code-walkthrough"},{"id":"6-home-user-home-directories","title":"/home - User Home Directories","markdown":"$28","type":"code-walkthrough"},{"id":"7-var-variable-data","title":"/var - Variable Data","markdown":"$29","type":"code-walkthrough"},{"id":"8-usr-user-programs","title":"/usr - User Programs","markdown":"$2a","type":"code-walkthrough"},{"id":"9-tmp-temporary-files","title":"/tmp - Temporary Files","markdown":"$2b","type":"code-walkthrough"},{"id":"10-dev-device-files","title":"/dev - Device Files","markdown":"$2c","type":"code-walkthrough"},{"id":"11-proc-process-information","title":"/proc - Process Information","markdown":"$2d","type":"code-walkthrough"},{"id":"12-boot-boot-files","title":"/boot - Boot Files","markdown":"$2e","type":"code-walkthrough"},{"id":"13-lib-system-libraries","title":"/lib - System Libraries","markdown":"$2f","type":"code-walkthrough"},{"id":"14-mnt-and-media-mount-points","title":"/mnt and /media - Mount Points","markdown":"$30","type":"code-walkthrough"},{"id":"15-opt-optional-software","title":"/opt - Optional Software","markdown":"$31","type":"code-walkthrough"},{"id":"16-srv-service-data","title":"/srv - Service Data","markdown":"$32","type":"code-walkthrough"},{"id":"17-sys-system-information","title":"/sys - System Information","markdown":"$33","type":"code-walkthrough"},{"id":"18-run-runtime-data","title":"/run - Runtime Data","markdown":"$34","type":"code-walkthrough"},{"id":"19-file-types-in-linux","title":"File Types in Linux","markdown":"$35","type":"code-walkthrough"},{"id":"20-absolute-vs-relative-paths","title":"Absolute vs Relative Paths","markdown":"$36","type":"code-walkthrough"},{"id":"21-hidden-files-and-directories","title":"Hidden Files and Directories","markdown":"$37","type":"code-walkthrough"},{"id":"22-symbolic-links-symlinks","title":"Symbolic Links (Symlinks)","markdown":"$38","type":"code-walkthrough"},{"id":"23-hard-links","title":"Hard Links","markdown":"$39","type":"code-walkthrough"},{"id":"24-file-system-hierarchy-standard-fhs","title":"File System Hierarchy Standard (FHS)","markdown":"$3a","type":"code-walkthrough"},{"id":"25-file-system-navigation-commands","title":"File System Navigation Commands","markdown":"$3b","type":"code-walkthrough"},{"id":"26-finding-files-locate-and-find","title":"Finding Files - locate and find","markdown":"$3c","type":"code-walkthrough"},{"id":"27-file-globbing-and-wildcards","title":"File Globbing and Wildcards","markdown":"$3d","type":"code-walkthrough"},{"id":"28-working-with-disk-space","title":"Working with Disk Space","markdown":"$3e","type":"code-walkthrough"},{"id":"29-file-system-mounting","title":"File System Mounting","markdown":"$3f","type":"code-walkthrough"},{"id":"30-file-system-maintenance","title":"File System Maintenance","markdown":"$40","type":"code-walkthrough"},{"id":"31-file-system-best-practices","title":"File System Best Practices","markdown":"$41","type":"code-walkthrough"}]},"previousLesson":{"slug":"02-linux-architecture","courseSlug":"linux-fundamentals","title":"Linux System Architecture","summary":"Deep dive into Linux kernel, system components, boot process, and system structure","duration":240,"order":2,"markdown":"$42","slides":[{"id":"1-linux-system-architecture","title":"Linux System Architecture","markdown":"# Linux System Architecture","type":"concept"},{"id":"2-introduction-to-linux-architecture","title":"Introduction to Linux Architecture","markdown":"$43","type":"concept"},{"id":"3-the-linux-kernel-overview","title":"The Linux Kernel Overview","markdown":"$44","type":"code-walkthrough"},{"id":"4-kernel-space-vs-user-space","title":"Kernel Space vs User Space","markdown":"$45","type":"code-walkthrough"},{"id":"5-kernel-components-overview","title":"Kernel Components Overview","markdown":"## Kernel Components Overview\n\n### Major kernel subsystems\n\nThe Linux kernel consists of several interconnected subsystems, each responsible for specific functionality.\n\n### Process scheduler\n\n- Decides which process runs when\n- Implements various scheduling algorithms (CFS, real-time)\n- Manages CPU time allocation\n- Handles process priorities and nice values\n\n### Memory manager\n\n- Virtual memory management\n- Page allocation and deallocation\n- Swap space management\n- Memory mapping and protection\n\n### Virtual File System (VFS)\n\n- Abstraction layer for different file systems\n- Provides common interface for file operations\n- Supports ext4, XFS, Btrfs, FAT, NTFS, and more\n- Manages inodes, dentries, and file descriptors\n\n### Network subsystem\n\n- Protocol stack implementation (TCP/IP)\n- Socket interface\n- Network device drivers\n- Packet filtering and routing\n\n### Inter-Process Communication (IPC)\n\n- Signals, pipes, message queues\n- Shared memory\n- Semaphores\n- Unix domain sockets","type":"concept"},{"id":"6-loadable-kernel-modules-lkm","title":"Loadable Kernel Modules (LKM)","markdown":"$46","type":"architecture"},{"id":"7-kernel-source-code-structure","title":"Kernel Source Code Structure","markdown":"$47","type":"code-walkthrough"},{"id":"8-kernel-configuration-and-compilation","title":"Kernel Configuration and Compilation","markdown":"$48","type":"architecture"},{"id":"9-kernel-parameters-and-tuning","title":"Kernel Parameters and Tuning","markdown":"$49","type":"code-walkthrough"},{"id":"10-system-calls-introduction","title":"System Calls Introduction","markdown":"$4a","type":"code-walkthrough"},{"id":"11-system-call-mechanism","title":"System Call Mechanism","markdown":"$4b","type":"code-walkthrough"},{"id":"12-common-system-calls","title":"Common System Calls","markdown":"$4c","type":"code-walkthrough"},{"id":"13-virtual-system-calls-and-performance","title":"Virtual System Calls and Performance","markdown":"$4d","type":"code-walkthrough"},{"id":"14-memory-management-overview","title":"Memory Management Overview","markdown":"$4e","type":"code-walkthrough"},{"id":"15-virtual-memory-and-address-translation","title":"Virtual Memory and Address Translation","markdown":"$4f","type":"code-walkthrough"},{"id":"16-paging-and-page-faults","title":"Paging and Page Faults","markdown":"$50","type":"code-walkthrough"},{"id":"17-swap-space-and-memory-pressure","title":"Swap Space and Memory Pressure","markdown":"$51","type":"code-walkthrough"},{"id":"18-memory-caching-and-buffers","title":"Memory Caching and Buffers","markdown":"$52","type":"code-walkthrough"},{"id":"19-process-scheduling-introduction","title":"Process Scheduling Introduction","markdown":"$53","type":"code-walkthrough"},{"id":"20-completely-fair-scheduler-cfs","title":"Completely Fair Scheduler (CFS)","markdown":"$54","type":"code-walkthrough"},{"id":"21-real-time-scheduling","title":"Real-Time Scheduling","markdown":"$55","type":"code-walkthrough"},{"id":"22-cpu-affinity-and-numa","title":"CPU Affinity and NUMA","markdown":"$56","type":"code-walkthrough"},{"id":"23-multiprocessing-and-multithreading","title":"Multiprocessing and Multithreading","markdown":"$57","type":"code-walkthrough"},{"id":"24-device-drivers-overview","title":"Device Drivers Overview","markdown":"$58","type":"code-walkthrough"},{"id":"25-hardware-interaction-and-io","title":"Hardware Interaction and I/O","markdown":"$59","type":"code-walkthrough"},{"id":"26-udev-and-device-management","title":"udev and Device Management","markdown":"$5a","type":"code-walkthrough"},{"id":"27-proc-and-sys-filesystems","title":"/proc and /sys Filesystems","markdown":"$5b","type":"code-walkthrough"},{"id":"28-boot-process-bios-to-kernel","title":"Boot Process - BIOS to Kernel","markdown":"$5c","type":"code-walkthrough"},{"id":"29-boot-process-kernel-and-initramfs","title":"Boot Process - Kernel and initramfs","markdown":"$5d","type":"code-walkthrough"},{"id":"30-systemd-system-and-service-manager","title":"systemd - System and Service Manager","markdown":"$5e","type":"architecture"},{"id":"31-system-initialization-and-services","title":"System Initialization and Services","markdown":"$5f","type":"architecture"}]},"nextLesson":{"slug":"04-command-line","courseSlug":"linux-fundamentals","title":"Command Line Essentials","summary":"Comprehensive guide to bash shell, essential commands, text processing, and command-line utilities","duration":300,"order":4,"markdown":"$60","slides":[{"id":"1-command-line-essentials","title":"Command Line Essentials","markdown":"# Command Line Essentials","type":"concept"},{"id":"2-introduction-to-the-command-line","title":"Introduction to the Command Line","markdown":"$61","type":"code-walkthrough"},{"id":"3-command-structure-and-syntax","title":"Command Structure and Syntax","markdown":"$62","type":"code-walkthrough"},{"id":"4-the-bash-shell","title":"The Bash Shell","markdown":"$63","type":"code-walkthrough"},{"id":"5-viewing-file-contents-cat","title":"Viewing File Contents - cat","markdown":"$64","type":"code-walkthrough"},{"id":"6-text-editors-vim-basics","title":"Text Editors - vim Basics","markdown":"$65","type":"code-walkthrough"},{"id":"7-command-history","title":"Command History","markdown":"$66","type":"code-walkthrough"},{"id":"8-aliases-and-functions","title":"Aliases and Functions","markdown":"$67","type":"code-walkthrough"},{"id":"9-inputoutput-redirection","title":"Input/Output Redirection","markdown":"$68","type":"code-walkthrough"},{"id":"10-command-chaining-and-substitution","title":"Command Chaining and Substitution","markdown":"$69","type":"code-walkthrough"},{"id":"11-command-line-tips-and-tricks","title":"Command Line Tips and Tricks","markdown":"$6a","type":"code-walkthrough"}]}}]]
