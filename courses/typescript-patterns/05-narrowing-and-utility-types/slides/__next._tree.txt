@@ -5,4 +5,4 @@
 3:[["children",{"s":{"n":"lesson","t":"d","k":"05-narrowing-and-utility-types","s":[]},"h":32,"c":"$Q4"}]]
 2:[["children",{"s":{"n":"course","t":"d","k":"typescript-patterns","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"courses","h":64,"c":"$Q2"}]]
-0:{"b":"OeMRz5E65Z2MOpl2mBnfc","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"EUgIyKcsnwpKoLrPYKMNr","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
