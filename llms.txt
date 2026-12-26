@@ -26,4 +26,4 @@
 ## Content usage
 
 Content-Signal: search=yes, ai-input=yes, ai-train=no
-Contact: info@procoder.work
+Contact: varshi@procoder.work
