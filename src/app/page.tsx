@@ -13,7 +13,7 @@ const page = () => {
             <span className="text-primary"> Open Learning</span>
           </h1>
           <p className="text-muted-foreground text-base md:text-lg">
-            Test - A 100% free, open-source learning platform built for students. 
+            A 100% free, open-source learning platform built for students. 
             Access quality educational content with no paywalls, no subscriptions, and no barriers. 
             Learn at your own speed, contribute course materials, and help shape the future of collaborative education. 
             All content is community-driven and openly available on GitHub—because knowledge should be accessible to everyone.
