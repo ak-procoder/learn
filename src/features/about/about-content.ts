@@ -33,7 +33,7 @@ export const profile = {
   classOf: "Class of 2027",
   intro: [
     "I'm a senior at Downingtown High School West, also studying mathematics and natural science at Delaware County Community College. I found computer science in 10th grade, and it quickly became the way I think: ask a precise question, build something to test it, and be honest about what the result shows.",
-    "Since then I have co-built FaceAidAI, an AI app that more than 10,000 people have used, climbed to a 2100 rating at chess, and started ProCoder Learning, a free site that teaches technical subjects to anyone.",
+    "Since then I have co-built FaceAidAI, an AI app that more than 100 people have used, climbed to a 1850 rating at chess, and started ProCoder Learning, a free site that teaches technical subjects to anyone.",
   ],
 } as const;
 
