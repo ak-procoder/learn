@@ -8,15 +8,20 @@
 - Course catalog: https://procoder.work/courses/
 - Full Markdown index: https://procoder.work/llms-full.txt
 - Sitemap: https://procoder.work/sitemap.xml
-- Repository: https://github.com/ak-procoder/learn
 
 ## Courses
 
-- [Next.js App Router Foundations](https://procoder.work/courses/nextjs-foundations/): Build reliable, server-first web applications with the Next.js App Router.
-- [Practical TypeScript Patterns](https://procoder.work/courses/typescript-patterns/): Model application behavior with safe interfaces, discriminated unions, and dependency boundaries.
 - [Computer Networks](https://procoder.work/courses/computer-networks/): Comprehensive course covering networking fundamentals, protocols, security, and modern technologies
 - [Linux Fundamentals](https://procoder.work/courses/linux-fundamentals/): Comprehensive course covering Linux operating system fundamentals, command-line, system administration, and shell scripting
 - [Cloud Computing](https://procoder.work/courses/cloud-computing/): Comprehensive course covering cloud computing fundamentals, service models, architecture, security, and major cloud platforms
+- [HTML and CSS](https://procoder.work/courses/html-css/): Build accessible, responsive web pages: semantic HTML, the CSS cascade, modern layout with Flexbox and Grid, and responsive design.
+- [TypeScript and Patterns](https://procoder.work/courses/typescript-patterns/): Learn TypeScript from generics to narrowing, then model real applications with discriminated unions, dependency boundaries, and explicit error handling.
+- [Next.js App Router Foundations](https://procoder.work/courses/nextjs-foundations/): Build reliable, server-first web applications with the Next.js App Router.
+- [Data Structures and Algorithms](https://procoder.work/courses/data-structures-algorithms/): Reason about performance with Big O, then master the core data structures and the sorting and searching algorithms every developer should know.
+- [Python](https://procoder.work/courses/python/): Learn Python from first principles: syntax, functions and modules, built-in data structures and comprehensions, then classes and error handling.
+- [DevOps](https://procoder.work/courses/devops/): Understand the DevOps lifecycle and practise the core skills: version control, CI/CD pipelines, containers, infrastructure as code, and monitoring.
+- [AI and Machine Learning](https://procoder.work/courses/ai-machine-learning/): Understand how machines learn from data: core concepts, supervised learning and evaluation, neural networks, and responsible deployment.
+- [Agentic AI and Agents](https://procoder.work/courses/agentic-ai/): Learn how language-model agents work: tool use, planning, memory, multi-agent systems, and how to evaluate and secure them.
 
 ## Content usage
 

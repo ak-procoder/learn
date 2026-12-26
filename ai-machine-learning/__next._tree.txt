@@ -1,0 +1,5 @@
+:HL["/_next/static/chunks/0fqjh1-la2p1h.css","style"]
+:HL["/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":{"n":"id","t":"d","k":"ai-machine-learning","s":["about","contact","courses","llms-full.txt","llms.txt","robots.txt","terms"]},"h":64,"c":"$Q2"}]]
+0:{"b":"FnZ3hpaZHyeNFpJgVRQm_","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
