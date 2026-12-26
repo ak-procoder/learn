@@ -14,14 +14,14 @@ import {
   toolbox,
 } from "@/features/about/about-content";
 import { AboutHero } from "@/features/about/about-hero";
-import { AboutSection, FactList, TagList } from "@/features/about/about-section";
+import { AboutSection, FactList, StepList, TagList } from "@/features/about/about-section";
 import { courseRepository } from "@/lib/courses";
 import { routes } from "@/lib/routes";
 
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Varshitha Anand Babu: computer science student, co-founder of an AI startup that reached 10,000+ users, 2100-rated chess player, and creator of ProCoder Learning.",
+    "Varshitha Anand Babu: computer science student, co-builder of FaceAidAI, an AI app used by 100+ people, 1800-rated chess player, and creator of ProCoder Learning platform.",
   alternates: { canonical: routes.about },
 };
 
@@ -49,6 +49,7 @@ export default async function AboutPage() {
               <div key={block.heading}>
                 <h3 className="font-semibold">{block.heading}</h3>
                 <p className="mt-2 text-lg leading-8 text-foreground/90">{block.body}</p>
+                {block.steps && <StepList steps={block.steps} label={`How ${block.heading} fits together`} />}
               </div>
             ))}
           </div>

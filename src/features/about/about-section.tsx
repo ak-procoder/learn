@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 
 import { cn } from "@/lib/utils";
 
-import type { Fact } from "./about-content";
+import type { Fact, Step } from "./about-content";
 
 interface AboutSectionProps {
   id: string;
@@ -42,6 +42,28 @@ export function FactList({ facts }: { facts: Fact[] }) {
         </li>
       ))}
     </ul>
+  );
+}
+
+/** A short numbered walkthrough, used to show how a project fits together. */
+export function StepList({ steps, label }: { steps: Step[]; label: string }) {
+  return (
+    <ol aria-label={label} className="mt-6 grid gap-3 sm:grid-cols-2">
+      {steps.map((step, index) => (
+        <li key={step.title} className="flex gap-4 rounded-2xl border bg-surface p-4">
+          <span
+            aria-hidden="true"
+            className="flex size-7 shrink-0 items-center justify-center rounded-full bg-accent-soft text-sm font-semibold text-accent-text"
+          >
+            {index + 1}
+          </span>
+          <div>
+            <p className="font-medium">{step.title}</p>
+            <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{step.detail}</p>
+          </div>
+        </li>
+      ))}
+    </ol>
   );
 }
 

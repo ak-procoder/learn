@@ -15,9 +15,16 @@ export interface Fact {
   meta?: string;
 }
 
+export interface Step {
+  title: string;
+  detail: string;
+}
+
 export interface StoryBlock {
   heading: string;
   body: string;
+  /** Optional "how it fits together" walkthrough shown after the paragraph. */
+  steps?: Step[];
 }
 
 export const profile = {
@@ -26,12 +33,12 @@ export const profile = {
   classOf: "Class of 2027",
   intro: [
     "I'm a senior at Downingtown High School West, also studying mathematics and natural science at Delaware County Community College. I found computer science in 10th grade, and it quickly became the way I think: ask a precise question, build something to test it, and be honest about what the result shows.",
-    "Since then I have co-founded an AI startup that reached more than 10,000 users, climbed to a 2100 rating at chess, and started ProCoder Learning, a free site that teaches technical subjects to anyone.",
+    "Since then I have co-built FaceAidAI, an AI app that more than 10,000 people have used, climbed to a 2100 rating at chess, and started ProCoder Learning, a free site that teaches technical subjects to anyone.",
   ],
 } as const;
 
 export const highlights: Highlight[] = [
-  { value: "10,000+", label: "users reached by FaceAidAI, the AI startup I co-founded" },
+  { value: "10,000+", label: "people have used FaceAidAI, the AI app I co-built" },
   { value: "2100", label: "peak Chess.com rating, in the top 0.5% of players worldwide" },
   { value: "2 years", label: "on the President's List at Delaware County Community College" },
 ];
@@ -41,8 +48,26 @@ export const leadership = {
   lede: "For me, leadership means owning the part of a problem that nobody else will check.",
   blocks: [
     {
-      heading: "Building where I was",
-      body: "Without easy access to after-school clubs, I built my own places to learn and lead: online, in code, and across a chessboard. The clearest example is FaceAidAI, an AI startup I co-founded and ran with one partner. I led the machine-learning and data side, from the first prototype to launch. We turned a facial-analysis idea into a web app that recommends makeup, skincare, grooming, hairstyles and fashion for each user. It reached more than 10,000 users and earned about $600 in its first three months.",
+      heading: "Learning by building: FaceAidAI",
+      body: "I learn best by building, whether that is in code, online, or across a chessboard. FaceAidAI began with a question I could not stop thinking about: could a computer look at a face and help someone find makeup, skincare, grooming, hairstyles and fashion that suit them? I built it with one co-founder and led the machine-learning and data side, from the first prototype to launch. More than 10,000 people have used it. Here is how the pieces fit together.",
+      steps: [
+        {
+          title: "Understand",
+          detail: "A convolutional neural network I trained reads traits such as hair color, eye color and skin tone.",
+        },
+        {
+          title: "Organize",
+          detail: "Those traits become tags in a JSON data model of overlapping attributes and attribute combinations.",
+        },
+        {
+          title: "Recommend",
+          detail: "The recommendation logic matches each person's combination to suggestions across five categories.",
+        },
+        {
+          title: "Check",
+          detail: "Before launch I tested the logic, the controls and the edge cases, so the results hold up for real people.",
+        },
+      ],
     },
     {
       heading: "Making the data work",

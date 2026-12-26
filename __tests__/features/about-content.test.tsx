@@ -2,7 +2,7 @@ import { render, screen } from "@testing-library/react";
 
 import * as content from "@/features/about/about-content";
 import { AboutHero } from "@/features/about/about-hero";
-import { FactList, TagList } from "@/features/about/about-section";
+import { FactList, StepList, TagList } from "@/features/about/about-section";
 
 /** Everything the page can display, flattened to one string. */
 const publicText = JSON.stringify({
@@ -44,6 +44,10 @@ describe("About page content: privacy", () => {
 });
 
 describe("About page content: structure", () => {
+  test("keeps an upbeat, builder tone: no revenue or deficit framing", () => {
+    expect(publicText).not.toMatch(/\$\s?\d|\bearned\b|\brevenue\b|\bprofit|\bstartup\b|without (easy )?access/i);
+  });
+
   test("has the Extracurricular Leadership & Technical Impact section the student asked for", () => {
     expect(content.leadership.title).toBe("Extracurricular Leadership & Technical Impact");
     expect(content.leadership.blocks.length).toBeGreaterThanOrEqual(4);
@@ -79,6 +83,14 @@ describe("About components", () => {
 
     expect(screen.getByText("President's List")).toBeInTheDocument();
     expect(screen.getByText("Grade 11")).toBeInTheDocument();
+  });
+
+  test("StepList renders a numbered, labelled walkthrough", () => {
+    render(<StepList label="How it works" steps={[{ title: "Understand", detail: "Read." }, { title: "Check", detail: "Test." }]} />);
+
+    expect(screen.getByRole("list", { name: "How it works" })).toBeInTheDocument();
+    expect(screen.getAllByRole("listitem")).toHaveLength(2);
+    expect(screen.getByText("Understand")).toBeInTheDocument();
   });
 
   test("TagList is a labelled list", () => {
