@@ -11,6 +11,11 @@
 <priority>0.6</priority>
 </url>
 <url>
+<loc>https://procoder.work/blogs/</loc>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
 <loc>https://procoder.work/about/</loc>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>

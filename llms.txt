@@ -6,6 +6,7 @@
 
 - Home: https://procoder.work/
 - Course catalog: https://procoder.work/courses/
+- Blog: https://procoder.work/blogs/
 - Home as Markdown: https://procoder.work/index.md
 - Course data (JSON): https://procoder.work/catalog.json
 - Full Markdown index: https://procoder.work/llms-full.txt

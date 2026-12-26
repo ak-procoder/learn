@@ -21,6 +21,7 @@ Short, structured lessons you can read at your own pace or present as slides. Pr
 ## About this site
 
 - [All courses](https://procoder.work/courses/)
+- [Blog](https://procoder.work/blogs/)
 - [About](https://procoder.work/about/)
 - [Contact](https://procoder.work/contact/): varshi@procoder.work
 - [Terms and content use](https://procoder.work/terms/)
