@@ -38,8 +38,8 @@ export const profile = {
 } as const;
 
 export const highlights: Highlight[] = [
-  { value: "10,000+", label: "people have used FaceAidAI, the AI app I co-built" },
-  { value: "2100", label: "peak Chess.com rating, in the top 0.5% of players worldwide" },
+  { value: "100+", label: "people have used FaceAidAI, the AI app I co-built" },
+  { value: "1850", label: "peak Chess.com rating, in the top 0.5% of players worldwide" },
   { value: "2 years", label: "on the President's List at Delaware County Community College" },
 ];
 
