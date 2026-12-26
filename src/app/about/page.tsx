@@ -1,32 +1,92 @@
+import { ArrowRight } from "lucide-react";
 import type { Metadata } from "next";
 
-import { ContentPage } from "@/components/layout/content-page";
+import { ButtonLink } from "@/components/ui/button";
+import { Container } from "@/components/ui/container";
+import {
+  academics,
+  closing,
+  describePlatform,
+  highlights,
+  leadership,
+  profile,
+  recognition,
+  toolbox,
+} from "@/features/about/about-content";
+import { AboutHero } from "@/features/about/about-hero";
+import { AboutSection, FactList, TagList } from "@/features/about/about-section";
+import { courseRepository } from "@/lib/courses";
+import { routes } from "@/lib/routes";
 
 export const metadata: Metadata = {
   title: "About",
-  description: "Learn why ProCoder Learning publishes open, focused technical courses.",
-  alternates: { canonical: "/about/" },
+  description:
+    "Varshitha Anand Babu: computer science student, co-founder of an AI startup that reached 10,000+ users, 2100-rated chess player, and creator of ProCoder Learning.",
+  alternates: { canonical: routes.about },
 };
 
-export default function AboutPage() {
+export default async function AboutPage() {
+  const courses = await courseRepository.getCourses();
+  const lessonCount = courses.reduce((total, course) => total + course.lessons.length, 0);
+
   return (
-    <ContentPage
-      eyebrow="About"
-      title="Technical learning without artificial barriers."
-      intro="ProCoder Learning is a free educational project. Every lesson can be studied as an article or presented as slides."
-    >
-      <h2>What you get</h2>
-      <ul>
-        <li>Free course material you can read in full</li>
-        <li>Reading and presentation modes generated from the same source</li>
-        <li>Code examples, comparison tables, and diagrams</li>
-        <li>Progress saved locally, with no account required</li>
-      </ul>
-      <h2>Content principles</h2>
-      <p>
-        The project prioritises accuracy, clear structure, and accessibility. Corrections and new
-        course suggestions are welcome through the contact page.
-      </p>
-    </ContentPage>
+    <>
+      <AboutHero
+        name={profile.name}
+        tagline={profile.tagline}
+        classOf={profile.classOf}
+        intro={profile.intro}
+        highlights={[...highlights, { value: String(courses.length), label: "free courses on ProCoder Learning, a site I created" }]}
+      />
+
+      <Container className="pb-8">
+        <AboutSection id="leadership" title={leadership.title}>
+          <blockquote className="border-l-2 border-accent pl-5 text-2xl font-medium leading-snug tracking-tight text-balance">
+            {leadership.lede}
+          </blockquote>
+          <div className="mt-10 space-y-9">
+            {leadership.blocks.map((block) => (
+              <div key={block.heading}>
+                <h3 className="font-semibold">{block.heading}</h3>
+                <p className="mt-2 text-lg leading-8 text-foreground/90">{block.body}</p>
+              </div>
+            ))}
+          </div>
+        </AboutSection>
+
+        <AboutSection id="platform" title="What I'm building now">
+          <p className="text-lg leading-8 text-foreground/90">{describePlatform(courses.length, lessonCount)}</p>
+          <div className="mt-6">
+            <ButtonLink href={routes.courses} variant="outline">
+              Explore the courses
+              <ArrowRight aria-hidden="true" />
+            </ButtonLink>
+          </div>
+        </AboutSection>
+
+        <AboutSection id="recognition" title="Recognition">
+          <FactList facts={recognition} />
+        </AboutSection>
+
+        <AboutSection id="academics" title="Academics">
+          <FactList facts={academics} />
+        </AboutSection>
+
+        <AboutSection id="toolbox" title="Toolbox">
+          <TagList items={toolbox} label="Languages, tools and methods" />
+        </AboutSection>
+
+        <AboutSection id="next" title="What's next">
+          <p className="text-lg leading-8 text-foreground/90">{closing.plan}</p>
+          <p className="mt-4 text-lg leading-8 text-foreground/90">{closing.invitation}</p>
+          <div className="mt-6">
+            <ButtonLink href={routes.contact}>
+              Get in touch
+              <ArrowRight aria-hidden="true" />
+            </ButtonLink>
+          </div>
+        </AboutSection>
+      </Container>
+    </>
   );
 }
