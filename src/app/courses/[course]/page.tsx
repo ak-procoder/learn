@@ -1,8 +1,10 @@
 import Link from "next/link";
 import { ArrowLeft, ArrowRight, Clock, Layers } from "lucide-react";
 import { notFound } from "next/navigation";
+import type { Metadata } from "next";
 
 import { courseRepository } from "@/lib/courses/content-repository";
+import { CourseStructuredData } from "@/components/seo/course-structured-data";
 
 interface CoursePageProps {
   params: Promise<{ course: string }>;
@@ -11,6 +13,26 @@ interface CoursePageProps {
 export async function generateStaticParams() {
   const courses = await courseRepository.getCourses();
   return courses.map((course) => ({ course: course.slug }));
+}
+
+export async function generateMetadata({
+  params,
+}: CoursePageProps): Promise<Metadata> {
+  const { course: courseSlug } = await params;
+  const course = await courseRepository.getCourse(courseSlug);
+  if (!course) return {};
+
+  return {
+    title: course.manifest.title,
+    description: course.manifest.description,
+    alternates: { canonical: `/courses/${course.slug}/` },
+    openGraph: {
+      type: "website",
+      title: course.manifest.title,
+      description: course.manifest.description,
+      url: `/courses/${course.slug}/`,
+    },
+  };
 }
 
 export default async function CoursePage({ params }: CoursePageProps) {
@@ -23,6 +45,7 @@ export default async function CoursePage({ params }: CoursePageProps) {
 
   return (
     <main className="course-overview">
+      <CourseStructuredData course={course} />
       <Link href="/courses" className="back-link">
         <ArrowLeft size={16} />
         All courses

@@ -1,0 +1,15 @@
+Options -Indexes
+
+<IfModule mod_headers.c>
+  Header always set Content-Signal "search=yes, ai-input=yes, ai-train=no"
+  Header always set Link "</llms.txt>; rel=\"alternate\"; type=\"text/markdown\""
+</IfModule>
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  RewriteCond %{HTTP_ACCEPT} (^|,|;)text/markdown
+  RewriteCond %{REQUEST_URI} ^/$ [OR]
+  RewriteCond %{REQUEST_URI} ^/courses/?$
+  RewriteRule ^ llms.txt [L]
+</IfModule>

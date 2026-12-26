@@ -4,6 +4,7 @@ import { Sparkles, X } from "lucide-react";
 import { useState } from "react";
 
 import type { LessonSlide } from "@/lib/courses/types";
+import { enhanceLesson } from "@/lib/ai/lesson-enhancer";
 
 interface AiTutorDrawerProps {
   slide: LessonSlide;
@@ -24,29 +25,13 @@ export function AiTutorDrawer({ slide, open, onClose }: AiTutorDrawerProps) {
     setError("");
 
     try {
-      const result = await fetch("/api/ai-enhance/", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          markdown: slide.markdown,
-          question:
-            question.trim() ||
-            `Create a quick check for ${slide.title}.`,
-        }),
-      });
-      const payload = (await result.json()) as {
-        answer?: string;
-        slides?: Array<{ takeaway: string }>;
-        error?: string;
-      };
-
-      if (!result.ok || payload.error) {
-        throw new Error(payload.error || "The tutor request failed.");
-      }
-
+      const result = enhanceLesson(
+        slide.markdown,
+        question.trim() || `Create a quick check for ${slide.title}.`,
+      );
       setResponse(
-        payload.answer ||
-          payload.slides?.[0]?.takeaway ||
+        result.answer ||
+          result.slides[0]?.takeaway ||
           "Review the slide and identify its main idea.",
       );
     } catch (requestError) {
@@ -103,7 +88,7 @@ export function AiTutorDrawer({ slide, open, onClose }: AiTutorDrawerProps) {
       {response && <p className="ai-tutor__response">{response}</p>}
       {error && <p className="ai-tutor__response ai-tutor__response--error">{error}</p>}
       <small>
-        This provider-neutral endpoint is ready to connect to a model without exposing credentials to the client.
+        This offline, provider-neutral tutor is ready to connect to a model through a secure server adapter.
       </small>
     </aside>
   );

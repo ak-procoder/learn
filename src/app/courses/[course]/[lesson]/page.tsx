@@ -1,6 +1,8 @@
 import { notFound } from "next/navigation";
+import type { Metadata } from "next";
 
 import { LessonExperience } from "@/components/learning/lesson-experience";
+import { CourseStructuredData } from "@/components/seo/course-structured-data";
 import { courseRepository } from "@/lib/courses/content-repository";
 
 interface LessonPageProps {
@@ -15,6 +17,28 @@ export async function generateStaticParams() {
       lesson: lesson.slug,
     })),
   );
+}
+
+export async function generateMetadata({
+  params,
+}: LessonPageProps): Promise<Metadata> {
+  const { course: courseSlug, lesson: lessonSlug } = await params;
+  const lesson = await courseRepository.getLesson(courseSlug, lessonSlug);
+  if (!lesson) return {};
+
+  return {
+    title: lesson.title,
+    description: lesson.summary,
+    alternates: {
+      canonical: `/courses/${courseSlug}/${lesson.slug}/`,
+    },
+    openGraph: {
+      type: "article",
+      title: lesson.title,
+      description: lesson.summary,
+      url: `/courses/${courseSlug}/${lesson.slug}/`,
+    },
+  };
 }
 
 export default async function LessonPage({ params }: LessonPageProps) {
@@ -42,12 +66,15 @@ export default async function LessonPage({ params }: LessonPageProps) {
   ]);
 
   return (
-    <LessonExperience
-      courses={courses}
-      course={course}
-      lesson={lesson}
-      previousLesson={previousLesson}
-      nextLesson={nextLesson}
-    />
+    <>
+      <CourseStructuredData course={course} lesson={lesson} />
+      <LessonExperience
+        courses={courses}
+        course={course}
+        lesson={lesson}
+        previousLesson={previousLesson}
+        nextLesson={nextLesson}
+      />
+    </>
   );
 }

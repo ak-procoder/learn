@@ -12,7 +12,7 @@ A multi-course learner portal built with Next.js App Router, TypeScript, Tailwin
 - Mermaid diagrams rendered as SVG
 - Light and dark themes
 - Local completion and slide-position persistence
-- Provider-neutral AI enhancement endpoint and current-slide-aware tutor drawer
+- Provider-neutral AI enhancement service and current-slide-aware tutor drawer
 
 ## Development
 
@@ -115,6 +115,23 @@ The UI depends on repository interfaces rather than filesystem calls. Presentati
 
 ## Deployment
 
-Run `npm run build` and `npm start` on a Node-compatible host.
+`npm run build` creates a static deployment in `out/`. The GitHub Actions workflow pushes
+that directory to the `build` branch for Hostinger publishing.
 
-The AI Tutor endpoint is deterministic today. Connect a production model on the server side before using it as a generative provider; API credentials must never be exposed to the browser.
+Set the GitHub Actions repository variable `SITE_URL` to the canonical public origin,
+for example `https://learn.procoder.work`. The build falls back to that domain when
+the variable is not configured.
+
+The AI Tutor is deterministic and runs locally today. Connect a production model through
+a secure server adapter before using it as a generative provider; API credentials must
+never be exposed to the browser.
+
+## AI-readable resources
+
+- `/sitemap.xml`
+- `/robots.txt`
+- `/llms.txt`
+- `/llms-full.txt`
+
+Canonical URLs, Organization/WebSite/Course/LearningResource JSON-LD, content signals,
+same-as profiles, Markdown discovery, and legal pages are generated as part of the build.

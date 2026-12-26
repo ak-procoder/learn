@@ -1,7 +1,17 @@
 import Link from "next/link";
+import type { Metadata } from "next";
 import { ArrowRight, Clock, Layers } from "lucide-react";
 
 import { courseRepository } from "@/lib/courses/content-repository";
+
+export const metadata: Metadata = {
+  title: "Course Catalog",
+  description:
+    "Browse open technical courses available in Reading Mode and animated Slide View.",
+  alternates: {
+    canonical: "/courses/",
+  },
+};
 
 export default async function CoursesPage() {
   const courses = await courseRepository.getCourses();

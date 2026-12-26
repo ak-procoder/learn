@@ -1,4 +1,4 @@
-name: Generate a build and push to another branch
+name: Deploy static site to Hostinger branch
 
 on:
   push:
@@ -9,6 +9,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     name: Build and Push
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v5
 
@@ -32,13 +34,18 @@ jobs:
         run: npm list
 
       - name: Install dependencies
-        run: npm install
+        run: npm ci
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Test
+        run: npm test -- --runInBand
 
       - name: Build
+        env:
+          NEXT_PUBLIC_SITE_URL: ${{ vars.SITE_URL }}
         run: npm run build
-
-#      - name: Test
-#        run: npm test
 
       - name: Push
         uses: s0/git-publish-subdir-action@develop
@@ -49,7 +56,6 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }} # GitHub will automatically add this - you don't need to bother getting a token
           MESSAGE: "Build: ({sha}) {msg}" # The commit message
           NAME: "github-actions[bot]" # The name you want to appear as the committer
-          EMAIL: "41898282+github-actions[bot]@users.noreply.github.com"  # The email you want to appear as the committer\
+          EMAIL: "41898282+github-actions[bot]@users.noreply.github.com"
           FORCE: true # Whether to force push or not
           CLEAN: true # Whether to remove all files before pushing
-          

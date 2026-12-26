@@ -10,7 +10,9 @@ export function Footer() {
       </div>
       <nav aria-label="Footer navigation">
         <Link href="/courses">Courses</Link>
-        <a href="mailto:info@procoder.work">Contact</a>
+        <Link href="/about">About</Link>
+        <Link href="/contact">Contact</Link>
+        <Link href="/terms">Terms</Link>
         <a
           href="https://github.com/ak-procoder/learn"
           target="_blank"
