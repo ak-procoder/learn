@@ -28,7 +28,7 @@ export interface StoryBlock {
 }
 
 export const profile = {
-  name: "Varshitha Anand Babu",
+  name: "Varshitha Anand",
   tagline: "Computer science student, builder, and chess player",
   classOf: "Class of 2027",
   intro: [
