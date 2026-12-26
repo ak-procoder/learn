@@ -27,7 +27,7 @@ export async function GET() {
     "## Content usage",
     "",
     "Content-Signal: search=yes, ai-input=yes, ai-train=no",
-    "Contact: info@procoder.work",
+    "Contact: varshi@procoder.work",
   ].join("\n");
 
   return new Response(body, {
