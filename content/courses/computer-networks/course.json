@@ -1,0 +1,11 @@
+{
+  "title": "Computer Networks",
+  "description": "Comprehensive course covering networking fundamentals, protocols, security, and modern technologies",
+  "order": 3,
+  "icon": "Network",
+  "prerequisites": [
+    "Basic understanding of computers and operating systems",
+    "Familiarity with internet usage",
+    "Basic mathematics and logical thinking"
+  ]
+}

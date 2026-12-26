@@ -1,0 +1,11 @@
+{
+  "title": "Linux Fundamentals",
+  "description": "Comprehensive course covering Linux operating system fundamentals, command-line, system administration, and shell scripting",
+  "order": 4,
+  "icon": "Terminal",
+  "prerequisites": [
+    "Basic computer literacy",
+    "Understanding of operating system concepts",
+    "Willingness to learn command-line interface"
+  ]
+}

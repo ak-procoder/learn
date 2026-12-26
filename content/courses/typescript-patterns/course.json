@@ -1,0 +1,7 @@
+{
+  "title": "Practical TypeScript Patterns",
+  "description": "Model application behavior with safe interfaces, discriminated unions, and dependency boundaries.",
+  "order": 2,
+  "icon": "Braces",
+  "prerequisites": ["JavaScript fundamentals"]
+}

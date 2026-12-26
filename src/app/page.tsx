@@ -1,62 +1,143 @@
-import React from 'react'
-import { CourseCard } from '@/components/courses/course-card'
-import { courses } from '@/lib/courses/courses'
+import Link from "next/link";
+import { ArrowRight, BookOpen, Braces, Github, MonitorPlay } from "lucide-react";
 
-const page = () => {
+import { ContinueLearning } from "@/components/home/continue-learning";
+import { courseRepository } from "@/lib/courses/content-repository";
+
+export default async function HomePage() {
+  const courses = await courseRepository.getCourses();
+  const featured = courses.slice(0, 3);
+  const lessonCount = courses.reduce(
+    (total, course) => total + course.lessons.length,
+    0,
+  );
+
   return (
-    <div className="min-h-screen bg-background">
-      {/* Hero Section */}
-      <section className="container mx-auto px-4 py-4 md:py-4">
-        <div className="text-center space-y-6 max-w-4xl mx-auto">
-          <h1 className="text-2xl md:text-3xl font-bold text-foreground">
-            Learn Together, Grow Together
-            <span className="text-primary"> Open Learning</span>
+    <div className="home-page">
+      <section className="home-hero">
+        <div className="home-hero__copy">
+          <span className="eyebrow">Open technical learning</span>
+          <h1>
+            Read with focus.
+            <br />
+            Present with confidence.
           </h1>
-          <p className="text-muted-foreground text-base md:text-lg">
-            A 100% free, open-source learning platform built for students. 
-            Access quality educational content with no paywalls, no subscriptions, and no barriers. 
-            Learn at your own speed, contribute course materials, and help shape the future of collaborative education. 
-            All content is community-driven and openly available on GitHub—because knowledge should be accessible to everyone.
+          <p>
+            Structured technical courses built from open Markdown. Switch instantly
+            between an accessible reading experience and a polished slide deck.
           </p>
-          {/*<div className="flex gap-4 justify-center flex-wrap">*/}
-          {/*  <Button */}
-          {/*    asChild */}
-          {/*    variant="outline" */}
-          {/*    size="lg" */}
-          {/*    className="text-lg px-8 transition-all duration-500 group border-0 relative overflow-hidden"*/}
-          {/*    style={{*/}
-          {/*      background: 'linear-gradient(to right, #A9FF6820, #FF898920)',*/}
-          {/*    }}*/}
-          {/*  >*/}
-          {/*    <Link href="/browse-courses" className="flex items-center gap-2 relative z-10">*/}
-          {/*      <div */}
-          {/*        className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 -z-10"*/}
-          {/*        style={{*/}
-          {/*          background: 'linear-gradient(to right, #0f110d40, #FF898940)',*/}
-          {/*        }}*/}
-          {/*      />*/}
-          {/*      <BookOpen className="h-5 w-5 group-hover:text-black transition-colors duration-300" />*/}
-          {/*      <span className="font-semibold bg-gradient-to-r from-[#392d69] to-[#210CAE] bg-clip-text text-transparent group-hover:text-black transition-all duration-300">*/}
-          {/*        Browse Learning*/}
-          {/*      </span>*/}
-          {/*    </Link>*/}
-          {/*  </Button>*/}
-          {/*</div>*/}
+          <div className="home-hero__actions">
+            <Link className="primary-link" href="/courses">
+              Explore courses
+              <ArrowRight size={18} aria-hidden="true" />
+            </Link>
+            <a
+              className="secondary-link"
+              href="https://github.com/ak-procoder/learn"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <Github size={17} aria-hidden="true" />
+              View the source
+            </a>
+          </div>
+        </div>
+
+        <div className="home-hero__visual" aria-label="Reading and slide view preview">
+          <div className="preview-window">
+            <div className="preview-window__bar">
+              <span />
+              <span />
+              <span />
+            </div>
+            <div className="preview-window__content">
+              <small>Lesson 02</small>
+              <strong>Server and client boundaries</strong>
+              <div className="preview-line preview-line--wide" />
+              <div className="preview-line" />
+              <div className="preview-code">
+                <span>Server → serialized props → Client</span>
+              </div>
+              <div className="preview-line preview-line--short" />
+            </div>
+          </div>
+          <div className="preview-badge preview-badge--reading">
+            <BookOpen size={16} />
+            Reading
+          </div>
+          <div className="preview-badge preview-badge--slides">
+            <MonitorPlay size={16} />
+            Slides
+          </div>
         </div>
       </section>
 
-      {/* Features Section */}
-      <section className="container mx-auto px-4 py-4 bg-muted/50">
-        
-        {/* Course Cards Section */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {courses.map(course => (
-            <CourseCard key={course.id} course={course} />
-          ))}
-        </div>
-      </section>
+      <div className="home-page__inner">
+        <ContinueLearning courses={courses} />
+
+        <section className="home-stats" aria-label="Learning library statistics">
+          <div>
+            <strong>{courses.length}</strong>
+            <span>Open courses</span>
+          </div>
+          <div>
+            <strong>{lessonCount}</strong>
+            <span>Focused lessons</span>
+          </div>
+          <div>
+            <strong>2</strong>
+            <span>Seamless learning modes</span>
+          </div>
+        </section>
+
+        <section className="featured-courses">
+          <div className="section-heading section-heading--split">
+            <div>
+              <span className="eyebrow">Start here</span>
+              <h2>Featured courses</h2>
+            </div>
+            <Link href="/courses">
+              Browse all <ArrowRight size={15} aria-hidden="true" />
+            </Link>
+          </div>
+
+          <div className="featured-course-grid">
+            {featured.map((course) => (
+              <Link
+                className="featured-course"
+                href={`/courses/${course.slug}`}
+                key={course.slug}
+              >
+                <Braces size={20} aria-hidden="true" />
+                <span className="eyebrow">{course.lessons.length} lessons</span>
+                <h3>{course.manifest.title}</h3>
+                <p>{course.manifest.description}</p>
+                <span className="featured-course__link">
+                  View course <ArrowRight size={15} aria-hidden="true" />
+                </span>
+              </Link>
+            ))}
+          </div>
+        </section>
+
+        <section className="home-principles">
+          <div>
+            <span>01</span>
+            <h2>Content-first</h2>
+            <p>Lessons remain portable Markdown with no proprietary authoring format.</p>
+          </div>
+          <div>
+            <span>02</span>
+            <h2>One source, two modes</h2>
+            <p>The same lesson becomes clean prose or a presenter-ready slide deck.</p>
+          </div>
+          <div>
+            <span>03</span>
+            <h2>Your progress stays local</h2>
+            <p>Completion and slide position persist in your browser without an account.</p>
+          </div>
+        </section>
+      </div>
     </div>
-  )
+  );
 }
-
-export default page

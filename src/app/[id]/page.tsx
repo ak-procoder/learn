@@ -1,15 +1,19 @@
-import { courses } from '@/lib/courses/courses'
-import CoursePageClient from './course-page-client'
+import { notFound, redirect } from "next/navigation";
 
-// Generate static params for all course IDs - this runs at build time
-export async function generateStaticParams() {
-  return courses.map((course) => ({
-    id: course.id,
-  }))
+import { courseRepository } from "@/lib/courses/content-repository";
+
+interface LegacyCoursePageProps {
+  params: Promise<{ id: string }>;
 }
 
-// Server component that wraps the client component
-export default async function CoursePage({ params }: { params: Promise<{ id: string }> }) {
-  const resolvedParams = await params
-  return <CoursePageClient courseId={resolvedParams.id} />
+export async function generateStaticParams() {
+  const courses = await courseRepository.getCourses();
+  return courses.map((course) => ({ id: course.slug }));
+}
+
+export default async function LegacyCoursePage({ params }: LegacyCoursePageProps) {
+  const { id } = await params;
+  const course = await courseRepository.getCourse(id);
+  if (!course) notFound();
+  redirect(`/courses/${course.slug}`);
 }
