@@ -1,0 +1,10 @@
+{
+  "title": "HTML and CSS",
+  "description": "Build accessible, responsive web pages: semantic HTML, the CSS cascade, modern layout with Flexbox and Grid, and responsive design.",
+  "order": 4,
+  "icon": "CodeXml",
+  "prerequisites": [
+    "Basic computer skills",
+    "A text editor and a web browser"
+  ]
+}

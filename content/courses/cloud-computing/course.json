@@ -1,7 +1,7 @@
 {
   "title": "Cloud Computing",
   "description": "Comprehensive course covering cloud computing fundamentals, service models, architecture, security, and major cloud platforms",
-  "order": 5,
+  "order": 3,
   "icon": "Cloud",
   "prerequisites": [
     "Basic understanding of computer networks",

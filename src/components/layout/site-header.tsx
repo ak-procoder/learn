@@ -3,9 +3,6 @@ import Link from "next/link";
 
 import { Container } from "@/components/ui/container";
 import { ThemeToggle } from "@/components/theme/theme-toggle";
-import { GithubMark } from "@/components/layout/github-mark";
-import { buttonVariants } from "@/components/ui/button";
-import { cn } from "@/lib/utils";
 import { routes } from "@/lib/routes";
 import { siteConfig } from "@/lib/site";
 
@@ -24,15 +21,6 @@ export function SiteHeader() {
 
         <div className="flex items-center gap-1">
           <NavLinks />
-          <a
-            href={siteConfig.repository}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="View source on GitHub"
-            className={cn(buttonVariants({ variant: "ghost", size: "icon" }), "hidden sm:inline-flex")}
-          >
-            <GithubMark />
-          </a>
           <ThemeToggle />
         </div>
       </Container>

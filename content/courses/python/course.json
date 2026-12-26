@@ -1,0 +1,9 @@
+{
+  "title": "Python",
+  "description": "Learn Python from first principles: syntax, functions and modules, built-in data structures and comprehensions, then classes and error handling.",
+  "order": 8,
+  "icon": "FileCode",
+  "prerequisites": [
+    "No prior programming experience required"
+  ]
+}

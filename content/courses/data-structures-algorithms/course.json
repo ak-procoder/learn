@@ -1,0 +1,9 @@
+{
+  "title": "Data Structures and Algorithms",
+  "description": "Reason about performance with Big O, then master the core data structures and the sorting and searching algorithms every developer should know.",
+  "order": 7,
+  "icon": "Workflow",
+  "prerequisites": [
+    "Basic programming knowledge in any language"
+  ]
+}

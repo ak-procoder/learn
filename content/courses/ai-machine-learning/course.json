@@ -1,0 +1,10 @@
+{
+  "title": "AI and Machine Learning",
+  "description": "Understand how machines learn from data: core concepts, supervised learning and evaluation, neural networks, and responsible deployment.",
+  "order": 10,
+  "icon": "Brain",
+  "prerequisites": [
+    "Basic Python",
+    "High-school level algebra"
+  ]
+}

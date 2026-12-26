@@ -2,7 +2,6 @@ import { Mail } from "lucide-react";
 import type { Metadata } from "next";
 
 import { ContentPage } from "@/components/layout/content-page";
-import { GithubMark } from "@/components/layout/github-mark";
 import { siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -19,23 +18,13 @@ export default function ContactPage() {
     <ContentPage
       eyebrow="Contact"
       title="Corrections, questions, and contributions."
-      intro="Report incorrect content, suggest a lesson, ask for an accessibility improvement, or offer to contribute."
+      intro="Report incorrect content, suggest a lesson, or ask for an accessibility improvement."
     >
-      <div className="grid gap-4 sm:grid-cols-2">
+      <div className="max-w-md">
         <a href={`mailto:${siteConfig.email}`} className={cardClass}>
           <Mail className="mb-3 size-5 text-accent-text" aria-hidden="true" />
           <span className="font-semibold">Email</span>
           <span className="text-sm text-muted-foreground">{siteConfig.email}</span>
-        </a>
-        <a
-          href={`${siteConfig.repository}/issues`}
-          target="_blank"
-          rel="noopener noreferrer"
-          className={cardClass}
-        >
-          <GithubMark className="mb-3 size-5 text-accent-text" />
-          <span className="font-semibold">GitHub issues</span>
-          <span className="text-sm text-muted-foreground">Open a public content or technical issue</span>
         </a>
       </div>
     </ContentPage>

@@ -1,6 +1,5 @@
 import { ArrowRight } from "lucide-react";
 
-import { GithubMark } from "@/components/layout/github-mark";
 import { Badge } from "@/components/ui/badge";
 import { ButtonLink, buttonVariants } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
@@ -83,22 +82,19 @@ export default async function HomePage() {
 
         <HowItWorks />
 
-        <section className="flex flex-col items-start justify-between gap-6 rounded-2xl border bg-surface p-6 sm:flex-row sm:p-8 sm:items-center">
+        <section className="flex flex-col items-start justify-between gap-6 rounded-2xl border bg-surface p-6 sm:flex-row sm:items-center sm:p-8">
           <div>
-            <h2 className="text-xl font-semibold tracking-tight">Built in the open</h2>
+            <h2 className="text-xl font-semibold tracking-tight">Spotted a mistake or want a new topic?</h2>
             <p className="mt-2 max-w-xl text-sm leading-relaxed text-muted-foreground">
-              Every lesson is a Markdown file in a public repository. Fix a typo, improve an
-              explanation, or add a whole course.
+              Corrections and course suggestions are always welcome. Send a note and it will be
+              reviewed.
             </p>
           </div>
           <a
-            href={siteConfig.repository}
-            target="_blank"
-            rel="noopener noreferrer"
+            href={`mailto:${siteConfig.email}`}
             className={buttonVariants({ variant: "outline", size: "lg", className: "max-w-full" })}
           >
-            <GithubMark />
-            Contribute on GitHub
+            Get in touch
           </a>
         </section>
       </Container>

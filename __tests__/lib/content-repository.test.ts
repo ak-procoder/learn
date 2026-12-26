@@ -10,14 +10,39 @@ describe("FileSystemCourseRepository", () => {
   test("discovers and orders valid course manifests", async () => {
     const courses = await repository.getCourses();
 
-    expect(courses.map((course) => course.slug)).toEqual([
-      "nextjs-foundations",
-      "typescript-patterns",
-      "computer-networks",
-      "linux-fundamentals",
-      "cloud-computing",
+    expect(courses.map((course) => course.manifest.title)).toEqual([
+      "Computer Networks",
+      "Linux Fundamentals",
+      "Cloud Computing",
+      "HTML and CSS",
+      "TypeScript and Patterns",
+      "Next.js App Router Foundations",
+      "Data Structures and Algorithms",
+      "Python",
+      "DevOps",
+      "AI and Machine Learning",
+      "Agentic AI and Agents",
     ]);
-    expect(courses[0].lessons).toHaveLength(3);
+  });
+
+  test("gives every course a unique order", async () => {
+    const orders = (await repository.getCourses()).map((course) => course.manifest.order);
+
+    expect(new Set(orders).size).toBe(orders.length);
+  });
+
+  test("every lesson of every course parses into at least two slides", async () => {
+    for (const course of await repository.getCourses()) {
+      expect(course.lessons.length).toBeGreaterThan(0);
+
+      for (const summary of course.lessons) {
+        const lesson = await repository.getLesson(course.slug, summary.slug);
+
+        expect(lesson).toBeDefined();
+        expect(lesson!.slides.length).toBeGreaterThanOrEqual(2);
+        expect(lesson!.duration).toBeGreaterThan(0);
+      }
+    }
   });
 
   test("loads lessons and slide metadata", async () => {

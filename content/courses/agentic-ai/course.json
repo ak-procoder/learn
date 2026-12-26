@@ -1,0 +1,10 @@
+{
+  "title": "Agentic AI and Agents",
+  "description": "Learn how language-model agents work: tool use, planning, memory, multi-agent systems, and how to evaluate and secure them.",
+  "order": 11,
+  "icon": "Bot",
+  "prerequisites": [
+    "Basic Python",
+    "Familiarity with large language models"
+  ]
+}

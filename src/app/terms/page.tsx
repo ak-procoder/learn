@@ -19,10 +19,10 @@ export default function TermsPage() {
         review.
       </p>
 
-      <h2>Repository content</h2>
+      <h2>Course content</h2>
       <p>
-        Source code and course files are governed by the licenses in the public repository. Check
-        the applicable license before redistributing or adapting material.
+        Course text and code samples are provided for personal learning. Contact us before
+        redistributing or adapting material.
       </p>
 
       <h2>Search and AI use</h2>

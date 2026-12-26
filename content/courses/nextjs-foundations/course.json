@@ -1,7 +1,10 @@
 {
   "title": "Next.js App Router Foundations",
   "description": "Build reliable, server-first web applications with the Next.js App Router.",
-  "order": 1,
+  "order": 6,
   "icon": "Layers",
-  "prerequisites": ["JavaScript fundamentals", "Basic React components"]
+  "prerequisites": [
+    "JavaScript fundamentals",
+    "Basic React components"
+  ]
 }

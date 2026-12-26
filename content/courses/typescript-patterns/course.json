@@ -1,7 +1,9 @@
 {
-  "title": "Practical TypeScript Patterns",
-  "description": "Model application behavior with safe interfaces, discriminated unions, and dependency boundaries.",
-  "order": 2,
+  "title": "TypeScript and Patterns",
+  "description": "Learn TypeScript from generics to narrowing, then model real applications with discriminated unions, dependency boundaries, and explicit error handling.",
+  "order": 5,
   "icon": "Braces",
-  "prerequisites": ["JavaScript fundamentals"]
+  "prerequisites": [
+    "JavaScript fundamentals"
+  ]
 }

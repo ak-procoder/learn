@@ -28,14 +28,6 @@ export function SiteFooter() {
               {label}
             </Link>
           ))}
-          <a
-            href={siteConfig.repository}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-muted-foreground hover:text-foreground"
-          >
-            GitHub
-          </a>
         </nav>
       </Container>
       <Container size="wide" className="pb-8 text-xs text-muted-foreground">

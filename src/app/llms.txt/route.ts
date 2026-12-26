@@ -16,7 +16,6 @@ export async function GET() {
     `- Course catalog: ${siteConfig.url}/courses/`,
     `- Full Markdown index: ${siteConfig.url}/llms-full.txt`,
     `- Sitemap: ${siteConfig.url}/sitemap.xml`,
-    `- Repository: ${siteConfig.repository}`,
     "",
     "## Courses",
     "",

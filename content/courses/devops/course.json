@@ -1,0 +1,10 @@
+{
+  "title": "DevOps",
+  "description": "Understand the DevOps lifecycle and practise the core skills: version control, CI/CD pipelines, containers, infrastructure as code, and monitoring.",
+  "order": 9,
+  "icon": "Infinity",
+  "prerequisites": [
+    "Comfort with the command line",
+    "Basic familiarity with Linux"
+  ]
+}
