@@ -181,5 +181,3 @@ function requireNumber(
 function isMissingFileError(error: unknown): boolean {
   return isRecord(error) && error.code === "ENOENT";
 }
-
-export const courseRepository = new FileSystemCourseRepository();

@@ -11,7 +11,7 @@ Types become valuable when they encode the rules of the domain rather than merel
 
 ## Avoid impossible states
 
-```ts
+```ts {2-3}
 type LessonView =
   | { mode: "reading"; scrollPosition: number }
   | { mode: "slides"; slideIndex: number };

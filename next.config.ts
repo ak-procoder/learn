@@ -8,7 +8,7 @@ const nextConfig: NextConfig = {
   trailingSlash: true,
   reactStrictMode: true,
   experimental: {
-    optimizePackageImports: ["lucide-react", "@radix-ui/react-slot"],
+    optimizePackageImports: ["lucide-react", "framer-motion"],
   },
 };
 

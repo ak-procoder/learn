@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-import { courseRepository } from "@/lib/courses/content-repository";
+import { courseRepository } from "@/lib/courses";
 import { absoluteUrl } from "@/lib/site";
 
 export const dynamic = "force-static";

@@ -1,7 +1,7 @@
 import { splitMarkdownIntoSlides } from "@/lib/markdown-to-slides";
 import type { LessonSlide, SlideType } from "@/lib/courses/types";
 
-export interface EnhancedSlide {
+interface EnhancedSlide {
   id: string;
   markdown: string;
   type: SlideType;

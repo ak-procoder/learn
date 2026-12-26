@@ -20,7 +20,7 @@ export interface ParsedLesson {
   slides: LessonSlide[];
 }
 
-export function slugify(value: string): string {
+function slugify(value: string): string {
   return value
     .trim()
     .toLowerCase()

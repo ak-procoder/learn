@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 
+import { ContentPage } from "@/components/layout/content-page";
+
 export const metadata: Metadata = {
   title: "About",
   description: "Learn why ProCoder Learning publishes open, focused technical courses.",
@@ -8,27 +10,23 @@ export const metadata: Metadata = {
 
 export default function AboutPage() {
   return (
-    <main className="legal-page">
-      <span className="eyebrow">About ProCoder Learning</span>
-      <h1>Technical learning without artificial barriers.</h1>
-      <p>
-        ProCoder Learning is an open educational project for focused technical
-        instruction. Lessons are stored as portable Markdown and can be studied as
-        accessible documentation or presented as animated slide decks.
-      </p>
-      <h2>What the project provides</h2>
+    <ContentPage
+      eyebrow="About"
+      title="Technical learning without artificial barriers."
+      intro="ProCoder Learning is an open educational project. Lessons are portable Markdown that can be studied as documentation or presented as slides."
+    >
+      <h2>What you get</h2>
       <ul>
         <li>Open course material maintained in a public repository</li>
-        <li>Reading and presentation modes from the same source</li>
-        <li>Code examples, comparison tables, and vector diagrams</li>
-        <li>Local progress without requiring an account</li>
+        <li>Reading and presentation modes generated from the same source</li>
+        <li>Code examples, comparison tables, and diagrams</li>
+        <li>Progress saved locally, with no account required</li>
       </ul>
       <h2>Content principles</h2>
       <p>
-        The project prioritizes accuracy, clear structure, accessibility, and
-        inspectable source material. Corrections and course contributions can be
-        submitted through the public GitHub repository.
+        The project prioritises accuracy, clear structure, accessibility, and inspectable source
+        material. Corrections and new courses are welcome through the public GitHub repository.
       </p>
-    </main>
+    </ContentPage>
   );
 }

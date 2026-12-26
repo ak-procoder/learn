@@ -1,4 +1,4 @@
-import { courseRepository } from "@/lib/courses/content-repository";
+import { courseRepository } from "@/lib/courses";
 import { siteConfig } from "@/lib/site";
 
 export const dynamic = "force-static";

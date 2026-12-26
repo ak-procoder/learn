@@ -1,6 +1,8 @@
+import { Mail } from "lucide-react";
 import type { Metadata } from "next";
-import { Github, Mail } from "lucide-react";
 
+import { ContentPage } from "@/components/layout/content-page";
+import { GithubMark } from "@/components/layout/github-mark";
 import { siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -9,31 +11,33 @@ export const metadata: Metadata = {
   alternates: { canonical: "/contact/" },
 };
 
+const cardClass =
+  "not-prose flex flex-col gap-1 rounded-2xl border bg-surface p-5 transition-colors hover:border-accent/60";
+
 export default function ContactPage() {
   return (
-    <main className="legal-page">
-      <span className="eyebrow">Contact</span>
-      <h1>Corrections, questions, and contributions.</h1>
-      <p>
-        Report incorrect course content, suggest a lesson, request accessibility
-        improvements, or ask about contributing to the project.
-      </p>
-      <div className="contact-grid">
-        <a href={`mailto:${siteConfig.email}`}>
-          <Mail size={20} aria-hidden="true" />
-          <strong>Email</strong>
-          <span>{siteConfig.email}</span>
+    <ContentPage
+      eyebrow="Contact"
+      title="Corrections, questions, and contributions."
+      intro="Report incorrect content, suggest a lesson, ask for an accessibility improvement, or offer to contribute."
+    >
+      <div className="grid gap-4 sm:grid-cols-2">
+        <a href={`mailto:${siteConfig.email}`} className={cardClass}>
+          <Mail className="mb-3 size-5 text-accent-text" aria-hidden="true" />
+          <span className="font-semibold">Email</span>
+          <span className="text-sm text-muted-foreground">{siteConfig.email}</span>
         </a>
         <a
           href={`${siteConfig.repository}/issues`}
           target="_blank"
           rel="noopener noreferrer"
+          className={cardClass}
         >
-          <Github size={20} aria-hidden="true" />
-          <strong>GitHub Issues</strong>
-          <span>Open a public content or technical issue</span>
+          <GithubMark className="mb-3 size-5 text-accent-text" />
+          <span className="font-semibold">GitHub issues</span>
+          <span className="text-sm text-muted-foreground">Open a public content or technical issue</span>
         </a>
       </div>
-    </main>
+    </ContentPage>
   );
 }
