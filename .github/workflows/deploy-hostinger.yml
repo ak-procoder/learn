@@ -47,6 +47,14 @@ jobs:
           NEXT_PUBLIC_SITE_URL: ${{ vars.SITE_URL }}
         run: npm run build
 
+      - name: Verify exported course routes
+        run: |
+          test -f out/.htaccess
+          test -f out/computer-networks/index.html
+          test -f out/courses/computer-networks/index.html
+          test -f out/courses/computer-networks/01-introduction/index.html
+          ! grep -q 'NEXT_REDIRECT' out/computer-networks/index.html
+
       - name: Push
         uses: s0/git-publish-subdir-action@develop
         env:

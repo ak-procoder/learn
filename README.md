@@ -119,8 +119,13 @@ The UI depends on repository interfaces rather than filesystem calls. Presentati
 that directory to the `build` branch for Hostinger publishing.
 
 Set the GitHub Actions repository variable `SITE_URL` to the canonical public origin,
-for example `https://learn.procoder.work`. The build falls back to that domain when
+for example `https://procoder.work`. The build falls back to that domain when
 the variable is not configured.
+
+Hostinger must publish the entire `out/` directory, including `.htaccess` and nested
+course directories. Legacy URLs such as `/computer-networks/` redirect to
+`/courses/computer-networks/` through `.htaccess`; they also contain a complete static
+course page if the host does not support rewrite rules.
 
 The AI Tutor is deterministic and runs locally today. Connect a production model through
 a secure server adapter before using it as a generative provider; API credentials must

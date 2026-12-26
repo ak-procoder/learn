@@ -1,4 +1,5 @@
 Options -Indexes
+DirectoryIndex index.html
 
 <IfModule mod_headers.c>
   Header always set Content-Signal "search=yes, ai-input=yes, ai-train=no"
@@ -7,6 +8,8 @@ Options -Indexes
 
 <IfModule mod_rewrite.c>
   RewriteEngine On
+
+  RewriteRule ^(computer-networks|linux-fundamentals|cloud-computing|nextjs-foundations|typescript-patterns)/?$ /courses/$1/ [R=301,L]
 
   RewriteCond %{HTTP_ACCEPT} (^|,|;)text/markdown
   RewriteCond %{REQUEST_URI} ^/$ [OR]

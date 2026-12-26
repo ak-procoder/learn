@@ -1,4 +1,4 @@
-const DEFAULT_SITE_URL = "https://learn.procoder.work";
+const DEFAULT_SITE_URL = "https://procoder.work";
 
 export const siteConfig = {
   name: "ProCoder Learning",
