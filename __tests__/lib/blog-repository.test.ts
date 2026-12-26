@@ -67,6 +67,17 @@ describe("FileSystemBlogRepository", () => {
   });
 });
 
+describe("published blog content", () => {
+  test("every post in content/blogs parses and is listed newest first", async () => {
+    const posts = await new FileSystemBlogRepository().getPosts();
+    const dates = posts.map((post) => post.date);
+
+    expect(posts.length).toBeGreaterThan(0);
+    expect(dates).toEqual([...dates].sort().reverse());
+    for (const post of posts) expect(await new FileSystemBlogRepository().getPost(post.slug)).toBeDefined();
+  });
+});
+
 describe("formatPostDate", () => {
   test("formats without shifting the day across timezones", () => {
     expect(formatPostDate("2026-01-01")).toBe("January 1, 2026");
