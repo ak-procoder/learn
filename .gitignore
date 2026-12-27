@@ -133,3 +133,6 @@ storybook-static
 # package-lock.json
 # yarn.lock
 # pnpm-lock.yaml
+
+# Personal college application drafts (private, never commit)
+content/College-application/

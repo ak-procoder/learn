@@ -39,7 +39,7 @@ export const profile = {
 
 export const highlights: Highlight[] = [
   { value: "100+", label: "people have used FaceAidAI, the AI app I co-built" },
-  { value: "1850", label: "peak Chess.com rating, in the top 0.5% of players worldwide" },
+  { value: "1850", label: "peak Chess.com rating, in the top 1.5% of players worldwide" },
   { value: "2 years", label: "on the President's List at Delaware County Community College" },
 ];
 
@@ -49,7 +49,7 @@ export const leadership = {
   blocks: [
     {
       heading: "Learning by building: FaceAidAI",
-      body: "I learn best by building, whether that is in code, online, or across a chessboard. FaceAidAI began with a question I could not stop thinking about: could a computer look at a face and help someone find makeup, skincare, grooming, hairstyles and fashion that suit them? I built it with one co-founder and led the machine-learning and data side, from the first prototype to launch. More than 10,000 people have used it. Here is how the pieces fit together.",
+      body: "I learn best by building, whether that is in code, online, or across a chessboard. FaceAidAI began with a question I could not stop thinking about: could a computer look at a face and help someone find makeup, skincare, grooming, hairstyles and fashion that suit them? I built it with one co-founder and led the machine-learning and data side, from the first prototype to launch. More than 100 people have used it. Here is how the pieces fit together.",
       steps: [
         {
           title: "Understand",
@@ -83,7 +83,7 @@ export const leadership = {
     },
     {
       heading: "The same habits, elsewhere",
-      body: "Chess and mathematics train the habit behind all of this: look several moves ahead and justify every step. I reached a peak rating of 2100 on Chess.com, in the top 0.5% of players worldwide. I also study for the Putnam competition on my own, working through proof techniques such as contradiction, induction and the pigeonhole principle, and I have extended that into linear algebra and introductory quantum computing.",
+      body: "Chess and mathematics train the habit behind all of this: look several moves ahead and justify every step. I reached a peak rating of 1850 on Chess.com, in the top 1.5% of players worldwide. I also study for the Putnam competition on my own, working through proof techniques such as contradiction, induction and the pigeonhole principle, and I have extended that into linear algebra and introductory quantum computing.",
     },
     {
       heading: "Listening first",
