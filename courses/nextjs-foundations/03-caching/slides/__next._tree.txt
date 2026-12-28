@@ -1,8 +1,8 @@
-:HL["/_next/static/chunks/1fkeqg84htfk-.css","style"]
+:HL["/_next/static/chunks/3pp587xoq_6d6.css","style"]
 :HL["/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 5:[["children",{"s":"__PAGE__","h":160}]]
 4:[["children",{"s":"slides","h":64,"c":"$Q5"}]]
 3:[["children",{"s":{"n":"lesson","t":"d","k":"03-caching","s":[]},"h":32,"c":"$Q4"}]]
 2:[["children",{"s":{"n":"course","t":"d","k":"nextjs-foundations","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"courses","h":64,"c":"$Q2"}]]
-0:{"b":"P88UU_9nTioQGictUAapW","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"bLZdFHFxn5VvfYQa1HEGm","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
