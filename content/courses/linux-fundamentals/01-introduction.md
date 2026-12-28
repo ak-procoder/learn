@@ -1,1444 +1,207 @@
 ---
 title: "Introduction to Linux"
-summary: "Comprehensive foundation of Linux, its history, distributions, and core concepts for beginners"
-duration: 180
+summary: "Explain what Linux really is, how the kernel, distributions and userland fit together, why it powers servers, phones and clouds, and open your first safe terminal session."
+duration: 15
 order: 1
 ---
 
 # Introduction to Linux
 
-## What is Linux?
+Linux quietly runs a huge share of the computing world: web servers, cloud platforms, phones, routers, smart TVs and the containers that package modern software. If you want to work in software, data, security or operations, you will meet it sooner or later. This lesson gives you an accurate mental model of what Linux is, so the rest of the course feels logical instead of magical.
 
-### Definition
+## What you will learn
 
-Linux is a free and open-source Unix-like operating system kernel created by Linus Torvalds in 1991. Combined with GNU utilities, it forms a complete operating system.
+- Separate the three ideas that people blur together: the kernel, a distribution and userland.
+- Describe in plain words how Linux grew out of earlier systems and a shared community.
+- Explain what open source and a software license mean in practice.
+- Name the places where Linux runs and why it suits servers, containers and clouds.
+- Try Linux safely without risking your own data, and read your first terminal session.
 
-### Core Characteristics
+## Linux is a kernel, not a whole system
 
-- **Open Source**: Source code is freely available and modifiable
-- **Multi-user**: Multiple users can work simultaneously
-- **Multitasking**: Runs multiple processes concurrently
-- **Portable**: Runs on various hardware platforms
-- **Secure**: Built-in security features and permissions
+Strictly speaking, **Linux** is a **kernel**. The kernel is the core program of an operating system. It starts first, stays in memory the whole time the computer is on, and controls the hardware: the processor, memory, disks and network cards.
 
-### Key Components
+Why does that matter? Programs such as a web browser or a text editor must not talk to hardware directly. If every program wrote to the disk in its own way, they would overwrite each other and one crash could take down everything. Instead, programs ask the kernel to do hardware work on their behalf, and the kernel decides who gets what and when.
 
-- **Kernel**: Core of the operating system
-- **Shell**: Command-line interface for user interaction
-- **File System**: Hierarchical structure for data organization
-- **System Libraries**: Shared code for applications
-- **System Utilities**: Tools for system management
+Think of the kernel as the building manager of an apartment block. Tenants (programs) live in their own flats, but the manager controls the electricity, water and keys. A tenant who needs more water asks the manager; they do not open the main valve themselves.
 
-### Why Learn Linux?
+On its own, a kernel is not very useful to a person. You cannot browse files or type commands with a kernel alone. You need other software around it, which brings us to the next idea.
 
-- **Industry Standard**: Powers most servers and supercomputers
-- **Career Opportunities**: High demand for Linux skills
-- **Free**: No licensing costs
-- **Community Support**: Large, active community
+## Kernel, userland and distribution
 
----
+Everything that runs on top of the kernel is called **userland** (also called user space software). It includes the **shell** (the program that reads your typed commands), tools such as `ls` and `cp`, system libraries, background services, the desktop, and your applications.
 
-## History of Linux
+A **distribution**, usually shortened to **distro**, is a complete, ready-to-install package: a Linux kernel, a selection of userland software, an installer, and a way to install and update programs. When someone says "I installed Linux", they really installed a distribution.
 
-### The Beginning (1991)
-
-Linus Torvalds, a Finnish computer science student, created Linux as a hobby project to develop a free Unix-like kernel for his personal computer.
-
-### Key Milestones
-
-- **1991**: Linux 0.01 released (10,000 lines of code)
-- **1992**: Linux adopted GPL license
-- **1994**: Linux 1.0 released
-- **1996**: Tux the penguin becomes official mascot
-- **2000s**: Enterprise adoption grows rapidly
-- **Today**: Powers billions of devices worldwide
-
-### The GNU Connection
-
-Linux kernel combined with GNU Project tools created a complete free operating system:
-- **GNU**: Utilities, compilers, libraries
-- **Linux**: Kernel
-- **Result**: GNU/Linux operating system
-
-### Modern Impact
-
-- **Servers**: 90%+ of internet servers
-- **Mobile**: Android is Linux-based
-- **Cloud**: AWS, Azure, Google Cloud
-- **Embedded**: IoT devices, routers, smart TVs
-
----
-
-## Linux Distributions
-
-### What is a Distribution?
-
-A Linux distribution (distro) is a complete operating system built on the Linux kernel, bundled with software packages, package manager, and installation system.
-
-### Major Distribution Families
-
-### Debian-based
-- **Ubuntu**: User-friendly, popular for desktops and servers
-- **Debian**: Stable, community-driven
-- **Linux Mint**: Desktop-focused, beginner-friendly
-- **Kali Linux**: Security testing and penetration testing
-
-### Red Hat-based
-- **RHEL**: Enterprise-grade commercial distribution
-- **Fedora**: Cutting-edge, community version
-- **CentOS**: Free enterprise alternative (now CentOS Stream)
-- **Rocky Linux**: Community-driven RHEL clone
-
-### Independent
-- **Arch Linux**: Minimalist, rolling release
-- **openSUSE**: Professional and community versions
-- **Slackware**: Oldest surviving distribution
-
-### Choosing a Distribution
-
-Consider: purpose, support, package management, community, stability vs. latest features
-
----
-
-## Open Source Philosophy
-
-### Core Principles
-
-Open source software grants users the freedom to:
-- **Use**: Run the program for any purpose
-- **Study**: Access and examine source code
-- **Modify**: Change the software to suit needs
-- **Share**: Distribute copies and modifications
-
-### Licensing
-
-### GPL (GNU General Public License)
-- Most common for Linux software
-- Requires derivative works to be open source
-- "Copyleft" licensing model
-
-### Other Common Licenses
-- **MIT**: Permissive, minimal restrictions
-- **Apache**: Permissive with patent protection
-- **BSD**: Simple, permissive license
-
-### Community Benefits
-
-- **Collaboration**: Global developers contribute
-- **Transparency**: Code is auditable for security
-- **Innovation**: Rapid development and improvement
-- **No Vendor Lock-in**: Freedom to choose and switch
-
-### Business Models
-
-Organizations profit through: support services, training, certification, enterprise features, cloud hosting
-
----
-
-## Linux vs Other Operating Systems
-
-### Linux vs Windows
-
-| Feature | Linux | Windows |
-|---------|-------|---------|
-| **Cost** | Free | Paid licensing |
-| **Source Code** | Open source | Proprietary |
-| **Security** | Generally more secure | More malware targets |
-| **Customization** | Highly customizable | Limited customization |
-| **Software** | Package managers | .exe installers |
-| **Gaming** | Improving (Proton/Steam) | Native gaming support |
-
-### Linux vs macOS
-
-| Feature | Linux | macOS |
-|---------|-------|-------|
-| **Hardware** | Runs on any hardware | Apple hardware only |
-| **Cost** | Free | Bundled with hardware |
-| **Customization** | Unlimited | Limited |
-| **Terminal** | Native strength | Unix-based, similar |
-
-### Use Cases
-
-- **Linux**: Servers, development, embedded systems, privacy-focused
-- **Windows**: Gaming, enterprise software, Office suite
-- **macOS**: Creative work, Apple ecosystem integration
-
----
-
-## Desktop Environments
-
-### What is a Desktop Environment?
-
-A desktop environment (DE) is a graphical user interface that provides a complete user experience with windows, icons, panels, and applications.
-
-### Popular Desktop Environments
-
-### GNOME
-- Modern, clean design
-- Used by Ubuntu, Fedora
-- Resource-intensive
-- Extension support
-
-### KDE Plasma
-- Highly customizable
-- Feature-rich
-- Windows-like feel
-- Used by Kubuntu, openSUSE
-
-### XFCE
-- Lightweight
-- Traditional desktop
-- Good for older hardware
-- Used by Xubuntu
-
-### Other Options
-- **Cinnamon**: Linux Mint default, traditional layout
-- **MATE**: GNOME 2 fork, lightweight
-- **LXQt**: Ultra-lightweight Qt-based
-- **i3/Sway**: Tiling window managers for power users
-
-### Choosing a DE
-
-Consider: system resources, workflow preferences, aesthetics, customization needs
-
----
-
-## Installation Methods
-
-### Installation Options
-
-- ### Bare Metal Installation
-  - Install Linux directly on physical hardware, replacing or dual-booting with existing OS
-    - **Pros**: Full performance, complete hardware access
-    - **Cons**: Permanent changes to disk, requires backup
-
-- ### Virtual Machine
-  - Run Linux inside virtualization software (VirtualBox, VMware, Hyper-V)
-    - **Pros**: Safe testing, isolated environment, easy removal
-    - **Cons**: Reduced performance, shared resources
-
-- ### Live USB
-  - Run Linux from USB drive without installation
-    - **Pros**: No installation needed, portable, testing
-    - **Cons**: Slower performance, no persistence (unless configured)
-
-- ### WSL (Windows Subsystem for Linux)
-  - Run Linux terminal and tools on Windows
-    - **Pros**: No dual-boot needed, integrated with Windows
-    - **Cons**: Limited GUI support, some restrictions
-
-- ### Cloud/Remote Server
-  - Access Linux on cloud providers (AWS, Azure, DigitalOcean)
-    - **Pros**: Professional environment, no local setup
-    - **Cons**: Requires internet, ongoing costs
-
----
-
-## System Requirements
-
-### Minimum Requirements
-
-### Ultra-Lightweight Distributions
-- **CPU**: 1 GHz single-core
-- **RAM**: 512 MB
-- **Storage**: 5 GB
-- **Examples**: Puppy Linux, Tiny Core Linux
-
-### Lightweight Distributions
-- **CPU**: 1 GHz dual-core
-- **RAM**: 1-2 GB
-- **Storage**: 10 GB
-- **Examples**: Lubuntu, Xubuntu, Linux Mint XFCE
-
-### Standard Desktop Distributions
-- **CPU**: 2 GHz dual-core or better
-- **RAM**: 4 GB (8 GB recommended)
-- **Storage**: 20-25 GB
-- **Examples**: Ubuntu, Fedora, openSUSE
-
-### Recommended Specifications
-
-For comfortable modern usage:
-- **CPU**: Intel i5/AMD Ryzen 5 or better
-- **RAM**: 8-16 GB
-- **Storage**: 50+ GB SSD
-- **Graphics**: Integrated or dedicated GPU
-
-### Hardware Compatibility
-
-Linux supports vast hardware, but check:
-- WiFi chipsets (some require proprietary drivers)
-- Graphics cards (NVIDIA may need additional drivers)
-- Fingerprint readers and special laptop features
-
----
-
-## Getting Help and Documentation
-
-### Built-in Documentation
-
-### Man Pages (Manual Pages)
-```bash
-man command_name
-man ls
-man mkdir
+```mermaid
+flowchart TB
+    A["Your applications<br/>browser, editor, database"] --> B["Userland<br/>shell, tools, libraries, services"]
+    B --> C["Linux kernel"]
+    C --> D["Hardware<br/>CPU, memory, disk, network"]
 ```
 
-### Info Pages
-```bash
-info command_name
+Read the diagram from top to bottom. Each layer only talks to the layer directly beneath it. Applications use userland libraries, userland asks the kernel, and only the kernel touches hardware. A distribution is the whole stack above the hardware, assembled and tested by one group of people. That is why two distros can feel quite different while sharing the same kernel idea underneath.
+
+## A short history in plain words
+
+Linux did not appear from nowhere. Long before it existed, researchers built an operating system called **Unix**. Its ideas were powerful: small programs that do one job well, everything organised in files, many users sharing one machine. Unix spread through universities and companies, but much of it was owned and expensive.
+
+A group of developers then set out to write a free replacement for Unix, program by program. They produced the compiler, the shell, the core command-line tools and many libraries, but they still lacked a finished kernel.
+
+At that point a student named Linus Torvalds wrote a kernel as a personal project and shared it openly so others could read it and help. His kernel fit the missing piece perfectly. Combined with the free tools, it formed a complete, free operating system. Volunteers and, later, large companies kept improving it together.
+
+Notice the lesson here: Linux succeeded because the pieces were open. Anyone could fix a bug, add hardware support or build a variant, and the best changes were shared back to everyone.
+
+```mermaid
+timeline
+    title How the pieces came together
+    Unix era : Powerful ideas, but owned software
+    Free tools : Volunteers rewrite the tools as free software
+    Missing kernel : The tools still need a kernel
+    Linux kernel : Shared openly and joined with the tools
+    Distributions : Teams package kernel and tools for everyone
 ```
 
-### Help Option
-```bash
-command_name --help
-ls --help
+The timeline is an order of events, not a calendar. The point is that Linux is the meeting of two efforts: free tools and a free kernel.
+
+## Open source and licensing
+
+**Open source** means the source code, the human-readable instructions that make a program, is available for you to read, change and share. A **license** is the legal document that says exactly what you are allowed to do with that code. Without a license, code is usually off limits even if you can see it.
+
+Linux uses a family of licenses often called **copyleft**. In simple terms, the kernel's license says: you may use it, study it, change it and redistribute it, but if you distribute your modified version you must give recipients the same freedoms and the source code of your changes. This keeps improvements flowing back into the community.
+
+Other open source licenses are more relaxed. **Permissive** licenses let you use the code in almost any project, even closed products, as long as you keep a copyright notice. Both kinds are open source; they differ in what they require from people who redistribute.
+
+Two points often confuse beginners. First, "free" here is about freedom, not price. Many Linux distributions cost nothing, but companies can also sell support, hardware or services around them. Second, open source does not mean "no rules". You must still follow the license of any code you reuse, so always read it.
+
+## Why Linux runs servers
+
+A **server** is a computer whose job is to answer requests from other computers, such as sending a web page or storing a database. Servers run for months without a break, usually with nobody sitting in front of them. Linux fits this life well for several reasons.
+
+It can be managed entirely from the command line, which means an administrator can control a machine on the other side of the world over a network connection. It does not need a graphical desktop, so a server can save its memory for real work. Most changes take effect without restarting the machine.
+
+Linux also has a strong **permission** system: every file and every program belongs to an owner, and ordinary users cannot change things they do not own. A mistake or a piece of malicious software running as an ordinary user is limited in the damage it can do.
+
+Finally, there is no per-machine license fee, so companies can start a thousand servers as easily as one, and the openness means problems can be investigated down to the source code. The combination of stability, control, security and low friction explains why so much server software is written for Linux first.
+
+## Phones, containers and clouds
+
+Servers are only one home for the kernel. Many phones and tablets run an operating system built on the Linux kernel, with a very different userland on top. Routers, TVs, cars and many other embedded devices do the same, because a small, configurable kernel is easy to adapt to custom hardware.
+
+A **container** is a way to run a program in an isolated box with its own view of files, processes and the network, while still sharing the host's kernel. Containers rely on features inside the Linux kernel to build that isolation. Because they share the kernel instead of running a whole operating system each, they start quickly and use little memory.
+
+Public clouds such as AWS, Azure and Google Cloud rent you virtual machines, and Linux is the most common operating system people choose to run in them. When you deploy a web application, it is very likely running in a Linux container, on a Linux virtual machine, in a data centre full of Linux hosts.
+
+This is why learning Linux pays off everywhere: the same commands you use on a practice machine work on the real systems that run your future projects.
+
+## A map of distribution families
+
+With hundreds of distributions available, how do you choose? Most belong to a few **families** that share a package format and many conventions. Learning one distro in a family prepares you for the others.
+
+| Family | Examples | Typical use | Package tool style |
+|---|---|---|---|
+| Debian family | Debian, Ubuntu, Linux Mint | Desktops, servers, beginners | `apt` |
+| Red Hat family | Fedora, Rocky Linux, AlmaLinux | Enterprise servers | `dnf` |
+| Arch family | Arch Linux, Manjaro | Enthusiasts who want control | `pacman` |
+| Minimal | Alpine Linux | Small containers | `apk` |
+
+For this course, any mainstream distribution works. If you have no preference, pick one from the Debian family because it has the most beginner tutorials and answers online. Most commands you learn are identical everywhere; the main difference is how software is installed, which a later lesson covers.
+
+The best distro is the one you will actually use. Do not spend a week comparing them before you start; your skills transfer between all of them.
+
+## Trying Linux safely
+
+You can learn Linux without touching your current computer's data. Each method below keeps your real files out of harm's way, with different trade-offs.
+
+```mermaid
+flowchart LR
+    A["I want to try Linux"] --> B{"Which fits me?"}
+    B -->|"Safe, full system"| C["Virtual machine"]
+    B -->|"Try on real hardware"| D["Live USB"]
+    B -->|"Nothing to install"| E["Cloud shell"]
+    B -->|"Windows user"| F["Windows Subsystem for Linux"]
 ```
 
-### Documentation Directories
-```bash
-/usr/share/doc/
-/usr/share/man/
+A **virtual machine** (VM) is a pretend computer running inside a window on your real one, using programs such as VirtualBox or UTM. You install a distro into a virtual disk file. If you break it, you delete the file and start again. This is the safest full experience.
+
+A **live USB** boots a complete Linux from a USB stick without installing anything. Your internal disk stays untouched unless you choose to install. Be careful with the installer step: it can erase a disk, so read each screen.
+
+A **cloud shell** is a Linux terminal in your browser that a provider hosts for you. It needs no installation, which is perfect for quick practice. Windows users can also enable the Windows Subsystem for Linux for a real Linux command line next to their normal programs.
+
+## Your first terminal session
+
+A **terminal** is a window where you type commands; the **shell** inside it reads and runs them. Open one and look at the **prompt**, the text waiting for you to type. It often looks like this:
+
+```text
+student@linuxbox:~$
 ```
 
-### Online Resources
+Read it in parts. `student` is your username, `linuxbox` is the computer's name, `~` is your current location (the tilde is shorthand for your home directory) and `$` means an ordinary user. A `#` ending instead usually means the all-powerful administrator account, which deserves extra care.
 
-### Official Documentation
-- Distribution-specific docs (Ubuntu, Fedora, Arch Wiki)
-- Project websites and wikis
-
-### Community Forums
-- StackOverflow
-- Unix & Linux Stack Exchange
-- Distribution forums (Ubuntu Forums, Fedora Discussion)
-
-### Learning Platforms
-- Linux Journey
-- The Linux Documentation Project
-- DigitalOcean Tutorials
-
-### Getting Community Help
-
-- Be specific about your problem
-- Include error messages
-- Mention your distribution and version
-- Show what you've tried
-- Be patient and respectful
-
----
-
-## The Linux Philosophy
-
-### Unix Philosophy Principles
-
-Linux inherits and follows the Unix philosophy:
-
-### 1. Do One Thing Well
-Programs should have a single, well-defined purpose and excel at it.
-
-### 2. Everything is a File
-Devices, processes, and system resources are represented as files for uniform access.
-
-### 3. Small, Modular Tools
-Small programs that can be combined to accomplish complex tasks.
-
-### 4. Text-based Configuration
-Configuration files are plain text, making them easy to read, edit, and version control.
-
-### 5. Chain Programs Together
-Use pipes and redirection to connect programs:
-```bash
-cat file.txt | grep "error" | wc -l
-```
-
-### Design Principles
-
-- **Portability**: Run across different hardware
-- **Reliability**: Stable, well-tested code
-- **Simplicity**: Clear, maintainable design
-- **Modularity**: Independent, replaceable components
-
-### Cultural Values
-
-- **RTFM**: Read The Friendly Manual
-- **KISS**: Keep It Simple, Stupid
-- **Automation**: Script repetitive tasks
-- **Sharing**: Contribute back to community
-
----
-
-## Command Line Interface Basics
-
-### What is the Command Line?
-
-A text-based interface where users type commands to interact with the operating system, also called:
-- **Terminal**: The application window
-- **Shell**: The command interpreter (bash, zsh, fish)
-- **Console**: Physical or virtual text interface
-
-### Why Use the Command Line?
-
-### Advantages
-- **Efficiency**: Faster than GUI for many tasks
-- **Automation**: Scripts for repetitive tasks
-- **Remote Access**: SSH to manage servers
-- **Power**: Access to all system capabilities
-- **Resource-light**: Works on minimal systems
-
-### Common Misconceptions
-- Not just for "hackers" or experts
-- Modern and actively developed
-- Tab completion and history help usability
-- GUIs often just wrap CLI commands
-
-### Basic Terminal Anatomy
-
-```
-username@hostname:~$ command arguments
-```
-
-- **username**: Current user
-- **hostname**: Computer name
-- **~**: Current directory (home)
-- **$**: Regular user prompt (# for root)
-- **command**: Program to run
-- **arguments**: Options and parameters
-
----
-
-## Linux Directory Structure
-
-### Filesystem Hierarchy Standard (FHS)
-
-Linux uses a hierarchical directory structure starting from root (/)
-
-### Top-Level Directories
-
-### Essential Directories
-- **/**: Root directory, top of the hierarchy
-- **/bin**: Essential user command binaries
-- **/boot**: Boot loader files, kernel
-- **/etc**: System configuration files
-- **/home**: User home directories
-- **/root**: Root user's home directory
-
-### System Directories
-- **/dev**: Device files (hardware representations)
-- **/proc**: Process and kernel information
-- **/sys**: System and device information
-- **/tmp**: Temporary files (cleared on reboot)
-
-### Program Directories
-- **/usr**: User programs and data (largest directory)
-- **/usr/bin**: User commands
-- **/usr/lib**: Libraries for programs
-- **/usr/share**: Shared data (documentation, icons)
-- **/opt**: Optional/third-party software
-
-### Variable Data
-- **/var**: Variable data (logs, caches, databases)
-- **/var/log**: System and application logs
-
-### Key Concepts
-
-Everything starts from / (no drive letters like C: or D:)
-
----
-
-## Root vs Regular Users
-
-### User Types
-
-### Regular User
-- Limited permissions
-- Can only modify own files
-- Cannot install system-wide software
-- Cannot change system settings
-- Prompt: `$`
-
-### Root (Superuser)
-- Complete system control
-- Can modify any file
-- Can install/remove any software
-- Can access all processes
-- Prompt: `#`
-- **Dangerous**: One wrong command can break system
-
-### Security Model
-
-Linux uses a strict permission system:
-- Every file has an owner
-- Every process runs as a user
-- Users can only affect their own resources
-- Root can override all permissions
-
-### Gaining Root Privileges
-
-### sudo (Recommended)
-```bash
-sudo command_name
-```
-- Runs single command as root
-- Requires user password
-- Logged for auditing
-- User must be in sudo/wheel group
-
-### su (Switch User)
-```bash
-su -
-```
-- Switches to root account
-- Requires root password
-- Opens root shell (dangerous)
-
-### Best Practices
-
-- Don't run as root normally
-- Use sudo for administrative tasks
-- Disable root login on servers
-- Grant sudo access carefully
-
----
-
-## File Permissions Introduction
-
-### Permission Model
-
-Every file and directory has three types of permissions for three categories of users.
-
-### Permission Types
-
-- **r (read)**: View file contents or list directory
-- **w (write)**: Modify file or add/remove files in directory
-- **x (execute)**: Run file as program or enter directory
-
-### User Categories
-
-- **Owner (u)**: The user who owns the file
-- **Group (g)**: Users in the file's group
-- **Others (o)**: Everyone else
-
-### Reading Permissions
+Try these harmless commands. Type each one and press Enter:
 
 ```bash
-ls -l file.txt
--rw-r--r-- 1 user group 1234 Jan 15 10:30 file.txt
+whoami
+pwd
+uname -s
+echo "Hello, Linux"
 ```
 
-Breaking down: `-rw-r--r--`
-- First `-`: File type (- = regular file, d = directory)
-- `rw-`: Owner can read and write
-- `r--`: Group can only read
-- `r--`: Others can only read
+An example of the output:
 
-### Common Permission Patterns
-
-- **644** (`rw-r--r--`): Regular files (owner writes, others read)
-- **755** (`rwxr-xr-x`): Executable files, directories
-- **700** (`rwx------`): Private files (owner only)
-- **777** (`rwxrwxrwx`): Everyone can do everything (dangerous!)
-
----
-
-## Package Management Concept
-
-### What is a Package?
-
-A package is a compressed archive containing:
-- Program files and binaries
-- Configuration files
-- Documentation
-- Metadata (dependencies, version, description)
-- Installation/removal scripts
-
-### Package Manager Benefits
-
-### Centralized Management
-- Install, update, remove software from one tool
-- No hunting for downloads on websites
-- Verified, tested software
-
-### Dependency Resolution
-- Automatically installs required libraries
-- Prevents conflicts between versions
-- Maintains system consistency
-
-### Security
-- Packages signed by maintainers
-- Security updates distributed quickly
-- Centralized vulnerability tracking
-
-### Major Package Systems
-
-### Debian-based (apt/dpkg)
-- Used by: Ubuntu, Debian, Mint
-- Format: .deb files
-- Commands: `apt install`, `apt update`, `apt upgrade`
-
-### Red Hat-based (yum/dnf/rpm)
-- Used by: RHEL, Fedora, CentOS
-- Format: .rpm files
-- Commands: `dnf install`, `dnf update`
-
-### Other Systems
-- **Arch**: pacman
-- **openSUSE**: zypper
-- **Alpine**: apk
-
----
-
-## Process Management Basics
-
-### What is a Process?
-
-A process is a running instance of a program with:
-- Unique Process ID (PID)
-- Allocated memory
-- System resources (CPU time, file handles)
-- Owner (user who started it)
-
-### Process States
-
-- **Running**: Currently executing on CPU
-- **Sleeping**: Waiting for event (I/O, timer)
-- **Stopped**: Suspended (Ctrl+Z)
-- **Zombie**: Finished but not cleaned up
-
-### Viewing Processes
-
-### ps (Process Status)
-```bash
-ps aux          # All processes, detailed
-ps -ef          # All processes, different format
-ps -u username  # Processes for specific user
+```text
+student
+/home/student
+Linux
+Hello, Linux
 ```
 
-### top (Interactive Monitor)
-```bash
-top
-```
-- Real-time process viewer
-- Shows CPU and memory usage
-- Interactive commands (k=kill, r=renice)
+`whoami` prints your username. `pwd` prints your working directory, meaning where you are. `uname -s` prints the kernel name, and `echo` prints the text you give it. Your names will differ, and on a Mac `uname -s` prints `Darwin`, because macOS is a different Unix-family system.
 
-### htop (Enhanced top)
-```bash
-htop
-```
-- Colored, user-friendly interface
-- Mouse support
-- Tree view of processes
+## Why the terminal feels different
 
-### Process Control
-
-- **Foreground**: Process occupies terminal
-- **Background**: Process runs independently (append `&`)
-- **Jobs**: Manage background processes in current shell
-
----
-
-## Text Editors Overview
-
-### Why Text Editors Matter
-
-In Linux, everything is configured through text files, so mastering a text editor is essential.
-
-### Editor Categories
-
-### GUI Editors (Graphical)
-- **gedit**: GNOME default, simple
-- **Kate/KWrite**: KDE editors
-- **VS Code**: Modern, feature-rich, popular with developers
-- **Sublime Text**: Fast, polished
-- **Atom**: Hackable, now discontinued
-
-### Terminal Editors (CLI)
-
-#### nano
-- Beginner-friendly
-- Shows commands at bottom
-- Quick edits
-```bash
-nano filename
-```
-
-#### vim/vi
-- Powerful, modal editor
-- Steep learning curve
-- Ubiquitous (on every Linux system)
-- Highly efficient once learned
-```bash
-vim filename
-```
-
-#### emacs
-- Extremely powerful and extensible
-- Operating system, not just editor
-- Keyboard-driven
-- Large feature set
-
-### Choosing an Editor
-
-- **New users**: Start with nano or GUI editor
-- **System admin**: Learn vim basics (always available remotely)
-- **Developer**: VS Code or vim with plugins
-- **Power user**: vim or emacs for maximum efficiency
-
----
-
-## Linux in the Real World
-
-### Enterprise Usage
-
-### Servers
-- **Web Servers**: Apache, Nginx power most websites
-- **Database Servers**: MySQL, PostgreSQL, MongoDB
-- **Application Servers**: Java, Python, Node.js apps
-- **Cloud Infrastructure**: AWS, Google Cloud, Azure
-
-### Supercomputers
-- 100% of top 500 supercomputers run Linux
-- Scientific computing, weather modeling, research
-
-### Embedded Systems
-- **Routers/Switches**: Network equipment
-- **Smart TVs**: Samsung, LG use Linux
-- **Automotive**: Tesla, many car infotainment systems
-- **IoT Devices**: Smart home devices, industrial sensors
-
-### Consumer Products
-
-### Mobile
-- **Android**: Most popular mobile OS (Linux kernel)
-- Over 2.5 billion active devices
-
-### Gaming
-- **Steam Deck**: Handheld gaming PC runs Linux
-- **PlayStation**: Uses FreeBSD kernel
-- **Proton**: Compatibility layer for Windows games
-
-### Development
-
-- **Docker/Kubernetes**: Container orchestration
-- **DevOps**: CI/CD pipelines, automation
-- **Web Development**: Node.js, Python, Ruby servers
-- **Version Control**: Git development platform
-
----
-
-## Linux Security Model
-
-### Security by Design
-
-Linux inherits Unix's security-first architecture:
-
-### Multi-User Isolation
-- Each user has separate space
-- Processes run with user's permissions
-- Users can't access others' data without permission
-
-### Privilege Separation
-- Regular users have limited access
-- Administrative tasks require elevation (sudo)
-- Principle of least privilege
-
-### File Permissions
-- Granular control (owner, group, others)
-- Execute permission prevents accidental code execution
-- No concept of "file extension determines behavior"
-
-### Security Features
-
-### SELinux / AppArmor
-- Mandatory Access Control (MAC)
-- Confines programs to specific resources
-- Additional layer beyond traditional permissions
-
-### Firewall
-- **iptables/nftables**: Kernel-level packet filtering
-- **ufw**: User-friendly firewall interface
-- **firewalld**: Dynamic firewall management
-
-### SSH (Secure Shell)
-- Encrypted remote access
-- Key-based authentication
-- Industry standard for server management
-
-### Security Best Practices
-
-- Keep system updated
-- Use strong passwords
-- Disable root SSH login
-- Run only necessary services
-- Regular backups
-- Monitor logs for suspicious activity
-
----
-
-## The Linux Kernel
-
-### What is the Kernel?
-
-The kernel is the core of the operating system that manages:
-- Hardware resources (CPU, memory, devices)
-- Process scheduling
-- Memory management
-- Device drivers
-- System calls
-
-### Kernel Architecture
-
-### Monolithic Design
-- All core services in kernel space
-- Device drivers run in kernel
-- Fast performance
-- One crash can affect whole system
-
-### Key Components
-
-#### Process Scheduler
-- Decides which processes run when
-- Manages CPU time allocation
-- Supports multi-core scheduling
-
-#### Memory Manager
-- Virtual memory management
-- Page cache for file system
-- Swap management
-
-#### Device Drivers
-- Interface between hardware and software
-- Block devices (disks)
-- Character devices (keyboards, mice)
-- Network devices
-
-#### File Systems
-- VFS (Virtual File System) layer
-- Supports: ext4, XFS, Btrfs, NFS, etc.
-
-#### Networking Stack
-- TCP/IP implementation
-- Socket interface
-- Netfilter (firewall)
-
-### Kernel Versions
-
-Format: `major.minor.patch`
-- Example: 6.5.7
-- LTS (Long Term Support) versions for stability
-- Mainline for latest features
-
----
-
-## System Boot Process
-
-### Boot Sequence Overview
-
-Understanding how Linux starts helps troubleshoot boot issues.
-
-### Boot Stages
-
-### 1. BIOS/UEFI
-- Power-on self-test (POST)
-- Initialize hardware
-- Load boot loader from disk
-
-### 2. Boot Loader (GRUB)
-- GRUB (Grand Unified Bootloader) is most common
-- Displays boot menu
-- Loads Linux kernel into memory
-- Passes kernel parameters
-
-### 3. Kernel Initialization
-- Decompresses itself
-- Initializes hardware
-- Mounts initial RAM filesystem (initramfs)
-- Starts init system
-
-### 4. Init System (systemd)
-- First process (PID 1)
-- Starts system services
-- Mounts filesystems
-- Configures network
-- Reaches target state (multi-user, graphical)
-
-### 5. Login
-- Display manager (graphical) or getty (text)
-- User authentication
-- Start user session
-
-### Boot Targets/Runlevels
-
-- **multi-user.target**: Text mode, full system
-- **graphical.target**: GUI desktop
-- **rescue.target**: Single-user maintenance mode
-- **emergency.target**: Minimal emergency shell
-
----
-
-## System Services and Daemons
-
-### What are Daemons?
-
-Daemons are background processes that run continuously, providing services without user interaction.
-
-### Common Characteristics
-- Start at boot
-- Run in background
-- Often end with 'd' (sshd, httpd, systemd)
-- No controlling terminal
-- Respond to events or requests
-
-### Service Management (systemd)
-
-### Managing Services
-```bash
-# Start a service
-systemctl start service_name
-
-# Stop a service
-systemctl stop service_name
-
-# Restart a service
-systemctl restart service_name
-
-# Enable at boot
-systemctl enable service_name
-
-# Disable at boot
-systemctl disable service_name
-
-# Check status
-systemctl status service_name
-```
-
-### Viewing Services
-```bash
-# List all services
-systemctl list-units --type=service
-
-# List enabled services
-systemctl list-unit-files --type=service --state=enabled
-
-# View logs
-journalctl -u service_name
-```
-
-### Common System Daemons
-
-- **sshd**: Secure Shell daemon
-- **cron**: Scheduled task daemon
-- **systemd-networkd**: Network configuration
-- **rsyslog**: System logging
-- **dbus**: Inter-process communication
-
----
-
-## Logging and Troubleshooting
-
-### System Logging
-
-Linux maintains detailed logs for troubleshooting and monitoring.
-
-### Log Locations
-
-### Traditional Logs (/var/log/)
-- **/var/log/syslog**: Main system log (Debian/Ubuntu)
-- **/var/log/messages**: Main system log (RHEL/CentOS)
-- **/var/log/auth.log**: Authentication attempts
-- **/var/log/kern.log**: Kernel messages
-- **/var/log/dmesg**: Boot and hardware messages
-- **/var/log/apache2/**: Web server logs
-- **/var/log/nginx/**: Nginx logs
-
-### systemd Journal
-Modern systems use journalctl:
-```bash
-# View all logs
-journalctl
-
-# Follow logs in real-time
-journalctl -f
-
-# Logs since boot
-journalctl -b
-
-# Logs for specific service
-journalctl -u sshd
-
-# Logs from last hour
-journalctl --since "1 hour ago"
-
-# Priority filtering
-journalctl -p err
-```
-
-### Basic Troubleshooting Steps
-
-1. **Check logs** for error messages
-2. **Verify service status**: `systemctl status`
-3. **Check disk space**: `df -h`
-4. **Check memory**: `free -h`
-5. **Review recent changes**: What was installed/configured?
-6. **Search online**: Include distribution and error message
-
----
-
-## Networking Basics
-
-### Network Configuration
-
-Linux provides various tools for network management.
-
-### Viewing Network Information
-
-### IP Address
-```bash
-# Modern command
-ip addr show
-ip a
-
-# Older command (still common)
-ifconfig
-```
-
-### Network Interfaces
-- **lo**: Loopback (127.0.0.1)
-- **eth0/ens33**: Ethernet
-- **wlan0/wlp3s0**: WiFi
-
-### Routing Table
-```bash
-ip route show
-route -n
-```
-
-### DNS Configuration
-```bash
-# View DNS servers
-cat /etc/resolv.conf
-
-# Test DNS resolution
-nslookup example.com
-dig example.com
-```
-
-### Network Testing
-
-### Connectivity
-```bash
-# Test reachability
-ping google.com
-ping -c 4 8.8.8.8
-
-# Trace route
-traceroute google.com
-mtr google.com  # Better traceroute
-```
-
-### Port Testing
-```bash
-# Check open ports
-netstat -tulpn
-ss -tulpn
-
-# Test specific port
-telnet example.com 80
-nc -zv example.com 80
-```
-
-### Network Managers
-
-- **NetworkManager**: Desktop and laptop default
-- **systemd-networkd**: Server and minimal systems
-- **netplan**: Ubuntu configuration abstraction
-
----
-
-## Remote Access with SSH
-
-### SSH (Secure Shell)
-
-SSH provides encrypted remote access to Linux systems over the network.
-
-### Basic SSH Usage
-
-### Connecting to Remote System
-```bash
-# Basic connection
-ssh username@hostname
-
-# Connect to specific port
-ssh -p 2222 username@hostname
-
-# Run single command remotely
-ssh username@hostname "ls -la"
-```
-
-### SSH Keys (Recommended)
-
-#### Generate Key Pair
-```bash
-ssh-keygen -t ed25519 -C "your_email@example.com"
-```
-
-#### Copy Public Key to Server
-```bash
-ssh-copy-id username@hostname
-```
-
-#### Connect Without Password
-```bash
-ssh username@hostname
-# No password needed!
-```
-
-### SSH Configuration
-
-### Client Config (~/.ssh/config)
-```
-Host myserver
-    HostName 192.168.1.100
-    User admin
-    Port 22
-    IdentityFile ~/.ssh/id_ed25519
-```
-
-Then connect simply:
-```bash
-ssh myserver
-```
-
-### Server Config (/etc/ssh/sshd_config)
-Security settings:
-- Disable root login: `PermitRootLogin no`
-- Disable password auth: `PasswordAuthentication no`
-- Change default port: `Port 2222`
-
-### File Transfer with SCP/SFTP
+A graphical interface is fine for single, one-off tasks. A command line shines when you need to repeat, combine and automate work. Typing a command is a precise sentence: a **command** (the verb), optional **options** that change its behaviour, and **arguments** (what to act on).
 
 ```bash
-# Copy file to remote
-scp file.txt username@hostname:/path/
-
-# Copy from remote
-scp username@hostname:/path/file.txt .
-
-# Interactive file transfer
-sftp username@hostname
+ls -l /etc
 ```
 
----
+Here `ls` is the command, `-l` is an option that asks for a detailed listing, and `/etc` is the argument, the directory to list. Because commands are text, you can save them in a file, share them, and run them again identically on a thousand machines.
 
-## Essential Linux Commands
+The shell is also forgiving about learning. Press the Up arrow to bring back your previous command, and press Tab to complete file and command names, which saves typing and prevents spelling mistakes. The command `clear` tidies the screen, and `Ctrl+C` stops a command that is stuck. You will use these shortcuts constantly, so start building the habit on day one.
 
-### File Operations
+## Common mistakes
 
-### Navigation
-```bash
-pwd                 # Print working directory
-cd /path/to/dir     # Change directory
-cd ..               # Parent directory
-cd ~                # Home directory
-cd -                # Previous directory
-```
+- **Thinking Linux and a distribution are the same thing.** Linux is the kernel; Ubuntu or Fedora is a distribution. When you search for help, mention your distro, because package commands differ.
+- **Equating "free" with "no rules".** Open source software still has a license. Read it before reusing code in a project.
+- **Installing over a disk by accident.** When using a live USB or a first installation, use a virtual machine until you are comfortable, and back up your files before touching real partitions.
+- **Pasting commands you do not understand.** A command copied from a web page can delete or change things. Read it, look up unfamiliar parts, and test in a disposable VM.
+- **Practising only by reading.** The terminal is a skill. Type every example yourself and vary it.
 
-### Listing Files
-```bash
-ls                  # List files
-ls -l               # Long format with details
-ls -la              # Include hidden files
-ls -lh              # Human-readable sizes
-```
+## Quick check
 
-### File Manipulation
-```bash
-touch file.txt      # Create empty file
-cp source dest      # Copy file
-cp -r dir1 dir2     # Copy directory recursively
-mv old new          # Move/rename file
-rm file.txt         # Remove file
-rm -r directory     # Remove directory recursively
-rm -rf dir          # Force remove (dangerous!)
-```
+1. What is the difference between the Linux kernel and a Linux distribution?
 
-### Directory Operations
-```bash
-mkdir directory     # Create directory
-mkdir -p a/b/c      # Create nested directories
-rmdir directory     # Remove empty directory
-```
+**Answer:** The kernel is the core program that controls hardware and shares it among programs. A distribution bundles a kernel with userland software, an installer and a package system into a complete, installable operating system.
 
-### File Viewing
+2. Why does a program ask the kernel to use the disk instead of writing to it directly?
 
-```bash
-cat file.txt        # Display entire file
-less file.txt       # Page through file
-head file.txt       # First 10 lines
-head -n 20 file.txt # First 20 lines
-tail file.txt       # Last 10 lines
-tail -f log.txt     # Follow file (real-time)
-```
+**Answer:** So the kernel can protect and share hardware fairly. Direct access would let programs overwrite each other's data and crash the whole machine.
 
-### Searching
+3. Name two safe ways to practise Linux without risking your own files.
 
-```bash
-grep "pattern" file.txt         # Search in file
-grep -r "pattern" directory/    # Search recursively
-find /path -name "*.txt"        # Find files by name
-locate filename                 # Fast file search (needs database)
-```
+**Answer:** A virtual machine and a cloud shell. A live USB and Windows Subsystem for Linux are also valid.
 
----
+4. In the prompt `student@linuxbox:~$`, what do `~` and `$` mean?
 
-## Working with Archives
+**Answer:** `~` is shorthand for your home directory, your current location. `$` shows you are an ordinary user rather than the administrator.
 
-### Archive and Compression
+## Key takeaways
 
-Linux uses tar for archiving and various tools for compression.
-
-### tar (Tape Archive)
-
-### Creating Archives
-```bash
-# Create tar archive
-tar -cvf archive.tar directory/
-
-# Create compressed tar.gz (gzip)
-tar -czvf archive.tar.gz directory/
-
-# Create compressed tar.bz2 (bzip2, better compression)
-tar -cjvf archive.tar.bz2 directory/
-
-# Create tar.xz (best compression)
-tar -cJvf archive.tar.xz directory/
-```
-
-### Extracting Archives
-```bash
-# Extract tar
-tar -xvf archive.tar
-
-# Extract tar.gz
-tar -xzvf archive.tar.gz
-
-# Extract to specific directory
-tar -xzvf archive.tar.gz -C /path/to/dir
-
-# List contents without extracting
-tar -tzvf archive.tar.gz
-```
-
-### tar Options Explained
-- **c**: Create archive
-- **x**: Extract archive
-- **t**: List contents
-- **v**: Verbose output
-- **f**: File (specify filename)
-- **z**: gzip compression
-- **j**: bzip2 compression
-- **J**: xz compression
-
-### Other Compression Tools
-
-```bash
-# gzip
-gzip file.txt       # Creates file.txt.gz
-gunzip file.txt.gz  # Extracts file.txt
-
-# zip/unzip
-zip archive.zip files*
-unzip archive.zip
-```
-
----
-
-## Environment Variables
-
-### What are Environment Variables?
-
-Environment variables are dynamic values that affect running processes and programs.
-
-### Viewing Variables
-
-```bash
-# View all environment variables
-env
-printenv
-
-# View specific variable
-echo $HOME
-echo $PATH
-printenv HOME
-```
-
-### Common Environment Variables
-
-- **$HOME**: User's home directory
-- **$USER**: Current username
-- **$PATH**: Directories to search for commands
-- **$SHELL**: Current shell program
-- **$PWD**: Current working directory
-- **$LANG**: System language/locale
-- **$EDITOR**: Default text editor
-- **$TERM**: Terminal type
-
-### Setting Variables
-
-### Temporary (Current Session)
-```bash
-# Set variable
-MYVAR="Hello World"
-echo $MYVAR
-
-# Export for child processes
-export MYVAR="Hello World"
-```
-
-### Permanent (Shell Configuration)
-
-Add to `~/.bashrc` or `~/.bash_profile`:
-```bash
-export EDITOR=vim
-export PATH="$HOME/bin:$PATH"
-```
-
-Then reload:
-```bash
-source ~/.bashrc
-```
-
-### PATH Variable
-
-The most important variable - defines where to find commands:
-```bash
-# View current PATH
-echo $PATH
-
-# Add directory to PATH
-export PATH="$HOME/scripts:$PATH"
-```
-
-Directories are separated by colons (:)
-System searches left to right
-
----
-
-## Getting System Information
-
-### Hardware Information
-
-### CPU
-```bash
-lscpu                    # CPU details
-cat /proc/cpuinfo        # Detailed CPU info
-nproc                    # Number of cores
-```
-
-### Memory
-```bash
-free -h                  # RAM usage (human-readable)
-cat /proc/meminfo        # Detailed memory info
-vmstat                   # Virtual memory statistics
-```
-
-### Disk
-```bash
-lsblk                    # List block devices
-df -h                    # Disk space by filesystem
-du -sh directory/        # Directory size
-sudo fdisk -l            # Partition information
-```
-
-### Hardware Devices
-```bash
-lspci                    # PCI devices
-lsusb                    # USB devices
-lshw                     # Detailed hardware list
-```
-
-### System Information
-
-### Distribution/Version
-```bash
-cat /etc/os-release      # Distribution info
-uname -a                 # Kernel and system info
-uname -r                 # Kernel version
-hostnamectl              # System hostname and details
-```
-
-### Uptime and Load
-```bash
-uptime                   # System uptime and load
-w                        # Who is logged in
-last                     # Login history
-```
-
-### Date and Time
-```bash
-date                     # Current date/time
-timedatectl              # Time, timezone, NTP status
-cal                      # Calendar
-```
-
-### Performance Monitoring
-
-```bash
-top                      # Real-time process monitor
-htop                     # Enhanced interactive monitor
-iotop                    # Disk I/O monitor
-nethogs                  # Network bandwidth per process
-```
-
----
-
-## Next Steps in Your Linux Journey
-
-### What You've Learned
-
-You now understand:
-- Linux history, philosophy, and distributions
-- Basic command-line navigation
-- File system structure
-- User permissions and security
-- Package management concepts
-- Process management basics
-- System services and logging
-- Networking fundamentals
-- Remote access with SSH
-
-### Continuing Your Learning
-
-### Practice Environments
-- Run Linux as your daily driver
-- Set up virtual machines for experimentation
-- Get a VPS (DigitalOcean, Linode, AWS) for real server experience
-- Contribute to open-source projects
-
-### Upcoming Topics in This Course
-
-1. **Linux Architecture**: Deep dive into kernel and system components
-2. **File System**: Master file operations and permissions
-3. **Command Line**: Advanced bash techniques and utilities
-4. **User Management**: Comprehensive user and group administration
-5. **Package Management**: In-depth package system mastery
-6. **Shell Scripting**: Automation with bash scripts
-7. **System Administration**: Manage services, monitoring, maintenance
-
-### Resources to Explore
-
-- Linux Documentation Project (tldp.org)
-- ArchWiki (even for non-Arch users)
-- Unix & Linux Stack Exchange
-- Linux Academy / A Cloud Guru
-- Practice with CTF challenges (OverTheWire Bandit)
-
-### Remember
-
-- Don't be afraid to break things (in VMs!)
-- Read error messages carefully
-- Man pages are your friend
-- The community is helpful
-- Practice makes perfect
-
-**Ready for the deep dive? Let's continue!**
+- Linux is a kernel; a distribution adds userland software, an installer and package management to make a usable system.
+- Programs never touch hardware directly; they ask the kernel, which shares and protects resources.
+- Linux grew from the meeting of free tools and a shared kernel, and its openness drives its progress.
+- Open source means readable, changeable code governed by a license, and "free" refers to freedom more than price.
+- Servers, containers, clouds, phones and many devices run Linux, so your skills transfer widely.
+- A virtual machine, live USB or cloud shell lets you practise without risking your data.
+- A command is a verb plus options and arguments, and typed commands can be repeated and automated.
