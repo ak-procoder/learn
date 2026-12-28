@@ -6,6 +6,7 @@ import { ThemeToggle } from "@/components/theme/theme-toggle";
 import { routes } from "@/lib/routes";
 import { siteConfig } from "@/lib/site";
 
+import { MobileNav } from "./mobile-nav";
 import { NavLinks } from "./nav-links";
 
 export function SiteHeader() {
@@ -22,6 +23,7 @@ export function SiteHeader() {
         <div className="flex items-center gap-1">
           <NavLinks />
           <ThemeToggle />
+          <MobileNav />
         </div>
       </Container>
     </header>
