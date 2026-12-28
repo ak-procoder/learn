@@ -93,6 +93,17 @@ Rules:
 
 No code change is needed: new courses appear in the catalog, sidebar, sitemap and `llms.txt` automatically.
 
+### Checking lesson quality
+
+```bash
+npm run validate:content                 # every lesson
+npm run validate:content -- python       # one course folder
+```
+
+The validator (`scripts/validate-content.mjs`) fails on: invalid frontmatter, a filename prefix that does not match `order`, fewer than 1,200 prose words, fewer than 6 slides, fewer than 2 Mermaid diagrams, Mermaid diagrams that do not parse, Python snippets with syntax errors, unclosed code fences and placeholder text. It warns about slides longer than about 210 words, code blocks over 30 lines, and missing "Quick check" or "Key takeaways" sections. It runs in the deploy workflow, so a lesson that fails does not ship.
+
+A strong lesson explains why before how, gives a worked example, includes diagrams where a picture helps, and ends with common mistakes, a quick check and key takeaways.
+
 ## Adding a blog post
 
 Create `content/blogs/<slug>.md`:
