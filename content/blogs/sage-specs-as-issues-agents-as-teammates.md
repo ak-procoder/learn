@@ -1,159 +1,131 @@
 ---
-title: "SAGE: Specs as Issues, Agents as Teammates"
-summary: How we turned stakeholder conversations into governed, tested, deployed code, with GitHub as the only system of record.
+title: "SAGE Explained for Students: Specs as Issues, Agents as Teammates"
+summary: A student-friendly walk through SAGE, a template where an idea becomes a spec, a plan, tested code and a deployment, all tracked on GitHub.
 date: 2026-11-29
 tags: [agentic-ai, github, devops, architecture]
 ---
 
-*How we turned stakeholder conversations into governed, tested, deployed code, with GitHub as the only system of record.*
+*A student-friendly walk through SAGE, a template where an idea becomes a spec, a plan, tested code and a deployment, all tracked in one place.*
 
-## The problem
+## Why a student should care
 
-Most teams split their work across several places. Requirements live in documents, specs in a wiki or a `specs/` folder, tasks in an issue tracker, and the code somewhere else. Each hand-off loses information. A spec drifts from the code, a task loses its acceptance criteria, and nobody can say whether a requirement was actually tested.
+Anyone who has done a group project knows the pain. The requirements are in one chat, the plan is in a shared document, the tasks are on a sticky note and the code is in a repository. By week three nobody remembers what the teacher actually asked for, and two people have built the same feature in different ways.
 
-**SAGE** (Spec-driven Agentic Governance Engine) is a template repository that removes those hand-offs. It uses GitHub Discussions, Issues, Projects, Actions and Copilot agents as one pipeline, from the first conversation to production.
+Professional teams have the same problem at a larger scale. **SAGE** (Spec-driven Agentic Governance Engine) is a template repository that tries to fix it. It keeps the whole journey from first idea to running software inside GitHub, and it uses AI agents for the repetitive parts. It is a good case study in how software is likely to be built in the years ahead, so it is worth understanding even before you have a job.
+
+This post explains the idea in plain terms and ties each part back to things you already know from coursework.
 
 ## The idea in one paragraph
 
-A stakeholder discussion is refined into a **Spec** (a GitHub issue). Approved specs are decomposed by an agent into an **Epic -> Feature -> Task** hierarchy. A Product Owner approves the plan with a label, a builder agent implements each Task with a 1:1 test and updated docs, a guardian agent reviews the PR against the governance rules, and a gitflow pipeline promotes the change through dev and prod Kubernetes clusters. Every artifact is an issue or a PR, and every step is visible on one board.
+A conversation about what to build becomes a **Spec**, which is just a GitHub issue. An agent breaks the approved spec into an **Epic, then Features, then small Tasks**. A human approves the plan with a label. A builder agent writes the code for one Task at a time, together with a matching test and updated docs. A guardian agent reviews the pull request against a rulebook. Then the change moves through a development cluster and a production cluster. Every step is an issue or a pull request, so everything is visible on one board.
 
-## Architecture at a glance
+If it helps, think of it as a well-run group project where the work is always written down, the grading rubric is checked automatically, and the teacher (the human) still decides what gets submitted.
+
+## The big picture
 
 ```mermaid
-flowchart TD
-    D[Stakeholder Discussion<br/>labeled spec-ready] --> S
-
-    subgraph SPEC[Spec layer - Wombat skills]
-        S[Spec issues<br/>initiative / feature / capability]
-        S --> SL{{Board status<br/>Draft - Final - Locked - Promoted}}
-    end
-
-    S -- "Spec: #n" --> A[sage-architect agent<br/>01-discussion-to-issues]
-
-    subgraph PLAN[Planning layer]
-        A --> E[Epic]
-        E --> F[Feature]
-        F --> T[Task / Bug<br/>acceptance criteria, test plan, doc impact]
-    end
-
-    T --> PR1[Plan Review]
-    PR1 -- "Product Owner applies plan-approved" --> B[sage-builder agent<br/>02-assign-sage-builder]
-
-    subgraph BUILD[Delivery layer]
-        B --> BR[Branch feature/sage-n-slug]
-        BR --> CODE[src/ code + k8s/ manifests]
-        CODE --> TEST[tests/ 1:1 test file<br/>docs/ + README updates]
-        TEST --> PR[Pull Request to develop]
-        PR --> G[sage-guardian agent<br/>tests, docs, kustomize, branch rules,<br/>spec conformance]
-    end
-
-    G -- approved --> M[Merge to develop]
-
-    subgraph PIPE[03-gitflow-k8s-pipeline]
-        M --> DEV[Deploy to dev K8s]
-        DEV --> GATE{PO gate}
-        GATE -- approved --> REL[release/next -> main]
-        REL --> PROD[Deploy to prod K8s]
-        PROD --> CLEAN[04-cleanup-merged-branch]
-    end
-
-    BOARD[(SAGE Delivery Board<br/>00-project-sync)]
-    S -.-> BOARD
-    T -.-> BOARD
-    PR -.-> BOARD
-    DEV -.-> BOARD
-    PROD -.-> BOARD
+flowchart LR
+    D[Discussion<br/>what should we build?] --> S[Spec<br/>a GitHub issue]
+    S --> P[Planning agent<br/>Epic, Features, Tasks]
+    P --> H1{Human approves<br/>the plan}
+    H1 --> B[Builder agent<br/>code, test, docs]
+    B --> G[Guardian agent<br/>reviews the pull request]
+    G --> DEV[Dev cluster]
+    DEV --> H2{Human approves<br/>the release}
+    H2 --> PROD[Production cluster]
 ```
 
-## The five layers
+Notice the two diamonds. Agents do the work between them, but a person decides at both points.
+
+## The five layers, student edition
 
 ### 1. Specs are issues, not files
 
-SAGE bundles a subset of the Wombat skill pack: discover, author and evolve skills for features, initiatives and capabilities, plus audits that check requirement coverage. In a normal Wombat repo the output is markdown files in a `specs/` folder. In SAGE the storage layer is replaced:
+A **spec** is a written description of what the software must do. Normally it sits in a document or a `specs/` folder. In SAGE every spec is a GitHub issue with a status such as Draft, Final, Locked or Promoted.
 
-- Every spec is a GitHub issue of the native Issue Type `Spec`, with a title such as `[feature] user-profile-creation` or `[capability] profile-permission-evaluation 1.0.0`.
-- Feature specs are sub-issues of their initiative, and e2e-architecture issues are sub-issues of their feature.
-- Generated contracts (OpenAPI, examples) are named comments on the capability issue.
-- `scripts/spec-issue.sh` is the only code that reads or writes specs, so skills never touch paths.
-- The lifecycle is the **board Status**: `Spec Draft`, `Spec Final`, `Spec Locked`, `Spec Promoted`, `Spec Archived`. Only `Spec Draft` is editable, and the script refuses updates otherwise.
+Why is that clever? Issues already come with history, comments, notifications, search and permissions. You get all of that for free instead of building it yourself. It is the same reason you might use a shared task board for a project instead of emailing files around.
 
-This gives specs the things GitHub already does well: history, comments, notifications, permissions and search. It also keeps spec churn out of the git history and out of code review.
+A good habit to copy right now is to write down what "done" means before you start coding. That single habit makes assignments and capstone projects much less stressful.
 
-### 2. A planning agent turns consensus into work
+### 2. A planning agent turns the discussion into tasks
 
-When a Discussion is marked `spec-ready`, the `sage-architect` agent reads the thread and any matching Spec issues. It creates one Epic, then Feature sub-issues, then atomic Task sub-issues. Each Task carries:
+Big goals are hard to start on. Once a discussion is marked ready, a planning agent reads it and creates a hierarchy.
 
-- acceptance criteria, with the spec's requirement ids cited (`Spec: #n`)
-- an implementation plan naming exact files in `src/` and `k8s/`
-- a test plan naming the exact test file `tests/task_<issue>_<slug>.test.*`
-- the documentation files that must change
+- An **Epic** is the big goal.
+- A **Feature** is one slice of it.
+- A **Task** is a small piece that one person (or agent) can finish.
 
-Tasks land in **Plan Review**. Nothing is built until a human applies `plan-approved`.
+Each Task lists its acceptance criteria, the files to change, the exact test file to write and the docs to update. If you have ever been told to "break the problem down", this is the same skill, made very explicit.
 
-### 3. A builder agent implements, one Task at a time
+### 3. A builder agent does one Task at a time
 
-Applying `plan-approved` moves the Task to **In Progress** and assigns `sage-builder`. The builder:
+After a human adds the `plan-approved` label, the builder agent creates a branch, writes the code, writes a test, updates the docs and opens a pull request. Working on one small Task per branch is something you can practise today. Small pull requests are easier to review, easier to undo and much less scary to merge.
 
-1. branches `feature/sage-<issue>-<slug>` off `develop`
-2. implements in `src/` (and `k8s/` if needed), against the cited spec contracts
-3. writes the 1:1 test and runs the suite
-4. updates `README.md` and `docs/`
-5. opens a PR to `develop` and posts a structured summary on the Task
+### 4. A guardian agent checks the rules
 
-The branch name matters. The board sync workflow derives the Task number from it.
+The guardian is like a very patient teaching assistant. It checks that the branch name follows the convention, that each changed module has a test, that the tests pass, that the docs were updated and that the deployment files still build. When a Task points to a spec, it also checks that the code really matches what the spec asked for.
 
-### 4. A guardian agent enforces the rules
-
-`sage-guardian` reviews every PR. It checks the base branch and branch name, that each changed module has a matching test and the tests pass, that docs were updated in the same PR, and that `kubectl kustomize` renders the dev and prod overlays. When the Task cites a spec, it also checks that each cited requirement is implemented and tested and that the code matches the capability contract.
-
-### 5. Gitflow with Kubernetes gates
+### 5. Gitflow with human gates
 
 ```text
-feature/sage-* -> develop -> dev K8s -> PO gate -> main -> prod K8s -> cleanup
+feature branch -> develop -> dev cluster -> human gate -> main -> production
 ```
 
-Merging to `develop` deploys to the dev cluster through Kustomize overlays. After the Product Owner gate, production promotion goes through `release/next`, deploys to prod, closes the delivered issues, and deletes the merged feature branch. `develop` and `main` are never deleted.
+Changes land on `develop` first and are deployed to a safe dev environment. Only after a human approves does the change move to `main` and production. This staged path is how real teams avoid breaking a live product, and it is worth learning early.
 
-## One board, one status model
+## One board for everything
 
-A single Project board tracks everything. The sync workflow places each item by its type and events:
+A single project board shows where every item stands. The status changes automatically as things happen.
 
-| Event | Status |
+| Event | Board status |
 | --- | --- |
 | Epic or Feature opened | Backlog |
 | Task or Bug opened | Plan Review |
 | Spec opened | Spec Draft |
-| `plan-approved` applied | In Progress |
-| PR opened | PR Review |
-| Deployed to dev / prod | Dev Deployed / Prod Deployed |
+| `plan-approved` label applied | In Progress |
+| Pull request opened | PR Review |
+| Deployed to dev or production | Dev Deployed or Prod Deployed |
 
-Spec statuses (`Spec Final`, `Spec Locked`, `Spec Promoted`, `Spec Archived`) are set by the Wombat lifecycle skills, not by workflows.
+Because the board updates itself, nobody has to ask "what is the status?" in a chat.
 
-## Governance rules, enforced everywhere
+## The rules that keep it honest
 
-- **Code lives in `src/`**, deployment config in `k8s/`, tests in `tests/`, and docs in `docs/`.
-- **Every Task or Bug has a 1:1 test file.** No test, no merge.
-- **Living documentation**: a PR that changes `src/` or `k8s/` must update the docs in the same PR.
-- **No type labels.** Epics, Features, Tasks and Bugs are native Issue Types linked as sub-issues.
-- **Humans hold the gates.** People approve the plan (`plan-approved`) and the production release. Agents never apply either.
+- **Every Task or Bug has its own test.** No test, no merge.
+- **Docs change with the code**, in the same pull request.
+- **Code, deployment config, tests and docs each have a fixed folder.**
+- **Humans hold the gates.** People approve the plan and the production release. Agents never do.
 
-These rules live in `.github/copilot-instructions.md`, so the agents and the Copilot reviewer read the same text people do.
+These rules live in one instructions file, so people and agents read the same text. That is a nice lesson in itself, because a rule that only exists in someone's head is not really a rule.
 
-## Bootstrapping a new project
+## Trade-offs worth noticing
 
-1. Create a repository from the template.
-2. `bootstrap-sage.yml` scaffolds the structure, creates `develop`, sets branch protection, GitHub Environments and the Project board.
-3. Add the organization secrets (Copilot token, agent token, dev and prod kubeconfigs, registry credentials, admin token).
-4. An org admin creates the `Spec` issue type.
-5. Start a Discussion.
+No design is perfect, and noticing the downsides is how you learn to judge designs.
 
-## Trade-offs
+- **Issues have a size limit**, so a very long spec has to be split up.
+- **Specs are not in the git history.** The issue's edit history is the audit trail, so a code change and a spec change are not tied to one commit.
+- **The pipeline is only as good as the agents.** The human gates are what make that acceptable.
 
-- **Issue bodies have a size limit** (about 65,000 characters), so very long specs must be split.
-- **Specs are not in the git history.** The issue's edit history is the audit trail, so code and spec changes are not tied to one commit.
-- **Some Wombat skills are only lightly adapted.** The core author, evolve and lifecycle skills work with issues. The audit and principle skills mostly rely on a general instruction to use issues instead of files.
-- **Agent quality bounds the pipeline.** The human gates are what make that acceptable.
+## What I would take away as a student
+
+1. **Write it down first.** A clear spec saves more time than it costs.
+2. **Break big goals into small tasks.** Each one should be testable on its own.
+3. **Tests are part of the work**, not an extra step at the end.
+4. **Automate the boring checks** so people can spend their attention on decisions.
+5. **Keep a human in charge of the important gates.** AI can draft and review, but accountability stays with people.
+6. **Learn the tools around the code.** Issues, pull requests, branches and CI are part of the job, not side topics.
+
+## Try a mini version yourself
+
+You do not need a cluster to practise this. For your next team project, try the following.
+
+1. Open an issue that describes the goal and what "done" looks like.
+2. Split it into small issues that each have a checklist.
+3. Work on one branch per issue and open a small pull request.
+4. Add at least one test for each change.
+5. Ask a teammate (or an AI assistant) to review against your checklist, then merge only when you agree.
+
+That is SAGE at classroom scale, and the habits carry straight over to real teams.
 
 ## Takeaway
 
-SAGE treats the delivery process as the product. The pipeline from spec to production is built from tools the team already uses, and the rules are written in a form that both people and agents can follow. Humans decide what to build and when to ship. Agents do the decomposition, implementation and review in between.
+SAGE treats the delivery process as the product. It is built from tools many students already use, and its rules are written so that both people and agents can follow them. Humans decide what to build and when to ship. Agents handle the planning, building and reviewing in between. Understanding that split is a head start for anyone entering software today.
