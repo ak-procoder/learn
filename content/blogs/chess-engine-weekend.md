@@ -1,7 +1,7 @@
 ---
 title: "Build a Simple Chess Engine in a Weekend"
 summary: "Let a library handle the rules, then write the thinking yourself: material evaluation, negamax with alpha-beta, move ordering and a tiny UCI interface."
-date: 2026-08-16
+date: 2026-10-25
 tags: [chess, python, game-ai, algorithms]
 ---
 

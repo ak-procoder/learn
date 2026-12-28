@@ -1,7 +1,7 @@
 ---
 title: "A First-Year Computer Science Roadmap for High Schoolers"
 summary: What to learn, in what order, and how to practise, so your first year of computer science builds real skill instead of a pile of half-finished tutorials.
-date: 2024-12-08
+date: 2025-12-07
 tags: [computer-science, beginners, python, learning]
 ---
 

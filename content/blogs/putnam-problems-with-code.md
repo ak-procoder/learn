@@ -1,7 +1,7 @@
 ---
 title: "Putnam-Style Problems with Code: Explore First, Then Prove"
 summary: "Use brute force to spot patterns and test conjectures in competition-style math problems, then see why a short human proof is still the only thing that settles them."
-date: 2026-03-08
+date: 2026-07-26
 tags: [math, python, problem-solving, proofs]
 ---
 

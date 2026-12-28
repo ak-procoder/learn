@@ -1,7 +1,7 @@
 ---
 title: "How the Internet Finds a Website: DNS, IP, Ports and HTTP"
 summary: Follow one web request from typing a name to seeing a page. Learn what DNS, IP addresses, ports, HTTP and TLS each do, with code you can run offline.
-date: 2024-11-17
+date: 2025-11-23
 tags: [networking, dns, http, python]
 ---
 

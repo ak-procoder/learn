@@ -1,7 +1,7 @@
 ---
 title: "A Git Workflow for Solo Projects"
 summary: "A small, repeatable Git routine for projects you work on alone: commit often, experiment on branches, undo mistakes safely and tag your releases."
-date: 2025-01-12
+date: 2025-12-28
 tags: [git, workflow, beginners, version-control]
 ---
 

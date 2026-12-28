@@ -1,7 +1,7 @@
 ---
 title: "Build a Recommendation Engine from Scratch in 50 Lines"
 summary: "Turn tags on items into a taste profile, score every unseen item, and explain each pick, all in plain Python with no libraries to install."
-date: 2026-03-22
+date: 2026-08-16
 tags: [python, recommender-systems, algorithms, data-science]
 ---
 

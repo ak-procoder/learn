@@ -1,7 +1,7 @@
 ---
 title: "How to Teach Yourself Something Hard"
 summary: "DRAFT OUTLINE. The routine you use to study difficult material on your own, such as proof-based math, with a worked example."
-date: 2025-08-17
+date: 2026-04-26
 tags: [learning, math, study-skills]
 draft: true
 ---

@@ -1,7 +1,7 @@
 ---
 title: "The Linear Algebra Behind the AI You Use"
 summary: "Vectors, dot products and matrices are the working parts of AI systems. See how a neural network layer, an embedding and a GPU all come down to the same few operations."
-date: 2026-01-18
+date: 2026-07-19
 tags: [linear-algebra, machine-learning, numpy, math]
 ---
 

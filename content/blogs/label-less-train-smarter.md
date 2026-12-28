@@ -1,7 +1,7 @@
 ---
 title: "Label Less, Train Smarter: A Hands-On Guide to Active Learning"
 summary: "Labeling data is slow and expensive. Active learning lets a model pick the examples it most wants labeled, and we measure honestly how much that helps."
-date: 2026-09-06
+date: 2026-11-01
 tags: [machine-learning, active-learning, python, scikit-learn]
 ---
 

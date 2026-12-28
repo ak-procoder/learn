@@ -1,7 +1,7 @@
 ---
 title: "Why Alpha-Beta Pruning Works"
 summary: "Minimax finds the best move by checking everything. Alpha-beta finds the same move while skipping most of the work. See why it is safe, with a worked example and node counts you can reproduce."
-date: 2026-06-28
+date: 2026-09-27
 tags: [algorithms, game-ai, search, python]
 ---
 

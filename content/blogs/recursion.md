@@ -1,7 +1,7 @@
 ---
 title: "Recursion Without the Headache"
 summary: Recursion is just a function that solves a smaller version of its own problem. Learn base cases, the call stack, memoization and when to choose a loop instead.
-date: 2025-04-06
+date: 2026-02-01
 tags: [recursion, algorithms, python, functions]
 ---
 

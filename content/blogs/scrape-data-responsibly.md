@@ -1,7 +1,7 @@
 ---
 title: "Scrape Data Responsibly: Rules, Code and Cleaning"
 summary: "Web scraping is useful and easy to get wrong. Learn to check the rules, identify your program, go slowly, cache what you fetch and clean the result."
-date: 2025-11-16
+date: 2026-05-31
 tags: [python, web-scraping, data, ethics]
 ---
 

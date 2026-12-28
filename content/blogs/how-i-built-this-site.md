@@ -1,7 +1,7 @@
 ---
 title: "How I Built This Site: A Markdown-Powered Learning Platform"
 summary: "The architecture behind ProCoder Learning, from Markdown files to slide decks, and an honest account of where AI tools helped."
-date: 2026-05-10
+date: 2026-09-06
 tags: [nextjs, typescript, architecture, markdown]
 ---
 

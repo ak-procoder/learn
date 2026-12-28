@@ -1,7 +1,7 @@
 ---
 title: "SAGE: Specs as Issues, Agents as Teammates"
 summary: How we turned stakeholder conversations into governed, tested, deployed code, with GitHub as the only system of record.
-date: 2026-11-08
+date: 2026-11-29
 tags: [agentic-ai, github, devops, architecture]
 ---
 

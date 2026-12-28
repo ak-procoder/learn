@@ -1,7 +1,7 @@
 ---
 title: "Kaggle for Beginners: Your First Competition"
 summary: "What Kaggle is, how to choose a beginner-friendly competition, and a workflow you can follow: baseline, cross-validation and a submission file, plus why the leaderboard can mislead you."
-date: 2025-12-28
+date: 2026-06-21
 tags: [kaggle, machine-learning, python, scikit-learn]
 ---
 

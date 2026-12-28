@@ -1,7 +1,7 @@
 ---
 title: "Big-O in 10 Minutes"
 summary: Big-O describes how the work a program does grows as its input grows. Learn the common classes and measure them yourself with timeit.
-date: 2025-03-02
+date: 2026-01-18
 tags: [algorithms, big-o, python, performance]
 ---
 

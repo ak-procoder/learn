@@ -1,7 +1,7 @@
 ---
 title: "How a Password Is Stored Safely"
 summary: A well-built website never keeps your password at all. Learn the difference between hashing and encryption, why salts and slow hashes matter, and how to do it correctly in Python.
-date: 2025-05-04
+date: 2026-02-15
 tags: [security, hashing, python, passwords]
 ---
 

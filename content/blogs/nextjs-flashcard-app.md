@@ -1,7 +1,7 @@
 ---
 title: "Build a Tiny Flashcard App with Next.js"
 summary: "Make a flashcard app with Next.js, React and TypeScript: flip animation in CSS, next and previous buttons, shuffle, and progress saved in localStorage."
-date: 2025-10-19
+date: 2026-05-24
 tags: [nextjs, react, typescript, web-development]
 ---
 

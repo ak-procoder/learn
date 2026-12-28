@@ -1,7 +1,7 @@
 ---
 title: "What I Learned Shipping an App to 10,000 People"
 summary: "DRAFT OUTLINE. Lessons from taking a project from prototype to real users: testing, edge cases and what you would build differently."
-date: 2026-10-11
+date: 2026-11-15
 tags: [shipping, testing, lessons]
 draft: true
 ---

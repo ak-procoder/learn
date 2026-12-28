@@ -1,7 +1,7 @@
 ---
 title: "Induction, Contradiction and the Pigeonhole Principle for Programmers"
 summary: Three proof ideas that show up constantly in algorithms. Each comes with a small example and a short Python check that tests the claim on small inputs.
-date: 2025-06-08
+date: 2026-02-22
 tags: [proofs, discrete-math, algorithms, python]
 ---
 

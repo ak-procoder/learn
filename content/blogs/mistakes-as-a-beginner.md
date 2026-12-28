@@ -1,7 +1,7 @@
 ---
 title: "Mistakes I Made as a Beginner and How I'd Fix Them Now"
 summary: "DRAFT OUTLINE. Real mistakes from learning to code, what each one cost, and the habit that replaced it."
-date: 2025-07-06
+date: 2026-03-15
 tags: [learning, programming, beginners]
 draft: true
 ---

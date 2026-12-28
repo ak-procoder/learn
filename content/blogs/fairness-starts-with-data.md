@@ -1,7 +1,7 @@
 ---
 title: "Fairness Starts with the Data: Who Is Missing?"
 summary: "An overall accuracy number can hide a group the model fails. Build a synthetic dataset, measure coverage and per-group results, and see what the common remedies can and cannot do."
-date: 2026-06-07
+date: 2026-09-20
 tags: [machine-learning, fairness, data-quality, python]
 ---
 

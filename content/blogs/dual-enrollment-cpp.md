@@ -1,7 +1,7 @@
 ---
 title: "Dual Enrollment: What Taking College C++ in High School Taught Me"
 summary: "DRAFT OUTLINE. What it was like to take a college computer science course while still in high school, and what changed in how you study."
-date: 2025-07-20
+date: 2026-03-29
 tags: [c++, college, learning]
 draft: true
 ---

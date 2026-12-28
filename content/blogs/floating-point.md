@@ -1,7 +1,7 @@
 ---
 title: "Why 0.1 + 0.2 Is Not 0.3: Floating-Point Numbers Explained"
 summary: Computers store decimals in binary, and some simple-looking numbers cannot be stored exactly. Learn why that happens and how to compare, round and count money safely.
-date: 2024-10-06
+date: 2025-11-09
 tags: [python, floating-point, numbers, debugging]
 ---
 

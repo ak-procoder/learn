@@ -1,7 +1,7 @@
 ---
 title: "What Listening Taught Me About Engineering"
 summary: "DRAFT OUTLINE. How learning to listen to people changed how you think about building software for them."
-date: 2025-10-12
+date: 2026-05-03
 tags: [communication, engineering, reflection]
 draft: true
 ---
